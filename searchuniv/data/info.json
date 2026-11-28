@@ -6599,7 +6599,8 @@
 "https://www.kyushu-u.ac.jp/f/54463/R5_tokei.pdf",
 "https://www.kyushu-u.ac.jp/f/57027/R6_tokei.pdf",
 "https://www.kyushu-u.ac.jp/ja/admission/faculty/selection/",
-"https://www.kyushu-u.ac.jp/ja/admission/opencampus"
+"https://www.kyushu-u.ac.jp/ja/admission/opencampus",
+"https://www.kyushu-u.ac.jp/ja/admission/fees/scholarship/kyushu-u/"
 ],
 "licenses": [
 "医師国家試験受験資格（医学科）",
@@ -7150,7 +7151,7 @@
 "oc": "2026-11-28",
 "schedule": "2026-11-19",
 "_via": "2026-11-07",
-"scholar": "2026-11-19",
+"scholar": "2026-11-28",
 "methods": "2026-11-19",
 "partners": "2026-11-19",
 "subjects": "2026-11-19"
@@ -7650,74 +7651,82 @@
 },
 "_via": "external-ai",
 "scholar": {
-"year": "2026年度",
+"year": "2026年度（令和8年4月現在）",
 "rows": [
 {
-"name": "中本博雄賞修学支援奨学金（予約採用型）",
+"name": "中本博雄賞修学支援奨学金（予約採用）",
 "kind": "給付",
 "target": "全学部",
-"amount": "月8万円の給付＋年間授業料全額免除（正規の修業年限内）",
-"timing": "入学前予約（9月ころ学務部学生支援課へ申込、12月以降に入試前に候補者通知。一部の入試は入試後）",
-"cond": "高校の学習成績の状況4.3以上で、経済的理由により修学が困難な者。10名程度"
-},
-{
-"name": "市川節造奨学金",
-"kind": "給付",
-"target": "医学部・歯学部・薬学部を除く学部",
-"amount": "月10万円（社会的養護を要する者など）／月5万円（経済的に極めて困窮する1年生）",
-"timing": "在学中（5月ころ学生支援課へ）",
-"cond": "社会的養護を必要とする者・それに準じる者、または経済的に極めて困窮し修学に支障がある1年生。2名以内"
-},
-{
-"name": "九州大学修学支援奨学金",
-"kind": "給付",
-"target": "全学部",
-"amount": "月2万円（1年間）",
-"timing": "在学中（8月ころ学生支援課へ）",
-"cond": "経済的事情により修学が困難で学業成績が優秀な者。40名程度"
+"amount": "月8万円＋授業料全額支援（最短修業年限）",
+"timing": "入学前予約（令和8年は8/31〜9/11消印有効、学務部学生支援課経済支援係）",
+"cond": "経済的に困窮し学業成績が優秀な者。書類選考。10名程度。指定奨学金との併願・併給不可",
+"url": "https://www.kyushu-u.ac.jp/ja/admission/fees/scholarship/kyushu-u/"
 },
 {
 "name": "利章奨学金",
 "kind": "給付",
-"target": "全学部",
-"amount": "月10万円（正規の修業年限内）",
-"timing": "在学中（2年次以上、5月ころ学生支援課へ）",
-"cond": "人間性・志・人格に優れ、学業成績が特に優秀で経済的困窮度が高い者。3名程度"
+"target": "全学部（2年生以上）",
+"amount": "月10万円（最短修業年限）",
+"timing": "在学中（令和8年は4/27〜5/1、事前エントリー要）",
+"cond": "学業に優れ、経済的理由により修学が困難な者。書類・面接。3名程度",
+"url": "https://www.kyushu-u.ac.jp/ja/admission/fees/scholarship/kyushu-u/"
 },
 {
-"name": "九州大学基幹教育奨励賞（奨学金）",
+"name": "市川節造奨学金",
 "kind": "給付",
-"target": "全学部",
-"amount": "50万円（1回）",
-"timing": "在学中（2年生、学内選考）",
-"cond": "1年次の基幹教育で特に優れた成績を収めた者。30名程度。2026年度は内容が変わる場合あり"
+"target": "共創・文・教育・法・経済・理・工・芸術工・農学部",
+"amount": "月10万円（保護者がいない者）／月5万円（保護者がいる者）、最短修業年限",
+"timing": "在学中（令和8年は4/27〜5/1、事前エントリー要）",
+"cond": "経済的に極めて困窮し修学に支障が生じている者。書類選考。2名以内",
+"url": "https://www.kyushu-u.ac.jp/ja/admission/fees/scholarship/kyushu-u/"
+},
+{
+"name": "九州大学修学支援奨学金",
+"kind": "給付",
+"target": "全学部（全学年）",
+"amount": "月2万円（1年間）",
+"timing": "在学中（8月頃、対象者に通知）",
+"cond": "経済的に困難を抱え学業成績が優秀な学生。書類選考。40名程度。他の給付型奨学金と併給不可",
+"url": "https://www.kyushu-u.ac.jp/ja/admission/fees/scholarship/kyushu-u/"
 },
 {
 "name": "山川賞",
 "kind": "給付",
-"target": "全学部",
-"amount": "年100万円（正規の修業年限内）",
-"timing": "在学中（3年生、5月上旬に学生支援課へ）",
-"cond": "教育憲章が目指す人間性・社会性・国際性・専門性に優れた志を持つ学生。10名程度"
+"target": "全学部（3年生）",
+"amount": "年100万円（最短修業年限）",
+"timing": "在学中（令和8年は4/20〜4/24）",
+"cond": "教育憲章が指向する人間性・社会性・国際性・専門性に優れた志を持つ者。書類・面接。5名程度（令和9年度から10名程度）",
+"url": "https://www.kyushu-u.ac.jp/ja/admission/fees/scholarship/kyushu-u/"
 },
 {
 "name": "九州大学未来人材育成奨学金",
 "kind": "給付",
-"target": "全学部",
+"target": "全学部（全学年）",
 "amount": "年80万円（1年間）",
-"timing": "在学中（5月ころ学生支援課へ）",
-"cond": "学業成績が優秀で、別に定める基準に該当する者。12名（2025年度実績）"
+"timing": "在学中（令和8年は5/11〜5/15）",
+"cond": "書類・プレゼンテーション動画で選考。採用人数は寄付額により決定",
+"url": "https://www.kyushu-u.ac.jp/ja/admission/fees/scholarship/kyushu-u/"
 },
 {
 "name": "九州大学企業型冠奨学金",
 "kind": "給付",
 "target": "全学部",
-"amount": "年85万円（1年間、2025年度実績）",
-"timing": "在学中（5月ころ学生支援課へ）",
-"cond": "経済的に困窮し修学に支障がある者、または学業成績が優秀で基準に該当する者。計18名程度（2025年度実績）"
+"amount": "募集要項による（企業ごと）",
+"timing": "在学中",
+"cond": "九州大学基金に寄付した企業の名を冠した奨学金（アスミオ・JR博多シティ・楽天カードなど10種）。令和8年度はすべて受付終了",
+"url": "https://www.kyushu-u.ac.jp/ja/admission/fees/scholarship/kyushu-u/"
+},
+{
+"name": "田中潔奨学金",
+"kind": "給付",
+"target": "医学部 医学科",
+"amount": "募集要項による",
+"timing": "在学中",
+"cond": "元医学部教授の故・田中潔氏のご遺族の寄附による",
+"url": "https://www.kyushu-u.ac.jp/ja/admission/fees/scholarship/kyushu-u/"
 }
 ],
-"note": "Kei-Net（旺文社データ・2026年度実施情報）による。対象学部の記載がないものは「全学部」とした。このほか授業料免除制度がある（詳細は掲載なし）"
+"note": "大学公式「九州大学独自の奨学金・経済支援」（令和8年4月現在）による。九州大学基幹教育奨励賞（2年生・50万円）は令和8年度で支給終了。このほか緊急支援助成金（学生後援会会員、家計急変時）、入学料免除（徴収猶予）・授業料免除、高等教育の修学支援新制度がある（詳細は公式の別ページ）。"
 },
 "partners": {
 "asof": "2026年11月18日",
@@ -8314,6 +8323,12 @@
 "https://www.kyushu-u.ac.jp/ja/admission/opencampus"
 ],
 "d": "2026-11-28"
+},
+"scholar": {
+"u": [
+"https://www.kyushu-u.ac.jp/ja/admission/fees/scholarship/kyushu-u/"
+],
+"d": "2026-11-28"
 }
 }
 },
@@ -8388,7 +8403,8 @@
 "https://intl-student-handbook.oia.hokudai.ac.jp/campus_life/tuition",
 "https://www2.sci.hokudai.ac.jp/event/24754",
 "https://passnavi.obunsha.co.jp/univ/0010/difficulty/",
-"https://bestjuku.com/shingaku/s-article/77228/"
+"https://bestjuku.com/shingaku/s-article/77228/",
+"https://www.hokudai.ac.jp/gakusei/campus-life/campus/incentive.html"
 ],
 "licenses": [
 "医師国家試験受験資格（医学科）",
@@ -8854,21 +8870,21 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"money": "2026-11-25",
-"eng": "2026-11-06",
+"money": "2026-11-28",
+"eng": "2026-11-28",
 "departments": "2026-11-06",
 "ratios": "2026-11-19",
 "qtrend": "2026-11-07",
 "oc": "2026-11-19",
-"schedule": "2026-11-19",
-"scholar": "2026-11-19",
+"schedule": "2026-11-28",
+"scholar": "2026-11-28",
 "methods": "2026-11-19",
 "partners": "2026-11-19",
 "subjects": "2026-11-19",
 "_via": "2026-11-25"
 },
 "money": {
-"year": "2026年度",
+"year": "2027年度（予定）",
 "total4": 2425200,
 "total4_note": "入学金＋授業料4年（その他費用は掲載なし。医学部医学科・歯学部・獣医学部の6年制は6年で3,496,800円）",
 "admission": 282000,
@@ -8879,7 +8895,7 @@
 "what": "新渡戸カレッジオナーズプログラム生の海外留学に月額8万円（条件により異なる）を留学月数を上限に給付（14名）。"
 }
 ],
-"note": "Kei-Net学費（河合塾調査、2026年度入学者用）。獣医学部は帯広畜産大学での開講に伴う移動費・宿泊費等の一部および保険料が別途必要。奨学金はKei-Net（旺文社作成、2026年度実施情報）。入試日程は未取得。 学部別内訳（2027年度（予定））：大学公式（入学料及び授業料、令和8年度）と旺文社パスナビ（2027年度予定、2026年9月調査）で確認。全学部同額。施設費なし。諸会費等は掲載なし。",
+"note": "Kei-Net学費（河合塾調査、2026年度入学者用）。獣医学部は帯広畜産大学での開講に伴う移動費・宿泊費等の一部および保険料が別途必要。奨学金はKei-Net（旺文社作成、2026年度実施情報）。 学部別内訳（2027年度（予定））：大学公式（入学料及び授業料、令和8年度）と旺文社パスナビ（2027年度予定、2026年9月調査）で確認。全学部同額。施設費なし。諸会費等は掲載なし。 【大学公式で照合 2026-11-28】令和9（2027）年度北海道大学入学者選抜要項：入学料282,000円（予定額）・授業料年額535,800円（予定額、前期・後期に2分の1ずつ）・検定料17,000円。Kei-Net・パスナビの値と一致。",
 "rows": [
 {
 "f": "文学部",
@@ -8890,7 +8906,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "教育学部",
@@ -8901,7 +8918,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "法学部",
@@ -8912,7 +8930,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "経済学部",
@@ -8923,7 +8942,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "理学部",
@@ -8934,7 +8954,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "医学部",
@@ -8945,7 +8966,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "歯学部",
@@ -8956,7 +8978,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "薬学部",
@@ -8967,7 +8990,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "工学部",
@@ -8978,7 +9002,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "農学部",
@@ -8989,7 +9014,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "獣医学部",
@@ -9000,7 +9026,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "水産学部",
@@ -9011,7 +9038,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 },
 {
 "f": "全学部",
@@ -9021,15 +9049,49 @@
 "practical": null,
 "other": null,
 "first_year": 817800,
-"four_year": 2425200
+"four_year": 2425200,
+"note": "2027年度（予定）。施設費なし。入学料・授業料は大学公式の令和9年度入学者選抜要項で確認",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
 }
 ]
 },
 "eng": {
 "year": "2027年度入試",
-"rows": [],
-"summary": "確認した出典には英語外部試験の記載なし（利用しないとは限らない。募集要項で確認）",
-"note": "一般選抜の確認はページ途中（医学部保健学科理学療法学専攻前期）まで。学校推薦型・総合型（フロンティア入試等）はKei-Netページを取得できず未確認。"
+"rows": [
+{
+"kubun": "総合型",
+"name": "フロンティア入試 TypeⅠ",
+"use": "出願資格",
+"level": "実用英語技能検定2級以上またはTOEIC L&R 600点以上",
+"grade": "2級",
+"tests": "英検・TOEIC L&R",
+"faculties": "理学部 地球惑星科学科",
+"note": "",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
+},
+{
+"kubun": "総合型",
+"name": "フロンティア入試 TypeⅠ",
+"use": "判定に利用",
+"level": "基準の記載は要項で確認",
+"tests": "TOEIC L&R・TOEFL-iBT・TOEFL-ITP・実用英語技能検定",
+"faculties": "工学部 環境社会工学科 社会基盤学コース",
+"note": "第1次選考で結果を利用",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
+},
+{
+"kubun": "総合型",
+"name": "フロンティア入試 TypeⅡ",
+"use": "出願資格",
+"level": "CEFR B1レベル以上",
+"tests": "英検・TOEIC・TOEFL-iBT・IELTSなど",
+"faculties": "理学部 物理学科",
+"note": "",
+"url": "https://www.hokudai.ac.jp/admission/R09_admission.pdf"
+}
+],
+"summary": "一般選抜は英語外部試験の利用の記載なし（英語は共通テストと個別学力検査）。フロンティア入試（総合型）の一部学科で出願資格・第1次選考に英検・TOEICなどを使う。",
+"note": "大学公式「令和9（2027）年度 北海道大学入学者選抜要項」による。国際総合入試（IB英語未履修者の代替）、帰国生徒選抜・私費外国人留学生入試の医学部医学科（TOEFL-iBT・TOEIC L&Rの基準点）でも利用。学校推薦型選抜はこの要項に詳細なし。"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -9242,15 +9304,42 @@
 "year": "2026年度",
 "rows": [
 {
+"name": "北海道大学新渡戸賞",
+"kind": "給付",
+"target": "全学部（2年生、編入生を除く）",
+"amount": "奨励金3万円（賞状）",
+"timing": "在学中（学部長の推薦、6月中旬に決定）",
+"cond": "1年次の学業成績が秀でており、人格に優れ他の学生の模範となる者",
+"url": "https://www.hokudai.ac.jp/gakusei/campus-life/campus/incentive.html"
+},
+{
+"name": "北海道大学クラーク賞",
+"kind": "給付",
+"target": "全学部（卒業予定者）",
+"amount": "奨励金5万円（賞状・記念盾）",
+"timing": "在学中（学部長の推薦、3月に決定）",
+"cond": "特に優秀な学業成績を修め、人格に優れた学部学生",
+"url": "https://www.hokudai.ac.jp/gakusei/campus-life/campus/incentive.html"
+},
+{
+"name": "授業料減免（大学独自制度）",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料の全額・半額・1/4減免",
+"timing": "入学後（前期・後期ごとに申請）",
+"cond": "日本人学部生は東日本大震災・熊本地震・北海道胆振東部地震・能登半島地震の被災者のみ（学部留学生は経済的理由・学資負担者の死亡・災害なども対象）。学力基準と家計基準による",
+"url": "https://www.hokudai.ac.jp/gakusei/campus-life/certificates/tuition.html"
+},
+{
 "name": "北海道大学フロンティア基金新渡戸カレッジ海外留学奨学金",
 "kind": "給付",
 "target": "全学部（新渡戸カレッジオナーズプログラム生）",
 "amount": "月8万円（条件により異なる。留学月数が上限）",
 "timing": "在学中",
-"cond": "新渡戸カレッジオナーズプログラム生が海外留学するとき。14名"
+"cond": "新渡戸カレッジオナーズプログラム生が海外留学するとき。14名（旺文社パスナビによる。大学公式では未確認）"
 }
 ],
-"note": "旺文社パスナビ（2026年4月入学者対象の情報）による。掲載はこの1件のみ"
+"note": "新渡戸賞・クラーク賞・授業料減免は大学公式（学生生活のページ、令和8年度）で確認。日本人学部生の授業料減免は主に高等教育の修学支援新制度（第Ⅰ区分全額・第Ⅱ区分2/3・第Ⅲ区分1/3、多子世帯は全額）による。新渡戸カレッジ海外留学奨学金は旺文社パスナビ（2026年4月入学者対象）の情報。"
 },
 "partners": {
 "asof": "2026年11月17日",
@@ -9909,7 +9998,34 @@
 ],
 "note": "共テ・個別の合計点は令和9年度入学者選抜要項（公式PDF）とベネッセ マナビジョンで一致を確認。個別の教科別配点はマナビジョンの表から。共テの教科別配点は表が崩れて読めず合計のみ。前期の教育・歯・獣医・水産、後期の教育・理・薬・農・獣医・水産は未確認のため未掲載。英語外部試験の利用なし。"
 },
-"_via": "external-ai"
+"_via": "external-ai",
+"_src": {
+"money": {
+"u": [
+"https://www.hokudai.ac.jp/admission/R09_admission.pdf"
+],
+"d": "2026-11-28"
+},
+"schedule": {
+"u": [
+"https://www.hokudai.ac.jp/admission/R09_admission.pdf"
+],
+"d": "2026-11-28"
+},
+"eng": {
+"u": [
+"https://www.hokudai.ac.jp/admission/R09_admission.pdf"
+],
+"d": "2026-11-28"
+},
+"scholar": {
+"u": [
+"https://www.hokudai.ac.jp/gakusei/campus-life/campus/incentive.html",
+"https://www.hokudai.ac.jp/gakusei/campus-life/certificates/tuition.html"
+],
+"d": "2026-11-28"
+}
+}
 },
 "一橋大学": {
 "difficulty": {
@@ -61594,7 +61710,10 @@
 "https://www.univ.gakushuin.ac.jp/admissions/docs/general_guide.pdf",
 "https://www.univ.gakushuin.ac.jp/events/cat/",
 "https://www.univ.gakushuin.ac.jp/news/31466.html",
-"https://www.univ.gakushuin.ac.jp/admissions/docs/General_Entrance_Examination_Data1.pdf"
+"https://www.univ.gakushuin.ac.jp/admissions/docs/General_Entrance_Examination_Data1.pdf",
+"https://manabi.benesse.ne.jp/daigaku/school/3236/nyushi/hoshiki/ippan/",
+"https://manabi.benesse.ne.jp/daigaku/school/3236/nyushi/hou/",
+"https://manabi.benesse.ne.jp/daigaku/school/3236/nyushi/hoshiki/kyotsu-test/"
 ],
 "kyotsu": {
 "kamoku": "3教科3科目（多くの学科）〜5教科6科目（経済学部6科目型など）",
@@ -61938,7 +62057,8 @@
 "research": "2026-11-15",
 "scholar": "2026-11-19",
 "methods": "2026-11-25",
-"oc": "2026-11-25"
+"oc": "2026-11-25",
+"subjects": "2026-11-28"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -62761,6 +62881,492 @@
 "events": [],
 "url": "https://www.univ.gakushuin.ac.jp/events/cat/",
 "note": "2026年度のオープンキャンパスは終了（夏：2026/7/31・8/1、秋：10/24・10/25。目白キャンパス来場型は要予約、オンライン動画配信あり。国際文化交流学部は戸山キャンパスで6/6にOC、9/28・10/21に夕方の説明会。11/21に予約制キャンパス見学会）。2027年度の日程は未発表"
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "法学部 法学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "法学部 法学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 3,
+"subj": "英語150・国語120・地歴公民数学から1 120（計390）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "法学部 政治学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "法学部 政治学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 3,
+"subj": "英語150・国語120・地歴公民数学から1 120（計390）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "経済学部 経済学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語120・地歴公民数学から1 120（計390）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "経済学部 経済学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 3,
+"subj": "英語150・国語120・地歴公民数学から1 120（計390）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "経済学部 経営学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語120・地歴公民数学から1 120（計390）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "経済学部 経営学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 3,
+"subj": "英語150・国語120・地歴公民数学から1 120（計390）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "文学部 哲学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語150・地歴公民数学から1 100（計400）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "文学部 史学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語150・地歴公民数学から1 100（計400）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "文学部 日本語日本文学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語150・地歴公民数学から1 100（計400）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "文学部 英語英米文化学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語150・地歴公民数学から1 100（計400）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "文学部 英語英米文化学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "文学部 ドイツ語圏文化学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語150・地歴公民数学から1 100（計400）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "文学部 フランス語圏文化学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語150・地歴公民数学から1 100（計400）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "文学部 心理学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語150・地歴公民数学から1 100（計400）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "文学部 心理学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 3,
+"subj": "数学150・英語150・理科（物理・化学・生物から1）100（計400）",
+"kt": "",
+"eng": "",
+"note": "国語なし"
+},
+{
+"f": "文学部 教育学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語150・地歴公民数学から1 100（計400）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "文学部 教育学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 3,
+"subj": "数学150・英語150・理科（物理・化学・生物から1）100（計400）",
+"kt": "",
+"eng": "",
+"note": "国語なし"
+},
+{
+"f": "理学部 物理学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "数学150・英語150・物理150（計450）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "理学部 物理学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 2,
+"subj": "数学150・物理150（計300）",
+"kt": "",
+"eng": "出願資格（外部英語資格）",
+"note": ""
+},
+{
+"f": "理学部 化学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "数学150・英語150・物理化学から1 150（計450）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "理学部 化学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 3,
+"subj": "数学150・英語150・化学150（計450）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "理学部 数学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "数学150・英語150・物理化学生物から1 150（計450）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "理学部 数学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 2,
+"subj": "数学150・英語150（計300）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "理学部 生命科学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "数学150・英語150・物理化学生物から1 150（計450）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "国際社会科学部 国際社会科学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "国際社会科学部 国際社会科学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 2,
+"subj": "国語100・地歴公民数学から1 100・英語は外部資格を換算（最大150、計350）",
+"kt": "",
+"eng": "得点換算（英語の筆記なし）",
+"note": ""
+},
+{
+"f": "国際文化交流学部 日本文化学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "国際文化交流学部 日本文化学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 2,
+"subj": "英語150・国語100（計250）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "国際文化交流学部 国際コミュニケーション学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "国際文化交流学部 国際コミュニケーション学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 2,
+"subj": "英語150・国語100（計250）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "国際文化交流学部 英語コミュニケーション学科",
+"kubun": "一般",
+"name": "一般選抜（コア試験）",
+"n": 3,
+"subj": "英語300・国語100・地歴公民数学から1 100（計500）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "国際文化交流学部 英語コミュニケーション学科",
+"kubun": "一般",
+"name": "一般選抜（プラス試験）",
+"n": 2,
+"subj": "英語300・国語100（計400）",
+"kt": "",
+"eng": "",
+"note": ""
+},
+{
+"f": "法学部 法学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 3教科型",
+"n": 3,
+"subj": "国語100・英語150（R75・L75）・地歴公民数学から1 100（計350）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "法学部 政治学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 3教科型",
+"n": 3,
+"subj": "国語100・英語150（R75・L75）・地歴公民数学から1 100（計350）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "経済学部 経済学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 4科目型",
+"n": 3,
+"subj": "国語150・英語200（R160・L40）・数学/地歴公民から2科目 各100（計550）",
+"kt": "3〜4教科4科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "経済学部 経済学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 6科目型",
+"n": 5,
+"subj": "国語200・数学（ⅠA・ⅡBC）200・英語200（R160・L40）・地歴公民理科から2 各100（計800）",
+"kt": "4〜5教科6〜7科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "文学部 哲学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 3教科型",
+"n": 3,
+"subj": "国語150・英語150（R75・L75）・選択100（数学・地歴公民・理科などから）（計400）",
+"kt": "3教科",
+"eng": "",
+"note": "選択の範囲は要項で確認・個別試験なし"
+},
+{
+"f": "文学部 史学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 3教科型",
+"n": 3,
+"subj": "国語100・英語100（R50・L50）・地歴公民から1 100（計300）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "文学部 英語英米文化学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 3教科型",
+"n": 3,
+"subj": "国語150・英語150（R75・L75）・選択100（数学・地歴公民・理科・情報Ⅰなどから）（計400）",
+"kt": "3教科",
+"eng": "",
+"note": "選択の範囲は要項で確認・個別試験なし"
+},
+{
+"f": "文学部 ドイツ語圏文化学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 3教科型",
+"n": 3,
+"subj": "国語150・英語150（R75・L75）・数学ⅠA/地歴公民/情報Ⅰから1 100（計400）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "文学部 フランス語圏文化学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 3教科型",
+"n": 3,
+"subj": "国語150・英語150（R75・L75）・数学ⅠA/地歴公民/情報Ⅰから1 100（計400）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "文学部 教育学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 5教科型",
+"n": 5,
+"subj": "国語100・数学100・英語100（R50・L50）・地歴公民100・理科100（計500）",
+"kt": "5教科5〜6科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "理学部 化学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 4教科6科目型",
+"n": 4,
+"subj": "国語200・数学（ⅠA・ⅡBC）200・英語200（R100・L100）・理科（物理・化学）200（計800）",
+"kt": "4教科6科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "理学部 生命科学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 3教科4科目型",
+"n": 3,
+"subj": "数学（ⅠA・ⅡBC）200・英語200（R100・L100）・物理化学生物から1 200（計600）",
+"kt": "3教科4科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "理学部 生命科学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 4教科6科目型",
+"n": 4,
+"subj": "国語200・数学（ⅠA・ⅡBC）200・英語200（R100・L100）・物理化学生物から2 200（計800）",
+"kt": "4教科6科目",
+"eng": "",
+"note": "個別試験なし"
+},
+{
+"f": "国際社会科学部 国際社会科学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用 4科目型",
+"n": 3,
+"subj": "国語100・英語150（R75・L75）・数学/地歴公民から2科目 各100（計450）",
+"kt": "3〜4教科4科目",
+"eng": "",
+"note": "個別試験なし"
+}
+],
+"note": "ベネッセ マナビジョン（2027年度入試）による。大学公式の一般選抜入学試験要項（general_guide.pdf）は今回開けず未照合。コア試験とプラス試験は同日併願不可。共テ利用は物理学科・数学科・心理学科・日本語日本文学科・国際文化交流学部などの掲載なし。選択科目の範囲・配点の細部は要項で確認"
 }
 },
 "明治大学": {
@@ -62817,7 +63423,9 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3318/nyushi/gokaku-happyo/index.html",
 "https://passnavi.obunsha.co.jp/univ/3120/scholarship/",
 "https://www.meiji.ac.jp/exam/information/guidelines/index.html",
-"https://passnavi.obunsha.co.jp/univ/3120/opencampus/"
+"https://passnavi.obunsha.co.jp/univ/3120/opencampus/",
+"https://manabi.benesse.ne.jp/daigaku/school/3318/nyushi/keiei/",
+"https://manabi.benesse.ne.jp/daigaku/school/3318/nyushi/sougousuuri/index.html"
 ],
 "kyotsu": {
 "kamoku": "1教科1科目（国際日本学部併用）〜6教科7科目（政経7科目型）",
@@ -63495,7 +64103,8 @@
 "research": "2026-11-15",
 "scholar": "2026-11-19",
 "oc": "2026-11-26",
-"methods": "2026-11-26"
+"methods": "2026-11-26",
+"subjects": "2026-11-28"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -64433,6 +65042,13 @@
 "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
 ],
 "d": "2026-11-26"
+},
+"subjects": {
+"u": [
+"https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf",
+"https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+],
+"d": "2026-11-28"
 }
 },
 "oc": {
@@ -64447,6 +65063,628 @@
 ],
 "url": "https://passnavi.obunsha.co.jp/univ/3120/opencampus/",
 "note": "2026年度の来場型オープンキャンパス（生田 8/2・8/3、駿河台・中野 8/6・8/7、要事前予約）は終了。2027年度の日程は未掲載（例年8月上旬）。大学公式で未確認"
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "法学部",
+"kubun": "一般",
+"name": "学部別入試",
+"n": 3,
+"subj": "外国語150・国語100・地歴公民から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "商学部",
+"kubun": "一般",
+"name": "学部別入試（学部別方式）",
+"n": 3,
+"subj": "外国語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "商学部",
+"kubun": "一般",
+"name": "学部別入試（英語4技能試験利用方式）",
+"n": 3,
+"subj": "英語300・国語150・地歴公民数学から1 100（計550）",
+"kt": "",
+"eng": "出願資格（英語は当日も受験）",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "政治経済学部",
+"kubun": "一般",
+"name": "学部別入試",
+"n": 3,
+"subj": "外国語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "文学部",
+"kubun": "一般",
+"name": "学部別入試",
+"n": 3,
+"subj": "国語100・外国語100・地理歴史100（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "理工学部",
+"kubun": "一般",
+"name": "学部別入試",
+"n": 3,
+"subj": "数学120・理科120・外国語120（計360）",
+"kt": "",
+"eng": "",
+"note": "理科は物理・化学から当日選択",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "農学部 農学科・農芸化学科・生命科学科",
+"kubun": "一般",
+"name": "学部別入試",
+"n": 3,
+"subj": "外国語150・国語数学理科から2科目 各150（計450）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "農学部 食料環境政策学科",
+"kubun": "一般",
+"name": "学部別入試",
+"n": 3,
+"subj": "外国語150・国語150・地歴公民数学理科から1 150（計450）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "経営学部",
+"kubun": "一般",
+"name": "学部別入試（共通テスト併用型3科目方式）",
+"n": 3,
+"subj": "国語100・外国語150（個別）＋共テ 地歴公民数学情報から1 100（計350）",
+"kt": "地歴・公民・数学・情報から1科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "経営学部",
+"kubun": "一般",
+"name": "学部別入試（共通テスト併用型英語4技能試験活用方式）",
+"n": 2,
+"subj": "国語100（個別）＋共テ 地歴公民数学情報から1 100（計200＋加点）",
+"kt": "地歴・公民・数学・情報から1科目",
+"eng": "出願資格＋スコアに応じ加点（最大30点、計230点満点）",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "情報コミュニケーション学部",
+"kubun": "一般",
+"name": "学部別入試",
+"n": 3,
+"subj": "外国語100・国語100・地歴公民数学から1 100（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "国際日本学部",
+"kubun": "一般",
+"name": "学部別入試（2科目方式）",
+"n": 2,
+"subj": "国語150・外国語200（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "国際日本学部",
+"kubun": "一般",
+"name": "学部別入試（英語4技能試験活用方式）",
+"n": 1,
+"subj": "国語150（計150）",
+"kt": "",
+"eng": "出願資格（英語の試験は免除）",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "国際日本学部",
+"kubun": "一般",
+"name": "学部別入試（共通テスト併用型3科目方式）",
+"n": 3,
+"subj": "国語150・外国語200（個別）＋共テ 地理歴史100（計450）",
+"kt": "地理歴史1科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "国際日本学部",
+"kubun": "一般",
+"name": "学部別入試（共通テスト併用型英語4技能試験活用方式）",
+"n": 2,
+"subj": "国語150（個別）＋共テ 地理歴史100（計250）",
+"kt": "地理歴史1科目",
+"eng": "出願資格（英語の試験は免除）",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "総合数理学部",
+"kubun": "一般",
+"name": "学部別入試",
+"n": 2,
+"subj": "数学200・外国語120（計320）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "法学部",
+"kubun": "一般",
+"name": "全学部統一入試",
+"n": 3,
+"subj": "外国語100・国語100・地歴公民理科数学②から1 100（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "商学部",
+"kubun": "一般",
+"name": "全学部統一入試",
+"n": 3,
+"subj": "外国語200・国語150（いずれも100点を換算）・地歴公民数学②から1 100（計450）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "政治経済学部",
+"kubun": "一般",
+"name": "全学部統一入試",
+"n": 3,
+"subj": "外国語150（換算）・国語または数学① 100・地歴公民理科数学②から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "文学部",
+"kubun": "一般",
+"name": "全学部統一入試",
+"n": 3,
+"subj": "外国語100・国語100・地歴公民理科数学②から1 100（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "理工学部",
+"kubun": "一般",
+"name": "全学部統一入試",
+"n": 3,
+"subj": "外国語100・数学①100・数学②100・理科1科目100（計400）",
+"kt": "",
+"eng": "",
+"note": "理科は物理・化学・生物から（学科により指定）",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "農学部 農学科・農芸化学科・生命科学科",
+"kubun": "一般",
+"name": "全学部統一入試（3科目方式）",
+"n": 3,
+"subj": "外国語100・理科100・国語または数学② 100（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "農学部 農学科・農芸化学科・生命科学科",
+"kubun": "一般",
+"name": "全学部統一入試（英語4技能3科目方式）",
+"n": 2,
+"subj": "外国語100（スコア換算）・理科100・国語または数学② 100（計300）",
+"kt": "",
+"eng": "出願資格＋得点換算（80/90/100点、外国語の試験免除）",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "農学部 食料環境政策学科",
+"kubun": "一般",
+"name": "全学部統一入試（3科目方式）",
+"n": 3,
+"subj": "外国語100・国語地歴公民理科数学②から2科目 各100（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "農学部 食料環境政策学科",
+"kubun": "一般",
+"name": "全学部統一入試（英語4技能3科目方式）",
+"n": 2,
+"subj": "外国語100（スコア換算）・国語地歴公民理科数学②から2科目 各100（計300）",
+"kt": "",
+"eng": "出願資格＋得点換算（80/90/100点、外国語の試験免除）",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "経営学部",
+"kubun": "一般",
+"name": "全学部統一入試（3科目方式）",
+"n": 3,
+"subj": "外国語150（換算）・国語100・地歴公民数学②から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "経営学部",
+"kubun": "一般",
+"name": "全学部統一入試（英語4技能3科目方式）",
+"n": 2,
+"subj": "外国語150（スコア換算）・国語100・地歴公民数学②から1 100（計350）",
+"kt": "",
+"eng": "出願資格＋得点換算（120/135/150点、外国語の試験免除）",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "情報コミュニケーション学部",
+"kubun": "一般",
+"name": "全学部統一入試",
+"n": 3,
+"subj": "外国語150（換算）・国語地歴公民理科数学②から2科目 各100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "国際日本学部",
+"kubun": "一般",
+"name": "全学部統一入試（3科目方式）",
+"n": 3,
+"subj": "外国語200（換算）・国語100・地歴公民理科数学②から1 100（計400）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "国際日本学部",
+"kubun": "一般",
+"name": "全学部統一入試（英語4技能3科目方式）",
+"n": 2,
+"subj": "外国語200（スコア換算）・国語100・地歴公民理科数学②から1 100（計400）",
+"kt": "",
+"eng": "出願資格＋得点換算（160/180/200点、外国語の試験免除）",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "総合数理学部 現象数理統計学科",
+"kubun": "一般",
+"name": "全学部統一入試（3科目方式）",
+"n": 3,
+"subj": "外国語100・国語100・数学②200（換算）（計400）",
+"kt": "",
+"eng": "",
+"note": "現象数理統計学科のみ",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "総合数理学部",
+"kubun": "一般",
+"name": "全学部統一入試（4科目方式）",
+"n": 3,
+"subj": "外国語150（換算）・数学①100・数学②100・理科1科目150（換算）（計500）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "総合数理学部",
+"kubun": "一般",
+"name": "全学部統一入試（英語4技能4科目方式）",
+"n": 2,
+"subj": "外国語50（スコア換算）・数学①100・数学②100・理科1科目150（換算）（計400）",
+"kt": "",
+"eng": "出願資格＋得点換算（40/45/50点、外国語の試験免除）",
+"note": "",
+"url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+},
+{
+"f": "法学部",
+"kubun": "共テ利用",
+"name": "前期 3科目方式",
+"n": 3,
+"subj": "国語200・外国語200・地歴公民数学理科情報から1 100（計500）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "法学部",
+"kubun": "共テ利用",
+"name": "前期 4科目方式",
+"n": 4,
+"subj": "国語200・外国語200・地歴公民数学理科情報から2 各200（計800）",
+"kt": "4科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "法学部",
+"kubun": "共テ利用",
+"name": "前期 5科目方式",
+"n": 5,
+"subj": "国語200・外国語200・数学200・理科200・地歴公民情報から1 200（計1000）",
+"kt": "5教科5科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "商学部",
+"kubun": "共テ利用",
+"name": "前期 4科目方式",
+"n": 4,
+"subj": "国語200・外国語200・数学1科目200・地歴公民理科情報から1 200（計800）",
+"kt": "4教科4科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "商学部",
+"kubun": "共テ利用",
+"name": "前期 6科目方式",
+"n": 5,
+"subj": "国語200・外国語200・数学ⅠA100・数学ⅡBC100・理科100・地歴公民情報から1 100（計800）",
+"kt": "5教科6科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "商学部",
+"kubun": "共テ利用",
+"name": "後期 4科目方式",
+"n": 4,
+"subj": "国語200・外国語200・数学200・地歴公民理科情報から1 200（計800）",
+"kt": "4教科4科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "政治経済学部",
+"kubun": "共テ利用",
+"name": "前期 3科目方式",
+"n": 3,
+"subj": "国語200・外国語300・地歴公民数学理科から1 200（計700）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "政治経済学部",
+"kubun": "共テ利用",
+"name": "前期 7科目方式",
+"n": 5,
+"subj": "国語200・外国語200・数学ⅠA100・数学ⅡBC100・理科100・地歴公民情報から2 各100（計900）",
+"kt": "5〜6教科7科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "文学部",
+"kubun": "共テ利用",
+"name": "前期 3科目方式",
+"n": 3,
+"subj": "国語200・外国語200・地歴公民数学理科から1 200（計600）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "文学部",
+"kubun": "共テ利用",
+"name": "前期 5科目方式",
+"n": 5,
+"subj": "国語200・外国語200・地理歴史200・公民数学理科から2 各100（計800）",
+"kt": "5科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "理工学部",
+"kubun": "共テ利用",
+"name": "前期 3教科方式",
+"n": 3,
+"subj": "数学ⅠA100・数学ⅡBC100・理科200・外国語200（計600）",
+"kt": "3教科4科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "理工学部",
+"kubun": "共テ利用",
+"name": "前期 4教科方式",
+"n": 4,
+"subj": "国語100・数学ⅠA100・数学ⅡBC100・理科100・外国語200（計600）",
+"kt": "4教科5科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "理工学部（機械工学科を除く）",
+"kubun": "共テ利用",
+"name": "後期 4科目方式",
+"n": 3,
+"subj": "数学ⅠA100・数学ⅡBC100・理科200・外国語200（計600）",
+"kt": "3教科4科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "農学部",
+"kubun": "共テ利用",
+"name": "前期 3科目方式",
+"n": 3,
+"subj": "外国語200・国語200・地歴公民数学理科から1 200（計600）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "農学部",
+"kubun": "共テ利用",
+"name": "前期 4科目方式",
+"n": 4,
+"subj": "外国語200・国語200・理科200・数学理科から1 200（計800）",
+"kt": "3〜4教科4科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "経営学部",
+"kubun": "共テ利用",
+"name": "前期 3科目方式",
+"n": 3,
+"subj": "国語200・外国語250・地歴公民数学理科情報から1 150（計600）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "経営学部",
+"kubun": "共テ利用",
+"name": "前期 4科目方式",
+"n": 4,
+"subj": "国語200・外国語250・地歴公民数学理科情報から2 各100（計650）",
+"kt": "4科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "情報コミュニケーション学部",
+"kubun": "共テ利用",
+"name": "前期 3科目方式",
+"n": 3,
+"subj": "国語200・外国語200・地歴公民数学理科情報から1 200（計600）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "情報コミュニケーション学部",
+"kubun": "共テ利用",
+"name": "前期 6科目方式",
+"n": 5,
+"subj": "国語200・外国語200・数学ⅠA100・数学ⅡBC100・地歴公民理科情報から2 各100（計800）",
+"kt": "6科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "国際日本学部",
+"kubun": "共テ利用",
+"name": "前期 3科目方式",
+"n": 3,
+"subj": "国語200・外国語200・地歴公民数学理科情報から1 200（計600）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "国際日本学部",
+"kubun": "共テ利用",
+"name": "前期 5科目方式",
+"n": 5,
+"subj": "国語200・外国語200・数学ⅠA200・地歴公民数学ⅡBC理科情報から2 各200（計1000）",
+"kt": "5科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "総合数理学部",
+"kubun": "共テ利用",
+"name": "前期 5科目方式",
+"n": 4,
+"subj": "国語100・数学ⅠA100・数学ⅡBC100・理科100・外国語200（計600）",
+"kt": "4教科5科目",
+"eng": "",
+"note": "",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
+"f": "総合数理学部",
+"kubun": "共テ利用",
+"name": "後期 4科目方式",
+"n": 3,
+"subj": "数学ⅠA100・数学ⅡBC100・理科100・英語200（計500）",
+"kt": "3教科4科目",
+"eng": "",
+"note": "入試ガイドでは理科200（計600）の型も読み取れたが、マナビジョンは3学科とも計500",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+}
+],
+"note": "一般選抜（学部別・全学部統一）は2027年度一般選抜要項、共テ利用は2027年度入試ガイドから。共テ利用は個別試験なし。後期は商・理工（機械工学科を除く）・総合数理のみ。英語4技能は学部別では出願資格（一部加点）、全学部統一では出願資格＋得点換算。推薦・総合型は省略。"
 }
 },
 "青山学院大学": {
@@ -107883,7 +109121,8 @@
 "https://www.piif.ac.jp/faculty/",
 "https://www.piif.ac.jp/access/",
 "https://www.piif.ac.jp/admission/comprehensive/",
-"https://www.piif.ac.jp/admission/general/"
+"https://www.piif.ac.jp/admission/general/",
+"https://www.piif.ac.jp/faculty/fashion_cre/"
 ],
 "kyotsu": {
 "kamoku": "共通テスト利用なし",
@@ -107977,7 +109216,7 @@
 "careers": "2026-11-15",
 "eng": "2026-11-16",
 "scholar": "2026-11-19",
-"research": "2026-11-20",
+"research": "2026-11-28",
 "students": "2026-11-20",
 "oc": "2026-11-25",
 "_via": "2026-11-25",
@@ -108202,7 +109441,8 @@
 "note": "パスナビ（原則2026年4月入学者対象）。"
 },
 "research": [
-"ファッションクリエイション学科：理論と実践からクリエイションを学び、歴史・アート・文化・デジタルテクノロジーなどの教養も重視（デザインクリエイション／アートクリエイション／AI・テクノロジーデザインの各コース）",
+"ファッションクリエイション学科（大学公式）：企業と連携したPBL、全員が海外で学びを実践、AIや3D技術などのデジタルツールを活用。2年次からデザインクリエイション／アートクリエイション／AI・テクノロジーデザイン（生成AI、CAD・CLOなどの3Dツール）の各コース",
+"ファッションクリエイション学科の主な科目（大学公式）：ファッションデザイン論・実習、パターンメイキング、テキスタイル、デザイン感性工学、ECシステム構築演習、ブランドの歴史と文化、海外実習Ⅰ・Ⅱ、臨地実習（企業・地方産地）、国際展示会演習、卒業制作",
 "ファッションビジネス学科：企画戦略から販売・PR・マーケティングまでを学ぶ（ブランドマネジメント／グローバルマーケティング／広告・PR・プレスの各コース）",
 "大阪・名古屋のファッションクリエイション・ビジネス学科：関西圏・東海中部圏の企業や繊維産地でのインターンシップが多い（名古屋は毛織物素材も活用）"
 ],
@@ -108304,7 +109544,9 @@
 "https://www.i-u.ac.jp/admissions/screening/",
 "https://www.i-u.ac.jp/admissions/comprehensive-admissions/",
 "https://www.i-u.ac.jp/academics/tuition/",
-"https://www.i-u.ac.jp/admissions/admissions-tuition/"
+"https://www.i-u.ac.jp/admissions/admissions-tuition/",
+"https://www.i-u.ac.jp/?p=15467",
+"https://prtimes.jp/main/html/rd/p/000000112.000061260.html"
 ],
 "kyotsu": {
 "kamoku": "共通テスト利用なし",
@@ -108371,7 +109613,8 @@
 "scholar": "2026-11-19",
 "founded": "2026-11-20",
 "oc": "2026-11-25",
-"_via": "2026-11-25"
+"_via": "2026-11-25",
+"partners": "2026-11-28"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -108615,7 +109858,54 @@
 "events": [],
 "url": "https://www.i-u.ac.jp/admissions/"
 },
-"_via": "external-ai"
+"_via": "external-ai",
+"partners": {
+"asof": "2022年8月",
+"total": 8,
+"kind": "大学間の提携・連携協定（大学発表に挙がった海外校）",
+"countries": [
+{
+"c": "アメリカ",
+"n": 2,
+"u": [
+"カリフォルニア大学サンディエゴ校（UCSD）",
+"イリノイ大学シカゴ校"
+]
+},
+{
+"c": "イギリス",
+"n": 2,
+"u": [
+"シェフィールド大学",
+"ニコラ・テスラ大学院大学"
+]
+},
+{
+"c": "マレーシア",
+"n": 2,
+"u": [
+"マラヤ ウェールズ国際大学（IUMW）",
+"ラッフルズ大学"
+]
+},
+{
+"c": "シンガポール",
+"n": 1,
+"u": [
+"シンガポール国立大学"
+]
+},
+{
+"c": "ナイジェリア",
+"n": 1,
+"u": [
+"アクレ連邦技術大学"
+]
+}
+],
+"exchange": "IUMWとの包括的連携協定は、教職員・研究者の交流、交換留学・単位互換、国際共同研究などを目的とする（2022年8月発表）。",
+"note": "2022年8月18日の大学発表（IUMWとの提携締結）に「これまで提携」として挙がった7校＋IUMW。その後の増減は未確認。公式の協定校一覧ページは見つからなかった"
+}
 },
 "東京国際工科専門職大学": {
 "difficulty": {
@@ -108718,8 +110008,8 @@
 },
 "_checked": {
 "partners": "2026-11-06",
-"schedule": "2026-11-14",
-"money": "2026-11-25",
+"schedule": "2026-11-28",
+"money": "2026-11-28",
 "departments": "2026-11-06",
 "ratios": "2026-11-06",
 "qtrend": "2026-11-07",
@@ -108734,13 +110024,113 @@
 "year": "2027年度入試",
 "rows": [
 {
+"kubun": "総合型",
+"name": "総合型選抜（併願・専願）第1回",
+"exam": "9/21または9/22",
+"result": "11/2",
+"proc": "11/12",
+"note": "学費の納入期限は12/3。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（併願・専願）第2回",
+"exam": "10/24または10/25",
+"result": "11/2",
+"proc": "11/12",
+"note": "学費の納入期限は12/3。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（併願・専願）第3回",
+"exam": "11/29",
+"result": "12/3",
+"proc": "12/17",
+"note": "学費の納入期限は1/7。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（併願・専願）第4回",
+"exam": "12/20",
+"result": "12/24",
+"proc": "1/7",
+"note": "学費の納入期限は1/28。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（併願・専願）第5回",
+"exam": "1/31",
+"result": "2/4",
+"proc": "2/18",
+"note": "学費の納入期限は3/4。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（併願・専願）第6回",
+"exam": "2/14",
+"result": "2/18",
+"proc": "3/4",
+"note": "学費の納入期限は3/18。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（併願・専願）第7回",
+"exam": "3/7",
+"result": "3/10",
+"proc": "3/17",
+"note": "学費の納入期限は3/24。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（専願・指定校／併願・公募制）第1回",
+"exam": "11/29",
+"result": "12/3",
+"proc": "12/17",
+"note": "学費の納入期限は1/7。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（専願・指定校／併願・公募制）第2回",
+"exam": "12/20",
+"result": "12/24",
+"proc": "1/7",
+"note": "学費の納入期限は1/28。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（専願・指定校／併願・公募制）第3回",
+"exam": "1/31",
+"result": "2/4",
+"proc": "2/18",
+"note": "学費の納入期限は3/4。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（専願・指定校／併願・公募制）第4回",
+"exam": "2/14",
+"result": "2/18",
+"proc": "3/4",
+"note": "学費の納入期限は3/18。選考日・結果通知発送日。procは入学金の納入期限。東京・大阪・名古屋共通。検定料・出願期間は入試ガイドから読み取れず（入試要項で確認）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+},
+{
 "kubun": "一般",
 "name": "一般 第1回",
 "apply": "〜1/26（必着）",
 "exam": "1/31",
 "result": "2/4",
 "proc": "2/18",
-"note": "東京・大阪・名古屋の全学科共通。手続締切は入学金の納入期限（学費は3/4）。共通テスト利用入試は行わない（大学公式 2027入試ガイド）。検定料は記載なし"
+"note": "東京・大阪・名古屋の全学科共通。手続締切は入学金の納入期限（学費は3/4）。共通テスト利用入試は行わない（大学公式 2027入試ガイド）。検定料は記載なし",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
 },
 {
 "kubun": "一般",
@@ -108749,7 +110139,8 @@
 "exam": "2/14",
 "result": "2/18",
 "proc": "3/4",
-"note": "学費の納入期限は3/18"
+"note": "学費の納入期限は3/18",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
 },
 {
 "kubun": "一般",
@@ -108758,59 +110149,48 @@
 "exam": "3/7",
 "result": "3/10",
 "proc": "3/17",
-"note": "学費の納入期限は3/24"
+"note": "学費の納入期限は3/24",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
 }
 ]
 },
 "money": {
-"year": "2026年度",
-"total4": 6420000,
-"total4_note": "情報工学科：入学金＋初年度の年額（授業料＋施設費）×4で算出した概算",
+"year": "2027年度入学者（大学公式 2027入試ガイド、東京キャンパス）",
 "admission": 300000,
-"annual": 1580000,
-"note": "Kei-Net（コード2113）では2027年4月に名称変更し、東京・大阪・名古屋の国際工科専門職大学が「国際工科専門職大学」に統合予定と記載。東京キャンパスは工科学部 情報工学科・デジタルエンタテインメント学科。河合塾ボーダーは「-」（設定なし）。Kei-Netの学費は「国際工科専門職大学 工科学部」としてキャンパス別の区別なく掲載（東京にも同額と読める）。情報工学科：授業料1,100,000円＋施設/教育充実費480,000円、初年度1,880,000円。デジタルエンタテインメント学科：初年度1,940,000円。別途教材費・教科書代 年平均54,500〜115,500円",
+"annual": 1590000,
+"note": "情報工学科：授業料1,110,000円＋設備維持費・施設200,000円＋教育充実費280,000円＝年間1,590,000円、初年度1,890,000円（入学金含む、計算値）。デジタルエンタテインメント学科：年間1,650,000円、初年度1,950,000円。2年次は情報工学科1,650,000円・デジタルエンタテインメント学科1,710,000円（翌年以降は前年度に60,000〜90,000円を加えた額）。4年間合計の記載なし。別途、教材費（年平均70,000〜98,000円程度）、卒業生会費30,000円。2027年4月に東京・大阪・名古屋を統合し「国際工科専門職大学」を開学予定（認可申請中）",
 "rows": [
 {
-"f": "工科学部 情報工学科",
-"admission": 300000,
-"tuition": 1100000,
-"facility": 480000,
-"practical": null,
-"other": null,
-"first_year": 1880000,
-"four_year": null,
-"note": "Kei-Net 2026年度（国際工科専門職大学として掲載）。教材費・教科書代 年平均54,500〜115,500円は別途"
-},
-{
-"f": "工科学部 デジタルエンタテインメント学科",
-"admission": 300000,
-"tuition": 1130000,
-"facility": 510000,
-"practical": null,
-"other": null,
-"first_year": 1940000,
-"four_year": null,
-"note": "同上"
-},
-{
-"f": "工科学部 情報工学科（東京キャンパス）",
+"f": "工科学部 情報工学科（東京）",
 "admission": 300000,
 "tuition": 1110000,
 "facility": 480000,
 "practical": null,
 "other": null,
 "first_year": 1890000,
-"four_year": null
+"four_year": null,
+"note": "facilityは設備維持費・施設200,000円＋教育充実費280,000円。first_yearは入学金＋年間総額の計算値。教材費別途"
 },
 {
-"f": "工科学部 デジタルエンタテインメント学科（東京キャンパス）",
+"f": "工科学部 デジタルエンタテインメント学科（東京）",
 "admission": 300000,
 "tuition": 1140000,
 "facility": 510000,
 "practical": null,
 "other": null,
 "first_year": 1950000,
-"four_year": null
+"four_year": null,
+"note": "facilityは設備維持費・施設200,000円＋教育充実費310,000円。first_yearは計算値。教材費別途"
+}
+],
+"scholarships": [
+{
+"name": "学費免除制度",
+"what": "企業と連携した学費免除制度（詳細は別冊「住まいのサポートBOOK・学費」）"
+},
+{
+"name": "奨学金制度・各種教育ローン・勤労学生支援",
+"what": "学費援助システムとして案内（内容の詳細は入試ガイドに記載なし）"
 }
 ]
 },
@@ -108899,7 +110279,21 @@
 "events": [],
 "url": "https://www.iput.ac.jp/tokyo/event/"
 },
-"_via": "external-ai"
+"_via": "external-ai",
+"_src": {
+"schedule": {
+"u": [
+"https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+],
+"d": "2026-11-28"
+},
+"money": {
+"u": [
+"https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
+],
+"d": "2026-11-28"
+}
+}
 },
 "開志専門職大学": {
 "difficulty": {
