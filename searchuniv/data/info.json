@@ -10082,7 +10082,12 @@
 "https://search.keinet.ne.jp/general/exam_subject_sp/1165",
 "https://manabi.benesse.ne.jp/daigaku/school/1185/nyushi/shou/",
 "https://manabi.benesse.ne.jp/daigaku/school/1185/nyushi/hou/",
-"https://manabi.benesse.ne.jp/daigaku/school/1185/nyushi/keizai/"
+"https://manabi.benesse.ne.jp/daigaku/school/1185/nyushi/keizai/",
+"https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9suisen_youkou.pdf",
+"https://juken.hit-u.ac.jp/admission/info/guidelines/index.html",
+"https://juken.hit-u.ac.jp/admission/info/data/files/resultR8.pdf",
+"https://www.hit-u.ac.jp/shien/campuslife/gakugyouyuushuu.html",
+"https://www.hit-u.ac.jp/shien/campuslife/pdf/minkan/2025kobayashiterunosuke.pdf"
 ],
 "licenses": [
 "教員免許（中・高 社会・地理歴史・公民、社会学部）",
@@ -10117,13 +10122,14 @@
 "kubun": "一般",
 "name": "前期日程",
 "kyotsu": "課す",
-"niji": "英・数・国・地歴公民（SDSは英・数・国・総合問題）",
-"haiten": "二次が非常に重い。共テ:二次＝約1:2.3〜1:4.6（商 300:700、社会 180:820、経済 210:790、法 250:750）",
+"niji": "英・数・国・地歴（SDSは英・数・国・総合問題）",
+"haiten": "二次が非常に重い。共テ:二次＝商 300:700、経済 210:790、法 250:750、社会 180:820、SDS 250:750",
 "kn": [
 1,
 2.33
 ],
-"note": "代表は商学部"
+"note": "代表は商学部。第1段階選抜は募集人員の約3倍。募集人員 商243・経済185・法149・社会210・SDS30（商・経済・法・社会は外国学校出身者選抜5人以内を含む）",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
 },
 {
 "kubun": "一般",
@@ -10135,19 +10141,21 @@
 1,
 4
 ],
-"note": "経済学部・ソーシャル・データサイエンス学部のみ"
+"note": "経済学部（58人）・ソーシャル・データサイエンス学部（25人）のみ。第1段階選抜は募集人員の約6倍",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
 },
 {
 "kubun": "推薦",
 "name": "学校推薦型（共テあり）",
-"content": "1次共通テスト（一般前期出願者の上位○位相当が基準）、2次面接・小論文・書類＋共通テスト",
-"req": "専願。評定基準・人数条件の記載なし（活動歴・資格は任意の選択要件）",
+"content": "第1段階選抜は共通テストの合計点（商・経済258位、法159位、社会220位、SDS60位相当まで）、第2次試験は小論文・個別面接＋推薦書・調査書等＋共通テストで総合判定",
+"req": "合格したら入学を確約できる者（専願）。高校卒業者または2027年3月卒業見込み、学校長の推薦。学部ごとの要件（A）〜（E）以上（商は（G）まで、社会・SDSは（F）以上）のいずれか1つ以上（英検1級等の語学資格も選択肢の一つ）。評定基準・1校あたりの人数は要項に明示なし",
 "kyotsu": "課す",
-"note": "全5学部、各5〜15人。共テ後の1月末出願・2月選考"
+"note": "全5学部（商15・経済15・法10・社会10・SDS5人）。共テ後の1月出願・2月選考",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9suisen_youkou.pdf"
 }
 ],
-"summary": "一般は二次配点が7〜8割の記述力勝負。推薦は全学部で共テ後出願・小論文重視、評定基準なし。",
-"note": "Kei-Netに総合型ページ無し。一般前期・後期の共テ:二次配点は2026-11-19にKei-Net（2027年度入試）で再確認、推薦の行は未再確認。"
+"summary": "一般は二次配点が7〜8割の記述力勝負。推薦は全学部で共テ後出願・小論文と面接、評定基準なし。総合型選抜は実施していない（公式の入試制度一覧に記載なし）。",
+"note": "大学公式の令和9年度一般選抜募集要項・学校推薦型選抜募集要項で確認（2026-11-29）。このほか外国学校出身者選抜・私費外国人留学生選抜がある"
 },
 "departments": [
 {
@@ -10244,20 +10252,20 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"money": "2026-11-07",
-"schedule": "2026-11-15",
-"eng": "2026-11-06",
+"money": "2026-11-29",
+"schedule": "2026-11-29",
+"eng": "2026-11-29",
 "departments": "2026-11-06",
-"ratios": "2026-11-19",
+"ratios": "2026-11-29",
 "qtrend": "2026-11-07",
-"scholar": "2026-11-19",
+"scholar": "2026-11-29",
 "partners": "2026-11-19",
-"methods": "2026-11-19",
+"methods": "2026-11-29",
 "oc": "2026-11-19",
 "subjects": "2026-11-20"
 },
 "money": {
-"year": "2026年度",
+"year": "2027年度（予定）",
 "total4": 2853840,
 "total4_note": "入学金＋授業料4年（保険料等含まず）",
 "admission": 282000,
@@ -10265,14 +10273,14 @@
 "scholarships": [
 {
 "name": "学業優秀学生奨学金",
-"what": "学業成績が特に優秀かつ人物に優れた2〜4年生（各学部各学年1名）に年間授業料の全額相当額を1か年給付。"
+"what": "特に優秀な成績を修め人物的に優れた2〜4年生（各学部各学年1名）に授業料年額相当を給付。前年度1年間の成績で候補者を決定。"
 },
 {
 "name": "小林輝之助記念奨学金",
-"what": "学業・人物ともに優秀で経済的に修学困難な者に月額5万円を正規の修業年限内給付（4名）。"
+"what": "学業・人物ともに優秀で経済的理由により修学困難な日本国籍の学部生に月額5万円を標準修業年限まで給付（4名、継続審査あり）。"
 }
 ],
-"note": "Kei-Net学費（河合塾調査、2026年度入学者用）。保険料4,660円が別途。奨学金はKei-Net（旺文社作成、2026年度実施情報）。一般選抜の入試日程はKei-Netで新年度情報未掲載のため未取得。 学部別内訳（2027年度（予定））：大学公式（授業料について：2020年度以降入学者は年額642,960円）と旺文社パスナビ（2027年度予定、2026年9月調査）で確認。全学部同額。施設費なし。保険料等は別途（Kei-Net）。",
+"note": "【大学公式で確認 2026-11-29】令和9（2027）年度一般選抜募集要項：入学料282,000円、授業料 前期321,480円・後期321,480円（いずれも予定、改定の場合あり）。学生教育研究災害傷害保険等4年間計4,660円（予定）が別途。検定料17,000円。Kei-Net・パスナビの値と一致。全学部同額。入学料・授業料の免除・徴収猶予制度あり。",
 "rows": [
 {
 "f": "商学部",
@@ -10283,7 +10291,8 @@
 "other": null,
 "first_year": 924960,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。授業料は前期321,480円・後期321,480円。施設費なし。入学料・授業料は大学公式の令和9年度一般選抜募集要項で確認",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
 },
 {
 "f": "経済学部",
@@ -10294,7 +10303,8 @@
 "other": null,
 "first_year": 924960,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。授業料は前期321,480円・後期321,480円。施設費なし。入学料・授業料は大学公式の令和9年度一般選抜募集要項で確認",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
 },
 {
 "f": "法学部",
@@ -10305,7 +10315,8 @@
 "other": null,
 "first_year": 924960,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。授業料は前期321,480円・後期321,480円。施設費なし。入学料・授業料は大学公式の令和9年度一般選抜募集要項で確認",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
 },
 {
 "f": "社会学部",
@@ -10316,7 +10327,8 @@
 "other": null,
 "first_year": 924960,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。授業料は前期321,480円・後期321,480円。施設費なし。入学料・授業料は大学公式の令和9年度一般選抜募集要項で確認",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
 },
 {
 "f": "ソーシャル・データサイエンス学部",
@@ -10327,7 +10339,8 @@
 "other": null,
 "first_year": 924960,
 "four_year": null,
-"note": "2027年度（予定）。施設費なし"
+"note": "2027年度（予定）。授業料は前期321,480円・後期321,480円。施設費なし。入学料・授業料は大学公式の令和9年度一般選抜募集要項で確認",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
 }
 ]
 },
@@ -10342,7 +10355,8 @@
 "result": "3/10",
 "proc": "3/15",
 "fee": 17000,
-"note": "第1段階選抜合格者発表2/10。検定料のほかサービス利用料700円"
+"note": "出願は2/3必着。第1段階選抜合格者発表2/10。2/25国語・数学、2/26外国語（英語）と地理歴史（SDSは総合問題）。検定料のほかサービス利用料700円。第1段階不合格者には13,000円返還",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
 },
 {
 "kubun": "一般",
@@ -10352,7 +10366,8 @@
 "result": "3/23",
 "proc": "3/27",
 "fee": 17000,
-"note": "経済学部・ソーシャル・データサイエンス学部のみ。第1段階選抜合格者発表2/22"
+"note": "経済学部・ソーシャル・データサイエンス学部のみ。第1段階選抜合格者発表2/22。検定料のほかサービス利用料700円",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
 },
 {
 "kubun": "推薦",
@@ -10360,8 +10375,10 @@
 "apply": "1/18〜1/29",
 "exam": "2/8",
 "result": "2/10",
-"proc": "2/18",
-"note": "出願期間はマナビジョン（ネット出願）、Kei-Netでは1/29必着。1次（共通テスト）発表2/5、2次試験2/8。全5学部同一日程。"
+"proc": "2/17",
+"fee": 17000,
+"note": "1/29必着（1/27までの消印は期間後着も受理）。第1段階選抜（共通テスト）合格者発表2/5、第2次試験（小論文・個別面接）2/8、入学手続2/17必着。全5学部同一日程。検定料のほかサービス利用料700円",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9suisen_youkou.pdf"
 }
 ]
 },
@@ -10372,15 +10389,16 @@
 "kubun": "推薦",
 "name": "学校推薦型選抜",
 "use": "出願資格",
-"level": "英検1級 等（取得資格の例示）",
+"level": "英検1級、TOEFL iBT 93点以上（2026/1/20以前の試験。2026/1/21以降の試験はバンドスコア5以上）、IELTS（アカデミック）Overall 6.5以上のいずれか",
 "grade": "1級",
-"tests": "英検ほか（独検・中検・応用情報技術者・日商簿記等も例示）",
-"faculties": "社会・法・経済・商・ソーシャル・データサイエンス学部",
-"note": "Kei-Netの取得資格欄は「有*選*」表示で、他の要件との選択式とみられるが説明なし。英検1級は例示の一つ"
+"tests": "英検・TOEFL iBT・IELTS（独検・仏検・中検/HSKなども他の選択肢）",
+"faculties": "商・経済・法・社会・ソーシャル・データサイエンス学部",
+"note": "各学部の出願要件（A）〜（E）以上のいずれか1つ以上を満たせばよく、英語資格は選択肢の一つで必須ではない",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9suisen_youkou.pdf"
 }
 ],
-"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件欄はすべて空欄）。学校推薦型選抜の全学部で、出願要件の取得資格の例として英検1級などが挙げられている。",
-"note": "総合型選抜は未確認。"
+"summary": "一般選抜では英語外部試験を利用しない（令和9年度一般選抜募集要項に資格・検定試験のスコアを使う記載はなく、英語は共通テストと第2次試験で評価）。学校推薦型選抜の全学部で、英検1級・TOEFL iBT・IELTS 6.5などが出願要件の選択肢の一つになっている。",
+"note": "大学公式の令和9年度一般選抜・学校推薦型選抜募集要項で確認（2026-11-29）。総合型選抜は実施していない。"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -10413,7 +10431,8 @@
 "kubun": "推薦",
 "unit": "全学部計（学校推薦型・共テあり）",
 "y": {
-"2025": 2.2
+"2025": 2.2,
+"2026": 1.2
 }
 },
 {
@@ -10480,7 +10499,8 @@
 }
 }
 ],
-"note": "2025・2026年度は河合塾Kei-Net。2024年度はベネッセ マナビジョン（2025年度の数字がKei-Netと一致）。推薦の全学部計は5学部の受験者72÷合格者33の計算値（マナビジョン）。2023年度以前は未取得。"
+"note": "2026年度は大学公式「令和8年度入試結果」（resultR8.pdf）の受験者数÷合格者数による計算値（例：商前期702÷246、経済後期162÷69、SDS後期158÷28、推薦計38÷33）で、Kei-Netの値と一致。2025年度はKei-Net、2024年度はベネッセ マナビジョン（公式で未確認）。2025年度推薦の全学部計は受験者72÷合格者33の計算値（マナビジョン）。2023年度以前は未取得。",
+"url": "https://juken.hit-u.ac.jp/admission/info/data/files/resultR8.pdf"
 },
 "qtrend": {
 "years": "2021〜2026年度",
@@ -10529,26 +10549,37 @@
 "note": "出典は河合塾Kei-Netの学習アドバイス。国語・地歴の試験時間は出典に記載なし。日本史・世界史の字数は出典の記述が曖昧なため記載していない。"
 },
 "scholar": {
-"year": "2026年度",
+"year": "2025〜2026年度",
 "rows": [
 {
 "name": "学業優秀学生奨学金",
 "kind": "給付",
-"target": "全学部（各学部各学年1名）",
-"amount": "年間授業料の全額相当額（1年間）",
-"timing": "在学中（2〜4年生、学内選考）",
-"cond": "学業成績が特に優秀かつ人物に優れた者。前年度1年間の成績で候補者を決定"
+"target": "全学部（2〜4年生、各学部各学年1名）",
+"amount": "授業料年額相当（1年間）",
+"timing": "在学中（前年度1年間の成績で学内選考）",
+"cond": "特に優秀な成績を修め、人物的に優れた者。経済状況は加味しない。他の奨学金と併給可（給付額調整あり）。卒業年次生は各学部1名に30万円程度の記念品",
+"url": "https://www.hit-u.ac.jp/shien/campuslife/gakugyouyuushuu.html"
 },
 {
 "name": "小林輝之助記念奨学金",
 "kind": "給付",
+"target": "全学部（日本国籍の学部生、学年指定なし）",
+"amount": "月5万円（標準修業年限まで、継続審査あり）",
+"timing": "在学中（2025年度は5/19締切で学生支援課に申請、学内書類選考）",
+"cond": "学業・人物ともに優秀で、経済的理由により修学が困難な者。4名。他の民間給付型奨学金とは併給不可（修学支援新制度・JASSOとは併給可）",
+"url": "https://www.hit-u.ac.jp/shien/campuslife/pdf/minkan/2025kobayashiterunosuke.pdf"
+},
+{
+"name": "入学料・授業料の免除／徴収猶予",
+"kind": "減免",
 "target": "全学部",
-"amount": "月5万円（正規の修業年限内、継続審査あり）",
-"timing": "在学中（4月に申込）",
-"cond": "学業・人物ともに優秀で、経済的理由により修学が困難な者。4名"
+"amount": "申請により免除または徴収猶予",
+"timing": "入学後",
+"cond": "日本学生支援機構給付奨学金（高等教育の修学支援新制度）の認定者など、または経済的理由で納入が困難な者",
+"url": "https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
 }
 ],
-"note": "Kei-Net（旺文社データ・2026年度実施情報）による。対象学部の記載がないものは「全学部」とした"
+"note": "大学公式（学業優秀学生奨学金制度のページ、2025年度小林輝之助記念奨学金募集要項、令和9年度一般選抜募集要項）による。"
 },
 "partners": {
 "asof": "2026年7月30日",
@@ -10949,6 +10980,50 @@
 }
 ],
 "note": "一般（前期・後期）の配点はパスナビとKei-Net（いずれも2027年度）で一致。後期は経済・ソーシャル・データサイエンス学部のみ。推薦はマナビジョン（2027年度）で商・経済・法を確認、社会学部・ソーシャル・データサイエンス学部の推薦は未確認。一般選抜は英語外部試験を使わない。"
+},
+"_src": {
+"schedule": {
+"u": [
+"https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf",
+"https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9suisen_youkou.pdf"
+],
+"d": "2026-11-29"
+},
+"methods": {
+"u": [
+"https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf",
+"https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9suisen_youkou.pdf",
+"https://juken.hit-u.ac.jp/admission/info/guidelines/index.html"
+],
+"d": "2026-11-29"
+},
+"money": {
+"u": [
+"https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
+],
+"d": "2026-11-29"
+},
+"ratios": {
+"u": [
+"https://juken.hit-u.ac.jp/admission/info/data/files/resultR8.pdf"
+],
+"d": "2026-11-29"
+},
+"eng": {
+"u": [
+"https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf",
+"https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9suisen_youkou.pdf"
+],
+"d": "2026-11-29"
+},
+"scholar": {
+"u": [
+"https://www.hit-u.ac.jp/shien/campuslife/gakugyouyuushuu.html",
+"https://www.hit-u.ac.jp/shien/campuslife/pdf/minkan/2025kobayashiterunosuke.pdf",
+"https://juken.hit-u.ac.jp/admission/info/guidelines/files/R9ippan_youkou.pdf"
+],
+"d": "2026-11-29"
+}
 }
 },
 "東京科学大学": {
@@ -69229,7 +69304,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3275/nyushi/gokaku-happyo/index.html",
 "https://passnavi.obunsha.co.jp/univ/2680/scholarship/",
 "https://www.chuo-u.ac.jp/admission/connect/topics/2026/01/84232/",
-"https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/2027_youkou.pdf"
+"https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/2027_youkou.pdf",
+"https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
 ],
 "kyotsu": {
 "kamoku": "3教科3科目（単独3教科型）〜5教科6科目（法学部単独5教科型）",
@@ -69778,7 +69854,8 @@
 "research": "2026-11-15",
 "scholar": "2026-11-19",
 "oc": "2026-11-26",
-"methods": "2026-11-27"
+"methods": "2026-11-27",
+"subjects": "2026-11-29"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -70771,7 +70848,679 @@
 "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/2027_youkou.pdf"
 ],
 "d": "2026-11-26"
+},
+"subjects": {
+"u": [
+"https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+],
+"d": "2026-11-29"
 }
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "法学部",
+"kubun": "一般",
+"name": "学部別選抜 一般方式（4教科型）",
+"n": 4,
+"subj": "英語150・国語100・地歴公民100・数学100（計450）",
+"kt": "",
+"eng": "",
+"note": "国際企業関係法学科は英語200（計500）",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "法学部",
+"kubun": "一般",
+"name": "学部別選抜 一般方式（3教科型）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民または数学100（計350）",
+"kt": "",
+"eng": "",
+"note": "国際企業関係法学科は英語200（計400）。両方受験は高得点を採用",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "法学部",
+"kubun": "一般",
+"name": "学部別選抜 共通テスト併用方式",
+"n": 4,
+"subj": "共テ500＋個別 英語200（計700）",
+"kt": "外国語100（200→換算）・国語200・地歴公民/理科/数学から2教科2科目200",
+"eng": "",
+"note": "国際企業関係法学科は個別英語300（計800）",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "法学部",
+"kubun": "一般",
+"name": "5学部共通選抜（4教科型・3教科型）",
+"n": 4,
+"subj": "4教科型：英語150・国語100・地歴公民100・数学100（計450）／3教科型：英語150・国語100・地歴公民または数学100（計350）",
+"kt": "",
+"eng": "",
+"note": "偏差点を使用。3教科型はn=3。国際企業関係法学科は英語200",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "法学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期・後期 5教科型",
+"n": 5,
+"subj": "前期：外国語200・国語100・地歴公民/数学/理科から高得点3科目300（計600）／後期：外国語150・同（計550）",
+"kt": "5教科（外・国・地歴公民・数・理）",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "法学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期3教科型",
+"n": 3,
+"subj": "外国語300・国語200・地歴公民200（計700）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "経済学部",
+"kubun": "一般",
+"name": "学部別選抜Ⅰ 一般方式",
+"n": 3,
+"subj": "英語150・国語100・地歴公民または数学100（計350）",
+"kt": "",
+"eng": "",
+"note": "数学の配点は表で読み取れず",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "経済学部",
+"kubun": "一般",
+"name": "学部別選抜Ⅰ 英語外部試験利用方式",
+"n": 2,
+"subj": "国語100・地歴公民または数学100＋英語資格換算150（計350）",
+"kt": "",
+"eng": "出願資格（英検CSE1728以上・TEAP135以上・GTEC680以上）＋得点換算150",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "経済学部",
+"kubun": "一般",
+"name": "学部別選抜Ⅱ 一般方式",
+"n": 3,
+"subj": "英語150・国語100・社会経済学科は地歴公民／経済学科は数学（計350）",
+"kt": "",
+"eng": "",
+"note": "1学科のみ出願",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "経済学部",
+"kubun": "一般",
+"name": "5学部共通選抜",
+"n": 3,
+"subj": "英語（150→100換算）・国語100・地歴公民100・数学100から高得点3教科（計300）",
+"kt": "",
+"eng": "",
+"note": "4教科受験も可",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "経済学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期4教科型",
+"n": 4,
+"subj": "外国語300・数学200・国語・選択科目（計900）",
+"kt": "4教科（外・数・国・地歴公民/理科/情報から選択）",
+"eng": "",
+"note": "配点の内訳は要項で要再確認",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "経済学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期3教科型（志望順位制）",
+"n": 3,
+"subj": "外国語300・国語200・選択1科目200（計700）",
+"kt": "外・国・地歴公民/数学/理科/情報から1",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "経済学部",
+"kubun": "共テ利用",
+"name": "単独方式 後期3教科型（志望順位制）",
+"n": 3,
+"subj": "外国語300・ほか2教科2科目（計700）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "配点の内訳は要項で要再確認",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "商学部",
+"kubun": "一般",
+"name": "学部別選抜A・B 一般方式",
+"n": 3,
+"subj": "英語150・国語100・地歴公民または数学100（計350）",
+"kt": "",
+"eng": "",
+"note": "数学の配点は表で読み取れず",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "商学部",
+"kubun": "一般",
+"name": "学部別選抜 英語外部試験利用方式（フリーメジャー・コース）",
+"n": 2,
+"subj": "国語100・地歴公民または数学100＋英語資格換算150（計350）",
+"kt": "",
+"eng": "出願資格＋得点換算150",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "商学部",
+"kubun": "一般",
+"name": "学部別選抜 共通テスト併用方式（フリーメジャー・コース）",
+"n": 2,
+"subj": "共テ300＋個別 英語150・数学100（計550）",
+"kt": "英語100・数学2科目200",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "商学部",
+"kubun": "一般",
+"name": "5学部共通選抜",
+"n": 3,
+"subj": "英語150・国語100・地歴公民または数学100（計350）",
+"kt": "",
+"eng": "",
+"note": "両方受験は高得点を採用",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "商学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期4教科型（志望順位制）",
+"n": 4,
+"subj": "外国語150・国語100・数学150・地歴公民または理科・情報から1科目100（計500）",
+"kt": "4教科4科目",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "商学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期3教科型（志望順位制）",
+"n": 3,
+"subj": "外国語200・国語200・地歴公民または理科・情報から1科目100（計500）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "商学部",
+"kubun": "共テ利用",
+"name": "単独方式 後期3教科型（志望順位制）",
+"n": 3,
+"subj": "外国語150・国語・地歴公民/数学/理科/情報から高得点（計350）",
+"kt": "3教科",
+"eng": "",
+"note": "配点の内訳は要項で要再確認",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "基幹理工学部",
+"kubun": "一般",
+"name": "学部別選抜 一般方式",
+"n": 3,
+"subj": "英語100・数学100・理科100（物理・化学・生物から1）（計300）",
+"kt": "",
+"eng": "",
+"note": "数学科は数学200（計400）。物理学科の理科は物理・化学から",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "基幹理工学部",
+"kubun": "一般",
+"name": "学部別選抜 英語外部試験利用方式",
+"n": 2,
+"subj": "数学100・理科100（計200）",
+"kt": "",
+"eng": "出願資格のみ（合否には使わない）",
+"note": "数学科は数学200（計300）。物理学科の理科は物理・化学から",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "基幹理工学部",
+"kubun": "一般",
+"name": "学部別選抜 共通テスト併用方式",
+"n": 3,
+"subj": "共テ英語150＋個別 数学150・理科150（計450）",
+"kt": "英語（リーディング・リスニング）150",
+"eng": "",
+"note": "数学科は数学300（計600）",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "社会理工学部",
+"kubun": "一般",
+"name": "学部別選抜 一般方式",
+"n": 3,
+"subj": "英語100・数学100・理科100（物理・化学・生物から1）（計300）",
+"kt": "",
+"eng": "",
+"note": "ビジネスデータサイエンス学科は数学150（計350）",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "社会理工学部",
+"kubun": "一般",
+"name": "学部別選抜 英語外部試験利用方式",
+"n": 2,
+"subj": "数学100・理科100（計200）",
+"kt": "",
+"eng": "出願資格のみ（合否には使わない）",
+"note": "ビジネスデータサイエンス学科は数学150（計250）",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "社会理工学部",
+"kubun": "一般",
+"name": "学部別選抜 共通テスト併用方式",
+"n": 3,
+"subj": "共テ英語150＋個別 数学150・理科150（計450）",
+"kt": "英語（リーディング・リスニング）150",
+"eng": "",
+"note": "ビジネスデータサイエンス学科は数学225（計525）",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "先進理工学部",
+"kubun": "一般",
+"name": "学部別選抜 一般方式",
+"n": 3,
+"subj": "英語100・数学100・理科100（物理・化学・生物から1）（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "先進理工学部",
+"kubun": "一般",
+"name": "学部別選抜 英語外部試験利用方式",
+"n": 2,
+"subj": "数学100・理科100（計200）",
+"kt": "",
+"eng": "出願資格のみ（合否には使わない）",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "先進理工学部",
+"kubun": "一般",
+"name": "学部別選抜 共通テスト併用方式",
+"n": 3,
+"subj": "共テ英語150＋個別 数学150・理科150（計450）",
+"kt": "英語（リーディング・リスニング）150",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "基幹理工学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期4教科型",
+"n": 4,
+"subj": "外国語200・国語100・数学200・理科200（計700）",
+"kt": "4教科（外・国・数・理）",
+"eng": "",
+"note": "物理学科は理科=物理、応用化学・生命科学科は理科2科目。数学科は単独方式なし。1学科のみ出願。後期なし",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "社会理工学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期4教科型",
+"n": 4,
+"subj": "外国語200・国語100・数学200・理科100（1科目）（計600）",
+"kt": "4教科（外・国・数・理）",
+"eng": "",
+"note": "1学科のみ出願。後期なし",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "先進理工学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期4教科型",
+"n": 4,
+"subj": "外国語200・国語100・数学200・理科200（計700）",
+"kt": "4教科（外・国・数・理）",
+"eng": "",
+"note": "精密機械は物理必須＋1、電気電子情報通信は物理・化学から、情報工は2科目。1学科のみ出願。後期なし",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "文学部",
+"kubun": "一般",
+"name": "学部別選抜 一般方式",
+"n": 3,
+"subj": "英語150・国語100・地歴または数学100（計350）",
+"kt": "",
+"eng": "",
+"note": "日本史学・心理学・学びのパスポートは英語100（計300）、国文学は国語150（計400）。1専攻のみ出願",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "文学部",
+"kubun": "一般",
+"name": "学部別選抜 英語外部試験利用方式",
+"n": 2,
+"subj": "国語100・地歴または数学100＋英語資格換算150（計350）",
+"kt": "",
+"eng": "出願資格＋得点換算150",
+"note": "1専攻のみ出願",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "文学部",
+"kubun": "一般",
+"name": "5学部共通選抜",
+"n": 3,
+"subj": "英語150・国語100・地歴公民または数学100（計350）",
+"kt": "",
+"eng": "",
+"note": "日本史学・心理学・学びのパスポートは計300、国文学は計400",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "文学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期4教科型（専攻フリー）",
+"n": 4,
+"subj": "外国語200・国語200・地歴公民/数学/理科/情報から高得点（計600）",
+"kt": "4教科4科目",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "文学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期・後期 3教科型",
+"n": 3,
+"subj": "外国語200・国語200・地歴公民/数学/理科/情報から1科目100（計500）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "1専攻のみ出願",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "総合政策学部",
+"kubun": "一般",
+"name": "学部別選抜 一般方式（志望順位制）",
+"n": 2,
+"subj": "英語150・国語100（計250）",
+"kt": "",
+"eng": "",
+"note": "外国語の平均点を基準点とし、達した者を合計で判定",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "総合政策学部",
+"kubun": "一般",
+"name": "学部別選抜 英語外部試験利用方式",
+"n": 1,
+"subj": "国語100＋英語資格換算150（計250）",
+"kt": "",
+"eng": "得点換算150",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "総合政策学部",
+"kubun": "一般",
+"name": "学部別選抜 共通テスト併用方式",
+"n": 3,
+"subj": "共テ300＋個別 英語150（計450）",
+"kt": "外国語100（200→換算）・国語/地歴公民/数学/理科/情報から2教科200",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "総合政策学部",
+"kubun": "一般",
+"name": "5学部共通選抜",
+"n": 3,
+"subj": "英語150・国語100・地歴公民または数学100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "総合政策学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期・後期 3教科型（志望順位制）",
+"n": 3,
+"subj": "外国語150・国語100・地歴公民/数学/理科/情報から1科目100（計350）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際経営学部",
+"kubun": "一般",
+"name": "学部別選抜 一般方式",
+"n": 2,
+"subj": "英語200・国語100（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際経営学部",
+"kubun": "一般",
+"name": "学部別選抜 英語外部試験利用方式",
+"n": 1,
+"subj": "国語100＋英語資格換算200（計300）",
+"kt": "",
+"eng": "得点換算200",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際経営学部",
+"kubun": "一般",
+"name": "学部別選抜 共通テスト併用方式",
+"n": 2,
+"subj": "共テ300＋個別 英語100（計400）",
+"kt": "英語100・数学2科目200",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際経営学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期・後期 4教科型",
+"n": 4,
+"subj": "外国語200・国語100・数学100・地歴公民（または情報）100（計500）",
+"kt": "4教科4科目",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際経営学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期・後期 3教科型",
+"n": 3,
+"subj": "外国語200・国語100・地歴公民/数学/情報から1科目100（計400）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際情報学部",
+"kubun": "一般",
+"name": "学部別選抜 一般方式",
+"n": 2,
+"subj": "英語150・国語100（計250）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際情報学部",
+"kubun": "一般",
+"name": "学部別選抜 英語外部試験利用方式",
+"n": 1,
+"subj": "国語100＋英語資格換算150（計250）",
+"kt": "",
+"eng": "得点換算150",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際情報学部",
+"kubun": "一般",
+"name": "学部別選抜 共通テスト併用方式〈英語型〉",
+"n": 2,
+"subj": "共テ300＋個別 英語150（計450）",
+"kt": "英語200・国語/地歴公民/数学/理科/情報から1科目100",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際情報学部",
+"kubun": "一般",
+"name": "学部別選抜 共通テスト併用方式〈数学型〉",
+"n": 3,
+"subj": "共テ＋個別 英語150（計450）",
+"kt": "数学または情報200・国語/地歴公民/理科から1科目",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際情報学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期4教科型",
+"n": 4,
+"subj": "外国語150・国語100・地歴公民/数学/理科/情報から高得点2科目200（計450）",
+"kt": "4教科",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "国際情報学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期・後期 3教科型",
+"n": 3,
+"subj": "外国語150・国語100・地歴公民/数学/理科/情報から1科目100（計350）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "スポーツ情報学部",
+"kubun": "一般",
+"name": "学部別選抜〈理系型〉一般方式（志望順位制）",
+"n": 2,
+"subj": "英語100・数学200（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "スポーツ情報学部",
+"kubun": "一般",
+"name": "学部別選抜〈理系型〉英語外部試験利用方式",
+"n": 1,
+"subj": "数学200＋英語資格換算100（計300）",
+"kt": "",
+"eng": "得点換算100",
+"note": "データサイエンスコースのみ",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "スポーツ情報学部",
+"kubun": "一般",
+"name": "学部別選抜〈理系型〉共通テスト併用方式",
+"n": 3,
+"subj": "共テ200＋個別 数学200（計400）",
+"kt": "英語100・理科（物化生から1）または情報 計2教科2科目",
+"eng": "",
+"note": "データサイエンスコースのみ",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "スポーツ情報学部",
+"kubun": "一般",
+"name": "学部別選抜〈文系型〉一般方式",
+"n": 3,
+"subj": "英語150・数学100・国語100（計350）",
+"kt": "",
+"eng": "",
+"note": "スポーツビジネスコースのみ",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "スポーツ情報学部",
+"kubun": "一般",
+"name": "学部別選抜〈文系型〉英語外部試験利用方式",
+"n": 2,
+"subj": "数学100・国語100＋英語資格換算150（計350）",
+"kt": "",
+"eng": "得点換算150",
+"note": "スポーツビジネスコースのみ",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "スポーツ情報学部",
+"kubun": "一般",
+"name": "学部別選抜〈文系型〉共通テスト併用方式",
+"n": 3,
+"subj": "共テ250＋個別 数学100（計350）",
+"kt": "外国語150・国語または地歴から1科目100",
+"eng": "",
+"note": "スポーツビジネスコースのみ",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+},
+{
+"f": "スポーツ情報学部",
+"kubun": "共テ利用",
+"name": "単独方式 前期・後期 4教科型（志望順位制）",
+"n": 4,
+"subj": "外国語150・国語100・数学200・地歴公民/理科/情報から1科目100（計550）",
+"kt": "4教科",
+"eng": "",
+"note": "",
+"url": "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/youkou_pdf/09-37.pdf"
+}
+],
+"note": "大学公式「2027年度 入学試験要項〈一般選抜〉 試験詳細 試験方式」（09-37.pdf）で確認（2026-11-29）。経済・商・文の一般方式の数学の配点、経済・商の共テ後期などの配点内訳は表から読み取れず。英語外部試験の換算表は非公表。推薦・総合型は省略。"
 }
 },
 "法政大学": {
@@ -70834,7 +71583,10 @@
 "https://nyushi.hosei.ac.jp/news/article/20271109_01/",
 "https://nyushi.hosei.ac.jp/nyushi/seido/a/",
 "https://nyushi.hosei.ac.jp/nyushi/seido",
-"https://nyushi.hosei.ac.jp/news/article/20261116_01"
+"https://nyushi.hosei.ac.jp/news/article/20261116_01",
+"https://nyushi.hosei.ac.jp/application/files/7617/2897/5334/003.pdf",
+"https://manabi.benesse.ne.jp/daigaku/school/3311/nyushi/hoshiki/ippan/",
+"https://manabi.benesse.ne.jp/daigaku/school/3311/nyushi/hoshiki/kyotsu-test/"
 ],
 "kyotsu": {
 "kamoku": "2教科2科目（グローバル教養B方式）〜6教科7科目（C方式）",
@@ -71460,7 +72212,8 @@
 "research": "2026-11-15",
 "scholar": "2026-11-19",
 "oc": "2026-11-27",
-"methods": "2026-11-27"
+"methods": "2026-11-27",
+"subjects": "2026-11-29"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -72583,6 +73336,14 @@
 "https://nyushi.hosei.ac.jp/news/article/20261116_01"
 ],
 "d": "2026-11-27"
+},
+"subjects": {
+"u": [
+"https://nyushi.hosei.ac.jp/application/files/7617/2897/5334/003.pdf",
+"https://manabi.benesse.ne.jp/daigaku/school/3311/nyushi/hoshiki/ippan/",
+"https://manabi.benesse.ne.jp/daigaku/school/3311/nyushi/hoshiki/kyotsu-test/"
+],
+"d": "2026-11-29"
 }
 },
 "oc": {
@@ -72603,6 +73364,672 @@
 ],
 "url": "https://nyushi.hosei.ac.jp/event/oc/",
 "note": "2026年度は3キャンパス（市ケ谷・多摩・小金井）で対面のオープンキャンパスを実施済み（事前予約制）。2027年度の日程は未発表。冬・春の個別イベントの掲載は確認できず"
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "法学部",
+"kubun": "一般",
+"name": "A方式（法律II・政治II・国際政治I日程）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）。国際政治学科は英語200（計400）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "法学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "英語150・国語100（計250）。国際政治学科は英語200（計300）",
+"kt": "",
+"eng": "",
+"note": "数学選択の可否は未確認",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "法学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "1科目100（英語は外部試験）",
+"kt": "",
+"eng": "出願資格（英検準1級以上・GTEC1180以上等）。英語の試験は免除",
+"note": "3学科で実施",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "法学部",
+"kubun": "共テ利用",
+"name": "B方式（3教科）",
+"n": 3,
+"subj": "合計 法律・政治350・国際政治400（教科別配点は未確認）",
+"kt": "3教科3〜4科目",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "文学部",
+"kubun": "一般",
+"name": "A方式（I・II日程）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350、英文・地理・心理）。哲・日本文・史は英語100（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "文学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "英語150・国語100（計250）。日本文学科は国語100・小論文100（計200）",
+"kt": "",
+"eng": "",
+"note": "数学選択の可否は未確認。日本文学科はマナビジョンの表記どおりで要確認",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "文学部 英文学科",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "1科目100（英語は外部試験）",
+"kt": "",
+"eng": "出願資格（英検準1級以上・GTEC1180以上等）。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "文学部",
+"kubun": "共テ利用",
+"name": "B方式（3教科）",
+"n": 3,
+"subj": "合計300（教科別配点は未確認）",
+"kt": "3教科3〜4科目（史学科は3科目）",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "経済学部",
+"kubun": "一般",
+"name": "A方式（I・II日程）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "経済学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "英語150・国語または数学100（計250）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "経済学部 国際経済学科",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "国語または数学100（英語は外部試験）",
+"kt": "",
+"eng": "出願資格。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "経済学部",
+"kubun": "共テ利用",
+"name": "B方式（3教科）",
+"n": 3,
+"subj": "英語150・国語100・数学地歴公民情報から1 100（計350）",
+"kt": "3教科3科目",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "社会学部",
+"kubun": "一般",
+"name": "A方式（I・II日程）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "社会学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "英語150・国語または数学100（計250）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "社会学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "国語または数学100（英語は外部試験）",
+"kt": "",
+"eng": "出願資格。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "社会学部",
+"kubun": "共テ利用",
+"name": "B方式（3教科）",
+"n": 3,
+"subj": "英語150・国語100・数学地歴公民理科情報から1 100（計350）",
+"kt": "3教科3〜4科目",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "経営学部",
+"kubun": "一般",
+"name": "A方式（経営I・経営戦略II・市場経営II日程）",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "経営学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "英語150・国語100（計250）",
+"kt": "",
+"eng": "",
+"note": "数学選択の可否は未確認",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "経営学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "1科目100（英語は外部試験）",
+"kt": "",
+"eng": "出願資格（英検2級以上・GTEC930以上・TOEFL iBT等）。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "経営学部",
+"kubun": "共テ利用",
+"name": "B方式（3教科）",
+"n": 3,
+"subj": "合計350（教科別配点は未確認）",
+"kt": "3教科3〜4科目",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "国際文化学部",
+"kubun": "一般",
+"name": "A方式",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "国際文化学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "英語150・国語100（計250）",
+"kt": "",
+"eng": "",
+"note": "数学選択の可否は未確認",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "国際文化学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "1科目100（英語は外部試験）",
+"kt": "",
+"eng": "出願資格（英検準1級以上・GTEC1180以上等）。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "国際文化学部",
+"kubun": "共テ利用",
+"name": "B方式（3教科）",
+"n": 3,
+"subj": "合計350（教科別配点は未確認）",
+"kt": "3教科3〜4科目",
+"eng": "",
+"note": "C方式は実施しない（公式）",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "人間環境学部",
+"kubun": "一般",
+"name": "A方式",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "人間環境学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "英語150・国語100（計250）",
+"kt": "",
+"eng": "",
+"note": "数学選択の可否は未確認",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "人間環境学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "1科目100（英語は外部試験）",
+"kt": "",
+"eng": "出願資格（英検2級以上・GTEC930以上・TOEFL iBT等）。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "人間環境学部",
+"kubun": "共テ利用",
+"name": "B方式（3教科）",
+"n": 3,
+"subj": "合計300（教科別配点は未確認）",
+"kt": "3教科3〜4科目",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "現代福祉学部",
+"kubun": "一般",
+"name": "A方式",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "現代福祉学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "英語150・国語または数学100（計250）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "現代福祉学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "国語または数学100（英語は外部試験）",
+"kt": "",
+"eng": "出願資格。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "現代福祉学部",
+"kubun": "共テ利用",
+"name": "B方式（3教科）",
+"n": 3,
+"subj": "英語100・国語100・数学地歴公民理科情報から1 100（計300）",
+"kt": "3教科3〜4科目",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "キャリアデザイン学部",
+"kubun": "一般",
+"name": "A方式",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "キャリアデザイン学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "英語150・国語100（計250）",
+"kt": "",
+"eng": "",
+"note": "数学選択の可否は未確認",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "キャリアデザイン学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "1科目100（英語は外部試験）",
+"kt": "",
+"eng": "出願資格（英検2級以上・GTEC930以上・TOEFL iBT等）。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "キャリアデザイン学部",
+"kubun": "共テ利用",
+"name": "B方式（3教科）",
+"n": 3,
+"subj": "合計300（教科別配点は未確認）",
+"kt": "3教科3〜4科目",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "スポーツ健康学部",
+"kubun": "一般",
+"name": "A方式",
+"n": 3,
+"subj": "英語150・国語100・地歴公民数学から1 100（計350）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "スポーツ健康学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "英語150・国語または数学100（計250）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "スポーツ健康学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "国語または数学100（英語は外部試験）",
+"kt": "",
+"eng": "出願資格。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "スポーツ健康学部",
+"kubun": "共テ利用",
+"name": "B方式（3教科）",
+"n": 3,
+"subj": "英語100・国語数学から1 100・地歴公民理科情報から1 100（計300）",
+"kt": "3教科3〜4科目",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "グローバル教養学部",
+"kubun": "一般",
+"name": "A方式",
+"n": 2,
+"subj": "国語100・英語（外部試験スコアを換算）120ほか（計320）",
+"kt": "",
+"eng": "得点換算（例：英検1級110・準1級90）",
+"note": "数学の欄もあり。内訳は要確認",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "グローバル教養学部",
+"kubun": "共テ利用",
+"name": "B方式（2教科）",
+"n": 2,
+"subj": "合計200（教科別配点は未確認）",
+"kt": "2教科2科目",
+"eng": "出願資格（英語外部試験）",
+"note": "C方式は実施しない（公式）",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "デザイン工学部",
+"kubun": "一般",
+"name": "A方式（建築II・都市環境デザイン工I・システムデザインI日程）",
+"n": 3,
+"subj": "数学150・英語150・物理または化学150（計450）。システムデザイン学科は高得点2教科で判定（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "デザイン工学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "数学150・英語150（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "デザイン工学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "数学150（英語は外部試験）",
+"kt": "",
+"eng": "出願資格（英検2級以上・GTEC930以上・TOEFL iBT等）。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "デザイン工学部",
+"kubun": "共テ利用",
+"name": "B方式",
+"n": 3,
+"subj": "合計 建築500・都市環境デザイン工600・システムデザイン300（教科別配点は未確認）",
+"kt": "3教科4科目（システムデザインは2〜3教科3科目）",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "情報科学部",
+"kubun": "一般",
+"name": "A方式（コンピュータ科学II・ディジタルメディアI日程）",
+"n": 3,
+"subj": "数学150・英語150・物理100（計400）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "情報科学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "数学150・英語150（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "情報科学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "数学150（英語は外部試験）",
+"kt": "",
+"eng": "出願資格。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "情報科学部",
+"kubun": "共テ利用",
+"name": "B方式",
+"n": 3,
+"subj": "数学200・英語200・物理100（計500）",
+"kt": "3教科4科目",
+"eng": "",
+"note": "コンピュータ科学科は情報Ⅰ100の記載もあり、扱いは要確認",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "理工学部",
+"kubun": "一般",
+"name": "A方式（I・II日程）",
+"n": 3,
+"subj": "数学150・英語150・物理または化学150（計450）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "理工学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "数学150・英語150（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "理工学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "数学150（英語は外部試験）",
+"kt": "",
+"eng": "出願資格。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "理工学部",
+"kubun": "共テ利用",
+"name": "B方式",
+"n": 3,
+"subj": "数学200・英語100・理科100（計400）",
+"kt": "3教科4科目",
+"eng": "",
+"note": "情報Ⅰ100（必須）の記載もあり、扱いは要確認",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "生命科学部",
+"kubun": "一般",
+"name": "A方式（I・II日程）",
+"n": 3,
+"subj": "数学150・英語150・物理化学生物から1 150（計450）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
+},
+{
+"f": "生命科学部",
+"kubun": "一般",
+"name": "T日程（統一日程）",
+"n": 2,
+"subj": "数学150・英語150（計300）",
+"kt": "",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+},
+{
+"f": "生命科学部",
+"kubun": "一般",
+"name": "英語外部試験利用入試",
+"n": 1,
+"subj": "数学150（英語は外部試験）",
+"kt": "",
+"eng": "出願資格（英検2級以上・GTEC930以上・TOEFL iBT等）。英語の試験は免除",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/eigo/"
+},
+{
+"f": "生命科学部",
+"kubun": "共テ利用",
+"name": "B方式",
+"n": 3,
+"subj": "数学200・英語200・理科200（計600）",
+"kt": "3教科4科目",
+"eng": "",
+"note": "",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/b/"
+},
+{
+"f": "法学部・文学部・経済学部・社会学部・経営学部・人間環境学部・現代福祉学部・キャリアデザイン学部・スポーツ健康学部",
+"kubun": "共テ利用",
+"name": "C方式（6教科7科目型）",
+"n": 6,
+"subj": "国語200・数学200（ⅠA100・ⅡBC100）・外国語200（英語はR160・L40に換算）・地歴公民100・理科100・情報Ⅰ（計850）",
+"kt": "6教科7〜8科目",
+"eng": "",
+"note": "情報Ⅰの配点は公式PDFで未定、合計850はマナビジョン",
+"url": "https://nyushi.hosei.ac.jp/application/files/7617/2897/5334/003.pdf"
+},
+{
+"f": "デザイン工学部・情報科学部・理工学部・生命科学部",
+"kubun": "共テ利用",
+"name": "C方式（6教科7科目型）",
+"n": 6,
+"subj": "国語200・数学200（ⅠA100・ⅡBC100）・外国語200（英語R160・L40）・理科100（第1解答科目）・地歴公民100・情報Ⅰ（計850）",
+"kt": "6教科7科目",
+"eng": "",
+"note": "地歴公民100・情報50はマナビジョンの表記。公式PDFでは情報Ⅰ配点未定",
+"url": "https://nyushi.hosei.ac.jp/application/files/7617/2897/5334/003.pdf"
+}
+],
+"note": "C方式の科目・配点は大学公式PDF（2026年度以降 共通テスト利用入試C方式 科目・配点）で確認。A方式・T日程・英語外部試験利用・B方式はベネッセ マナビジョン（2027年度入試情報）由来で大学公式で未確認。各行の url は大学公式の方式ページ（内容の照合は未了）。GISのC方式はマナビジョンに掲載があるが公式PDFでは実施しないため不採用。"
 }
 },
 "同志社大学": {
@@ -81812,7 +83239,7 @@
 "content": "書類→面接・小論文（学科により教科試験）",
 "req": "全学科専願。学科により評定3.2〜3.8、英語資格、活動実績など",
 "kyotsu": "課さない",
-"note": "ほぼ全学部"
+"note": "ほぼ全学部。2027年度はグローバル法学科の第二次選考で小論文を廃止し、英語（60分）と面接で実施（公式「2027年度入試変更点」）"
 }
 ],
 "summary": "一般は共テ不要のA日程・全学部日程・B日程、共テ利用は前期・後期。総合型は全学科専願の自己推薦AO。",
@@ -81999,7 +83426,7 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"schedule": "2026-11-16",
+"schedule": "2026-11-29",
 "money": "2026-11-07",
 "departments": "2026-11-06",
 "ratios": "2026-11-06",
@@ -82008,7 +83435,8 @@
 "research": "2026-11-15",
 "eng": "2026-11-15",
 "scholar": "2026-11-19",
-"oc": "2026-11-27"
+"oc": "2026-11-27",
+"methods": "2026-11-29"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -111763,7 +113191,8 @@
 "https://passnavi.obunsha.co.jp/univ/9102/scholarship/",
 "https://search.keinet.ne.jp/outline/department/1628",
 "https://www.at-hyogo.jp/admission/summary/",
-"https://www.at-hyogo.jp/admission/tuition/"
+"https://www.at-hyogo.jp/admission/tuition/",
+"https://manabi.benesse.ne.jp/daigaku/school/2201/opencampus/"
 ],
 "kyotsu": {
 "kamoku": "3教科3科目",
@@ -111896,7 +113325,8 @@
 "eng": "2026-11-16",
 "scholar": "2026-11-19",
 "research": "2026-11-20",
-"_via": "2026-11-25"
+"_via": "2026-11-25",
+"oc": "2026-11-29"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -112040,7 +113470,52 @@
 "芸術文化・観光学部 芸術文化・観光学科（定員80）：芸術文化と観光の両方の視点から地域に新しい活力を生み出す人材を育てる。1年次は共通の基礎を学び、2年次から一方を主専攻、もう一方を副専攻として学ぶ",
 "実習が授業の3分の1以上（800時間以上）。芸術文化・観光プロジェクト実習、舞台芸術実習、劇場プロデュース実習、観光サービスマネジメント論、事業創造入門、海外実習などの科目がある"
 ],
-"_via": "external-ai"
+"_via": "external-ai",
+"oc": {
+"year": "2026年度",
+"events": [
+{
+"date": "随時",
+"type": "オンライン",
+"title": "WEB OPEN CAMPUS",
+"note": "教員のミニ講義とキャンパス紹介映像を公開"
+},
+{
+"date": "2026/7/19",
+"type": "来場型",
+"title": "オープンキャンパス（豊岡キャンパス）",
+"note": "実施済み"
+},
+{
+"date": "2026/7/25",
+"type": "来場型",
+"title": "出張型オープンキャンパス（東京）",
+"note": "実施済み"
+},
+{
+"date": "2026/8/2",
+"type": "来場型",
+"title": "出張型オープンキャンパス（仙台）",
+"note": "実施済み"
+},
+{
+"date": "2026/8/8",
+"type": "来場型",
+"title": "出張型オープンキャンパス（福岡）",
+"note": "実施済み"
+}
+],
+"url": "https://www.at-hyogo.jp/oc/12550/",
+"note": "2026年度の来場型は7月〜8月に実施済み（本学と東京・仙台・福岡の出張型）。2027年度の日程は未確認。出典はマナビジョン（大学公式ページは今回開けず未確認）"
+},
+"_src": {
+"oc": {
+"u": [
+"https://manabi.benesse.ne.jp/daigaku/school/2201/opencampus/"
+],
+"d": "2026-11-29"
+}
+}
 },
 "静岡県立農林環境専門職大学": {
 "difficulty": {
@@ -112077,7 +113552,8 @@
 "https://search.keinet.ne.jp/1572/outline/licential",
 "https://shizuoka-norin-u.ac.jp/entrance/document/r8_boshuuyoukou_suisen_4thu.pdf?10",
 "https://shizuoka-norin-u.ac.jp/entrance/document/r8_boshuuyoukou_tokubetusenbatu_2thu.pdf?10",
-"https://shizuoka-norin-u.ac.jp/overview/payment/"
+"https://shizuoka-norin-u.ac.jp/overview/payment/",
+"https://manabi.benesse.ne.jp/daigaku/school/2129/opencampus/"
 ],
 "kyotsu": {
 "kamoku": "3教科3科目（英・数・理）",
@@ -112164,7 +113640,8 @@
 "eng": "2026-11-16",
 "careers": "2026-11-19",
 "licenses": "2026-11-20",
-"_via": "2026-11-25"
+"_via": "2026-11-25",
+"oc": "2026-11-29"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -112299,7 +113776,34 @@
 "licenses": [
 "測量士補"
 ],
-"_via": "external-ai"
+"_via": "external-ai",
+"oc": {
+"year": "2026年度",
+"events": [
+{
+"date": "2026/8/8",
+"type": "来場型",
+"title": "オープンキャンパス（短期大学部と合同）",
+"note": "午前・午後の2回。概要説明・模擬講義・施設見学・個別相談・学食体験。実施済み"
+},
+{
+"date": "2026/8/23",
+"type": "来場型",
+"title": "オープンキャンパス（短期大学部と合同）",
+"note": "午前・午後の2回。内容は8/8と同じ。実施済み"
+}
+],
+"url": "https://manabi.benesse.ne.jp/daigaku/school/2129/opencampus/",
+"note": "2026年度は8月に2回実施済み（短期大学部と合同）。2027年度の日程は未確認。出典はマナビジョン（大学公式ページは今回開けず未確認）"
+},
+"_src": {
+"oc": {
+"u": [
+"https://manabi.benesse.ne.jp/daigaku/school/2129/opencampus/"
+],
+"d": "2026-11-29"
+}
+}
 },
 "高知リハビリテーション専門職大学": {
 "difficulty": {
@@ -112945,7 +114449,8 @@
 "founded": "2026-11-20",
 "research": "2026-11-20",
 "oc": "2026-11-25",
-"_via": "2026-11-25"
+"_via": "2026-11-25",
+"fdiff": "2026-11-29"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -113068,7 +114573,27 @@
 "events": [],
 "url": "https://www.iput.ac.jp/nagoya/"
 },
-"_via": "external-ai"
+"_via": "external-ai",
+"fdiff": {
+"year": "2027年度入試用",
+"rows": [
+{
+"f": "工科学部",
+"d": "情報工学科（名古屋）",
+"m": "一般",
+"hen": "",
+"kt": ""
+},
+{
+"f": "工科学部",
+"d": "デジタルエンタテインメント学科（名古屋）",
+"m": "一般",
+"hen": "",
+"kt": ""
+}
+],
+"note": "Kei-Net（2113、国際工科専門職大学として掲載）の方式別ボーダーは「-」（一般選抜で学科単位の募集を行っていないため）。学部学科ランク（高1・2向け）の偏差値は両学科とも35.0。共テボーダーの記載なし"
+}
 },
 "電動モビリティシステム専門職大学": {
 "difficulty": {
