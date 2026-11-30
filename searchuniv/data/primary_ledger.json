@@ -434,7 +434,7 @@
     "result_se_prev": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3041&contentsId=&contentsDataId=&prevId=&key=eca27c62e161e852034c633dc48b3074.pdf&fileName=令和7年度学士課程入学選抜実施結果",
     "scholar_md": "https://www.tmd.ac.jp/campuslife/scholarship/"
    },
-   "fails": 1
+   "fails": 2
   },
   {
    "name": "神戸大学",
@@ -462,10 +462,14 @@
   {
    "name": "千葉大学",
    "pages": {
-    "admission": "https://www.chiba-u.ac.jp/exam/weboc/index.html",
-    "yoko": "",
-    "result": ""
-   }
+    "admission": "https://www.chiba-u.ac.jp/admissions/gakubu/general.html",
+    "yoko": "https://www.chiba-u.ac.jp/admissions/gakubu/R9ippansenbatsuboshuyoko.pdf",
+    "result": "https://www.chiba-u.ac.jp/admissions/gakubu/1.R8zenkijoukyou.pdf",
+    "yoko_senbatsu": "https://www.chiba-u.ac.jp/admissions/gakubu/R9senbatsuyoukou.pdf",
+    "result_kouki": "https://www.chiba-u.ac.jp/admissions/gakubu/3.R8koukijoukyou.pdf",
+    "oc": "https://www.chiba-u.ac.jp/exam/weboc/index.html"
+   },
+   "fails": 1
   },
   {
    "name": "埼玉大学",
