@@ -29053,7 +29053,12 @@
 "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027ippan.pdf",
 "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027suisen.pdf",
 "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027sougou.pdf",
-"https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2026.pdf"
+"https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2026.pdf",
+"https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2025.pdf",
+"https://www.uec.ac.jp/campus/fee/scholarship_undergraduate.html",
+"https://www.uec.ac.jp/campus/fee/scholarship_ruralareas.html",
+"https://www.uec.ac.jp/news/event/2026/",
+"https://www.uec.ac.jp/education/undergraduate/event/opencampus.html"
 ],
 "licenses": [
 "教員免許（中・高 数学）",
@@ -29203,9 +29208,9 @@
 "departments": "2026-11-06",
 "ratios": "2026-12-01",
 "research": "2026-11-14",
-"scholar": "2026-11-19",
+"scholar": "2026-12-01",
 "methods": "2026-12-01",
-"oc": "2026-11-20",
+"oc": "2026-12-01",
 "partners": "2026-11-26",
 "subjects": "2026-11-26"
 },
@@ -29316,7 +29321,8 @@
 "y": {
 "2025": 3.4,
 "2026": 3.8
-}
+},
+"url": "https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2025.pdf"
 },
 {
 "kubun": "一般",
@@ -29367,6 +29373,7 @@
 "kubun": "一般",
 "unit": "情報理工学域 Ⅰ類（情報系） 後期",
 "y": {
+"2025": 3.7,
 "2026": 4.3
 },
 "url": "https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2026.pdf"
@@ -29375,6 +29382,7 @@
 "kubun": "一般",
 "unit": "情報理工学域 Ⅱ類（融合系） 後期",
 "y": {
+"2025": 2.8,
 "2026": 3.5
 },
 "url": "https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2026.pdf"
@@ -29383,6 +29391,7 @@
 "kubun": "一般",
 "unit": "情報理工学域 Ⅲ類（理工系） 後期",
 "y": {
+"2025": 2.9,
 "2026": 4.2
 },
 "url": "https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2026.pdf"
@@ -29391,12 +29400,21 @@
 "kubun": "推薦",
 "unit": "学校推薦型選抜 計",
 "y": {
+"2025": 2.5,
 "2026": 2.3
 },
 "url": "https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2026.pdf"
+},
+{
+"kubun": "総合型",
+"unit": "総合型選抜 計",
+"y": {
+"2025": 1.8
+},
+"url": "https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2025.pdf"
 }
 ],
-"note": "2026年度は大学公式「2026年度 情報理工学域 入学者選抜状況」で確認（前期 Ⅰ類4.7・Ⅱ類3.3・Ⅲ類3.0・計3.7、後期 Ⅰ類4.3・Ⅱ類3.5・Ⅲ類4.2・計4.0、推薦計2.3。倍率＝受験者数/合格者数、合格者数には第1志望類以外での合格を含む）。Kei-Netの2026年度の値と同じ。2025年度と前期・後期合計の行はKei-Netの値（公式未確認）。"
+"note": "大学公式「2025年度／2026年度 情報理工学域 入学者選抜状況」（倍率＝受験者数/合格者数、合格者数には第1志望類以外での合格を含む）。2025年度：前期 Ⅰ類4.2・Ⅱ類3.6・Ⅲ類2.9・計3.6（受験1,365/合格381）、後期 Ⅰ類3.7・Ⅱ類2.8・Ⅲ類2.9・計3.1（受験1,115/合格357）、推薦計2.5、総合型計1.8。前期・後期合計の2025年度は公式の受験者・合格者数からの計算値、2026年度の3.8はKei-Netの値（公式の合計行は未確認）。"
 },
 "research": [
 "メディア情報学・経営／社会情報学・情報数理工学・コンピュータサイエンス・データサイエンス（Ⅰ類 情報系）",
@@ -29411,9 +29429,19 @@
 "name": "UEC学域奨学金制度",
 "kind": "給付",
 "target": "情報理工学域（昼間コース）",
-"amount": "年20万円（1年間）",
-"timing": "在学中（4月上旬〜下旬に学生課へ申込）",
-"cond": "1年次は一般選抜（前期・後期）で入学した者。2〜4年次は成績要件と最短在学の条件あり。大学の教育・広報活動への協力意欲があること。各学年男女各5名以内。併用可"
+"amount": "年20万円（1年間、2期に分割して支給）",
+"timing": "在学中（1年生は一般入試の結果で選考）",
+"cond": "1年生は一般入試（前期・後期日程）で入学した者、2〜4年生は1年生から在学する者で前年度までの学業成績で選考。学業成績優秀で本学の広報活動等への協力意欲があること。各学年男女各5名以内",
+"url": "https://www.uec.ac.jp/campus/fee/scholarship_undergraduate.html"
+},
+{
+"name": "UEC学域地方出身学生支援奨学金制度",
+"kind": "給付",
+"target": "情報理工学域（昼間コース）",
+"amount": "年6万円（1年間）",
+"timing": "在学中（2027年度開始。募集要項は2027年10月頃公開予定）",
+"cond": "2026年度以降に1年次入学（または2028年度以降に3年次編入学）した地方出身学生で、学業成績優秀・経済的支援が必要・広報活動等への協力意欲がある者。各類・各学年6名以内（2029年度以降）",
+"url": "https://www.uec.ac.jp/campus/fee/scholarship_ruralareas.html"
 },
 {
 "name": "UEC成績優秀者特待生制度",
@@ -29424,20 +29452,26 @@
 "cond": "前年度までの学業成績が優秀な者。各学年3名。併用可"
 }
 ],
-"note": "Kei-Net（2026年度実施情報）による"
+"note": "UEC学域奨学金・地方出身学生支援奨学金は大学公式ページで確認。UEC成績優秀者特待生制度はKei-Netの記載（公式ページ未確認）。"
 },
 "oc": {
-"year": "2027年度",
+"year": "2026年度",
 "events": [
+{
+"date": "2026/7/19",
+"type": "来場型",
+"title": "2026年度 第1回オープンキャンパス",
+"note": "終了"
+},
 {
 "date": "2026/11/22",
 "type": "来場型",
-"title": "オープンキャンパス",
-"note": "研究室公開・大学説明会・個別相談会など（パスナビ。変更の可能性あり）"
+"title": "2026年度 第2回オープンキャンパス",
+"note": "終了（調布祭 11/20〜22 と同時期）"
 }
 ],
-"url": "https://passnavi.obunsha.co.jp/univ/0320/opencampus/",
-"note": "2026/7/19のオープンキャンパス（要事前予約、入試説明会あり）は終了。2027年度は未発表"
+"url": "https://www.uec.ac.jp/education/undergraduate/event/opencampus.html",
+"note": "2026年度のオープンキャンパス（7/19・11/22）は終了。2027年度の日程は未発表。先端工学基礎課程（夜間主）の説明会は2026/6/20に実施。"
 },
 "partners": {
 "asof": "2026年11月13日",
@@ -29703,17 +29737,32 @@
 ],
 "d": "2026-12-01"
 },
-"ratios": {
-"u": [
-"https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2026.pdf"
-],
-"d": "2026-12-01"
-},
 "eng": {
 "u": [
 "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027ippan.pdf",
 "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027suisen.pdf",
 "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027sougou.pdf"
+],
+"d": "2026-12-01"
+},
+"ratios": {
+"u": [
+"https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2025.pdf",
+"https://www.uec.ac.jp/education/undergraduate/admission/pdf/dept2026.pdf"
+],
+"d": "2026-12-01"
+},
+"scholar": {
+"u": [
+"https://www.uec.ac.jp/campus/fee/scholarship_undergraduate.html",
+"https://www.uec.ac.jp/campus/fee/scholarship_ruralareas.html"
+],
+"d": "2026-12-01"
+},
+"oc": {
+"u": [
+"https://www.uec.ac.jp/news/event/2026/",
+"https://www.uec.ac.jp/education/undergraduate/event/opencampus.html"
 ],
 "d": "2026-12-01"
 }
@@ -104601,7 +104650,18 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3244/nyushi/senshinkou/",
 "https://manabi.benesse.ne.jp/daigaku/school/3244/nyushi/jouhou/index.html",
 "https://www.kogakuin.ac.jp/admissions/requirement/method/center/c_1.html",
-"https://search.keinet.ne.jp/2212/general/exam_fee"
+"https://search.keinet.ne.jp/2212/general/exam_fee",
+"https://www.kogakuin.ac.jp/admissions/",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/exam/s.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/exam/a.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/exam/b.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/exam/m.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/exam/english.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/center/c_2.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/recom/open.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/recom/tankyu.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/recom/sougouhyouka.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/recom/sougouhyouka_informatics.html"
 ],
 "licenses": [
 "教員免許（中・高 数学・理科・技術、高 工業・情報）",
@@ -104632,7 +104692,8 @@
 "kyotsu": "課さない",
 "niji": "工系：英・数・物または化／建築：英・数・国・理から3科目",
 "haiten": "個別のみ（各100点・計300点）",
-"note": ""
+"note": "",
+"url": "https://www.kogakuin.ac.jp/admissions/requirement/method/exam/a.html"
 },
 {
 "kubun": "一般",
@@ -104640,7 +104701,8 @@
 "kyotsu": "課さない",
 "niji": "2科目（工系は数＋英または理、建築は英・数・理から2）",
 "haiten": "個別のみ（計200点）",
-"note": ""
+"note": "",
+"url": "https://www.kogakuin.ac.jp/admissions/requirement/method/exam/m.html"
 },
 {
 "kubun": "一般",
@@ -104648,7 +104710,8 @@
 "kyotsu": "課さない",
 "niji": "数・理など（英語は資格・検定で代替）",
 "haiten": "個別のみ",
-"note": ""
+"note": "",
+"url": "https://www.kogakuin.ac.jp/admissions/requirement/method/exam/english.html"
 },
 {
 "kubun": "共テ利用",
@@ -104660,7 +104723,8 @@
 1,
 0
 ],
-"note": "建築学部は国語選択可"
+"note": "建築学部は国語選択可",
+"url": "https://www.kogakuin.ac.jp/admissions/requirement/method/center/c_1.html"
 },
 {
 "kubun": "総合型",
@@ -104668,7 +104732,8 @@
 "content": "書類・面接・教科試験（200点）（情報学部は小論文・教科試験）",
 "req": "評定3.2目安（航空理工学は3.7＋英語資格）、併願可",
 "kyotsu": "課さない",
-"note": "全学部"
+"note": "全学部",
+"url": "https://www.kogakuin.ac.jp/admissions/requirement/method/recom/open.html"
 },
 {
 "kubun": "総合型",
@@ -104676,7 +104741,8 @@
 "content": "1次教科試験・書類、2次面接・プレゼン",
 "req": "研究発表会等での発表経験",
 "kyotsu": "課さない",
-"note": "工学部3学科以外"
+"note": "工学部3学科以外",
+"url": "https://www.kogakuin.ac.jp/admissions/requirement/method/recom/tankyu.html"
 },
 {
 "kubun": "総合型",
@@ -104684,11 +104750,12 @@
 "content": "書類・面接・教科試験・実技など（学科による）",
 "req": "応用化学・応用物理は専願",
 "kyotsu": "課さない",
-"note": "先進工の一部学科・情報学部"
+"note": "先進工の一部学科・情報学部",
+"url": "https://www.kogakuin.ac.jp/admissions/requirement/method/recom/sougouhyouka.html"
 }
 ],
 "summary": "一般は英数理3科目型を複数日程で実施、共テ利用は3・4教科。総合型は教科試験を課す型が多い。",
-"note": "Kei-Netで学校推薦型ページは取得できず（推薦の内容は未確認）"
+"note": "大学公式の入試サイトの選抜方式一覧（S・A・B・M日程、英語外部試験利用日程、共通テスト利用前期・後期、自己推薦型、探究成果活用型、総合評価型［先進工学部・情報学部］、航空理工学専攻の各選抜）に学校推薦型の掲載なし。科目・配点の細部はKei-Net・マナビジョン掲載値"
 },
 "departments": [
 {
@@ -104872,7 +104939,8 @@
 "scholar": "2026-11-19",
 "oc": "2026-11-27",
 "partners": "2026-11-28",
-"subjects": "2026-11-30"
+"subjects": "2026-11-30",
+"methods": "2026-12-01"
 },
 "schedule": {
 "year": "2027年度入試（検定料は2026年度入試）",
@@ -105152,6 +105220,19 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3244/nyushi/jouhou/index.html"
 ],
 "d": "2026-11-30"
+},
+"methods": {
+"u": [
+"https://www.kogakuin.ac.jp/admissions/",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/exam/s.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/exam/a.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/exam/b.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/exam/m.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/exam/english.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/center/c_1.html",
+"https://www.kogakuin.ac.jp/admissions/requirement/method/center/c_2.html"
+],
+"d": "2026-12-01"
 }
 },
 "partners": {
@@ -105906,7 +105987,10 @@
 "https://www.nodai.ac.jp/application/files/1417/8451/0495/314k.pdf",
 "https://www.nodai.ac.jp/admission/info/webentry/",
 "https://www.nodai.ac.jp/admission/info/ippan/",
-"https://www.nodai.ac.jp/application/files/3517/7883/6592/08_2027_.pdf"
+"https://www.nodai.ac.jp/application/files/3517/7883/6592/08_2027_.pdf",
+"https://www.nodai.ac.jp/admission/info/other/result/",
+"https://www.nodai.ac.jp/application/files/8917/7883/7464/12-6_20262026.pdf",
+"https://search.keinet.ne.jp/2260/general/exam_result"
 ],
 "licenses": [
 "教員免許（中・高 理科、高 農業ほか）",
@@ -106200,7 +106284,7 @@
 "schedule": "2026-12-01",
 "money": "2026-11-07",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-01",
 "research": "2026-11-15",
 "eng": "2026-11-15",
 "scholar": "2026-11-19",
@@ -106400,7 +106484,7 @@
 ]
 },
 "ratios": {
-"kind": "実質倍率（受験者÷合格者。受験者未判明時は志願者÷合格者）",
+"kind": "実質倍率（受験者÷合格者）",
 "rows": [
 {
 "kubun": "一般",
@@ -106412,10 +106496,26 @@
 },
 {
 "kubun": "一般",
-"unit": "一般方式計",
+"unit": "一般選抜計（A日程＋B日程）",
 "y": {
 "2025": 4.2,
 "2026": 4.9
+}
+},
+{
+"kubun": "一般",
+"unit": "一般選抜A日程計",
+"y": {
+"2025": 4.1,
+"2026": 4.6
+}
+},
+{
+"kubun": "一般",
+"unit": "一般選抜B日程計",
+"y": {
+"2025": 5.2,
+"2026": 7.8
 }
 },
 {
@@ -106467,7 +106567,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載値（2025・2026年度入試）。学部行は一般選抜A日程"
+"note": "一般選抜の行は大学公式「2026・2025年度一般選抜結果」の受験者数・合格者数からの計算値（公式の「競争率」は志願者÷合格者で、例：農学科2026年度4.5）。大学計・共通テスト利用方式計は河合塾Kei-Net掲載値（大学公式の共通テスト利用選抜結果PDFは未確認）"
 },
 "research": [
 "農学部：農学科（農業生産・生産支援の2分野、品種改良や微生物農薬、病害に強い野菜・果樹）、動物科学科（伴侶動物から動物園の動物まで飼育・研究）、生物資源開発学科（植物・動物・昆虫の保全、漢方生薬の国内生産）、デザイン農学科（生物素材や農業の多面的機能を生かした製品・食品・システムのデザイン）",
@@ -106544,6 +106644,14 @@
 "schedule": {
 "u": [
 "https://www.nodai.ac.jp/application/files/3517/7883/6592/08_2027_.pdf"
+],
+"d": "2026-12-01"
+},
+"ratios": {
+"u": [
+"https://www.nodai.ac.jp/application/files/8917/7883/7464/12-6_20262026.pdf",
+"https://www.nodai.ac.jp/admission/info/other/result/",
+"https://search.keinet.ne.jp/2260/general/exam_result"
 ],
 "d": "2026-12-01"
 }
@@ -132445,7 +132553,8 @@
 "https://passnavi.obunsha.co.jp/univ/1055/scholarship/",
 "https://search.keinet.ne.jp/1523/general/border_rate",
 "https://www.maebashi-it.ac.jp/examinee/oc.html",
-"https://passnavi.obunsha.co.jp/univ/1055/opencampus/"
+"https://passnavi.obunsha.co.jp/univ/1055/opencampus/",
+"https://manabi.benesse.ne.jp/daigaku/school/2058/nyushi/hoshiki/ippan/"
 ],
 "kyotsu": {
 "kamoku": "5教科7科目",
@@ -132570,7 +132679,8 @@
 "eng": "2026-11-16",
 "scholar": "2026-11-19",
 "difficulty": "2026-11-20",
-"oc": "2026-11-29"
+"oc": "2026-11-29",
+"subjects": "2026-12-01"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -132913,7 +133023,97 @@
 "https://www.maebashi-it.ac.jp/examinee/oc.html"
 ],
 "d": "2026-11-29"
+},
+"subjects": {
+"u": [
+"https://www.maebashi-it.ac.jp/examinee/upload/a49c157ff70efc6c677754018fcfdb8179e063c1.pdf",
+"https://manabi.benesse.ne.jp/daigaku/school/2058/nyushi/hoshiki/ippan/"
+],
+"d": "2026-12-01"
 }
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "工学部 建築・都市・環境工学群（土木・環境／建築都市／工学デザイン）",
+"kubun": "一般",
+"name": "前期日程",
+"n": 5,
+"subj": "共テ760（国語110・数学200・英語200・理科200・情報Ⅰ50）＋個別 数学300（数Ⅰ・Ⅱ・Ⅲ・A・B・C）・調査書20（計1080）",
+"kt": "国語（近代以降の文章のみ）・数学ⅠA・数学ⅡBC・英語（R・L）・物理・化学・情報Ⅰ",
+"eng": "なし（共テ英語で評価）",
+"note": "募集 土木・環境24・建築都市30・工学デザイン20。試験2/25。出願時に志望理由・高校時代の活動をWEB入力し主体性を評価",
+"url": "https://www.maebashi-it.ac.jp/examinee/upload/a49c157ff70efc6c677754018fcfdb8179e063c1.pdf"
+},
+{
+"f": "工学部 建築・都市・環境工学群（土木・環境／建築都市／工学デザイン）",
+"kubun": "一般",
+"name": "公立大学中期日程",
+"n": 5,
+"subj": "共テ960（国語110・数学300・英語200・理科300・情報Ⅰ50）＋小論文100（計1060）",
+"kt": "国語（近代以降の文章のみ）・数学ⅠA・数学ⅡBC・英語（R・L）・物理・化学・情報Ⅰ",
+"eng": "なし（共テ英語で評価）",
+"note": "募集 土木・環境6・建築都市8・工学デザイン4。試験3/9（群馬会場）。2段階選抜あり（マナビジョン）",
+"url": "https://www.maebashi-it.ac.jp/examinee/upload/a49c157ff70efc6c677754018fcfdb8179e063c1.pdf"
+},
+{
+"f": "工学部 情報・生命工学群（情報システム／医工学／生物応用）",
+"kubun": "一般",
+"name": "前期日程",
+"n": 5,
+"subj": "共テ760（国語110・数学200・英語200・理科200・情報Ⅰ50）＋個別 数学300（数Ⅰ・Ⅱ・Ⅲ・A・B・C）・調査書20（計1080）",
+"kt": "国語（近代以降の文章のみ）・数学ⅠA・数学ⅡBC・英語（R・L）・物理・化学・生物から2・情報Ⅰ",
+"eng": "なし（共テ英語で評価）",
+"note": "募集 各プログラム24。試験2/25。主体性評価（出願時WEB入力）あり",
+"url": "https://www.maebashi-it.ac.jp/examinee/upload/a49c157ff70efc6c677754018fcfdb8179e063c1.pdf"
+},
+{
+"f": "工学部 情報・生命工学群（情報システム／医工学／生物応用）",
+"kubun": "一般",
+"name": "公立大学中期日程",
+"n": 5,
+"subj": "共テ960（国語110・数学300・英語200・理科300・情報Ⅰ50）＋小論文100（計1060）",
+"kt": "国語（近代以降の文章のみ）・数学ⅠA・数学ⅡBC・英語（R・L）・物理・化学・生物から2・情報Ⅰ",
+"eng": "なし（共テ英語で評価）",
+"note": "募集 各プログラム6。試験3/9（群馬会場）。2段階選抜あり（マナビジョン）",
+"url": "https://www.maebashi-it.ac.jp/examinee/upload/a49c157ff70efc6c677754018fcfdb8179e063c1.pdf"
+},
+{
+"f": "工学部（両学群）",
+"kubun": "総合型",
+"name": "総合型選抜",
+"n": 5,
+"subj": "基礎学力検査（数学Ⅰ・A・Ⅱ・B・C〈ベクトルのみ〉、理科：建築・都市・環境は物理基礎・化学基礎／情報・生命は物理基礎・化学基礎・生物基礎から2）・面接・書類＋共通テスト",
+"kt": "一般選抜前期と同じ教科・科目（受験しないと合格取消の場合あり）",
+"eng": "成績を評価（英検・GTEC・TEAP・TOEFL・TOEIC・IELTS・ケンブリッジ）",
+"note": "募集 建築・都市・環境14・情報・生命15。配点は要項概要版に記載なし",
+"url": "https://www.maebashi-it.ac.jp/examinee/upload/a49c157ff70efc6c677754018fcfdb8179e063c1.pdf"
+},
+{
+"f": "工学部（両学群）",
+"kubun": "推薦",
+"name": "学校推薦型選抜（公募型）",
+"n": 5,
+"subj": "基礎学力検査（総合型と同じ数学・理科）・面接・書類審査＋共通テスト",
+"kt": "一般選抜前期と同じ教科・科目",
+"eng": "書類審査の中で評価",
+"note": "募集 建築・都市・環境14・情報・生命15。配点は要項概要版に記載なし",
+"url": "https://www.maebashi-it.ac.jp/examinee/upload/a49c157ff70efc6c677754018fcfdb8179e063c1.pdf"
+},
+{
+"f": "工学部（両学群）",
+"kubun": "推薦",
+"name": "学校推薦型選抜（高大接続型）",
+"n": 5,
+"subj": "書類審査・面接（口頭試問を含む）＋共通テスト（基礎学力検査なし）",
+"kt": "大学が指定する教科・科目",
+"eng": "書類審査の中で評価",
+"note": "募集 各学群12。配点は要項概要版に記載なし",
+"url": "https://www.maebashi-it.ac.jp/examinee/upload/a49c157ff70efc6c677754018fcfdb8179e063c1.pdf"
+}
+],
+"note": "科目・募集人員は大学公式「2027年度入学者選抜に関する要項（概要版）」。一般選抜の科目別配点は概要版の表が読み取れなかったため、マナビジョン（2027年度入試）の配点を採用し、公式の合計1080（前期）・1060（中期）と一致を確認。プログラム間で配点は同じ。情報Ⅰは公式概要版では対象プログラムが表から判別できず、マナビジョンでは全プログラム50点。正式な配点は一般選抜学生募集要項で要確認"
 }
 },
 "千葉県立保健医療大学": {
@@ -156187,7 +156387,10 @@
 "https://manabi.benesse.ne.jp/daigaku/school/1365/nyushi/index.html",
 "https://search.keinet.ne.jp/1345sp/recommend/exam_rec_sp",
 "https://search.keinet.ne.jp/1345",
-"https://passnavi.obunsha.co.jp/univ/0690/opencampus/"
+"https://passnavi.obunsha.co.jp/univ/0690/opencampus/",
+"https://career.shimane-u.ac.jp/_files/00423014/_.pdf",
+"https://search.keinet.ne.jp/1345/outline/scholarship",
+"https://www.shimane-u.ac.jp/_files/00348676/yumechui05.pdf"
 ],
 "partners": {
 "asof": "2025年5月",
@@ -156343,7 +156546,8 @@
 "money": "2026-11-09",
 "careers": "2026-11-15",
 "founded": "2026-11-20",
-"oc": "2026-12-01"
+"oc": "2026-12-01",
+"scholar": "2026-12-01"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -156812,7 +157016,60 @@
 "https://passnavi.obunsha.co.jp/univ/0690/opencampus/"
 ],
 "d": "2026-12-01"
+},
+"scholar": {
+"u": [
+"https://career.shimane-u.ac.jp/_files/00423014/_.pdf",
+"https://search.keinet.ne.jp/1345/outline/scholarship"
+],
+"d": "2026-12-01"
 }
+},
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "県内定着奨学金（給付型）",
+"kind": "給付",
+"target": "医学部を除く全学部",
+"amount": "就職活動準備金25万円（3年次）＋定着準備金25万円（4年次）、最大50万円",
+"timing": "在学中（3年次の10/1〜10/14に申請）",
+"cond": "島根県内の事業所等の正規職員としての就職等を希望（国・地方公共団体の職等を除く）。県外出身者も応募可。同様の県内就職条件の奨学金と併用不可"
+},
+{
+"name": "夢チャレンジ奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "通常枠 年20万円／留学枠 年40万円（1年間）",
+"timing": "在学中（5月下旬〜6月中旬に申請）",
+"cond": "JASSO第一種・第二種または自治体等の貸与型奨学金の受給者。留学枠は2週間以上の海外留学。JASSO給付奨学金と併用不可。採用 通常枠14名・留学枠3名"
+},
+{
+"name": "海外派遣学生支援制度（短期海外研修プログラム奨学金）",
+"kind": "給付",
+"target": "全学部",
+"amount": "3万〜5万円（1回）",
+"timing": "在学中（前期・後期に各1回募集）",
+"cond": "学部等が実施する海外留学・研修に参加する者。予算の範囲内"
+},
+{
+"name": "海外派遣学生支援制度（グローバルチャレンジ奨学金）",
+"kind": "給付",
+"target": "全学部",
+"amount": "5万〜25万円（1回）",
+"timing": "在学中（前期・後期に各1回募集）",
+"cond": "自ら企画した留学・研修に参加する者。予算の範囲内"
+},
+{
+"name": "キャンパス間連携プログラム奨学金",
+"kind": "給付",
+"target": "教育学部・総合理工学部・生物資源科学部",
+"amount": "2万円（半期）",
+"timing": "在学中（5月・11月に各学部事務室へ申請）",
+"cond": "学際的卒業研究を受講し、所属学部以外のキャンパスで研究等を行う者。予算の範囲内"
+}
+],
+"note": "県内定着奨学金は大学公式（令和8年度案内）、他は河合塾Kei-Net（旺文社データ・2026年度実施情報）による。夢チャレンジ奨学金は、大学公式の過去の募集案内（年度表記なし）では「学部1年生・自宅外通学・授業料免除の家計基準・給付20万円」となっており、Kei-Net と条件が異なるため要確認。ほかに「次世代たたら奨学金」があるが詳細は未確認。問い合わせ：学生支援課 0852-32-6063"
 }
 },
 "徳島大学": {
@@ -156891,7 +157148,9 @@
 "https://search.keinet.ne.jp/1370/outline/admission_employment",
 "https://search.keinet.ne.jp/1370/general/exam_subject",
 "https://passnavi.obunsha.co.jp/univ/0740/eiken/",
-"https://search.keinet.ne.jp/1370"
+"https://search.keinet.ne.jp/1370",
+"https://search.keinet.ne.jp/1370/outline/opencampus",
+"https://search.keinet.ne.jp/1370/outline/scholarship"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -157181,7 +157440,9 @@
 "careers": "2026-11-15",
 "kyotsu": "2026-11-15",
 "eng": "2026-11-16",
-"founded": "2026-11-20"
+"founded": "2026-11-20",
+"oc": "2026-12-01",
+"scholar": "2026-12-01"
 },
 "departments": [
 {
@@ -157453,7 +157714,49 @@
 "summary": "学校推薦型の一部（総合科学部の英語能力重視型、理工学部の次世代光フロンティア、生物資源産業学部の地方創生型一般枠）で英検CSEスコアなどを出願の資格として使う。",
 "note": "医・歯・薬学部はパスナビに情報なし。一般選抜の利用はパスナビに記載なし（2026-11-16確認）"
 },
-"founded": "1949年5月 新制大学として発足（学芸学部・医学部・工学部）"
+"founded": "1949年5月 新制大学として発足（学芸学部・医学部・工学部）",
+"oc": {
+"year": "2027年度",
+"events": [],
+"url": "https://search.keinet.ne.jp/1370/outline/opencampus",
+"note": "2026年度は8月に実施済み（いずれも要事前申込）。8/4：医学部医科栄養学科・薬学部、8/5：医学部医学科、8/6：医学部保健学科、8/7：歯学部（以上 蔵本キャンパス）・総合科学部、8/17・8/18：理工学部、8/21：生物資源産業学部（以上 常三島キャンパス）。薬・総合科学・生物資源産業はオンラインでも実施。2027年度の日程は未発表。河合塾Kei-Net による（大学公式のページは今回未確認）。問い合わせ：入試課 088-656-7091"
+},
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "日亜特別待遇奨学生制度（1年次従来枠）",
+"kind": "給付",
+"target": "理工学部（医光／医工融合プログラムを除く）",
+"amount": "年45万円（4年間、継続条件あり）",
+"timing": "入学後（1年次。コース内で推薦者を選考）",
+"cond": "一般選抜（前期・後期）または共通テストを課す学校推薦型選抜Ⅱで理工学部に入学した1年生。8名以内"
+},
+{
+"name": "日亜特別待遇奨学生制度（3年次特別採用枠）",
+"kind": "給付",
+"target": "理工学部（医光／医工融合プログラムを除く）",
+"amount": "3年次 年45万円、4年次 年90万円（1年6か月）",
+"timing": "在学中（3年次）",
+"cond": "徳島県内のものづくり関連産業への進路を希望する理工学部3年生。若干名"
+}
+],
+"note": "河合塾Kei-Net（旺文社データ・2026年度実施情報）に掲載の大学独自制度はこの1制度のみ。大学公式のページは今回未確認。問い合わせ：理工学部事務課学務係 088-656-7315"
+},
+"_src": {
+"oc": {
+"u": [
+"https://search.keinet.ne.jp/1370/outline/opencampus"
+],
+"d": "2026-12-01"
+},
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/1370/outline/scholarship"
+],
+"d": "2026-12-01"
+}
+}
 },
 "愛媛大学": {
 "difficulty": {
@@ -157532,7 +157835,10 @@
 "https://www.ehime-u.ac.jp/wp-content/uploads/2026/04/00_2027_senbatsu.pdf",
 "https://search.keinet.ne.jp/1390/outline/licential",
 "https://passnavi.obunsha.co.jp/univ/0780/eiken/",
-"https://search.keinet.ne.jp/1390"
+"https://search.keinet.ne.jp/1390",
+"https://www.ehime-u.ac.jp/wp-content/uploads/2026/06/oc2026-1.pdf",
+"https://www.ehime-u.ac.jp/wp-content/uploads/2026/08/oncampus.pdf",
+"https://search.keinet.ne.jp/1390/outline/opencampus"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -157821,7 +158127,8 @@
 "schedule": "2026-11-18",
 "licenses": "2026-11-15",
 "eng": "2026-11-16",
-"founded": "2026-11-20"
+"founded": "2026-11-20",
+"oc": "2026-12-01"
 },
 "departments": [
 {
@@ -158089,7 +158396,23 @@
 "summary": "記載なし（利用しないとは限らない）",
 "note": "パスナビの英検・TEAP・IELTS利用入試のページに情報なし（全7学部）（2026-11-16確認）"
 },
-"founded": "1949年5月 新制大学として発足（文理学部・教育学部・工学部）"
+"founded": "1949年5月 新制大学として発足（文理学部・教育学部・工学部）",
+"oc": {
+"year": "2027年度",
+"events": [],
+"url": "https://www.ehime-u.ac.jp/wp-content/uploads/2026/06/oc2026-1.pdf",
+"note": "2026年度は実施済み。オープンキャンパスは8/6・8/7（事前申込制・満員で締切、申込不要のプログラムもあり。申込期間6/26〜7/17）。8/6：法文学部・農学部（樽味キャンパス）・医学部（重信キャンパス）、8/7：教育学部・社会共創学部、工学部は両日（城北キャンパス）。理学部も実施。オンキャンパス説明会は9/19（社会共創学部などは9/12、城北キャンパス、申込8/21〜9/7）。2027年度の日程は未発表。問い合わせ：入試課 089-927-8122"
+},
+"_src": {
+"oc": {
+"u": [
+"https://www.ehime-u.ac.jp/wp-content/uploads/2026/06/oc2026-1.pdf",
+"https://www.ehime-u.ac.jp/wp-content/uploads/2026/08/oncampus.pdf",
+"https://search.keinet.ne.jp/1390/outline/opencampus"
+],
+"d": "2026-12-01"
+}
+}
 },
 "香川大学": {
 "faculties": [
