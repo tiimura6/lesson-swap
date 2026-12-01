@@ -22566,6 +22566,62 @@
 "need": [
 "partners"
 ]
+},
+{
+"name": "山口大学",
+"keinet": "1365",
+"need": [
+"oc"
+]
+},
+{
+"name": "山口大学",
+"keinet": "1365",
+"need": [
+"methods"
+]
+},
+{
+"name": "山口大学",
+"keinet": "1365",
+"need": [
+"partners"
+]
+},
+{
+"name": "山口大学",
+"keinet": "1365",
+"need": [
+"scholar"
+]
+},
+{
+"name": "島根大学",
+"keinet": "1345",
+"need": [
+"oc"
+]
+},
+{
+"name": "滋賀大学",
+"keinet": "1270",
+"need": [
+"scholar"
+]
+},
+{
+"name": "開志専門職大学",
+"keinet": "2343",
+"need": [
+"subjects"
+]
+},
+{
+"name": "芸術文化観光専門職大学",
+"keinet": "1628",
+"need": [
+"subjects"
+]
 }
 ],
 "failed": [],
@@ -24991,13 +25047,6 @@
 ]
 },
 {
-"name": "開志専門職大学",
-"keinet": "2343",
-"need": [
-"subjects"
-]
-},
-{
 "name": "電動モビリティシステム専門職大学",
 "need": [
 "subjects"
@@ -25006,13 +25055,6 @@
 {
 "name": "茨城県立医療大学",
 "keinet": "1519",
-"need": [
-"subjects"
-]
-},
-{
-"name": "芸術文化観光専門職大学",
-"keinet": "1628",
 "need": [
 "subjects"
 ]
@@ -25898,20 +25940,6 @@
 ]
 },
 {
-"name": "山口大学",
-"keinet": "1365",
-"need": [
-"oc"
-]
-},
-{
-"name": "島根大学",
-"keinet": "1345",
-"need": [
-"oc"
-]
-},
-{
 "name": "徳島大学",
 "keinet": "1370",
 "need": [
@@ -26663,13 +26691,6 @@
 "note": "licenses、careers、researchはKei-Netで記入（2026-11-15）"
 },
 {
-"name": "山口大学",
-"keinet": "1365",
-"need": [
-"methods"
-]
-},
-{
 "name": "徳島大学",
 "keinet": "1370",
 "need": [
@@ -26730,13 +26751,6 @@
 "keinet": "1055",
 "need": [
 "methods_gap"
-]
-},
-{
-"name": "山口大学",
-"keinet": "1365",
-"need": [
-"partners"
 ]
 },
 {
@@ -27984,20 +27998,6 @@
 "partners"
 ],
 "note": "資格・進路・共通テストはKei-Netで記入（2026-11-15）"
-},
-{
-"name": "滋賀大学",
-"keinet": "1270",
-"need": [
-"scholar"
-]
-},
-{
-"name": "山口大学",
-"keinet": "1365",
-"need": [
-"scholar"
-]
 },
 {
 "name": "島根大学",
@@ -38264,6 +38264,22 @@
 "last_fail": "2026-12-02",
 "note": "2026-12-01 公式の奨学金PDF（shougakukin.pdf・20250715_03-3.pdf ほか）は留学生向け民間奨学金・国の修学支援新制度・JASSOのみで、大学独自の学部生向け奨学金・減免の記載なし／2026-12-02 2026-12-02 Kei-Net 1335/outline/expense が開けず、新しい出典なし（前回：公式PDFは国・JASSO・留学生向けのみ）",
 "deferred": true
+},
+{
+"name": "山口大学",
+"keinet": "1365",
+"need": [
+"methods_gap"
+],
+"note": "2026-12-02 一般選抜（前期・後期）が未確認。推薦・総合型のみ記入"
+},
+{
+"name": "開志専門職大学",
+"keinet": "2343",
+"need": [
+"methods_gap"
+],
+"note": "2026-12-02 公式募集要項では一般=調査書+2科目のみ（面接・小論文なし）、共テ利用=高得点2科目。既存methodsと食い違い"
 }
 ],
 "complete": false,
