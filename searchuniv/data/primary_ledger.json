@@ -513,9 +513,11 @@
     "yokoku": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027yokoku_0620.pdf",
     "yoko_senbatsu_prev": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2026_1104.pdf",
     "edu_general": "https://www.edu.ynu.ac.jp/exam/general/",
-    "cba_exam": "https://www.cba.ynu.ac.jp/exam/information/",
+    "cba_exam": "https://www.ynu.ac.jp/cba/exam/information/",
     "yoko_index": "https://www.ynu.ac.jp/exam/faculty/essential/index.html",
-    "jinin": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/jinin2027.pdf"
+    "jinin": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/jinin2027.pdf",
+    "econ_general": "https://www.econ.ynu.ac.jp/admissions/generalentrance/",
+    "yoko_senbatsu_2026": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_senbatsu_youkou.pdf"
    },
    "note": "2026-12-01：一般選抜の配点は選抜要項 senbatsu2027.pdf p.13〜27 にあるがWebFetchでは文字化けで読めず、senbatsu2027_1102.pdf（一般選抜学生募集要項）には配点表なし。学部ページ（edu_general）にも配点なし、cba_exam は取得失敗。科目の構成（経済前期＝数学および英語・後期＝数学または英語、経営前期＝数学または英語・後期＝数学および英語、教育前期＝小論文または実技＋面接・後期なし）は要項p.8・11で既存と一致。"
   },
@@ -542,9 +544,18 @@
   {
    "name": "お茶の水女子大学",
    "pages": {
-    "admission": "",
+    "admission": "https://www.ao.ocha.ac.jp/",
     "yoko": "https://www.ao.ocha.ac.jp/application/faculty/body/application_faculty_d/fil/R09senbatsu.pdf",
-    "result": ""
+    "result": "https://www.ao.ocha.ac.jp/statistics/index.html",
+    "result_ippan": "https://www.ao.ocha.ac.jp/statistics/general/d017433_d/fil/R8ippanjisshi.pdf",
+    "result_score": "https://www.ao.ocha.ac.jp/average/index.html",
+    "yoko_ippan": "https://www.ao.ocha.ac.jp/application/faculty/body/application_faculty_d/fil/R09ippan.pdf",
+    "scholar": "https://www.ocha.ac.jp/campuslife/scholarship/list.html",
+    "scholar_migakazuba": "https://www.ocha.ac.jp/campuslife/scholarship/d017821.html",
+    "scholar_ozawa": "https://www.ocha.ac.jp/ao/info/d017819.html"
+   },
+   "wait": {
+    "oc": "2027年度の公式ページ未掲載（2026-12-01 時点、公表時期の記載なし）"
    }
   },
   {
