@@ -520,7 +520,8 @@
     "yoko_senbatsu_2026": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_senbatsu_youkou.pdf",
     "cba_exam_sub": "https://www.cba.ynu.ac.jp/exam/information/"
    },
-   "note": "2026-12-01：一般選抜の配点は選抜要項 senbatsu2027.pdf p.13〜27 にあるがWebFetchでは文字化けで読めず、senbatsu2027_1102.pdf（一般選抜学生募集要項）には配点表なし。学部ページ（edu_general）にも配点なし、cba_exam は取得失敗。科目の構成（経済前期＝数学および英語・後期＝数学または英語、経営前期＝数学または英語・後期＝数学および英語、教育前期＝小論文または実技＋面接・後期なし）は要項p.8・11で既存と一致。"
+   "note": "2026-12-01：一般選抜の配点は選抜要項 senbatsu2027.pdf p.13〜27 にあるがWebFetchでは文字化けで読めず、senbatsu2027_1102.pdf（一般選抜学生募集要項）には配点表なし。学部ページ（edu_general）にも配点なし、cba_exam は取得失敗。科目の構成（経済前期＝数学および英語・後期＝数学または英語、経営前期＝数学または英語・後期＝数学および英語、教育前期＝小論文または実技＋面接・後期なし）は要項p.8・11で既存と一致。",
+   "fails": 1
   },
   {
    "name": "東京外国語大学",
@@ -567,9 +568,12 @@
   {
    "name": "東京学芸大学",
    "pages": {
-    "admission": "https://telemail.jp/shingaku/university/10003382/examination/general",
-    "yoko": "",
-    "result": ""
+    "admission": "https://www.u-gakugei.ac.jp/nyushi/gakubu/",
+    "yoko": "https://www.u-gakugei.ac.jp/nyushi/upload/2027_tgu_nyusen_colored.pdf",
+    "result": "",
+    "yoko_kikoku": "https://www.u-gakugei.ac.jp/nyushi/upload/2027_tgu_kikokushihi_appguide.pdf",
+    "ippan_notice": "https://www.u-gakugei.ac.jp/nyushi/2026/11/post-239.html",
+    "scholar": "https://www.u-gakugei.ac.jp/scholarship/"
    }
   },
   {
