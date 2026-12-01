@@ -513,15 +513,30 @@
     "yokoku": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027yokoku_0620.pdf",
     "yoko_senbatsu_prev": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/senbatsu2026_1104.pdf",
     "edu_general": "https://www.edu.ynu.ac.jp/exam/general/",
-    "cba_exam": "https://www.cba.ynu.ac.jp/exam/information/"
-   }
+    "cba_exam": "https://www.cba.ynu.ac.jp/exam/information/",
+    "yoko_index": "https://www.ynu.ac.jp/exam/faculty/essential/index.html",
+    "jinin": "https://www.ynu.ac.jp/exam/faculty/essential/pdf/jinin2027.pdf"
+   },
+   "note": "2026-12-01：一般選抜の配点は選抜要項 senbatsu2027.pdf p.13〜27 にあるがWebFetchでは文字化けで読めず、senbatsu2027_1102.pdf（一般選抜学生募集要項）には配点表なし。学部ページ（edu_general）にも配点なし、cba_exam は取得失敗。科目の構成（経済前期＝数学および英語・後期＝数学または英語、経営前期＝数学または英語・後期＝数学および英語、教育前期＝小論文または実技＋面接・後期なし）は要項p.8・11で既存と一致。"
   },
   {
    "name": "東京外国語大学",
    "pages": {
     "admission": "",
     "yoko": "https://www.tufs.ac.jp/documents/admission/exam/2027_yoko.pdf",
-    "result": ""
+    "result": "https://www.tufs.ac.jp/documents/admission/exam/nyushi_data2026.pdf",
+    "result_sanhen": "https://www.tufs.ac.jp/documents/admission/exam/sanhen_data2026_Ver2.pdf",
+    "yoko_general_prev": "https://www.tufs.ac.jp/documents/admission/exam/general_2026.pdf",
+    "suisen": "https://www.tufs.ac.jp/admission/exam/guideline/suisen.html",
+    "fee": "https://www.tufs.ac.jp/student/tuition_scholarship/fee.html",
+    "scholar": "https://www.tufs.ac.jp/student/tuition_scholarship/scholarship/scholarship01.html",
+    "oc": "https://www.tufs.ac.jp/admission/events/opencampus.html",
+    "events": "https://www.tufs.ac.jp/admission/events/"
+   },
+   "wait": {
+    "oc": "2027年3月26日のミニOCの詳細は開催1か月前を目安に掲載（公式の記載）。夏のOCは未発表",
+    "ratios": "2027年度入試結果は入試後に公表（公式は2026年度版まで）",
+    "money": "公式の学費ページは2026年度掲載。2027年度の改定の記載なし"
    }
   },
   {
