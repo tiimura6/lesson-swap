@@ -521,7 +521,7 @@
     "cba_exam_sub": "https://www.cba.ynu.ac.jp/exam/information/"
    },
    "note": "2026-12-01：一般選抜の配点は選抜要項 senbatsu2027.pdf p.13〜27 にあるがWebFetchでは文字化けで読めず、senbatsu2027_1102.pdf（一般選抜学生募集要項）には配点表なし。学部ページ（edu_general）にも配点なし、cba_exam は取得失敗。科目の構成（経済前期＝数学および英語・後期＝数学または英語、経営前期＝数学または英語・後期＝数学および英語、教育前期＝小論文または実技＋面接・後期なし）は要項p.8・11で既存と一致。",
-   "fails": 1
+   "fails": 2
   },
   {
    "name": "東京外国語大学",
@@ -579,9 +579,18 @@
   {
    "name": "東京農工大学",
    "pages": {
-    "admission": "",
+    "admission": "https://www.tuat.ac.jp/admission/nyushi_gakubu/youkou/",
     "yoko": "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_gakubu/youkou/r9_senbatuyoukou.pdf",
-    "result": ""
+    "result": "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_gakubu/digital_pamphlet/r8_nyusi_joho.pdf",
+    "result_prev": "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_gakubu/digital_pamphlet/r7_nyusi_joho.pdf",
+    "pamphlets": "https://www.tuat.ac.jp/admission/nyushi_gakubu/past/",
+    "yoko_suisen": "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_gakubu/youkou/r9_suisen_youkou.pdf",
+    "yoko_tokubetsu": "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_gakubu/youkou/R9_tokubetu_youkou.pdf",
+    "info": "https://www.tuat.ac.jp/admission/nyushi_gakubu/info/"
+   },
+   "wait": {
+    "oc": "2027年度の日程は公式に未掲載（公表時期の記載なし。前年は8月・10〜11月実施）",
+    "ratios": "令和9年度の結果は毎年の「入試情報」冊子に掲載（公表月の記載なし）"
    }
   },
   {
