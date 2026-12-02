@@ -22657,6 +22657,35 @@
 "need": [
 "subjects"
 ]
+},
+{
+"name": "川崎市立看護大学",
+"keinet": "1541",
+"need": [
+"subjects"
+]
+},
+{
+"name": "愛媛大学",
+"keinet": "1390",
+"need": [
+"scholar"
+]
+},
+{
+"name": "香川大学",
+"keinet": null,
+"need": [
+"oc"
+]
+},
+{
+"name": "香川大学",
+"keinet": "1380",
+"need": [
+"methods"
+],
+"note": "kyotsuはKei-Netで記入（医学科地域枠以降は未確認）（2026-11-15）"
 }
 ],
 "failed": [],
@@ -22979,8 +23008,9 @@
 "兵庫教育大学": 2,
 "大阪教育大学": 1,
 "和歌山大学": 2,
-"徳島大学": 1,
-"愛媛大学": 1
+"徳島大学": 2,
+"愛媛大学": 2,
+"香川大学": 1
 },
 "enrich": [
 {
@@ -25112,13 +25142,6 @@
 ]
 },
 {
-"name": "川崎市立看護大学",
-"keinet": "1541",
-"need": [
-"subjects"
-]
-},
-{
 "name": "神奈川県立保健福祉大学",
 "keinet": "1542",
 "need": [
@@ -25964,13 +25987,6 @@
 ]
 },
 {
-"name": "香川大学",
-"keinet": null,
-"need": [
-"oc"
-]
-},
-{
 "name": "高知大学",
 "keinet": "1395",
 "need": [
@@ -26709,14 +26725,6 @@
 "note": "kyotsuはKei-Netで記入（2026-11-15）"
 },
 {
-"name": "香川大学",
-"keinet": "1380",
-"need": [
-"methods"
-],
-"note": "kyotsuはKei-Netで記入（医学科地域枠以降は未確認）（2026-11-15）"
-},
-{
 "name": "高知大学",
 "keinet": "1395",
 "need": [
@@ -26767,14 +26775,6 @@
 "name": "島根大学",
 "keinet": "1345",
 "need": [
-"extra"
-]
-},
-{
-"name": "香川大学",
-"keinet": null,
-"need": [
-"partners",
 "extra"
 ]
 },
@@ -27992,13 +27992,6 @@
 "partners"
 ],
 "note": "資格・進路・共通テストはKei-Netで記入（2026-11-15）"
-},
-{
-"name": "愛媛大学",
-"keinet": "1390",
-"need": [
-"scholar"
-]
 },
 {
 "name": "香川大学",
@@ -35949,26 +35942,15 @@
 "note": "2026-12-02 公式サイト取得できず（許可待ちで停止）。Kei-Net・マナビジョンに該当ページ見つからず。info.news に2025年度から募集停止の記載あり（出典で未確認）"
 },
 {
-"name": "徳島大学",
-"keinet": "1370",
+"name": "香川大学",
+"keinet": null,
 "need": [
 "partners",
 "extra"
 ],
 "fails": 1,
 "last_fail": "2026-12-02",
-"note": "2026-12-02 Kei-Net大学トップに協定校の記述なし。大学公式トップは取得できず（許可待ち）。fdiff・schedule・moneyは既存"
-},
-{
-"name": "愛媛大学",
-"keinet": "1390",
-"need": [
-"partners",
-"extra"
-],
-"fails": 1,
-"last_fail": "2026-12-02",
-"note": "2026-12-02 Kei-Net大学トップ・大学公式とも取得できず、協定校一覧URL見つからず。fdiff・schedule・moneyは既存"
+"note": "2026-12-02 2026-12-02 公式の連携協定締結一覧（R8.4.1・R5.9.30）は国内機関のみで海外協定校の記載なし。全学の海外協定校一覧のURLを見つけられず。fdiff・schedule・moneyは既存"
 },
 {
 "name": "島根大学",
@@ -38290,6 +38272,30 @@
 "fails": 2,
 "last_fail": "2026-12-02",
 "note": "2026-12-01 公式の奨学金PDF（shougakukin.pdf・20250715_03-3.pdf ほか）は留学生向け民間奨学金・国の修学支援新制度・JASSOのみで、大学独自の学部生向け奨学金・減免の記載なし／2026-12-02 2026-12-02 Kei-Net 1335/outline/expense が開けず、新しい出典なし（前回：公式PDFは国・JASSO・留学生向けのみ）",
+"deferred": true
+},
+{
+"name": "徳島大学",
+"keinet": "1370",
+"need": [
+"partners",
+"extra"
+],
+"fails": 2,
+"last_fail": "2026-12-02",
+"note": "2026-12-02 Kei-Net大学トップに協定校の記述なし。大学公式トップは取得できず（許可待ち）。fdiff・schedule・moneyは既存／2026-12-02 2026-12-02 国際センターのPDF（外部評価報告書2015・2018年特別展パネル）は協定校一覧ではなく、全学の協定校数・国別は確認できず",
+"deferred": true
+},
+{
+"name": "愛媛大学",
+"keinet": "1390",
+"need": [
+"partners",
+"extra"
+],
+"fails": 2,
+"last_fail": "2026-12-02",
+"note": "2026-12-02 Kei-Net大学トップ・大学公式とも取得できず、協定校一覧URL見つからず。fdiff・schedule・moneyは既存／2026-12-02 2026-12-02 国際連携推進機構の協定校一覧PDF（20260218現在・20250501現在）がいずれも取得できず（client_error）",
 "deferred": true
 }
 ],
