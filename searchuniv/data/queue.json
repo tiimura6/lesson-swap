@@ -22725,6 +22725,68 @@
 "need": [
 "oc"
 ]
+},
+{
+"name": "群馬県立女子大学",
+"keinet": "1525",
+"need": [
+"subjects"
+]
+},
+{
+"name": "群馬県立県民健康科学大学",
+"keinet": "1524",
+"need": [
+"subjects"
+]
+},
+{
+"name": "高知大学",
+"keinet": "1395",
+"need": [
+"oc"
+],
+"fails": 1,
+"last_fail": "2026-12-02",
+"note": "2026-12-02 公式トップ・Kei-Net 1395/outline/opencampus とも取得できず"
+},
+{
+"name": "高知大学",
+"keinet": "1395",
+"need": [
+"scholar"
+],
+"fails": 1,
+"last_fail": "2026-12-02",
+"note": "2026-12-02 公式の奨学金ページにたどり着けず（公式トップ取得できず）"
+},
+{
+"name": "鳥取大学",
+"keinet": "1340",
+"need": [
+"partners"
+]
+},
+{
+"name": "鳥取大学",
+"keinet": "1340",
+"need": [
+"scholar"
+]
+},
+{
+"name": "鳴門教育大学",
+"keinet": null,
+"need": [
+"partners",
+"extra"
+]
+},
+{
+"name": "鳴門教育大学",
+"need": [
+"scholar"
+]
 }
 ],
 "failed": [],
@@ -25181,20 +25243,6 @@
 ]
 },
 {
-"name": "群馬県立女子大学",
-"keinet": "1525",
-"need": [
-"subjects"
-]
-},
-{
-"name": "群馬県立県民健康科学大学",
-"keinet": "1524",
-"need": [
-"subjects"
-]
-},
-{
 "name": "公立はこだて未来大学",
 "keinet": "1507",
 "need": [
@@ -26797,21 +26845,6 @@
 ]
 },
 {
-"name": "鳥取大学",
-"keinet": "1340",
-"need": [
-"partners"
-]
-},
-{
-"name": "鳴門教育大学",
-"keinet": null,
-"need": [
-"partners",
-"extra"
-]
-},
-{
 "name": "九州工業大学",
 "keinet": null,
 "need": [
@@ -28002,19 +28035,6 @@
 "partners"
 ],
 "note": "資格・進路・共通テストはKei-Netで記入（2026-11-15）"
-},
-{
-"name": "鳥取大学",
-"keinet": "1340",
-"need": [
-"scholar"
-]
-},
-{
-"name": "鳴門教育大学",
-"need": [
-"scholar"
-]
 },
 {
 "name": "九州工業大学",
@@ -35928,26 +35948,6 @@
 "methods_gap"
 ],
 "note": "2026-12-02 公式募集要項では一般=調査書+2科目のみ（面接・小論文なし）、共テ利用=高得点2科目。既存methodsと食い違い"
-},
-{
-"name": "高知大学",
-"keinet": "1395",
-"need": [
-"oc"
-],
-"fails": 1,
-"last_fail": "2026-12-02",
-"note": "2026-12-02 公式トップ・Kei-Net 1395/outline/opencampus とも取得できず"
-},
-{
-"name": "高知大学",
-"keinet": "1395",
-"need": [
-"scholar"
-],
-"fails": 1,
-"last_fail": "2026-12-02",
-"note": "2026-12-02 公式の奨学金ページにたどり着けず（公式トップ取得できず）"
 },
 {
 "name": "島根大学",
