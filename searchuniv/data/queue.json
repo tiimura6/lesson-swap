@@ -22883,6 +22883,63 @@
 "need": [
 "partners"
 ]
+},
+{
+"name": "宮城教育大学",
+"keinet": "1055",
+"need": [
+"subjects"
+]
+},
+{
+"name": "小樽商科大学",
+"keinet": "1010",
+"need": [
+"subjects"
+]
+},
+{
+"name": "佐賀大学",
+"keinet": "1425",
+"need": [
+"extra"
+],
+"fails": 1,
+"last_fail": "2026-12-02",
+"note": "2026-12-02 学部別難易度(fdiff)のみ空欄。今回はWebFetchの上限でKei-Net難易度ページを開けず（schedule・moneyは既存あり）"
+},
+{
+"name": "佐賀大学",
+"keinet": "1425",
+"need": [
+"scholar"
+],
+"fails": 1,
+"last_fail": "2026-12-02",
+"note": "2026-12-02 パスナビ奨学金ページ（univ/0850/scholarship）が取得許可の時間切れで開けず、公式の奨学金ページも検索で特定できず"
+},
+{
+"name": "大分大学",
+"keinet": "1445",
+"need": [
+"partners",
+"extra"
+]
+},
+{
+"name": "宮崎大学",
+"keinet": "1455",
+"need": [
+"oc"
+]
+},
+{
+"name": "宮崎大学",
+"keinet": "1455",
+"need": [
+"methods"
+],
+"note": "kyotsuはKei-Netで記入（2026-11-15）"
 }
 ],
 "failed": [],
@@ -25341,20 +25398,6 @@
 ]
 },
 {
-"name": "宮城教育大学",
-"keinet": "1055",
-"need": [
-"subjects"
-]
-},
-{
-"name": "小樽商科大学",
-"keinet": "1010",
-"need": [
-"subjects"
-]
-},
-{
 "name": "山形大学",
 "keinet": "1065",
 "need": [
@@ -26144,13 +26187,6 @@
 ]
 },
 {
-"name": "宮崎大学",
-"keinet": "1455",
-"need": [
-"oc"
-]
-},
-{
 "name": "琉球大学",
 "keinet": "1475",
 "need": [
@@ -26884,22 +26920,6 @@
 "need": [
 "extra"
 ]
-},
-{
-"name": "大分大学",
-"keinet": "1445",
-"need": [
-"partners",
-"extra"
-]
-},
-{
-"name": "宮崎大学",
-"keinet": "1455",
-"need": [
-"methods"
-],
-"note": "kyotsuはKei-Netで記入（2026-11-15）"
 },
 {
 "name": "宮崎大学",
@@ -28043,13 +28063,6 @@
 "partners"
 ],
 "note": "資格・進路・共通テストはKei-Netで記入（2026-11-15）"
-},
-{
-"name": "大分大学",
-"keinet": "1445",
-"need": [
-"scholar"
-]
 },
 {
 "name": "宮崎大学",
@@ -35945,24 +35958,14 @@
 "note": "2026-12-02 公式の要項URLを特定できず fdiff・日程・学費の空欄は未取得（協定校は取得済み）"
 },
 {
-"name": "佐賀大学",
-"keinet": "1425",
-"need": [
-"extra"
-],
-"fails": 1,
-"last_fail": "2026-12-02",
-"note": "2026-12-02 学部別難易度(fdiff)のみ空欄。今回はWebFetchの上限でKei-Net難易度ページを開けず（schedule・moneyは既存あり）"
-},
-{
-"name": "佐賀大学",
-"keinet": "1425",
+"name": "大分大学",
+"keinet": "1445",
 "need": [
 "scholar"
 ],
 "fails": 1,
-"last_fail": "2026-12-02",
-"note": "2026-12-02 パスナビ奨学金ページ（univ/0850/scholarship）が取得許可の時間切れで開けず、公式の奨学金ページも検索で特定できず"
+"last_fail": "2026-12-03",
+"note": "2026-12-03 公式「奨学支援」ページ（08campus/shien.html）と大学トップは取得の許可が下りず開けず、「入学料・授業料等」ページには大学独自の制度の記載なし"
 },
 {
 "name": "島根大学",
