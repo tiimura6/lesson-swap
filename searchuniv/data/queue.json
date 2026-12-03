@@ -23146,6 +23146,68 @@
 "need": [
 "partners"
 ]
+},
+{
+"name": "名古屋工業大学",
+"keinet": "1255",
+"need": [
+"subjects"
+]
+},
+{
+"name": "富山大学",
+"keinet": "1190",
+"need": [
+"subjects"
+]
+},
+{
+"name": "三重大学",
+"keinet": "1265",
+"need": [
+"oc"
+]
+},
+{
+"name": "三重大学",
+"keinet": "1265",
+"need": [
+"partners"
+]
+},
+{
+"name": "室蘭工業大学",
+"keinet": "1035",
+"need": [
+"scholar"
+]
+},
+{
+"name": "三重大学",
+"keinet": "1265",
+"need": [
+"scholar"
+]
+},
+{
+"name": "鹿児島大学",
+"keinet": "1465",
+"need": [
+"extra"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 Kei-Net border_rate（学部別難易度）を開けず（取得の権限確認が時間切れ）。ページの内容が原因ではない"
+},
+{
+"name": "室蘭工業大学",
+"keinet": "1035",
+"need": [
+"extra"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 Kei-Net border_rate（学部別難易度）を開けず（取得の権限確認が時間切れ）"
 }
 ],
 "failed": [],
@@ -25606,20 +25668,6 @@
 ]
 },
 {
-"name": "名古屋工業大学",
-"keinet": "1255",
-"need": [
-"subjects"
-]
-},
-{
-"name": "富山大学",
-"keinet": "1190",
-"need": [
-"subjects"
-]
-},
-{
 "name": "山梨大学",
 "keinet": "1215",
 "need": [
@@ -26339,13 +26387,6 @@
 ]
 },
 {
-"name": "三重大学",
-"keinet": "1265",
-"need": [
-"oc"
-]
-},
-{
 "name": "鹿屋体育大学",
 "keinet": "1470",
 "need": [
@@ -27035,14 +27076,6 @@
 "name": "島根大学",
 "keinet": "1345",
 "need": [
-"extra"
-]
-},
-{
-"name": "三重大学",
-"keinet": "1265",
-"need": [
-"partners",
 "extra"
 ]
 },
@@ -28084,20 +28117,6 @@
 "partners"
 ],
 "note": "資格・進路・共通テストはKei-Netで記入（2026-11-15）"
-},
-{
-"name": "室蘭工業大学",
-"keinet": "1035",
-"need": [
-"scholar"
-]
-},
-{
-"name": "三重大学",
-"keinet": "1265",
-"need": [
-"scholar"
-]
 },
 {
 "name": "鹿屋体育大学",
@@ -35954,24 +35973,14 @@
 "last_fail": "2026-12-03"
 },
 {
-"name": "鹿児島大学",
-"keinet": "1465",
+"name": "三重大学",
+"keinet": "1265",
 "need": [
 "extra"
 ],
 "fails": 1,
 "last_fail": "2026-12-03",
-"note": "2026-12-03 Kei-Net border_rate（学部別難易度）を開けず（取得の権限確認が時間切れ）。ページの内容が原因ではない"
-},
-{
-"name": "室蘭工業大学",
-"keinet": "1035",
-"need": [
-"extra"
-],
-"fails": 1,
-"last_fail": "2026-12-03",
-"note": "2026-12-03 Kei-Net border_rate（学部別難易度）を開けず（取得の権限確認が時間切れ）"
+"note": "2026-12-03 Kei-Net border_rate（学部別難易度）が取得の権限確認の時間切れで開けず。ページの内容が原因ではない"
 },
 {
 "name": "島根大学",
