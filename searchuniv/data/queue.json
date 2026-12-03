@@ -23208,6 +23208,45 @@
 "fails": 1,
 "last_fail": "2026-12-03",
 "note": "2026-12-03 Kei-Net border_rate（学部別難易度）を開けず（取得の権限確認が時間切れ）"
+},
+{
+"name": "山梨大学",
+"keinet": "1215",
+"need": [
+"subjects"
+]
+},
+{
+"name": "三重大学",
+"keinet": "1265",
+"need": [
+"extra"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 Kei-Net border_rate（学部別難易度）が取得の権限確認の時間切れで開けず。ページの内容が原因ではない"
+},
+{
+"name": "鹿屋体育大学",
+"keinet": "1470",
+"need": [
+"oc"
+]
+},
+{
+"name": "鹿屋体育大学",
+"need": [
+"ratios"
+],
+"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
+"fails": 1
+},
+{
+"name": "鹿屋体育大学",
+"keinet": "1470",
+"need": [
+"partners"
+]
 }
 ],
 "failed": [],
@@ -23536,7 +23575,8 @@
 "九州工業大学": 1,
 "佐賀大学": 1,
 "琉球大学": 2,
-"鹿児島大学": 1
+"鹿児島大学": 1,
+"岐阜大学": 1
 },
 "enrich": [
 {
@@ -25668,20 +25708,6 @@
 ]
 },
 {
-"name": "山梨大学",
-"keinet": "1215",
-"need": [
-"subjects"
-]
-},
-{
-"name": "岐阜大学",
-"keinet": "1260",
-"need": [
-"subjects"
-]
-},
-{
 "name": "愛知教育大学",
 "keinet": "1240",
 "need": [
@@ -26387,13 +26413,6 @@
 ]
 },
 {
-"name": "鹿屋体育大学",
-"keinet": "1470",
-"need": [
-"oc"
-]
-},
-{
 "name": "宮城大学",
 "keinet": "1514",
 "need": [
@@ -27076,21 +27095,6 @@
 "name": "島根大学",
 "keinet": "1345",
 "need": [
-"extra"
-]
-},
-{
-"name": "鹿屋体育大学",
-"keinet": "1470",
-"need": [
-"methods"
-]
-},
-{
-"name": "鹿屋体育大学",
-"keinet": "1470",
-"need": [
-"partners",
 "extra"
 ]
 },
@@ -27969,14 +27973,6 @@
 "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
 },
 {
-"name": "鹿屋体育大学",
-"need": [
-"ratios"
-],
-"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
-"fails": 1
-},
-{
 "name": "宮城大学",
 "keinet": "1514",
 "need": [
@@ -28117,13 +28113,6 @@
 "partners"
 ],
 "note": "資格・進路・共通テストはKei-Netで記入（2026-11-15）"
-},
-{
-"name": "鹿屋体育大学",
-"keinet": "1470",
-"need": [
-"scholar"
-]
 },
 {
 "name": "宮城大学",
@@ -35973,14 +35962,44 @@
 "last_fail": "2026-12-03"
 },
 {
-"name": "三重大学",
-"keinet": "1265",
+"name": "岐阜大学",
+"keinet": "1260",
+"need": [
+"subjects"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 公式 R9_senbatsuyoukou.pdf・R9_ittupan.pdf と Kei-Net exam_subject が取得の権限確認の時間切れで開けず（URLは見つかっている）"
+},
+{
+"name": "鹿屋体育大学",
+"keinet": "1470",
+"need": [
+"methods"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 公式 令和9年度入学者選抜要項PDF が権限確認で開けず、開けた公式ページに方式の詳細なし"
+},
+{
+"name": "鹿屋体育大学",
+"keinet": "1470",
+"need": [
+"scholar"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 公式 campus-life はリンクのみ。詳細 /campus-life/fees/unique-support/ は回数上限で未取得"
+},
+{
+"name": "鹿屋体育大学",
+"keinet": "1470",
 "need": [
 "extra"
 ],
 "fails": 1,
 "last_fail": "2026-12-03",
-"note": "2026-12-03 Kei-Net border_rate（学部別難易度）が取得の権限確認の時間切れで開けず。ページの内容が原因ではない"
+"note": "2026-12-03 Kei-Net /1470/general/border_rate が権限確認で開けず"
 },
 {
 "name": "島根大学",
