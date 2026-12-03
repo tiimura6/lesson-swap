@@ -23247,6 +23247,67 @@
 "need": [
 "partners"
 ]
+},
+{
+"name": "岐阜大学",
+"keinet": "1260",
+"need": [
+"subjects"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 公式 R9_senbatsuyoukou.pdf・R9_ittupan.pdf と Kei-Net exam_subject が取得の権限確認の時間切れで開けず（URLは見つかっている）"
+},
+{
+"name": "愛知教育大学",
+"keinet": "1240",
+"need": [
+"subjects"
+]
+},
+{
+"name": "鹿屋体育大学",
+"keinet": "1470",
+"need": [
+"methods"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 公式 令和9年度入学者選抜要項PDF が権限確認で開けず、開けた公式ページに方式の詳細なし"
+},
+{
+"name": "鹿屋体育大学",
+"keinet": "1470",
+"need": [
+"scholar"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 公式 campus-life はリンクのみ。詳細 /campus-life/fees/unique-support/ は回数上限で未取得"
+},
+{
+"name": "鹿屋体育大学",
+"keinet": "1470",
+"need": [
+"extra"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 Kei-Net /1470/general/border_rate が権限確認で開けず"
+},
+{
+"name": "宮城大学",
+"keinet": "1514",
+"need": [
+"partners"
+]
+},
+{
+"name": "名寄市立大学",
+"keinet": "1508",
+"need": [
+"partners"
+]
 }
 ],
 "failed": [],
@@ -23576,7 +23637,9 @@
 "佐賀大学": 1,
 "琉球大学": 2,
 "鹿児島大学": 1,
-"岐阜大学": 1
+"岐阜大学": 1,
+"名寄市立大学": 1,
+"山形県立米沢栄養大学": 1
 },
 "enrich": [
 {
@@ -25708,13 +25771,6 @@
 ]
 },
 {
-"name": "愛知教育大学",
-"keinet": "1240",
-"need": [
-"subjects"
-]
-},
-{
 "name": "浜松医科大学",
 "keinet": "1235",
 "need": [
@@ -26422,13 +26478,6 @@
 {
 "name": "名寄市立大学",
 "keinet": "1508",
-"need": [
-"oc"
-]
-},
-{
-"name": "山形県立米沢栄養大学",
-"keinet": "1527",
 "need": [
 "oc"
 ]
@@ -27980,26 +28029,10 @@
 ]
 },
 {
-"name": "宮城大学",
-"keinet": "1514",
-"need": [
-"partners",
-"extra"
-]
-},
-{
 "name": "名寄市立大学",
 "keinet": "1508",
 "need": [
 "methods"
-]
-},
-{
-"name": "名寄市立大学",
-"keinet": "1508",
-"need": [
-"partners",
-"extra"
 ]
 },
 {
@@ -35962,44 +35995,34 @@
 "last_fail": "2026-12-03"
 },
 {
-"name": "岐阜大学",
-"keinet": "1260",
-"need": [
-"subjects"
-],
-"fails": 1,
-"last_fail": "2026-12-03",
-"note": "2026-12-03 公式 R9_senbatsuyoukou.pdf・R9_ittupan.pdf と Kei-Net exam_subject が取得の権限確認の時間切れで開けず（URLは見つかっている）"
-},
-{
-"name": "鹿屋体育大学",
-"keinet": "1470",
-"need": [
-"methods"
-],
-"fails": 1,
-"last_fail": "2026-12-03",
-"note": "2026-12-03 公式 令和9年度入学者選抜要項PDF が権限確認で開けず、開けた公式ページに方式の詳細なし"
-},
-{
-"name": "鹿屋体育大学",
-"keinet": "1470",
-"need": [
-"scholar"
-],
-"fails": 1,
-"last_fail": "2026-12-03",
-"note": "2026-12-03 公式 campus-life はリンクのみ。詳細 /campus-life/fees/unique-support/ は回数上限で未取得"
-},
-{
-"name": "鹿屋体育大学",
-"keinet": "1470",
+"name": "宮城大学",
+"keinet": "1514",
 "need": [
 "extra"
 ],
 "fails": 1,
 "last_fail": "2026-12-03",
-"note": "2026-12-03 Kei-Net /1470/general/border_rate が権限確認で開けず"
+"note": "2026-12-03 Kei-Net /1514/general/border_rate と公式トップが取得の許可確認の時間切れで開けず（不足：食産業学群の前期・後期のfdiff、money.scholarships）"
+},
+{
+"name": "名寄市立大学",
+"keinet": "1508",
+"need": [
+"extra"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 Kei-Net /1508/general/border_rate と公式トップが取得の許可確認の時間切れで開けず（不足：看護後期・社会福祉前期・社会保育後期のfdiff、検定料、money.scholarships）"
+},
+{
+"name": "山形県立米沢栄養大学",
+"keinet": "1527",
+"need": [
+"oc"
+],
+"fails": 1,
+"last_fail": "2026-12-03",
+"note": "2026-12-03 公式サイトが許可確認の時間切れで開けず。マナビジョンは終了済みの2026/8/1・8/2のみで2027年度の予定なし"
 },
 {
 "name": "島根大学",
