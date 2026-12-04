@@ -23611,6 +23611,57 @@
 "need": [
 "scholar"
 ]
+},
+{
+"name": "鎮西学院大学",
+"need": [
+"verify"
+]
+},
+{
+"name": "西南女学院大学",
+"need": [
+"verify"
+]
+},
+{
+"name": "鳴門教育大学",
+"need": [
+"subjects"
+]
+},
+{
+"name": "九州工業大学",
+"need": [
+"subjects"
+]
+},
+{
+"name": "岐阜薬科大学",
+"keinet": "1565",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "愛知県立大学",
+"keinet": "1575",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "山梨県立大学",
+"keinet": "1561",
+"need": [
+"extra",
+"partners"
+],
+"fails": 1,
+"last_fail": "2026-12-05",
+"note": "2026-12-05 公式 kyoutei.pdf は国内の連携協定のみで海外協定校の一覧なし。公式トップ・Kei-Net は取得の許可が得られず"
 }
 ],
 "failed": [],
@@ -23948,7 +23999,8 @@
 "三条市立大学": 1,
 "鎮西学院大学": 1,
 "西南女学院大学": 1,
-"山梨県立大学": 1
+"山梨県立大学": 1,
+"岐阜県立看護大学": 1
 },
 "enrich": [
 {
@@ -25914,12 +25966,6 @@
 ]
 },
 {
-"name": "鎮西学院大学",
-"need": [
-"verify"
-]
-},
-{
 "name": "長崎国際大学",
 "need": [
 "verify"
@@ -25957,12 +26003,6 @@
 },
 {
 "name": "西九州大学",
-"need": [
-"verify"
-]
-},
-{
-"name": "西南女学院大学",
 "need": [
 "verify"
 ]
@@ -26078,18 +26118,6 @@
 "keinet": "1335",
 "need": [
 "methods"
-]
-},
-{
-"name": "鳴門教育大学",
-"need": [
-"subjects"
-]
-},
-{
-"name": "九州工業大学",
-"need": [
-"subjects"
 ]
 },
 {
@@ -29262,30 +29290,6 @@
 "name": "長崎総合科学大学",
 "need": [
 "scholar"
-]
-},
-{
-"name": "岐阜県立看護大学",
-"keinet": "1564",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "岐阜薬科大学",
-"keinet": "1565",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "愛知県立大学",
-"keinet": "1575",
-"need": [
-"extra",
-"partners"
 ]
 },
 {
@@ -35919,15 +35923,15 @@
 "note": "2026-12-05 公式で見つかった奨学金の資料は2023年度版のみ（古いため不採用）。Kei-Net 2717/outline/scholarship は取得の許可が得られず"
 },
 {
-"name": "山梨県立大学",
-"keinet": "1561",
+"name": "岐阜県立看護大学",
+"keinet": "1564",
 "need": [
 "extra",
 "partners"
 ],
 "fails": 1,
 "last_fail": "2026-12-05",
-"note": "2026-12-05 公式 kyoutei.pdf は国内の連携協定のみで海外協定校の一覧なし。公式トップ・Kei-Net は取得の許可が得られず"
+"note": "2026-12-05 2026-12-05 公式トップ・公式入試日程ページ・Kei-Net 1564 とも取得の許可が得られず開けず。協定校も公式一覧が見つからず（既存 schedule・money は残す）"
 },
 {
 "name": "島根大学",
