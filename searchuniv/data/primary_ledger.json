@@ -793,15 +793,23 @@
     "methods": "2027年度学生募集要項（一般選抜）は2026年11月公開予定（公式の記載）。2026/12/4時点で一般選抜ページは2026年度分のみ",
     "subjects": "2027年度学生募集要項（一般選抜）は2026年11月公開予定（公式の記載）。2026/12/4時点で一般選抜ページは2026年度分のみ",
     "eng": "2027年度学生募集要項（一般選抜）は2026年11月公開予定（公式の記載）。2026/12/4時点で一般選抜ページは2026年度分のみ"
-   }
+   },
+   "fails": 1,
+   "note": "2026-12-04 www.omu.ac.jp に接続できず（WebFetch client_error、curl はプロキシで403）。past_results・situation とも開けず。ratios・oc 未確認"
   },
   {
    "name": "国際教養大学",
    "pages": {
-    "admission": "https://admission.aiu.ac.jp/ug/recommend/",
-    "yoko": "",
-    "result": ""
-   }
+    "admission": "https://admission.aiu.ac.jp/ug/general/",
+    "yoko": "https://admission.aiu.ac.jp/wp/wp-content/uploads/2026/10/2027-Ippan-Boshuyoko.pdf",
+    "result": "https://web.aiu.ac.jp/about/disclosure/admission/",
+    "senbatsu": "https://admission.aiu.ac.jp/wp/wp-content/uploads/2026/07/2027Nyugakushasenbatsuyoko.pdf",
+    "yoko_special": "https://admission.aiu.ac.jp/wp/wp-content/uploads/2026/08/2027_Special_Selection_Boshuyoko-2.pdf",
+    "guideline": "https://admission.aiu.ac.jp/ug/guideline/",
+    "recommend": "https://admission.aiu.ac.jp/ug/recommend/",
+    "comp_april": "https://admission.aiu.ac.jp/ug/comp_april/"
+   },
+   "note": "2026-12-04 一般選抜募集要項PDFは出願手続部分しか読み取れず、選抜要項PDFは文字化けで読めず（日程・配点・検定料は画像/PDF内）。入試結果ページ（web.aiu.ac.jp/about/disclosure/admission/）は今回開けず。schedule・money・ratios・scholar・oc は次回"
   },
   {
    "name": "会津大学",
