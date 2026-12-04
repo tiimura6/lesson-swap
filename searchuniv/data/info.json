@@ -37241,7 +37241,8 @@
 "https://www.geidai.ac.jp/life/entrance_fee/tuition",
 "https://www.geidai.ac.jp/life/entrance_fee/fine_arts",
 "https://www.geidai.ac.jp/life/entrance_fee/music",
-"https://admissions.geidai.ac.jp/undergraduate/music/application/"
+"https://admissions.geidai.ac.jp/undergraduate/music/application/",
+"https://www.geidai.ac.jp/life/scholarship/geidai_scholarship"
 ],
 "licenses": [
 "教員免許（中・高 美術、高 工芸）",
@@ -37278,15 +37279,15 @@
 {
 "kubun": "一般",
 "name": "前期日程（音楽学部）",
-"kyotsu": "作曲・声楽・器楽・指揮・邦楽は2教科2科目（英・国、400点。英語資格・検定試験の換算可、器楽の弦楽専攻を除く）、楽理・音楽環境創造は3教科3科目（500点）",
-"niji": "実技中心（作曲・邦楽は面接も。楽理は英語・国語・小論文〈口述を含む〉・実技、音楽環境創造は音楽・小論文・面接・志望理由書）",
-"haiten": "共テ400〜500点＋実技（例 声楽170点、器楽・指揮・邦楽200点、楽理は個別1500点）",
-"note": "専攻により実技配点が異なる（器楽はピアノ・古楽専攻100点、弦楽専攻1000点の記載あり）",
-"url": "https://search.keinet.ne.jp/1140/general/exam_subject"
+"kyotsu": "作曲・声楽・器楽・指揮・邦楽は2教科2科目（国語200・外国語200＝400点）、楽理・音楽環境創造は3教科3科目（国語200・外国語200＋地歴公民・数学・理科・情報から1教科100＝500点）。英語はR100・L100を160:40に換算（リスニング必須）",
+"niji": "作曲：実技（専攻実技・聴音書き取り・楽典・新曲視唱・リズム課題・副科ピアノ・ピアノ新曲、1次〜4次）・面接／声楽：実技（専攻実技〈新曲視唱・リズム課題・コールユーブンゲンを含む〉・聴音書き取り・楽典・副科ピアノ）／器楽：実技（専攻実技・聴音書き取り・楽典・新曲視唱・リズム課題など）／指揮：実技（専攻実技・楽典・副科ピアノ・和声）／邦楽：実技（専攻実技・楽典）・面接／楽理：1次 学力検査（外国語：英・独・仏から1）、2次 実技（聴音書き取り・楽典・新曲視唱・リズム課題・副科実技・和声）・小論文（口述試問を含む）／音楽環境創造：1次 学力検査（音楽〈音楽Ⅰ・Ⅱ・Ⅲ〉）、2次 小論文・面接（表現を含む）、志望理由書（実技検査なし）",
+"haiten": "共テ400〜500点＋個別試験（個別が重視される）。音楽環境創造は1次＝個別200＋共テ500＝700点、2次＝1次700＋小論文100＋面接200＝1000点。他学科の個別配点は選抜要項に記載なし（音楽学部学生募集要項で確認）",
+"note": "作曲・声楽・器楽（弦楽専攻を除く）・指揮・邦楽は英語資格・検定試験の基準を満たせば共テ英語を満点とみなす（共テ英語の受験は必須）。音楽学部学生募集要項は2026年12月上旬にWeb掲載予定（選抜要項の記載）",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
 }
 ],
 "summary": "一般選抜の前期日程のみで、共テは2〜5教科程度、合否は実技が中心。推薦・総合型・後期は実施しない。",
-"note": "Kei-Net の2027年度入試の科目ページで前期日程のみ（後期・推薦・総合型の記載なし）を確認。学校推薦型選抜・総合型選抜・後期日程は実施しない（令和8年度入学者選抜要項でも確認）"
+"note": "大学公式の2027年度入学者選抜要項（2026年7月）・2027年度美術学部学生募集要項で確認。学校推薦型・総合型・後期日程は実施しない（選抜要項）。音楽学部の特別選抜は私費外国人留学生・外国教育課程出身者・SSP（飛び入学）のみ"
 },
 "departments": [
 {
@@ -37447,15 +37448,15 @@
 "fdiff": "2026-11-06",
 "schedule": "2026-11-15",
 "money": "2026-12-04",
-"eng": "2026-11-06",
+"eng": "2026-12-04",
 "departments": "2026-11-06",
 "ratios": "2026-11-21",
 "research": "2026-11-14",
-"scholar": "2026-11-19",
+"scholar": "2026-12-04",
 "oc": "2026-11-21",
 "methods": "2026-12-04",
 "partners": "2026-11-26",
-"subjects": "2026-11-27"
+"subjects": "2026-12-04"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -37600,21 +37601,22 @@
 ]
 },
 "eng": {
-"year": "2026年度入試（パスナビ掲載）",
+"year": "2027年度入試",
 "rows": [
 {
 "kubun": "一般",
 "name": "前期日程（音楽学部）",
-"use": "判定に利用",
-"level": "英検準1級・IELTS 5.5",
+"use": "みなし満点",
+"level": "英検準1級以上・IELTS(Academic)5.5以上・TOEFL iBT72以上・Cambridge English(FCE)160以上",
 "grade": "準1級",
-"tests": "英検・IELTS",
-"faculties": "音楽学部（作曲・声楽・器楽・指揮・邦楽）",
-"note": "優遇対象は共通テストの英語（共テ外国語の受験は必須）。優遇の方法は募集要項で確認"
+"tests": "英検・IELTS・TOEFL iBT・ケンブリッジ英語検定",
+"faculties": "音楽学部（作曲・声楽・器楽〈弦楽専攻を除く〉・指揮・邦楽）",
+"note": "基準以上で共テ英語を満点とみなす。共テ英語の受験は必須。2025年2月以降に受験したものに限る（英検は二次試験の日付）。TOEFL ITP・Junior・PBT、TOEIC IPは対象外",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
 }
 ],
-"summary": "音楽学部の一般選抜で、英検準1級・IELTS 5.5以上を共テ英語の優遇に使う。美術学部は掲載なし。",
-"note": "パスナビの表示は2026年度（昨年度）の情報"
+"summary": "音楽学部の作曲・声楽・器楽（弦楽を除く）・指揮・邦楽で、英検準1級・IELTS5.5などを満たせば共テ英語を満点とみなす。楽理・音楽環境創造・美術学部は利用しない（選抜要項に記載なし）。",
+"note": "大学公式の2027年度入学者選抜要項による"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -37760,13 +37762,23 @@
 {
 "name": "東京藝術大学奨学金制度",
 "kind": "給付",
-"target": "全学部",
-"amount": "記載なし",
-"timing": "在学中（申請ではなく成績により授与）",
-"cond": "学年末試験や課題提出などの成績優秀者、または研究室などに学資を給付。45の奨学金を含む（2026年4月現在）"
+"target": "学部・大学院（奨学金ごとに対象の学科・学年が異なる）",
+"amount": "2万円〜100万円（奨学金により異なる）",
+"timing": "在学中（申請ではなく学年末試験・課題提出等の成績により授与。一部は申請・コンクールで選考）",
+"cond": "成績優秀者に授与。46件（奨学金・賞）を掲載（2026年11月更新）",
+"url": "https://www.geidai.ac.jp/life/scholarship/geidai_scholarship"
+},
+{
+"name": "宗次德二特待奨学生",
+"kind": "給付",
+"target": "音楽学部 器楽科（ピアノ・弦楽・管打楽 各1名）",
+"amount": "入学時100万円、在学中 年額50万円",
+"timing": "入学時（入試成績で選考）、3年進級時に更新審査",
+"cond": "次世代の音楽界を担う人材。他の奨学金と併給可",
+"url": "https://www.geidai.ac.jp/life/scholarship/geidai_scholarship"
 }
 ],
-"note": "パスナビ（原則2026年4月入学者対象）による。個別の金額・人数は記載なし"
+"note": "大学公式「東京藝術大学奨学金制度」ページによる。SSP（飛び入学）入学者は入学金と1年次授業料が全額免除（2027年度入学者選抜要項）"
 },
 "oc": {
 "year": "2026年度",
@@ -38033,12 +38045,6 @@
 ],
 "d": "2026-11-26"
 },
-"subjects": {
-"u": [
-"https://manabi.benesse.ne.jp/daigaku/school/1160/nyushi/hoshiki/ippan/"
-],
-"d": "2026-11-27"
-},
 "money": {
 "u": [
 "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf",
@@ -38050,7 +38056,28 @@
 },
 "methods": {
 "u": [
+"https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf",
 "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf"
+],
+"d": "2026-12-04"
+},
+"subjects": {
+"u": [
+"https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf",
+"https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf"
+],
+"d": "2026-12-04"
+},
+"eng": {
+"u": [
+"https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
+],
+"d": "2026-12-04"
+},
+"scholar": {
+"u": [
+"https://www.geidai.ac.jp/life/scholarship/geidai_scholarship",
+"https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
 ],
 "d": "2026-12-04"
 }
@@ -38066,7 +38093,8 @@
 "subj": "共テ600（国200・英200〈R160・L40〉＋選択）＋1次・2次 実技、2次 面接",
 "kt": "3教科3〜4科目",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf"
 },
 {
 "f": "美術学部 絵画科 日本画専攻",
@@ -38076,7 +38104,8 @@
 "subj": "共テ600（国200・英200〈R160・L40〉＋選択）＋1次・2次 実技",
 "kt": "3教科3〜4科目",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf"
 },
 {
 "f": "美術学部 建築科",
@@ -38086,17 +38115,19 @@
 "subj": "共テ800（国200・数学Ⅰ・A 200・数学Ⅱ・B・C・英200・地歴公民100・理100）＋実技",
 "kt": "5教科6科目",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf"
 },
 {
 "f": "美術学部 芸術学科",
 "kubun": "一般",
 "name": "一般",
 "n": 3,
-"subj": "共テ600（国200・英200〈R160・L40〉＋選択）＋個別600（英語200必須・世界史/日本史・小論文・実技から選択200）",
+"subj": "共テ600（外国語200必須〈英語はR160・L40〉＋選択2教科各200）＋個別600（英語200必須・世界史/日本史・小論文・実技から選択200）",
 "kt": "3教科3〜4科目",
 "eng": "",
-"note": "個別の選択により準備教科が増える"
+"note": "個別の選択により準備教科が増える",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf"
 },
 {
 "f": "美術学部 工芸科",
@@ -38106,7 +38137,8 @@
 "subj": "共テ600（国200・英200〈R160・L40〉＋選択）＋1次・2次 実技",
 "kt": "3教科3〜4科目",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf"
 },
 {
 "f": "美術学部 彫刻科",
@@ -38116,7 +38148,8 @@
 "subj": "共テ600（国200・英200〈R160・L40〉＋選択）＋1次・2次 実技",
 "kt": "3教科3〜4科目",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf"
 },
 {
 "f": "美術学部 デザイン科",
@@ -38126,7 +38159,8 @@
 "subj": "共テ700（国200・英200・選択・情報）＋1次・2次 実技",
 "kt": "4教科4〜5科目",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf"
 },
 {
 "f": "美術学部 先端芸術表現科",
@@ -38136,80 +38170,88 @@
 "subj": "共テ600（国200・英200〈R160・L40〉＋選択）＋1次 小論文または実技、2次 実技",
 "kt": "3教科3〜4科目",
 "eng": "",
-"note": "試験会場は茨城（取手）"
+"note": "試験会場は茨城（取手）",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/11/2027finearts_undergraduate_guideline1127.pdf"
 },
 {
 "f": "音楽学部 楽理科",
 "kubun": "一般",
 "name": "一般",
 "n": 3,
-"subj": "共テ500（国200・英200・選択）＋個別 国語300・英語300、2次 小論文・実技",
+"subj": "共テ500（国200・外国語200〈英語はR160・L40〉・地歴公民/数学/理科/情報から1教科100）＋1次 外国語（英・独・仏から1）、2次 実技（聴音書き取り・楽典・新曲視唱・リズム課題・副科実技・和声）・小論文（口述試問を含む）",
 "kt": "3教科3〜4科目",
 "eng": "",
-"note": ""
+"note": "個別の配点は音楽学部学生募集要項で確認",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
 },
 {
 "f": "音楽学部 作曲科",
 "kubun": "一般",
 "name": "一般",
 "n": 2,
-"subj": "共テ400（国200・英200）＋実技（1次〜4次）・面接",
+"subj": "共テ400（国200・外国語200）＋実技（専攻実技・聴音書き取り・楽典・新曲視唱・リズム課題・副科ピアノ・ピアノ新曲、1次〜4次）・面接（4次）",
 "kt": "2教科2科目",
-"eng": "英語資格を共テ英語200点として扱う（英検準1級・IELTS5.5など）",
-"note": ""
+"eng": "英検準1級以上・IELTS(Academic)5.5以上・TOEFL iBT72以上・ケンブリッジ英語検定(FCE)160以上で共テ英語を満点とみなす（共テ英語の受験は必須、2025年2月以降受験分）",
+"note": "",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
 },
 {
 "f": "音楽学部 指揮科",
 "kubun": "一般",
 "name": "一般",
 "n": 2,
-"subj": "共テ400（国200・英200）＋実技（1次〜3次）",
+"subj": "共テ400（国200・外国語200）＋実技（専攻実技・楽典・副科ピアノ・和声）",
 "kt": "2教科2科目",
-"eng": "英語資格を共テ英語の代わりに活用可",
-"note": ""
+"eng": "英検準1級以上・IELTS(Academic)5.5以上・TOEFL iBT72以上・ケンブリッジ英語検定(FCE)160以上で共テ英語を満点とみなす（共テ英語の受験は必須、2025年2月以降受験分）",
+"note": "",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
 },
 {
 "f": "音楽学部 声楽科",
 "kubun": "一般",
 "name": "一般",
 "n": 2,
-"subj": "共テ400（国200・英200）＋実技（1次〜3次）",
+"subj": "共テ400（国200・外国語200）＋実技（専攻実技〈新曲視唱・リズム課題・コールユーブンゲンを含む〉・聴音書き取り・楽典・副科ピアノ）。面接なし",
 "kt": "2教科2科目",
-"eng": "英語資格を共テ英語の代わりに活用可",
-"note": ""
+"eng": "英検準1級以上・IELTS(Academic)5.5以上・TOEFL iBT72以上・ケンブリッジ英語検定(FCE)160以上で共テ英語を満点とみなす（共テ英語の受験は必須、2025年2月以降受験分）",
+"note": "",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
 },
 {
 "f": "音楽学部 器楽科",
 "kubun": "一般",
 "name": "一般",
 "n": 2,
-"subj": "共テ400（国200・英200）＋実技（1次〜3次）",
+"subj": "共テ400（国200・外国語200）＋実技（専攻実技・聴音書き取り・楽典・新曲視唱・リズム課題など。副科ピアノの有無は専攻による）。面接なし",
 "kt": "2教科2科目",
-"eng": "英語資格を共テ英語の代わりに活用可",
-"note": "弦楽専攻は英語資格の扱いが異なる"
+"eng": "英検準1級以上・IELTS(Academic)5.5以上・TOEFL iBT72以上・ケンブリッジ英語検定(FCE)160以上で共テ英語を満点とみなす（共テ英語の受験は必須、2025年2月以降受験分）",
+"note": "弦楽専攻は英語資格・検定試験の扱いの対象外",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
 },
 {
 "f": "音楽学部 邦楽科",
 "kubun": "一般",
 "name": "一般",
 "n": 2,
-"subj": "共テ400（国200・英200）＋実技・面接",
+"subj": "共テ400（国200・外国語200）＋実技（専攻実技・楽典）・面接",
 "kt": "2教科2科目",
-"eng": "英語資格を共テ英語の代わりに活用可",
-"note": ""
+"eng": "英検準1級以上・IELTS(Academic)5.5以上・TOEFL iBT72以上・ケンブリッジ英語検定(FCE)160以上で共テ英語を満点とみなす（共テ英語の受験は必須、2025年2月以降受験分）",
+"note": "",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
 },
 {
 "f": "音楽学部 音楽環境創造科",
 "kubun": "一般",
 "name": "一般",
 "n": 3,
-"subj": "共テ500（国200・英200・選択・情報）＋実技200、2次 小論文・面接",
+"subj": "共テ500（国200・外国語200・地歴公民/数学/理科/情報から1教科100）＋1次 音楽200（音楽Ⅰ・Ⅱ・Ⅲ）、2次 小論文100・面接200（表現を含む）、志望理由書。実技検査なし",
 "kt": "3教科3〜4科目",
 "eng": "",
-"note": ""
+"note": "1次700点・2次1000点で判定",
+"url": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2026/07/R9nyugakusyasenbatuyoko0727.pdf"
 }
 ],
-"note": "ベネッセ マナビジョン「2027年度入試情報」による（大学公式の2027年度選抜要項・Kei-Netでは未照合）。正確な配点は大学の入学者選抜要項で確認。「選択」は数学・地歴公民・理科・情報からの選択（出典の表記どおり）。"
+"note": "大学公式の2027年度入学者選抜要項（2026年7月）・2027年度美術学部学生募集要項による。音楽学部の個別配点（音楽環境創造科以外）は音楽学部学生募集要項（2026年12月上旬公開予定）で確認"
 }
 },
 "茨城県立医療大学": {
@@ -38772,7 +38814,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/2178/nyushi/hoshiki/ippan/",
 "https://www.omu.ac.jp/campus-life/fees",
 "https://www.omu.ac.jp/admissions/ug/exam_info/summary/exam2027/index.html",
-"https://www.omu.ac.jp/admissions/ug/exam_info/general/"
+"https://www.omu.ac.jp/admissions/ug/exam_info/general/",
+"https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/"
 ],
 "licenses": [
 "教員免許（中・高 各教科）",
@@ -39410,7 +39453,7 @@
 "eng": "2026-11-06",
 "ratios": "2026-11-22",
 "research": "2026-11-14",
-"scholar": "2026-11-19",
+"scholar": "2026-12-04",
 "oc": "2026-11-22",
 "methods": "2026-11-22",
 "partners": "2026-11-26",
@@ -39813,31 +39856,70 @@
 "year": "2026年度",
 "rows": [
 {
-"name": "大阪公立大学グローバルリーダー育成奨学金制度",
+"name": "大阪公立大学グローバルリーダー育成奨学金",
 "kind": "給付",
-"target": "全学部",
-"amount": "30万円（1回）",
-"timing": "在学中（2年生、4月に申込）",
-"cond": "学業・人物ともに優秀で国際的に活躍するリーダーが期待される学生。10名以内"
+"target": "全学域・学部（2年次）",
+"amount": "年額30万円",
+"timing": "在学中（2年次、4月申込予定）",
+"cond": "学業・人物ともに優秀な学生（外国人留学生を除く）。1年間",
+"url": "https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/"
 },
 {
-"name": "大阪公立大学河村孝夫記念奨学金制度",
+"name": "大阪公立大学河村孝夫記念奨学金",
 "kind": "給付",
-"target": "全学部",
-"amount": "10万円（1回）",
-"timing": "在学中（9月に申込）",
-"cond": "経済的な理由で十分に勉学に励めない学生。10名程度"
+"target": "全学域・学部",
+"amount": "年額10万円",
+"timing": "在学中（9月申込予定）",
+"cond": "経済的理由で十分に勉学に励めない学生（外国人留学生を除く）。1年間",
+"url": "https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/"
 },
 {
-"name": "大阪公立大学野上孝子記念奨学金制度",
+"name": "大阪公立大学野上孝子記念奨学金",
 "kind": "給付",
-"target": "全学部",
-"amount": "10万円（1回）",
-"timing": "在学中（10月に申込）",
-"cond": "経済的な理由で十分に勉学に励めない学生。50名程度"
+"target": "全学域・学部",
+"amount": "年額10万円",
+"timing": "在学中（10月申込予定）",
+"cond": "経済的理由で十分に勉学に励めない学生（外国人留学生を除く）。1年間",
+"url": "https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/"
+},
+{
+"name": "大阪公立大学有恒会奨学金",
+"kind": "給付",
+"target": "文学部・法学部・経済学部・商学部（2年次）",
+"amount": "月額2万円（年額24万円）",
+"timing": "在学中（9月申込予定）",
+"cond": "学業成績が特に優秀で経済的理由により修学困難な者。3年間（毎年継続審査）",
+"url": "https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/"
+},
+{
+"name": "大阪公立大学野瀬健三奨学金",
+"kind": "給付",
+"target": "経済学部・商学部（3年次）",
+"amount": "月額2万円（年額24万円）",
+"timing": "在学中（5月下旬申込予定）",
+"cond": "会計士・税理士を目指し学力に優れ経済的に修学困難な者（他の奨学金を受けていない者）。2年間",
+"url": "https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/"
+},
+{
+"name": "大阪公立大学山本正治郎奨学金",
+"kind": "給付",
+"target": "全学域・学部（2年次）",
+"amount": "月額5万円（年額60万円）",
+"timing": "在学中（6月申込予定）",
+"cond": "社会的弱者の支援に関わる職を志し、経済的に修学困難な者。3年間（毎年継続審査）",
+"url": "https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/"
+},
+{
+"name": "大阪公立大学楊大鵬奨学金",
+"kind": "給付",
+"target": "医学部 医学科",
+"amount": "月額3万円（年額36万円）",
+"timing": "在学中（5月中旬申込）",
+"cond": "学力に優れ研究心に富み、経済的に修学困難な者。2年を限度",
+"url": "https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/"
 }
 ],
-"note": "パスナビ（原則2026年4月入学者対象）による。対象学部の記載がないものは「全学部」とした"
+"note": "大学公式「【大学独自の制度】給付奨学金制度」ページによる（募集人数の記載なし。募集要項は学生ポータルで案内）。大学院生のみ対象の菅富士夫奨学金・大学院浦上奨学金は除く"
 },
 "oc": {
 "year": "2026年度",
@@ -40258,6 +40340,12 @@
 "money": {
 "u": [
 "https://www.omu.ac.jp/campus-life/fees"
+],
+"d": "2026-12-04"
+},
+"scholar": {
+"u": [
+"https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/"
 ],
 "d": "2026-12-04"
 }
@@ -121312,51 +121400,59 @@
 "list": [
 {
 "kubun": "一般",
-"name": "一般選抜 2科目型",
+"name": "一般選抜 2科目型（2月選考・3月選考）",
 "kyotsu": "課さない",
-"niji": "英200（リスニング含む）・国100",
+"niji": "英200（リスニング60点含む）・国100（GLA学科は日本語面接60点を加える）",
 "haiten": "個別のみ（300点）",
-"note": ""
+"note": "2月は2/3・5・6から選択（複数日受験可）、3月は3/2。外国語学部は資料記入（配点なし）。英語外部試験の換算可"
 },
 {
 "kubun": "一般",
-"name": "一般選抜 3科目型",
+"name": "一般選抜 3科目型（2月選考）",
 "kyotsu": "課さない",
-"niji": "英200・国100・地歴公民100",
+"niji": "英200・国100・歴史100（歴史総合＋日本史探究または世界史探究）（GLA学科は日本語面接80点を加える）",
 "haiten": "個別のみ（400点）",
-"note": ""
+"note": "2/3のみ。2科目型にも自動で出願され2回判定"
 },
 {
 "kubun": "共テ利用",
-"name": "共テ利用（2〜5科目）",
-"kyotsu": "2〜5科目（英250点必須、英語資格の換算可）",
-"niji": "なし",
+"name": "共テ利用（2〜5科目型、2月・3月選考）",
+"kyotsu": "2〜5科目（英250点必須・国、3科目型以上は地歴公民・数・理・情報から高得点科目、英語資格の換算可）",
+"niji": "なし（GLA学科のみ日本語面接80〜130点）",
 "haiten": "共テのみ（400〜650点）",
 "kn": [
 1,
 0
 ],
-"note": ""
+"note": "GLA学科は本学で面接"
 },
 {
 "kubun": "推薦",
 "name": "公募推薦（11月・12月）",
-"content": "書類・面接・小論文（GLA学科は書類・面接）",
-"req": "現役、専願、評定3.8以上（GLAは国語3.5以上）、英検2級以上（12月はCSE2050以上）",
+"content": "書類・小論文（12月はエッセイ）・面接（GLA学科は書類・面接）",
+"req": "現役、専願、評定3.8以上（GLAは国語3.5以上）、英語資格基準あり（12月は英検2級以上かつCSE2050以上）",
 "kyotsu": "課さない",
-"note": "Kei-Netに指定校の掲載なし"
+"note": "外国にルーツを持つ生徒の枠あり。指定校推薦（11月・12月）もある"
 },
 {
 "kubun": "総合型",
-"name": "総合型選抜（10月・11月・英語資格枠）",
-"content": "面接・教科試験・書類＋プレゼンまたは小論文（学科による）",
-"req": "10月は専願、11月は英語・国語の評定3.0以上、英語資格枠は英検準1級等",
+"name": "総合型選抜（10月・11月）",
+"content": "書類・英語テスト＋プレゼン、英語動画、小論文、面接・口頭試問（学科・時期による）",
+"req": "単願。11月の英米語学科・国際コミュニケーション学科は英語・国語の評定3.0以上。国際コミュニケーション学科の10月は英語資格基準（英検2級以上等）",
 "kyotsu": "課さない",
-"note": "学科により英語資格を要件・換算"
+"note": "GLA学科は英語資格が無くても出願可"
+},
+{
+"kubun": "その他",
+"name": "特別選抜（英語資格選抜・社会人選抜・国際バカロレア選抜、11月）",
+"content": "英語資格選抜は書類・英語テスト・口頭試問（英米語）または書類・小論文・面接（国際コミュニケーション）",
+"req": "英語資格選抜は英検準1級以上等",
+"kyotsu": "課さない",
+"note": "若干名"
 }
 ],
-"summary": "一般は英国中心の2〜3科目、共テは英語重視。推薦・総合型は英語資格が鍵で、推薦は評定3.8以上・専願。",
-"note": ""
+"summary": "一般は英国2科目型（＋歴史の3科目型）、共テは英語250点の重視型。推薦は評定3.8以上・専願で英語資格基準あり。総合型は単願で学科ごとにプレゼン・小論文など。",
+"note": "入試ガイド2027（2026年4月時点）による"
 },
 "departments": [
 {
@@ -121686,7 +121782,8 @@
 "research": "2026-11-15",
 "scholar": "2026-11-19",
 "oc": "2026-11-28",
-"subjects": "2026-12-01"
+"subjects": "2026-12-01",
+"methods": "2026-12-04"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -122403,6 +122500,12 @@
 "https://www.kandagaigo.ac.jp/kuis/admissions/guide/img/pdf/guide_2027.pdf"
 ],
 "d": "2026-12-01"
+},
+"methods": {
+"u": [
+"https://www.kandagaigo.ac.jp/kuis/admissions/guide/img/pdf/guide_2027.pdf"
+],
+"d": "2026-12-04"
 }
 },
 "subjects": {
@@ -161227,7 +161330,10 @@
 "https://www.nara-edu.ac.jp/admissions/open_campusl/",
 "https://www.nara-edu.ac.jp/international/data.html",
 "https://www.nara-edu.ac.jp/international/exchange.html",
-"https://www.nara-edu.ac.jp/campus_life/scholarship/system.html"
+"https://www.nara-edu.ac.jp/campus_life/scholarship/system.html",
+"https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf",
+"https://www.nara-edu.ac.jp/assets/r9%20senbatsu-083.pdf",
+"https://manabi.benesse.ne.jp/daigaku/school/1345/nyushi/kyouiku/"
 ],
 "departments": [
 {
@@ -161579,7 +161685,8 @@
 "difficulty": "2026-11-20",
 "oc": "2026-12-01",
 "partners": "2026-12-01",
-"scholar": "2026-12-01"
+"scholar": "2026-12-01",
+"subjects": "2026-12-04"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -161897,7 +162004,614 @@
 "https://www.nara-edu.ac.jp/campus_life/scholarship/system.html"
 ],
 "d": "2026-12-01"
+},
+"subjects": {
+"u": [
+"https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+],
+"d": "2026-12-04"
 }
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "教育学部 教育学専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・小論文300（計1300）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 教育学専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ600・小論文300（計900）",
+"kt": "6教科6・7科目（600点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 教育学専修",
+"kubun": "総合型",
+"name": "一般型Ⅰ（共テ利用）",
+"n": 3,
+"subj": "一次：レポート・集団面接・集団討論450／二次：共テ600（合格基準330）",
+"kt": "外国語200・国語200・数学1科目100・数学（他）/地歴公民/理科から1科目100（3教科4科目または4教科4科目）",
+"eng": "",
+"note": "3〜4教科",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 教育学専修",
+"kubun": "総合型",
+"name": "意欲重視型（共テなし）",
+"n": 0,
+"subj": "一次：レポート・集団面接・集団討論450",
+"kt": "",
+"eng": "",
+"note": "教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 心理学専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・小論文300（計1300）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 心理学専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ600・小論文300（計900）",
+"kt": "6教科6・7科目（600点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 心理学専修",
+"kubun": "総合型",
+"name": "一般型Ⅰ（共テ利用）",
+"n": 3,
+"subj": "一次：プレゼンテーション・個人面接450／二次：共テ600（合格基準330）",
+"kt": "外国語200・国語200・数学1科目100・数学（他）/地歴公民/情報Ⅰから1科目100",
+"eng": "",
+"note": "3〜4教科",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 心理学専修",
+"kubun": "総合型",
+"name": "意欲重視型（共テなし）",
+"n": 0,
+"subj": "一次：プレゼンテーション・個人面接450",
+"kt": "",
+"eng": "",
+"note": "教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 幼年教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・小論文300（計1300）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 幼年教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ600・面接300（計900）",
+"kt": "6教科6・7科目（600点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 幼年教育専修",
+"kubun": "総合型",
+"name": "一般型Ⅰ（共テ利用）",
+"n": 3,
+"subj": "一次：講義後レポート・プレゼンテーション・集団討論450／二次：共テ600（合格基準330）",
+"kt": "外国語200・国語200・数学/地歴公民/理科/情報Ⅰから2科目200",
+"eng": "",
+"note": "3〜4教科",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 幼年教育専修",
+"kubun": "総合型",
+"name": "意欲重視型（共テなし）",
+"n": 0,
+"subj": "一次：講義後レポート・プレゼンテーション・集団討論450",
+"kt": "",
+"eng": "",
+"note": "教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 特別支援教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・小論文300（計1300）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 特別支援教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ600・小論文300（計900）",
+"kt": "6教科6・7科目（600点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 特別支援教育専修",
+"kubun": "総合型",
+"name": "一般型Ⅰ（共テ利用）",
+"n": 3,
+"subj": "一次：講義後レポート・個人面接450／二次：共テ600（合格基準330）",
+"kt": "外国語200＋（国語＋数学/地歴公民/理科/情報Ⅰから2科目）または（数学/地歴公民/理科/情報Ⅰから4科目）400",
+"eng": "",
+"note": "3〜5教科（マナビジョンは3・5教科）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 特別支援教育専修",
+"kubun": "総合型",
+"name": "意欲重視型（共テなし）",
+"n": 0,
+"subj": "一次：講義後レポート・個人面接450",
+"kt": "",
+"eng": "",
+"note": "教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 国語教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・国語300（計1300）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": "初等・中等教育履修分野とも同じ"
+},
+{
+"f": "教育学部 国語教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ700・面接300（計1000）",
+"kt": "6教科6・7科目（700点）",
+"eng": "",
+"note": "初等・中等とも同じ"
+},
+{
+"f": "教育学部 国語教育専修",
+"kubun": "総合型",
+"name": "一般型Ⅰ（共テ利用）",
+"n": 3,
+"subj": "一次：文章を読んだ課題・個人面接450／二次：共テ600（合格基準330）",
+"kt": "外国語200・国語200・数学/地歴公民/理科/情報Ⅰから2科目200",
+"eng": "",
+"note": "初等2・中等2人。3〜4教科",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 国語教育専修",
+"kubun": "総合型",
+"name": "意欲重視型（共テなし）",
+"n": 0,
+"subj": "一次：文章を読んだ課題・個人面接450",
+"kt": "",
+"eng": "",
+"note": "初等1・中等1人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 社会科教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・小論文300（計1300）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": "初等・中等とも同じ"
+},
+{
+"f": "教育学部 社会科教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ700・小論文300（計1000）",
+"kt": "6教科7・8科目（700点）",
+"eng": "",
+"note": "初等・中等とも同じ"
+},
+{
+"f": "教育学部 社会科教育専修",
+"kubun": "総合型",
+"name": "一般型Ⅰ（共テ利用）",
+"n": 3,
+"subj": "一次：講義後レポート450／二次：共テ600（合格基準330）",
+"kt": "外国語200・地歴公民2科目200・（国語／数学2科目／理科2科目／数学1＋理科1）から1つ200",
+"eng": "",
+"note": "初等2・中等2人。3〜4教科",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 社会科教育専修",
+"kubun": "総合型",
+"name": "意欲重視型（共テなし）",
+"n": 0,
+"subj": "一次：講義後レポート450",
+"kt": "",
+"eng": "",
+"note": "初等2・中等1人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 数学教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・数学400（数Ⅰ・Ⅱ・Ⅲ・A・B・C）（計1400）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": "初等・中等とも同じ"
+},
+{
+"f": "教育学部 数学教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ700・面接400（計1100）",
+"kt": "6教科7・8科目（700点）",
+"eng": "",
+"note": "初等・中等とも同じ"
+},
+{
+"f": "教育学部 数学教育専修",
+"kubun": "総合型",
+"name": "一般型Ⅰ（共テ利用）",
+"n": 3,
+"subj": "一次：数学の問題解決のプレゼンテーション・個人面接450（記述式試験に代わる場合あり）／二次：共テ600（合格基準330）",
+"kt": "外国語200・数学ⅠA＋数学ⅡBC 200・（国語）または（地歴公民/理科/情報Ⅰから2科目）200",
+"eng": "",
+"note": "初等2・中等2人。3〜4教科",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 数学教育専修",
+"kubun": "総合型",
+"name": "意欲重視型（共テなし）",
+"n": 0,
+"subj": "一次：数学の問題解決のプレゼンテーション・個人面接450",
+"kt": "",
+"eng": "",
+"note": "初等1・中等1人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 理科教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・理科1科目300（計1300）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": "初等・中等とも同じ"
+},
+{
+"f": "教育学部 理科教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ1000・理科1科目400（計1400）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": "後期も共テ1000点。初等・中等とも同じ"
+},
+{
+"f": "教育学部 理科教育専修",
+"kubun": "総合型",
+"name": "意欲重視型・一般型Ⅱ（共テなし）",
+"n": 0,
+"subj": "一次：講義後レポート450",
+"kt": "",
+"eng": "",
+"note": "一般型Ⅱ 初等3・中等3人、意欲重視型 初等1人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 音楽教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・小論文100・実技350（計1450）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": "実技が満点の1/2未満は不合格（選抜要項）"
+},
+{
+"f": "教育学部 音楽教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ600・小論文100・実技400（計1100）",
+"kt": "6教科6・7科目（国語・数学・英語・地歴公民・理科・情報 各100）",
+"eng": "",
+"note": "実技が満点の1/2未満は不合格"
+},
+{
+"f": "教育学部 音楽教育専修",
+"kubun": "総合型",
+"name": "意欲重視型・一般型Ⅱ（共テなし）",
+"n": 0,
+"subj": "一次：レポート・プレゼンテーション・個人面接・子どもの歌の弾き歌い450",
+"kt": "",
+"eng": "",
+"note": "一般型Ⅱ2・意欲重視型2人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 美術教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ800・小論文100・実技300（計1200）",
+"kt": "6教科6・7科目（国語200・数学100・英語200・地歴公民100・理科100・情報100）",
+"eng": "",
+"note": "実技が満点の1/2未満は不合格"
+},
+{
+"f": "教育学部 美術教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ600・小論文150・実技450（計1200）",
+"kt": "6教科6・7科目（各100）",
+"eng": "",
+"note": "実技が満点の1/2未満は不合格"
+},
+{
+"f": "教育学部 美術教育専修",
+"kubun": "総合型",
+"name": "意欲重視型・一般型Ⅱ（共テなし）",
+"n": 0,
+"subj": "一次：紙による立体制作の実技・レポート（授業形式）450",
+"kt": "",
+"eng": "",
+"note": "一般型Ⅱ 初等1・中等3人、意欲重視型 初等1人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 保健体育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・小論文100・実技400（計1500）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": "実技が満点の1/2未満は不合格"
+},
+{
+"f": "教育学部 保健体育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ600・小論文100・実技450（計1150）",
+"kt": "6教科6・7科目（600点）",
+"eng": "",
+"note": "実技が満点の1/2未満は不合格"
+},
+{
+"f": "教育学部 保健体育専修",
+"kubun": "総合型",
+"name": "一般型Ⅰ（共テ利用）",
+"n": 3,
+"subj": "一次：講義後の筆記試験・集団討議・実技・個人面接450／二次：共テ500（合格基準275）",
+"kt": "外国語200・国語200・数学Ⅰ/数学ⅠA/情報Ⅰから1科目100（3教科3科目）",
+"eng": "",
+"note": "4人",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 保健体育専修",
+"kubun": "総合型",
+"name": "意欲重視型（共テなし）",
+"n": 0,
+"subj": "一次：筆記試験・集団討議・実技・個人面接450",
+"kt": "",
+"eng": "",
+"note": "1人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 家庭科教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・面接300（計1300）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": "初等・中等とも同じ"
+},
+{
+"f": "教育学部 家庭科教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ600・面接300（計900）",
+"kt": "6教科6・7科目（600点）",
+"eng": "",
+"note": "初等・中等とも同じ"
+},
+{
+"f": "教育学部 家庭科教育専修",
+"kubun": "総合型",
+"name": "意欲重視型・一般型Ⅱ（共テなし）",
+"n": 0,
+"subj": "一次：実技・プレゼンテーション（またはレポート）・個人面接450",
+"kt": "",
+"eng": "",
+"note": "意欲重視型 初等1、一般型Ⅱ 中等2人。家庭科の技術検定2級以上・調理師などは加点。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 技術教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・面接300（計1300）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": "中等教育履修分野のみ"
+},
+{
+"f": "教育学部 技術教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ600・面接300（計900）",
+"kt": "6教科6・7科目（600点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 技術教育専修",
+"kubun": "総合型",
+"name": "意欲重視型・一般型Ⅱ（共テなし）",
+"n": 0,
+"subj": "一次：ものづくりの実技・プレゼンテーション（またはレポート）・個人面接450",
+"kt": "",
+"eng": "",
+"note": "一般型Ⅱ1・意欲重視型1人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 英語教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・英語300（計1300）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": "中等教育履修分野のみ"
+},
+{
+"f": "教育学部 英語教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ700・英語300（計1000）",
+"kt": "6教科6・7科目（700点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 英語教育専修",
+"kubun": "総合型",
+"name": "一般型Ⅰ（共テ利用）",
+"n": 3,
+"subj": "一次：講義後の英語レポート・英語による個人面接450／二次：共テ600（合格基準330）",
+"kt": "外国語200・国語200・数学Ⅰ/数学ⅠAから1科目100・数学ⅡBC100（3教科4科目）",
+"eng": "加点（英検1級・準1級・2級）",
+"note": "1人",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 英語教育専修",
+"kubun": "総合型",
+"name": "意欲重視型（共テなし）",
+"n": 0,
+"subj": "一次：講義後の英語レポート・英語による個人面接450",
+"kt": "",
+"eng": "加点（英検1級・準1級・2級）",
+"note": "1人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 書道教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・小論文100・実技450（計1550）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 書道教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 4,
+"subj": "共テ600・小論文100・実技500（計1200）",
+"kt": "4・5教科5・6科目（600点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 書道教育専修",
+"kubun": "総合型",
+"name": "意欲重視型・一般型Ⅱ（共テなし）",
+"n": 0,
+"subj": "一次：講義後レポート・書道の実技・個人面接450",
+"kt": "",
+"eng": "",
+"note": "一般型Ⅱ1・意欲重視型1人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+},
+{
+"f": "教育学部 文化遺産教育専修",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ1000・小論文450（計1450）",
+"kt": "6教科8・9科目（1000点）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 文化遺産教育専修",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ600・小論文500（計1100）",
+"kt": "6教科6・7科目（国語・数学・英語・地歴公民・理科・情報Ⅰ 各100）",
+"eng": "",
+"note": ""
+},
+{
+"f": "教育学部 文化遺産教育専修",
+"kubun": "総合型",
+"name": "意欲重視型・一般型Ⅱ（共テなし）",
+"n": 0,
+"subj": "一次：講義後レポート・個人面接450",
+"kt": "",
+"eng": "",
+"note": "一般型Ⅱ1・意欲重視型1人。教科の試験なし（n=0）。評定3.5以上・志望理由書・活動報告書など出願要件あり（マナビジョン）",
+"url": "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf"
+}
+],
+"note": "教育学部 学校教育教員養成課程。初等・中等教育履修分野で科目が同じ専修は1行にまとめた。総合型の行は大学公式の令和9年度総合型選抜 学生募集要項で確認。一般選抜（前期・後期）の科目・配点は大学公式の選抜要項の別表1が読み取れなかったため、ベネッセ マナビジョン（2027年度入試）の値（大学公式で未確認）。共テの英語はR160:L40（後期はR80:L20）。総合型一般型Ⅰは第一次選考（450点、6割未満不合格）の合格者に共テ（指定科目合計の5割5分以上で合格）。推薦は実施の記載なし。"
 }
 },
 "滋賀医科大学": {
@@ -161940,7 +162654,9 @@
 "https://50th.es.shiga-med.ac.jp/departments/2911.html",
 "https://www.shiga-med.ac.jp/education-and-support/student-life/scholarships",
 "https://www.shiga-med.ac.jp/international",
-"https://www.shiga-med.ac.jp/admission/events/open-campus/"
+"https://www.shiga-med.ac.jp/admission/events/open-campus/",
+"https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/i/",
+"https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/hoshiki/kyotsu-test/index.html"
 ],
 "departments": [
 {
@@ -162000,7 +162716,8 @@
 "kyotsu": "2026-11-20",
 "partners": "2026-12-01",
 "scholar": "2026-12-01",
-"oc": "2026-12-01"
+"oc": "2026-12-01",
+"subjects": "2026-12-04"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -162187,6 +162904,92 @@
 "events": [],
 "url": "https://www.shiga-med.ac.jp/admission/events/open-campus/",
 "note": "オープンキャンパス2026は終了。体験授業（医学科・看護学科、各定員100名、Post@netで申込）も2026/10/24に実施済み。2027年度の日程は未発表"
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "医学部 医学科",
+"kubun": "一般",
+"name": "前期日程（一般枠）",
+"n": 6,
+"subj": "共テ650・個別600（数学200・英語200・理科2科目200）＋面接",
+"kt": "6教科8科目（国語・数学2・英語R・L・地歴公民1・理科2・情報Ⅰ）",
+"eng": "なし",
+"note": "2段階選抜あり。共テ英語はR80・L20"
+},
+{
+"f": "医学部 医学科",
+"kubun": "一般",
+"name": "前期日程（地域医療枠）",
+"n": 6,
+"subj": "共テ650・個別600（数学200・英語200・理科2科目200）＋面接",
+"kt": "6教科8科目（国語・数学2・英語R・L・地歴公民1・理科2・情報Ⅰ）",
+"eng": "なし",
+"note": "共テ・個別とも一般枠と同じ。2段階選抜あり"
+},
+{
+"f": "医学部 医学科",
+"kubun": "推薦",
+"name": "学校推薦型選抜（一般枠・共テ利用）",
+"n": 6,
+"subj": "小論文・面接＋共テ（配点は未確認）",
+"kt": "6教科8科目（国語・数学2・英語・地歴公民・理科・情報）",
+"eng": "",
+"note": "評定平均4.3以上・単願。既卒可"
+},
+{
+"f": "医学部 医学科",
+"kubun": "推薦",
+"name": "学校推薦型選抜（地元医療枠・共テ利用）",
+"n": 6,
+"subj": "小論文・面接＋共テ（配点は未確認）",
+"kt": "6教科8科目（国語・数学2・英語・地歴公民・理科・情報）",
+"eng": "",
+"note": "評定平均4.3以上・単願。地区制限あり"
+},
+{
+"f": "医学部 看護学科",
+"kubun": "一般",
+"name": "前期日程（一般枠）",
+"n": 6,
+"subj": "共テ750（国語200・数学100・英語200・地歴公民100・理科100・情報50）・個別 小論文300＋面接",
+"kt": "6教科6〜7科目（国語・数学1・英語R160・L40・地歴公民1・理科（基礎2または専門1）・情報Ⅰ）",
+"eng": "なし",
+"note": "2段階選抜あり"
+},
+{
+"f": "医学部 看護学科",
+"kubun": "一般",
+"name": "前期日程（地域医療枠）",
+"n": 6,
+"subj": "共テ750（国語200・数学100・英語200・地歴公民100・理科100・情報50）・個別 小論文300＋面接",
+"kt": "6教科6〜7科目（国語・数学1・英語R160・L40・地歴公民1・理科（基礎2または専門1）・情報Ⅰ）",
+"eng": "なし",
+"note": "共テ・個別とも一般枠と同じ。2段階選抜あり"
+},
+{
+"f": "医学部 看護学科",
+"kubun": "推薦",
+"name": "学校推薦型選抜（一般枠・共テ利用）",
+"n": 6,
+"subj": "面接＋共テ（配点は未確認）",
+"kt": "6教科6〜7科目（国語・数学・英語・地歴公民・理科・情報）",
+"eng": "",
+"note": "評定平均4.0以上・単願・現役のみ。志願理由書"
+},
+{
+"f": "医学部 看護学科",
+"kubun": "推薦",
+"name": "学校推薦型選抜（地元医療枠・共テ利用）",
+"n": 6,
+"subj": "面接＋共テ（配点は未確認）",
+"kt": "6教科6〜7科目（国語・数学・英語・地歴公民・理科・情報）",
+"eng": "",
+"note": "評定平均4.0以上・単願・現役のみ。地区制限あり"
+}
+],
+"note": "ベネッセ マナビジョン（2027年度入試）による。大学公式の選抜要項では未確認。医学科の共テ650点の教科別内訳は未確認（英語R80・L20のみ確認）。後期日程の記載なし"
 }
 },
 "滋賀大学": {
@@ -183064,7 +183867,8 @@
 "_via": "2026-11-16",
 "research": "2026-11-15",
 "difficulty": "2026-11-20",
-"licenses": "2026-11-20"
+"licenses": "2026-11-20",
+"partners": "2026-12-04"
 },
 "departments": [
 {
@@ -183298,7 +184102,29 @@
 "3次元CAD利用技術者（めざせる資格）",
 "SOLIDWORKS CAD Design Professional（めざせる資格）",
 "基本情報技術者試験（めざせる資格）"
+],
+"partners": {
+"asof": "2025年2月",
+"kind": "大学間協定（公式ニュースで確認できた分のみ）",
+"countries": [
+{
+"c": "ベトナム",
+"n": 1,
+"u": [
+"ビンロン技術師範大学"
 ]
+},
+{
+"c": "エストニア",
+"n": 1,
+"u": [
+"エストニア芸術アカデミー"
+]
+}
+],
+"exchange": "ビンロン技術師範大学とは2023年11月に覚書（教職員・学生の交流、言語・文化教育）。留学生の相互受け入れ・単位互換は今後の検討。エストニア芸術アカデミーとは2025年2月に連携協定（学生の相互派遣と学習機会の提供を含む）。",
+"note": "公式サイトに協定校一覧が見つからず、公式ニュース2件の本文で確認できた協定だけを載せています。ほかにも協定校がある可能性があります。"
+}
 },
 "公立小松大学": {
 "faculties": [
@@ -183895,7 +184721,8 @@
 "difficulty": "2026-11-20",
 "licenses": "2026-11-20",
 "scholar": "2026-11-25",
-"oc": "2026-11-25"
+"oc": "2026-11-25",
+"partners": "2026-12-04"
 },
 "departments": [
 {
@@ -184254,6 +185081,21 @@
 }
 ],
 "url": "https://www.sus.ac.jp/opencampus/inperson/"
+},
+"partners": {
+"asof": "2025年9月",
+"kind": "海外協定校（公式記事で確認できた分のみ）",
+"countries": [
+{
+"c": "ドイツ",
+"n": 1,
+"u": [
+"THWS"
+]
+}
+],
+"exchange": "東京理科大学と連携した海外短期研修（夏休みなどに約1か月、アメリカ・イギリス・オーストラリアなどの大学）がある。",
+"note": "公式の協定校一覧ページ（/academics/international/partner-universities/）を取得できず、公式記事で「ドイツの協定校（THWS）」と書かれた1校だけを載せています。協定校の全体は一覧ページで確認が必要です。"
 }
 },
 "名古屋市立大学": {
@@ -184283,7 +185125,8 @@
 "_via": "2026-11-16",
 "careers": "2026-11-15",
 "research": "2026-11-15",
-"difficulty": "2026-11-20"
+"difficulty": "2026-11-20",
+"partners": "2026-12-04"
 },
 "departments": [
 {
@@ -184409,7 +185252,8 @@
 "https://search.keinet.ne.jp/1585/outline/department",
 "https://www.nagoya-cu.ac.jp/media/R9senbatsuyoko0701.pdf",
 "https://www.nagoya-cu.ac.jp/media/R9sougougata-bosyuyoko.pdf",
-"https://search.keinet.ne.jp/general/border_rate/1585"
+"https://search.keinet.ne.jp/general/border_rate/1585",
+"https://www.nagoya-cu.ac.jp/english/about/profile/exchange/index.html"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -184818,6 +185662,223 @@
 "hensachi": "50.0〜65.0",
 "kyotei": "59%〜83%",
 "year": "2027年度入試用"
+},
+"partners": {
+"asof": "",
+"total": 71,
+"ncountries": 24,
+"kind": "大学間協定（全学）",
+"countries": [
+{
+"c": "中国",
+"n": 12,
+"u": [
+"Nanjing Medical University",
+"Shenyang Pharmaceutical University",
+"China Pharmaceutical University",
+"Minzu University of China",
+"China Academy of Art"
+]
+},
+{
+"c": "韓国",
+"n": 6,
+"u": [
+"Hallym University",
+"Chungnam National University",
+"Chung-ang University",
+"Kyungpook National University",
+"Pukyong National University"
+]
+},
+{
+"c": "フランス",
+"n": 5,
+"u": [
+"University of Paris 13",
+"University Paul-Valery Montpellier",
+"University of Reims Champagne-Ardenne",
+"Paris-East Créteil University",
+"Saint-Etienne Higher School of Art and Design (ESADSE)"
+]
+},
+{
+"c": "フィリピン",
+"n": 5,
+"u": [
+"University of Santo Tomas",
+"University of Philippines Manila",
+"De La Salle University",
+"Mapua University",
+"Visayas State University"
+]
+},
+{
+"c": "ウズベキスタン",
+"n": 5,
+"u": [
+"Tashkent Medical Academy",
+"Tashkent Pharmaceutical Institute",
+"Central Asian University",
+"Mamun University",
+"Millat Umidi University"
+]
+},
+{
+"c": "イタリア",
+"n": 4,
+"u": [
+"Politecnico di Torino",
+"Universita degli Studi di Padova",
+"University of Verona",
+"University of Messina"
+]
+},
+{
+"c": "台湾",
+"n": 4,
+"u": [
+"Taipei Medical University",
+"University of Taipei",
+"National Taipei University of Nursing and Health Sciences",
+"Wenzao Ursuline University of Languages"
+]
+},
+{
+"c": "アメリカ",
+"n": 3,
+"u": [
+"University of Southern California",
+"Michigan State University",
+"Wichita State University"
+]
+},
+{
+"c": "マレーシア",
+"n": 3,
+"u": [
+"National University of Malaysia",
+"Universiti Sains Malaysia",
+"Management and Science University"
+]
+},
+{
+"c": "ベトナム",
+"n": 3,
+"u": [
+"University of Science-Vietnam National University-Ho Chi Minh City",
+"Foreign Trade University",
+"Dong A University"
+]
+},
+{
+"c": "スペイン",
+"n": 3,
+"u": [
+"Universidad Politecnia de Madrid",
+"University of Valencia",
+"Universitat Jaume Ⅰ"
+]
+},
+{
+"c": "インドネシア",
+"n": 3,
+"u": [
+"Universitas Hasanuddin",
+"Universitas Brawijaya",
+"Universitas Muhammadiyah Yogyakarta"
+]
+},
+{
+"c": "ドイツ",
+"n": 2,
+"u": [
+"Leipzig University of Applied Sciences",
+"Ludwigshafen University of Applied Sciences"
+]
+},
+{
+"c": "タイ",
+"n": 2,
+"u": [
+"Thammasat University",
+"Prince of Songkla University"
+]
+},
+{
+"c": "カナダ",
+"n": 2,
+"u": [
+"University of Western Ontario",
+"University of Calgary"
+]
+},
+{
+"c": "オーストラリア",
+"n": 1,
+"u": [
+"University of New South Wales"
+]
+},
+{
+"c": "ハンガリー",
+"n": 1,
+"u": [
+"University of Pécs"
+]
+},
+{
+"c": "トルコ",
+"n": 1,
+"u": [
+"Hacettepe University"
+]
+},
+{
+"c": "モンゴル",
+"n": 1,
+"u": [
+"Mongolian National University of Medical Sciences"
+]
+},
+{
+"c": "東ティモール",
+"n": 1,
+"u": [
+"Universidade da Paz"
+]
+},
+{
+"c": "アラブ首長国連邦",
+"n": 1,
+"u": [
+"University of Sharjah"
+]
+},
+{
+"c": "ルーマニア",
+"n": 1,
+"u": [
+"University Politehnica of Bucharest"
+]
+},
+{
+"c": "バングラデシュ",
+"n": 1,
+"u": [
+"American International University-Bangladesh"
+]
+},
+{
+"c": "リトアニア",
+"n": 1,
+"u": [
+"Klaipeda University"
+]
+}
+],
+"exchange": "大学間協定のほか学部間協定23校（英・米・韓・香港など）あり。人文社会学部はバックネル大学（アメリカ）、クイーンズ大学ベーダー国際研究センター（イギリス）への留学プログラムあり。",
+"note": "大学公式英語版の協定校一覧（時点の記載なし。締結日は1992年9月〜2026年3月）を数えた。うち一部は窓口協定（contact points agreement）。学部間協定23校は total に含めない。"
 }
 },
 "富山県立大学": {
@@ -184843,7 +185904,8 @@
 "careers": "2026-11-15",
 "research": "2026-11-15",
 "difficulty": "2026-11-20",
-"oc": "2026-11-25"
+"oc": "2026-11-25",
+"partners": "2026-12-04"
 },
 "departments": [
 {
@@ -185258,6 +186320,14 @@
 }
 ],
 "url": "https://www.pu-toyama.ac.jp/admissions/exam_event/open_campus_engineering/"
+},
+"partners": {
+"asof": "",
+"total": 21,
+"kind": "海外の研究交流協定機関（大学ポートレートの集計）",
+"countries": [],
+"exchange": "海外の学生交流協定機関は10（単位互換・ダブルディグリー等を可能にする協定）。大学ポートレートの留学プログラム欄に短期の海外派遣（1か月）の記載あり。",
+"note": "大学ポートレート（英語版）の集計値のみ。国別の内訳・校名は未確認（大学公式の国際交流ページを開けなかった）。研究交流21と学生交流10の重なりは不明。"
 }
 },
 "福岡国際医療福祉大学": {
@@ -185279,7 +186349,8 @@
 "difficulty": "2026-11-20",
 "kyotsu": "2026-11-20",
 "research": "2026-11-20",
-"methods": "2026-11-25"
+"methods": "2026-11-25",
+"scholar": "2026-12-04"
 },
 "departments": [
 {
@@ -185327,7 +186398,9 @@
 "https://fiuhw.takagigakuen.ac.jp/exam/supports/",
 "https://fiuhw.takagigakuen.ac.jp/all/event/13817/",
 "https://fiuhw.takagigakuen.ac.jp/manager/wp-content/uploads/2026/05/2027_exam_guide.pdf",
-"https://passnavi.obunsha.co.jp/univ/5032/difficulty/"
+"https://passnavi.obunsha.co.jp/univ/5032/difficulty/",
+"https://search.keinet.ne.jp/2730/outline/scholarship",
+"https://passnavi.obunsha.co.jp/univ/5032/scholarship/"
 ],
 "students": {
 "count": 1335,
@@ -185504,6 +186577,28 @@
 "url": "https://fiuhw.takagigakuen.ac.jp/exam/summary/"
 }
 ]
+},
+"scholar": {
+"year": "2026年度（実績）",
+"rows": [
+{
+"name": "特待奨学生奨学金（特待奨学生S・A）",
+"kind": "給付",
+"target": "全学部",
+"amount": "S：年間授業料相当額の全額／A：半額相当額（4年間、継続要件あり）",
+"timing": "入試時（一般選抜前期・共通テスト利用選抜の成績上位）",
+"cond": "一般選抜前期・大学入学共通テスト利用選抜で成績優秀かつ特待奨学生としてふさわしいと認められた新入生。学外奨学金と併用可"
+},
+{
+"name": "年間成績優秀賞",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間授業料の半額が上限（1年間）",
+"timing": "在学中（2年次以降）",
+"cond": "前年度の学業成績優秀者から学内選考。各学科各学年1名。学外奨学金と併用可"
+}
+],
+"note": "旺文社作成データ（Kei-Net 掲載、2026年度実施分）による。ほかに「福岡国際医療福祉大学学生修学支援事業」があるが詳細不明。大学公式の学費サポートページには大学独自制度の記載なし（大学公式で未確認）"
 }
 },
 "福岡大学": {
@@ -185998,7 +187093,8 @@
 "schedule": "2026-11-19",
 "difficulty": "2026-11-20",
 "kyotsu": "2026-11-20",
-"research": "2026-11-20"
+"research": "2026-11-20",
+"methods": "2026-12-04"
 },
 "departments": [
 {
@@ -186047,7 +187143,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3889/nyushi/index.html",
 "https://search.keinet.ne.jp/2715/general/border_rate",
 "https://search.keinet.ne.jp/2715/general/exam_subject",
-"https://search.keinet.ne.jp/2715/outline/department"
+"https://search.keinet.ne.jp/2715/outline/department",
+"https://manabi.benesse.ne.jp/daigaku/school/3889/nyushi/hoshiki/ippan/index.html"
 ],
 "students": {
 "count": 1966,
@@ -186207,7 +187304,70 @@
 "心理・子ども発達（人間関係学部）",
 "現代文化・言語芸術・メディア・コミュニケーション（人文学部）",
 "国際英語・国際キャリア（国際キャリア学部）"
-]
+],
+"methods": {
+"year": "2027年度入試",
+"list": [
+{
+"kubun": "一般",
+"name": "一般選抜 前期",
+"kyotsu": "課さない",
+"niji": "国語（古文・漢文除く）100・英語100（全学科共通）",
+"haiten": "個別のみ 200点",
+"note": "英語資格のみなし得点（100/85/75/65点に換算）を利用可。会場は福岡・熊本・大分・鹿児島"
+},
+{
+"kubun": "一般",
+"name": "一般選抜 共テ前期プラス",
+"kyotsu": "2教科（国語40・英語40〔R20・L20〕）",
+"niji": "国語（古文・漢文除く）100・英語100（前期と同一試験）",
+"haiten": "共テ80：個別200",
+"kn": [
+0.4,
+1
+],
+"note": "英語資格のみなし得点を利用可"
+},
+{
+"kubun": "一般",
+"name": "一般選抜 後期",
+"kyotsu": "課さない",
+"niji": "国語（古文・漢文除く）100・英語100",
+"haiten": "個別のみ 200点",
+"note": "会場は福岡のみ"
+},
+{
+"kubun": "共テ利用",
+"name": "共テ単独 Ⅰ期・Ⅱ期・Ⅲ期（2科目型・3科目型）",
+"kyotsu": "2科目または3科目",
+"niji": "なし",
+"note": "科目・配点は未確認"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（公募推薦）",
+"kyotsu": "課さない",
+"req": "",
+"note": "選考内容・評定基準は未確認（入学試験要項で確認）"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（指定校推薦）",
+"content": "在籍高校経由（詳細は高校に届く要項）",
+"req": "",
+"note": ""
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜 Ⅰ期・Ⅱ期",
+"kyotsu": "課さない",
+"req": "",
+"note": "選考内容・出願条件は未確認"
+}
+],
+"summary": "一般は前期・後期とも国語・英語の2教科で全学科共通、英語資格のみなし得点あり。共テ利用は単独Ⅰ〜Ⅲ期と前期プラス。",
+"note": "ベネッセ マナビジョン（2027年度入試情報）による。大学公式の入学試験要項では未確認。推薦・総合型の選考内容は未取得"
+}
 },
 "福岡女学院看護大学": {
 "faculties": [
