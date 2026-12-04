@@ -23579,6 +23579,38 @@
 "need": [
 "scholar"
 ]
+},
+{
+"name": "高知大学",
+"keinet": "1395",
+"need": [
+"subjects"
+]
+},
+{
+"name": "鳥取大学",
+"keinet": "1340",
+"need": [
+"subjects"
+]
+},
+{
+"name": "長崎純心大学",
+"need": [
+"methods"
+]
+},
+{
+"name": "長崎純心大学",
+"need": [
+"scholar"
+]
+},
+{
+"name": "長崎国際大学",
+"need": [
+"scholar"
+]
 }
 ],
 "failed": [],
@@ -23913,7 +23945,10 @@
 "山形県立米沢栄養大学": 2,
 "釧路公立大学": 1,
 "青森公立大学": 2,
-"三条市立大学": 1
+"三条市立大学": 1,
+"鎮西学院大学": 1,
+"西南女学院大学": 1,
+"山梨県立大学": 1
 },
 "enrich": [
 {
@@ -26043,20 +26078,6 @@
 "keinet": "1335",
 "need": [
 "methods"
-]
-},
-{
-"name": "高知大学",
-"keinet": "1395",
-"need": [
-"subjects"
-]
-},
-{
-"name": "鳥取大学",
-"keinet": "1340",
-"need": [
-"subjects"
 ]
 },
 {
@@ -29196,12 +29217,6 @@
 ]
 },
 {
-"name": "西南女学院大学",
-"need": [
-"scholar"
-]
-},
-{
 "name": "西日本工業大学",
 "need": [
 "methods"
@@ -29220,21 +29235,9 @@
 ]
 },
 {
-"name": "鎮西学院大学",
-"need": [
-"scholar"
-]
-},
-{
 "name": "長崎国際大学",
 "need": [
 "methods"
-]
-},
-{
-"name": "長崎国際大学",
-"need": [
-"scholar"
 ]
 },
 {
@@ -29250,18 +29253,6 @@
 ]
 },
 {
-"name": "長崎純心大学",
-"need": [
-"methods"
-]
-},
-{
-"name": "長崎純心大学",
-"need": [
-"scholar"
-]
-},
-{
 "name": "長崎総合科学大学",
 "need": [
 "methods"
@@ -29271,14 +29262,6 @@
 "name": "長崎総合科学大学",
 "need": [
 "scholar"
-]
-},
-{
-"name": "山梨県立大学",
-"keinet": "1561",
-"need": [
-"extra",
-"partners"
 ]
 },
 {
@@ -35904,6 +35887,49 @@
 "note": "2026-12-04 協定校一覧のURL（https://www.sus.ac.jp/academics/international/partner-universities/）は判明したが取得できず内容未確認／2026-12-04 extra は記入済みのため need を partners のみに"
 },
 {
+"name": "福岡歯科大学",
+"need": [
+"methods_gap"
+],
+"note": "2026-12-04 methods は公式日程から方式・募集人員のみ。試験科目・出願条件は R9bosyuuyoukou.pdf で要確認"
+},
+{
+"name": "福岡工業大学",
+"need": [
+"departments"
+],
+"note": "2026-12-04 公式2027年度は工学部先進工学科（6コース）・情報工学部・デジタルメディア学部・社会環境学部。登録の学科構成が古い"
+},
+{
+"name": "鎮西学院大学",
+"need": [
+"scholar"
+],
+"fails": 1,
+"last_fail": "2026-12-05",
+"note": "2026-12-05 公式2027募集要項PDF・Kei-Net 2743/outline/scholarship とも取得の許可が得られず開けず。検索で公式の奨学金ページ見つからず"
+},
+{
+"name": "西南女学院大学",
+"need": [
+"scholar"
+],
+"fails": 1,
+"last_fail": "2026-12-05",
+"note": "2026-12-05 公式で見つかった奨学金の資料は2023年度版のみ（古いため不採用）。Kei-Net 2717/outline/scholarship は取得の許可が得られず"
+},
+{
+"name": "山梨県立大学",
+"keinet": "1561",
+"need": [
+"extra",
+"partners"
+],
+"fails": 1,
+"last_fail": "2026-12-05",
+"note": "2026-12-05 公式 kyoutei.pdf は国内の連携協定のみで海外協定校の一覧なし。公式トップ・Kei-Net は取得の許可が得られず"
+},
+{
 "name": "島根大学",
 "keinet": "1345",
 "need": [
@@ -38371,20 +38397,6 @@
 "last_fail": "2026-12-04",
 "note": "2026-12-04 WebSearchで公式の協定校一覧が見つからず（JPSS等の留学生向けサイトのみ）。extraは記入済み／2026-12-04 公式サイト内検索で国際交流・協定校一覧のページが見つからず（国際交流ハウス・地域連携協定のページのみ）。大学ポートレートは未取得／2026-12-04 extra は記入済みのため need を partners のみに",
 "deferred": true
-},
-{
-"name": "福岡歯科大学",
-"need": [
-"methods_gap"
-],
-"note": "2026-12-04 methods は公式日程から方式・募集人員のみ。試験科目・出願条件は R9bosyuuyoukou.pdf で要確認"
-},
-{
-"name": "福岡工業大学",
-"need": [
-"departments"
-],
-"note": "2026-12-04 公式2027年度は工学部先進工学科（6コース）・情報工学部・デジタルメディア学部・社会環境学部。登録の学科構成が古い"
 }
 ],
 "complete": false,

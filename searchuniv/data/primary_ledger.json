@@ -786,7 +786,9 @@
     "general": "https://www.omu.ac.jp/admissions/ug/exam_info/general/",
     "fees": "https://www.omu.ac.jp/campus-life/fees",
     "situation": "https://www.omu.ac.jp/admissions/ug/exam_info/situation/",
-    "scholar": "https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/"
+    "scholar": "https://www.omu.ac.jp/campus-life/tuition/financial_aid/schol-omu/",
+    "news_firststage": "https://www.omu.ac.jp/admissions/ug/news/entry-00805.html",
+    "procedure": "https://www.omu.ac.jp/admissions/ug/exam_info/general/procedure/index.html"
    },
    "wait": {
     "schedule": "2027年度学生募集要項（一般選抜）は2026年11月公開予定（公式の記載）。2026/12/4時点で一般選抜ページは2026年度分のみ",
@@ -794,8 +796,8 @@
     "subjects": "2027年度学生募集要項（一般選抜）は2026年11月公開予定（公式の記載）。2026/12/4時点で一般選抜ページは2026年度分のみ",
     "eng": "2027年度学生募集要項（一般選抜）は2026年11月公開予定（公式の記載）。2026/12/4時点で一般選抜ページは2026年度分のみ"
    },
-   "fails": 1,
-   "note": "2026-12-04 www.omu.ac.jp に接続できず（WebFetch client_error、curl はプロキシで403）。past_results・situation とも開けず。ratios・oc 未確認"
+   "fails": 2,
+   "note": "2026-12-05 past_results に再び接続できず（取得の許可の時間切れ・client_error）。ratios・oc 未確認。2026-12-04 www.omu.ac.jp に接続できず（WebFetch client_error、curl はプロキシで403）。past_results・situation とも開けず。ratios・oc 未確認"
   },
   {
    "name": "国際教養大学",
@@ -807,9 +809,11 @@
     "yoko_special": "https://admission.aiu.ac.jp/wp/wp-content/uploads/2026/08/2027_Special_Selection_Boshuyoko-2.pdf",
     "guideline": "https://admission.aiu.ac.jp/ug/guideline/",
     "recommend": "https://admission.aiu.ac.jp/ug/recommend/",
-    "comp_april": "https://admission.aiu.ac.jp/ug/comp_april/"
+    "comp_april": "https://admission.aiu.ac.jp/ug/comp_april/",
+    "application": "https://admission.aiu.ac.jp/info/info_group/undergraduate/application/"
    },
-   "note": "2026-12-04 一般選抜募集要項PDFは出願手続部分しか読み取れず、選抜要項PDFは文字化けで読めず（日程・配点・検定料は画像/PDF内）。入試結果ページ（web.aiu.ac.jp/about/disclosure/admission/）は今回開けず。schedule・money・ratios・scholar・oc は次回"
+   "note": "2026-12-05 入試結果ページ・一般選抜ページは取得の許可の確認が時間切れで開けず。お知らせ一覧・2026年度A日程合格発表ページに受験者数・2027年度日程・学費・OCの記載なし。2026-12-04 一般選抜募集要項PDFは出願手続部分しか読み取れず、選抜要項PDFは文字化けで読めず（日程・配点・検定料は画像/PDF内）。入試結果ページ（web.aiu.ac.jp/about/disclosure/admission/）は今回開けず。schedule・money・ratios・scholar・oc は次回",
+   "fails": 1
   },
   {
    "name": "会津大学",
