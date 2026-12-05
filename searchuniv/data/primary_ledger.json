@@ -840,7 +840,9 @@
     "admission": "https://www.fmu.ac.jp/admission/medicine/exam.html",
     "yoko": "https://www.fmu.ac.jp/admission/medicine/file/status/R9bosyuyoko.pdf",
     "result": "https://www.fmu.ac.jp/admission/medicine/file/status/igaku20260416.pdf",
-    "senbatsu": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+    "senbatsu": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf",
+    "result_nursing": "https://www.fmu.ac.jp/admission/nursing/file/status/kango20260416.pdf",
+    "result_0401": "https://www.fmu.ac.jp/admission/medicine/file/status/igaku20260401.pdf"
    },
    "note": "2026-12-05：ratios：看護・保健科学部の選抜状況ページが見つからず未確認（医学部は status.html のPDFのみ）"
   },
@@ -850,9 +852,14 @@
     "admission": "https://www.niigata-u.ac.jp/admissions/faculty/selection/",
     "yoko": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf",
     "result": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/04/r8senbatsusouhyou.pdf",
-    "ao_yoko": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/aoyoukou.pdf"
+    "ao_yoko": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/aoyoukou.pdf",
+    "scholar": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/kagayake_youkou.pdf",
+    "oc": "https://www.niigata-u.ac.jp/opencampus/event/file/library.pdf"
    },
-   "note": "2026-12-05：ratios：令和8年度選抜総表で全学前期・前後期計、工（両型）・農・創生の前期倍率が既存値と一致。全学後期は当初合格ベースで3.4（既存3.2）。表が崩れて人文・法・経済・医・歯は学部特定できず未置換。scholar：要項に入学応援奨学金の名称のみ"
+   "note": "2026-12-05：ratios：令和8年度選抜総表で全学前期・前後期計、工（両型）・農・創生の前期倍率が既存値と一致。全学後期は当初合格ベースで3.4（既存3.2）。表が崩れて人文・法・経済・医・歯は学部特定できず未置換。scholar：要項に入学応援奨学金の名称のみ",
+   "wait": {
+    "oc": "2027年度の日程は公式に記載なし（例年8月上旬）"
+   }
   },
   {
    "name": "金沢大学",
