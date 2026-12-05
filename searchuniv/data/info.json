@@ -41907,7 +41907,9 @@
 "https://search.keinet.ne.jp/1515/recommend/exam_ao",
 "https://www.fmu.ac.jp/admission/opencampus/medicine/file/2026OC_igaku.pdf",
 "https://www.fmu.ac.jp/admission/opencampus/nursing/file/2026_OC_kango_report.pdf",
-"https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+"https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf",
+"https://www.fmu.ac.jp/admission/fee/",
+"https://www.fmu.ac.jp/admission/medicine/guidelines.html"
 ],
 "kyotsu": {
 "kamoku": "医学科・看護学科は理型、保健科学部は5教科7科目・4〜5教科5科目",
@@ -41928,54 +41930,69 @@
 {
 "kubun": "一般",
 "name": "前期日程",
-"kyotsu": "理型（医・看護）、5教科7科目など（保健科学）",
-"niji": "医：学科試験＋面接／保健科学：面接（作業療法は小論文も）など／看護：総合問題・面接",
-"haiten": "医 700:660、看護 525:300、理学療法 900:200（学科で幅）",
-"kn": [
-1.06,
-1
-],
-"note": "医学科は一般枠・地域枠あり。全学部で面接あり"
+"kyotsu": "課す（学部・学科で教科・科目と配点が異なる）",
+"niji": "医：数学・理科・外国語＋面接／看護：総合問題・面接／保健科学：全学科面接、作業療法は小論文、診療放射線科学・臨床検査は個別学力検査",
+"haiten": "医 合計1,360点、看護 合計825点",
+"note": "医学科は志願者が募集人員の約4倍を超えると共通テストで第1段階選抜。英語は共通テスト（R・L）で評価し、個別試験でリスニングは実施しない",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 },
 {
 "kubun": "一般",
 "name": "後期日程",
-"kyotsu": "理型",
+"kyotsu": "課す",
 "niji": "総合問題・面接",
-"haiten": "525:300",
-"kn": [
-1.75,
-1
-],
-"note": "看護学部のみ"
+"haiten": "看護 合計825点",
+"note": "看護学部のみ",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 },
 {
 "kubun": "推薦",
-"name": "学校推薦型（医学科 A枠県内・B枠県外）",
-"content": "面接・総合問題＋共通テスト",
-"req": "現役または卒後1年以内・専願・地域条件・顕著な活動実績。B枠は指定奨学金の受給手続き",
-"kyotsu": "課す（6教科8科目）",
-"note": ""
+"name": "学校推薦型（医学部）",
+"content": "共通テスト500点・総合問題300点・面接60点（計860点）",
+"req": "共通テストの成績が各教科配点合計のおおむね80％以上。B枠あり（修学資金の対象）",
+"kyotsu": "課す",
+"note": "",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 },
 {
 "kubun": "推薦",
-"name": "学校推薦型（保健科学・看護）",
-"content": "書類・面接・総合問題",
-"req": "卒後1年以内・専願・地域条件。看護は評定3.8以上",
+"name": "学校推薦型（看護学部）",
+"content": "総合問題300点・面接",
+"req": "調査書の全体の学習成績の状況3.8以上",
 "kyotsu": "課さない",
-"note": ""
+"note": "",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型（保健科学部）",
+"content": "総合問題200点・面接100点（計300点）",
+"req": "共通テストで各学科が課す教科・科目を履修していること",
+"kyotsu": "課さない",
+"note": "",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 },
 {
 "kubun": "総合型",
-"name": "総合型選抜",
-"content": "1次：総合問題、2次：面接・プレゼン・書類",
-"req": "現役・専願・評定4.3",
-"kyotsu": "記載なし",
-"note": "医学科のみ（5名）"
+"name": "総合型選抜（医学部）",
+"content": "第1次：総合問題600点（募集人員の約3倍が通過）、第2次：MMI形式の面接・出願書類・総合問題で総合評価",
+"req": "調査書の学習成績概評がA段階",
+"kyotsu": "課さない（記載なし）",
+"note": "",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+},
+{
+"kubun": "その他",
+"name": "海外教育プログラム選抜（医学部）",
+"content": "総合問題600点・面接60点",
+"req": "",
+"kyotsu": "課さない",
+"note": "",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 }
 ],
-"summary": "一般は前期中心（後期は看護のみ）で全学部面接あり。医学科推薦は共テ必須、保健・看護推薦は共テなし。",
-"note": ""
+"summary": "一般は前期中心（後期は看護のみ）で全学部面接あり。医学部推薦は共テ（おおむね8割以上）が必要、看護・保健科学の推薦は共テなし。医学部は総合型（MMI面接）と海外教育プログラム選抜も実施。",
+"note": "大学公式「令和9年度入学者選抜に関する要項」より"
 },
 "departments": [
 {
@@ -42064,30 +42081,52 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"schedule": "2026-12-04",
-"money": "2026-11-07",
+"schedule": "2026-12-05",
+"money": "2026-12-05",
 "departments": "2026-11-06",
-"eng": "2026-11-06",
+"eng": "2026-12-05",
 "ratios": "2026-11-06",
 "research": "2026-11-14",
 "careers": "2026-11-14",
 "licenses": "2026-11-15",
-"scholar": "2026-11-19",
-"methods": "2026-11-23",
+"scholar": "2026-12-05",
+"methods": "2026-12-05",
 "oc": "2026-11-23",
 "subjects": "2026-11-27"
 },
 "schedule": {
 "year": "2027年度入試",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf",
 "rows": [
 {
 "kubun": "一般",
-"name": "一般選抜（前期日程）",
+"name": "一般選抜（前期日程・医学部）",
 "apply": "1/25〜2/3",
 "exam": "2/25〜2/26",
 "result": "3/8",
-"proc": "3/15",
-"note": "医学部・看護学部の例（医学科は地域枠も同日程）。保健科学部は発表3/5・手続3/15（理学療法学科の試験は2/26）"
+"proc": "3/8〜3/15",
+"note": "2/25 個別学力検査、2/26 面接",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+},
+{
+"kubun": "一般",
+"name": "一般選抜（前期日程・看護学部）",
+"apply": "1/25〜2/3",
+"exam": "2/25〜2/26",
+"result": "3/8",
+"proc": "3/8〜3/15",
+"note": "2/25 総合問題、2/26 面接",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+},
+{
+"kubun": "一般",
+"name": "一般選抜（前期日程・保健科学部）",
+"apply": "1/25〜2/3",
+"exam": "2/25〜2/26",
+"result": "3/5",
+"proc": "3/5〜3/15",
+"note": "2/25 小論文・個別学力検査、2/26 面接。手続は3/6・3/7・3/13・3/14を除く",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 },
 {
 "kubun": "一般",
@@ -42095,16 +42134,18 @@
 "apply": "1/25〜2/3",
 "exam": "3/12",
 "result": "3/20",
-"proc": "3/26",
-"note": "後期日程は看護学科のみ"
+"proc": "3/23〜3/26",
+"note": "後期日程は看護学部のみ",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 },
 {
 "kubun": "推薦",
-"name": "学校推薦型（医学部 B枠共テ・A枠現役共テ）",
+"name": "学校推薦型（医学部）",
 "apply": "12/11〜12/17",
 "exam": "1/30",
 "result": "2/10",
-"proc": "2/17"
+"proc": "2/10〜2/17",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 },
 {
 "kubun": "推薦",
@@ -42112,18 +42153,40 @@
 "apply": "11/4〜11/10",
 "exam": "11/28",
 "result": "12/9",
-"proc": "12/18",
-"note": "保健科学部は出願11/2〜11/9・試験12/5〜12/6・発表12/23・手続1/12"
+"proc": "12/9〜12/18",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型（保健科学部）",
+"apply": "11/2〜11/9",
+"exam": "12/5〜12/6",
+"result": "12/23",
+"proc": "1/5〜1/12",
+"note": "12/5 総合問題、12/6 面接。手続は1/9〜1/11を除く",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 },
 {
 "kubun": "総合型",
 "name": "総合型（医学部）",
 "apply": "9/11〜9/18",
-"exam": "10/17",
+"exam": "10/17・11/14",
 "result": "11/19",
-"proc": "11/26"
+"proc": "11/19〜11/26",
+"note": "第1次 10/17（発表10/30）、第2次 11/14",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+},
+{
+"kubun": "その他",
+"name": "海外教育プログラム選抜（医学部）",
+"apply": "9/11〜9/18",
+"exam": "10/17",
+"result": "10/30",
+"proc": "10/30〜11/6",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 }
-]
+],
+"note": "入学手続期間は特記がない限り土日祝日を除く（選抜要項）"
 },
 "money": {
 "year": "2026年度",
@@ -42131,7 +42194,7 @@
 "total4_note": "保健科学部・看護学部：入学金（県内者）＋授業料4年。医学部は6年制で入学金（県内者）＋授業料6年＝3,496,800円。諸会費等含まず",
 "admission": 282000,
 "annual": 535800,
-"note": "入学金は県内者282,000円、県外者は医846,000円・保健科学/看護564,000円。初年度は別に設備/実習/諸会費等・保険料・後援会費（医：52,000円・72,000円・300,000円、保健科学：7,000円・52,000円・150,000円、看護：5,000円・52,000円・100,000円）。テキスト代・実習経費等別途 学部別内訳：2027年度（予定）：旺文社パスナビ（2026年9月調査）。諸会費は保険料を含む。教材・実習用品等は別途。",
+"note": "入学料：福島県の住民282,000円（公式の表は医・看護・保健科学の欄が結合表示）、住民でない者は医846,000円・看護/保健科学564,000円。授業料年額535,800円（前期・後期各267,900円）。初年度は別に後援会費（医300,000円・看護100,000円・保健科学150,000円、入会金含む）、学生会費（医10,000・看護5,000・保健科学7,000円）、同窓会費（医42,000円、看護は卒業時10,000円）、学生総合補償制度掛金（医72,000円程度・看護/保健科学52,000円程度）。テキスト・実習用器具・実習経費は別途。金額は改定される場合あり。経済的理由による入学料の免除・減額制度あり（大学公式「学費について」）",
 "rows": [
 {
 "f": "医学部 医学科",
@@ -42142,7 +42205,8 @@
 "other": 424000,
 "first_year": 1241800,
 "four_year": null,
-"note": "2027年度予定。県内者の額（県外者は入学金846,000円・初年度1,805,800円）。施設費なし。6年制"
+"note": "県内者の額（県外者は入学金846,000円・初年度1,805,800円）。施設費なし。6年制（大学公式「学費について」の額）",
+"url": "https://www.fmu.ac.jp/admission/fee/"
 },
 {
 "f": "看護学部 看護学科",
@@ -42153,7 +42217,8 @@
 "other": 157000,
 "first_year": 974800,
 "four_year": null,
-"note": "2027年度予定。県内者の額（県外者は入学金564,000円・初年度1,256,800円）。施設費なし"
+"note": "県内者の額（県外者は入学金564,000円・初年度1,256,800円）。施設費なし（大学公式「学費について」の額）",
+"url": "https://www.fmu.ac.jp/admission/fee/"
 },
 {
 "f": "保健科学部（理学療法・作業療法・診療放射線科学・臨床検査）",
@@ -42164,15 +42229,18 @@
 "other": 209000,
 "first_year": 1026800,
 "four_year": null,
-"note": "2027年度予定。県内者の額（県外者は入学金564,000円・初年度1,308,800円）。施設費なし"
+"note": "県内者の額（県外者は入学金564,000円・初年度1,308,800円）。施設費なし（大学公式「学費について」の額）",
+"url": "https://www.fmu.ac.jp/admission/fee/"
 }
-]
+],
+"url": "https://www.fmu.ac.jp/admission/fee/"
 },
 "eng": {
 "year": "2027年度入試",
 "rows": [],
-"summary": "記載なし（利用しないとは限らない）",
-"note": "旺文社パスナビの英検等利用入試ページで医・看護・保健科学部とも「情報がありません」。最新の募集要項で確認"
+"summary": "英語外部試験（英検等）は利用しない（選抜要項に記載なし）。英語は共通テスト（リーディング・リスニング）と個別学力検査で評価",
+"note": "大学公式「令和9年度入学者選抜に関する要項」で確認",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -42261,18 +42329,28 @@
 "細胞検査士受験資格（保健科学部。所定の単位修得者）"
 ],
 "scholar": {
-"year": "2026年度",
+"year": "2027年度入試",
 "rows": [
 {
 "name": "福島県緊急医師確保修学資金",
 "kind": "貸与",
-"target": "医学部",
-"amount": "月額15万円＋入学料相当額（県内出身28万2千円・県外出身84万6千円、新入生のみ）",
-"timing": "入学後（〜5月上旬）",
-"cond": "将来、福島県内の公的医療機関に医師として勤務する意思がある者。臨床研修後、知事指定の県内病院等で貸与期間の1.5倍勤務すると全額返還免除。60名"
+"target": "医学部（地域枠・学校推薦型B枠・臨時増員分の入学者）",
+"amount": "月額150,000円（令和8年度実績）。希望者は入学料相当額を加算可",
+"timing": "入学後",
+"cond": "卒業後に福島県内の公的医療機関等に勤務すること（勤務期間は貸与期間に応じて定める）。途中での返還は認められない。問い合わせ：福島県地域医療支援センター",
+"url": "https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+},
+{
+"name": "入学料の免除・減額",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学料の免除または減額",
+"timing": "入学手続時",
+"cond": "経済的理由により納付が困難な場合、選考のうえ",
+"url": "https://www.fmu.ac.jp/admission/fee/"
 }
 ],
-"note": "福島県の制度（パスナビの奨学金欄に掲載）。大学独自の給付・減免の掲載はなし（パスナビ：原則2026年4月入学者対象、予約採用型は2027年）"
+"note": "看護学部・保健科学部は選抜要項に修学資金の記載なし。奨学金・高等教育の修学支援新制度は大学公式の各ページで案内"
 },
 "oc": {
 "year": "2027年度",
@@ -42372,10 +42450,34 @@
 },
 "schedule": {
 "u": [
-"https://manabi.benesse.ne.jp/daigaku/school/2045/nyushi/hoshiki/ippan/index.html",
-"https://manabi.benesse.ne.jp/daigaku/school/2045/nyushi/gokaku-happyo/"
+"https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
 ],
-"d": "2026-12-04"
+"d": "2026-12-05"
+},
+"methods": {
+"u": [
+"https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+],
+"d": "2026-12-05"
+},
+"money": {
+"u": [
+"https://www.fmu.ac.jp/admission/fee/"
+],
+"d": "2026-12-05"
+},
+"eng": {
+"u": [
+"https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf"
+],
+"d": "2026-12-05"
+},
+"scholar": {
+"u": [
+"https://www.fmu.ac.jp/admission/news/info/file/R9youkou.pdf",
+"https://www.fmu.ac.jp/admission/fee/"
+],
+"d": "2026-12-05"
 }
 }
 },
@@ -42433,7 +42535,11 @@
 "https://passnavi.obunsha.co.jp/univ/0350/opencampus/",
 "https://manabi.benesse.ne.jp/daigaku/school/1205/opencampus/",
 "https://www.niigata-u.ac.jp/admissions/faculty/selection/",
-"https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/suisenkamoku.pdf"
+"https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/suisenkamoku.pdf",
+"https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf",
+"https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/aoyoukou.pdf",
+"https://www.niigata-u.ac.jp/admissions/faculty/general/requirements/",
+"https://www.niigata-u.ac.jp/wp-content/uploads/2026/04/r8senbatsusouhyou.pdf"
 ],
 "kyotsu": {
 "kamoku": "6教科8科目（多くの学部）、教育学部の一部は6教科7科目・6教科6科目・選択型",
@@ -42874,10 +42980,10 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-11-23",
-"money": "2026-11-07",
+"schedule": "2026-12-05",
+"money": "2026-12-05",
 "departments": "2026-11-06",
-"eng": "2026-11-06",
+"eng": "2026-12-05",
 "ratios": "2026-11-23",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
@@ -43196,9 +43302,10 @@
 "apply": "1/25〜2/3",
 "exam": "2/25・2/26",
 "result": "3/8",
-"proc": "3/15",
-"fee": null,
-"note": "学部により異なる（法・教育の一部専修・保健学科看護学専攻は2/26のみ、医学科は2/25〜2/27）。共通テスト1/16・1/17。検定料はパスナビに掲載なし"
+"proc": "3/8〜3/15",
+"fee": 17000,
+"note": "学部・学科により試験日が異なる（医学科は2/27も実施）。WEB登録1/22〜2/3、出願書類は2/3必着（郵送のみ）。検定料17,000円（医学科の第1段階選抜不合格者には13,000円返還）",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "kubun": "一般",
@@ -43206,9 +43313,10 @@
 "apply": "1/25〜2/3",
 "exam": "3/12",
 "result": "3/22",
-"proc": "3/27",
-"fee": null,
-"note": "人文・法・経済科学・理・医（保健学科）・歯（歯学科）・工・農学部で実施"
+"proc": "3/22〜3/27",
+"fee": 17000,
+"note": "人文・法・経済科学・理・医（保健学科）・歯（歯学科）・工・農学部で実施（教育・医学科・口腔生命福祉学科・創生は実施なし）",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "kubun": "推薦",
@@ -43217,44 +43325,27 @@
 "exam": "11/28",
 "result": "2/9",
 "proc": "2/17",
-"note": "学部により異なる（試験日：法11/14〜11/15、医11/20、多くの学部11/21・11/22）。共テを課さないⅠ型は12月発表（理12/4、工・農12/11など）"
+"note": "学部により異なる（試験日：法11/14〜11/15、医11/20、多くの学部11/21・11/22）。共テを課さないⅠ型は12月発表（理12/4、工・農12/11など）（この行は今回大学公式で未確認。学校推薦型の要項で要確認）"
 },
 {
 "kubun": "総合型",
-"name": "総合型（共テ課す・教育学部特別支援教育専修）",
+"name": "総合型（共テ課す・教育学部）",
 "apply": "8/25〜9/3",
 "exam": "11/21",
 "result": "2/9",
-"proc": "2/17",
-"note": "学部により異なる（出願：理8/27〜9/7、創生9/9〜9/18、経済科学10/26〜11/5／試験：理・工10/10、創生11/7〜11/8）"
+"proc": "2/9〜2/17",
+"note": "学部により異なる。出願（WEB登録）：理8/27〜9/7、創生9/9〜9/18、経済科学10/26〜11/5、工8/25〜9/3／試験：理・工10/10、創生11/7〜11/8、経済科学11/21／発表：経済科学12/17、工11/4、教育・理・創生2/9",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/aoyoukou.pdf"
 }
 ]
 },
 "money": {
-"year": "2026年度",
+"year": "2027年度（予定額）",
 "total4": 2425200,
 "total4_note": "入学金＋授業料4年（諸会費等含まず）。医学部医学科・歯学部歯学科は6年制で3,496,800円",
 "admission": 282000,
 "annual": 535800,
-"note": "全学共通 学部別内訳：2027年度（予定）：旺文社パスナビ（2026年9月調査）。国立大学は他に諸費用が必要な場合あり（パスナビ注記）。",
-"scholarships": [
-{
-"name": "輝け未来！！新潟大学入学応援奨学金",
-"what": "給付・予約採用型。学業優秀で世帯収入が基準以下、総合型・学校推薦型・一般前期に出願し入学を確約できる高校生に50万円を1回"
-},
-{
-"name": "新潟大学学業成績優秀者奨学金",
-"what": "給付。前年度成績が学部上位の2年生以上に10万円（予定）、各学部各学年3名程度"
-},
-{
-"name": "新潟大学修学応援特別奨学金",
-"what": "給付。家計急変で学業継続が困難な学生（JASSO緊急・応急採用決定者）に月額3万円を最長1年間"
-},
-{
-"name": "新潟大学修学支援貸与金",
-"what": "貸与（無利子）。家計事情で一時的に学資支払いが困難な学生に5万〜10万円を1回"
-}
-],
+"note": "入学料282,000円・授業料年額535,800円（前期・後期各267,900円）、いずれも予定額（大学公式 令和9年度一般選抜学生募集要項）。授業料は入学後に口座引き落とし。国立大学のため他に諸費用が必要な場合あり",
 "rows": [
 {
 "f": "人文学部",
@@ -43265,7 +43356,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定額（一般選抜学生募集要項）。施設費・実習費・諸会費の記載なし",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "f": "教育学部",
@@ -43276,7 +43368,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定額（一般選抜学生募集要項）。施設費・実習費・諸会費の記載なし",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "f": "法学部",
@@ -43287,7 +43380,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定額（一般選抜学生募集要項）。施設費・実習費・諸会費の記載なし",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "f": "経済科学部",
@@ -43298,7 +43392,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定額（一般選抜学生募集要項）。施設費・実習費・諸会費の記載なし",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "f": "理学部",
@@ -43309,7 +43404,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定額（一般選抜学生募集要項）。施設費・実習費・諸会費の記載なし",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "f": "医学部",
@@ -43320,7 +43416,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし。医学科・歯学科は6年制"
+"note": "2027年度予定額（一般選抜学生募集要項）。施設費・実習費・諸会費の記載なし",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "f": "歯学部",
@@ -43331,7 +43428,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし。医学科・歯学科は6年制"
+"note": "2027年度予定額（一般選抜学生募集要項）。施設費・実習費・諸会費の記載なし",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "f": "工学部",
@@ -43342,7 +43440,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定額（一般選抜学生募集要項）。施設費・実習費・諸会費の記載なし",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "f": "農学部",
@@ -43353,7 +43452,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定額（一般選抜学生募集要項）。施設費・実習費・諸会費の記載なし",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 {
 "f": "創生学部",
@@ -43364,9 +43464,11 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定額（一般選抜学生募集要項）。施設費・実習費・諸会費の記載なし",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 }
-]
+],
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
 },
 "eng": {
 "year": "2027年度入試",
@@ -43375,15 +43477,16 @@
 "kubun": "総合型",
 "name": "総合型選抜",
 "use": "出願資格",
-"level": "英検準2級／TEAP 135／IELTS 4.0",
+"level": "ケンブリッジ英検120／英検準2級／GTEC（4技能）680／IELTS 4.0／TEAP 135／TEAP CBT 235／TOEFL iBT 42／TOEIC L&R・S&W 625（S&Wは2.5倍してL&Rに加算）",
 "grade": "準2級",
-"tests": "英検・TEAP・IELTS",
+"tests": "ケンブリッジ英検・英検・GTEC・IELTS・TEAP・TEAP CBT・TOEFL iBT・TOEIC",
 "faculties": "工学部 工学科",
-"note": ""
+"note": "2024年4月以降に受験したもの。学校長による同等の英語力の証明書でも可",
+"url": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/aoyoukou.pdf"
 }
 ],
-"summary": "パスナビ掲載は工学部の総合型（英検準2級等が出願基準）のみ。他学部は掲載なし。",
-"note": "最新の募集要項で確認"
+"summary": "英語外部試験を使うのは工学部の総合型選抜（出願資格）のみ。経済科学・教育・理・創生の総合型と一般選抜（前期・後期）では使わない。",
+"note": "大学公式の令和9年度総合型選抜・一般選抜学生募集要項で確認（学校推薦型は未確認）"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -44015,6 +44118,26 @@
 "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/senbatsuyoukou.pdf"
 ],
 "d": "2026-11-27"
+},
+"schedule": {
+"u": [
+"https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf",
+"https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/aoyoukou.pdf"
+],
+"d": "2026-12-05"
+},
+"eng": {
+"u": [
+"https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/aoyoukou.pdf",
+"https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
+],
+"d": "2026-12-05"
+},
+"money": {
+"u": [
+"https://www.niigata-u.ac.jp/wp-content/uploads/2026/11/eebosyuyoukou.pdf"
+],
+"d": "2026-12-05"
 }
 }
 },
@@ -175755,7 +175878,8 @@
 "oc": "2026-12-02",
 "scholar": "2026-12-02",
 "partners": "2026-12-02",
-"fdiff": "2026-12-02"
+"fdiff": "2026-12-02",
+"subjects": "2026-12-05"
 },
 "departments": [
 {
@@ -176182,6 +176306,12 @@
 "https://www.miyazaki-u.ac.jp/exam/2026_miyadaiOCguide.pdf"
 ],
 "d": "2026-12-02"
+},
+"subjects": {
+"u": [
+"https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+],
+"d": "2026-12-05"
 }
 },
 "scholar": {
@@ -176558,6 +176688,166 @@
 }
 ],
 "note": "河合塾 Kei-Net（2027年度入試用）。地域資源創成学部の偏差値は表で確認できず空欄。"
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "教育学部（小中一貫 小学校主免・中学校主免・教職実践基礎・子ども理解・特別支援）",
+"kubun": "一般",
+"name": "前期 2/3型＋面接",
+"n": 6,
+"subj": "共テ1000（国200・地歴公民200・数200・理100・外200・情100）＋個別テスト等・面接 計500 合計1500",
+"kt": "6教科8科目または7教科8科目",
+"eng": "",
+"note": "個別テスト等と面接の内訳は要項PDFの表から確実に読み取れず",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "教育学部 小中一貫 小学校主免",
+"kubun": "一般",
+"name": "前期 理系型＋面接",
+"n": 6,
+"subj": "共テ（理科重視）＋個別テスト等・面接 計500 合計1600",
+"kt": "6教科",
+"eng": "",
+"note": "共テ・個別の内訳は要項PDFの表から確実に読み取れず（合計1600）",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "教育学部 小中一貫 小学校主免",
+"kubun": "一般",
+"name": "後期 小論文型＋面接",
+"n": 6,
+"subj": "共テ1000＋小論文300・面接300 合計1600",
+"kt": "6教科8科目または7教科8科目",
+"eng": "",
+"note": "",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "医学部 医学科",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ1000（国200・地歴公民100・数200・理200・外200・情100）＋数学200・理科200・外国語200・面接 合計1600",
+"kt": "6教科8科目（国・地歴公民・数・理・外・情）",
+"eng": "",
+"note": "第1段階選抜あり（募集人員の約6倍）",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "医学部 医学科",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ1000＋英語150・面接（配点なし、基準に達しないと不合格） 合計1150",
+"kt": "6教科",
+"eng": "",
+"note": "第1段階選抜あり（約14倍）",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "医学部 看護学科",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ900（国200・地歴公民100・数200・理100・外200・情100）＋個別テスト等300・面接 合計1200",
+"kt": "6教科7科目",
+"eng": "",
+"note": "後期なし",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "工学部 工学科（全6プログラム）",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ700（国100・地歴公民50・数200・理200・外100・情50）＋数学・理科400・外国語100・主体性評価10 合計1210",
+"kt": "6教科8科目（国・地歴公民・数・理・外・情）",
+"eng": "外部試験の基準を満たすと個別の外国語を免除（要項p.27）",
+"note": "",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "工学部 工学科（全6プログラム）",
+"kubun": "一般",
+"name": "後期",
+"n": 5,
+"subj": "共テ650（国100・数200・理200・外100・情50）＋理科300・主体性評価5 合計955",
+"kt": "5教科7科目（国・数・理・外・情）",
+"eng": "",
+"note": "",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "農学部 農学科",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ500（国100・地歴公民50・数100・理100・外100・情50）＋数学または理科200・主体性評価10 合計710",
+"kt": "6教科8科目（国・地歴公民・数・理・外・情）",
+"eng": "",
+"note": "",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "農学部 農学科",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ500＋理科300・主体性評価10 合計810",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "農学部 獣医学科",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ1000（国200・地歴公民100・数200・理200・外200・情100）＋数学・理科・外国語から2科目 各200・主体性評価5 合計1405",
+"kt": "6教科8科目（国・地歴公民・数・理・外・情）",
+"eng": "",
+"note": "",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "農学部 獣医学科",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ1100＋理科200・主体性評価5 合計1305",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "地域資源創成学部 地域資源創成学科",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ950（国200・地歴公民200・数200・理100・外200・情50）＋総合問題350・主体性評価10 合計1310",
+"kt": "6教科8科目または7教科8科目",
+"eng": "",
+"note": "",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+},
+{
+"f": "地域資源創成学部 地域資源創成学科",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ950＋小論文150・面接150 合計1250",
+"kt": "6教科8科目または7教科8科目",
+"eng": "",
+"note": "",
+"url": "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
+}
+],
+"note": "大学公式「令和9年度入学者選抜要項」の配点表から。n は共テ＋個別で準備する教科数（面接・小論文・主体性評価は数えない）。教育学部の個別内訳は表の読み取りが不確実なため合計のみ"
 }
 },
 "琉球大学": {
@@ -176585,7 +176875,8 @@
 "oc": "2026-12-02",
 "partners": "2026-12-02",
 "fdiff": "2026-12-02",
-"scholar": "2026-12-02"
+"scholar": "2026-12-02",
+"subjects": "2026-12-05"
 },
 "faculties": [
 "人文社会学部",
@@ -177063,6 +177354,12 @@
 "https://slsi.skr.u-ryukyu.ac.jp/gksien/wp-content/uploads/2025/09/kouki_shienichiran.pdf"
 ],
 "d": "2026-12-02"
+},
+"subjects": {
+"u": [
+"https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+],
+"d": "2026-12-05"
 }
 },
 "fdiff": {
@@ -177524,6 +177821,538 @@
 }
 ],
 "note": "国の制度（修学支援新制度・多子世帯無償化・JASSO）は除く。財団・同窓会の金額は2025年度実績。財団の奨学金は大学の学生支援課を通じて募集されるもの。"
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "人文社会学部 国際法政学科",
+"kubun": "一般",
+"name": "前期",
+"n": 7,
+"subj": "共テ900（国200・地歴100・公民100・数100・理100・外200・情100）＋英語200・調査書50 合計1150",
+"kt": "7教科（国・地歴・公民・数・理・外・情）",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "人文社会学部 国際法政学科",
+"kubun": "一般",
+"name": "後期",
+"n": 5,
+"subj": "共テ700（国200・地歴公民数学から2科目200・外200・情100）＋小論文300・調査書50 合計1050",
+"kt": "国・外・情＋地歴公民数学から2",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "人文社会学部 人間社会学科",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ900（国200・地歴200・数100・理100・外200・情100）＋小論文200・調査書50 合計1150",
+"kt": "6教科（国・地歴・数・理・外・情）",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "人文社会学部 人間社会学科",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ900＋面接200 合計1100",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "人文社会学部 琉球アジア文化学科",
+"kubun": "一般",
+"name": "前期",
+"n": 7,
+"subj": "共テ750（国200・地歴100・公民100・数50・理50・外200・情50）＋小論文250・面接200・調査書50 合計1250",
+"kt": "7教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "人文社会学部 琉球アジア文化学科",
+"kubun": "一般",
+"name": "後期",
+"n": 7,
+"subj": "共テ450（国100・地歴50・公民50・数50・理50・外100・情50）＋口頭試問200 合計650",
+"kt": "7教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "国際地域創造学部 昼間主 国際的思考系",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ900（国200・地歴200・数100・理100・外200・情100）＋英語200・調査書50 合計1150",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "国際地域創造学部 昼間主 国際的思考系",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ900＋小論文（英語資料読解）300・調査書50 合計1250",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "国際地域創造学部 昼間主 論理的思考系",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ900＋小論文200・調査書50 合計1150",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "国際地域創造学部 昼間主 論理的思考系",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ900＋小論文300・調査書50 合計1250",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "国際地域創造学部 昼間主 数学的思考系",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ900＋数学（乙）200・調査書50 合計1150",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "国際地域創造学部 夜間主 国際的思考系",
+"kubun": "一般",
+"name": "前期",
+"n": 7,
+"subj": "共テ900（国200・地歴100・公民100・数100・理100・外200・情100）＋英語300・調査書50 合計1250",
+"kt": "7教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "国際地域創造学部 夜間主 国際的思考系",
+"kubun": "一般",
+"name": "後期",
+"subj": "共テ650（国200・地歴公民数学から選択・外200・情50）＋小論文（英語資料読解）200・調査書50 合計900",
+"kt": "国・外・情＋地歴公民数学から選択",
+"eng": "",
+"note": "地歴・公民・数学の選択数と配点の対応は要項から読み取れず",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "国際地域創造学部 夜間主 論理的思考系",
+"kubun": "一般",
+"name": "前期",
+"n": 7,
+"subj": "共テ900＋小論文300・調査書50 合計1250",
+"kt": "7教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "国際地域創造学部 夜間主 論理的思考系",
+"kubun": "一般",
+"name": "後期",
+"subj": "共テ650＋小論文200・調査書50 合計900",
+"kt": "国・外・情＋地歴公民数学から選択",
+"eng": "",
+"note": "地歴・公民・数学の選択数と配点の対応は要項から読み取れず",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 学校教育教員養成課程 小学校教育コース",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ550（国100・地歴公民100・数100・理100・外100・情50）＋小論文200・面接150 合計900",
+"kt": "6教科",
+"eng": "",
+"note": "教育学部は後期なし",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 中学校教育コース 国語教育専修",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ900＋国語400・面接100 合計1400",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 中学校教育コース 社会科教育専修",
+"kubun": "一般",
+"name": "前期",
+"n": 7,
+"subj": "共テ1100（国200・地歴200・公民200・数100・理100・外200・情100）＋小論文500・面接100 合計1700",
+"kt": "7教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 中学校教育コース 数学教育専修",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ1000＋数学（甲）500・面接50 合計1550",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 中学校教育コース 理科教育専修",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ1000＋理科200・面接200 合計1400",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 中学校教育コース 音楽教育専修",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ800＋実技200・筆記200・面接200 合計1400",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 中学校教育コース 美術教育専修",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ750＋実技300・筆記300・面接100 合計1450",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 中学校教育コース 保健体育専修",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ900＋実技350・面接300・調査書50 合計1600",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 中学校教育コース 技術教育専修",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ950＋数学（乙）200・面接200・調査書100 合計1450",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 中学校教育コース 生活科学教育専修",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ800＋小論文200・面接200・調査書100 合計1300",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 中学校教育コース 英語教育専修",
+"kubun": "一般",
+"name": "前期",
+"n": 7,
+"subj": "共テ1000（外300）＋英語250・一部英語による面接200・調査書50 合計1500",
+"kt": "7教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "教育学部 特別支援教育コース",
+"kubun": "一般",
+"name": "前期",
+"n": 7,
+"subj": "共テ900＋面接200 合計1100",
+"kt": "7教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 数理科学科",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ950＋数学（甲）400・理科200・調査書50 合計1600",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 数理科学科",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ950＋数学600・調査書50 合計1600",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 物質地球科学科 物理系",
+"kubun": "一般",
+"name": "前期 パターンA",
+"n": 6,
+"subj": "共テ950＋数学（甲）200・物理200・調査書50 合計1400",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 物質地球科学科 物理系",
+"kubun": "一般",
+"name": "前期 パターンB",
+"n": 6,
+"subj": "共テ475＋数学（甲）425・物理450・調査書50 合計1400",
+"kt": "6教科",
+"eng": "",
+"note": "個別重視型",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 物質地球科学科 物理系",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ1350（数400・理400）＋調査書50 合計1400",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 物質地球科学科 地球環境系",
+"kubun": "一般",
+"name": "前期 パターンA",
+"n": 6,
+"subj": "共テ1000＋数学（甲）200・理科200・調査書50 合計1450",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 物質地球科学科 地球環境系",
+"kubun": "一般",
+"name": "前期 パターンB",
+"n": 6,
+"subj": "共テ500＋数学（甲）450・理科450・調査書50 合計1450",
+"kt": "6教科",
+"eng": "",
+"note": "個別重視型",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 物質地球科学科 地球環境系",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ1400＋小論文200・調査書50 合計1650",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 海洋自然科学科 化学系",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ950＋数学（甲）200・理科200・調査書50 合計1400",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 海洋自然科学科 化学系",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ1150（理400）＋調査書50 合計1200",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 海洋自然科学科 生物系",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ950＋生物200・調査書30 合計1280",
+"kt": "6教科",
+"eng": "",
+"note": "個別は生物基礎・生物 300と読める箇所あり（要確認）",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "理学部 海洋自然科学科 生物系",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ950＋小論文200 合計1150",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "医学部 医学科",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ1000（国200・地歴公民100・数200・理200・外200・情100）＋英語200・数学（甲）200・理科200・面接200 合計1800",
+"kt": "6教科",
+"eng": "",
+"note": "二段階選抜あり",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "医学部 医学科",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ1100（外300）＋小論文100・面接200 合計1400",
+"kt": "6教科",
+"eng": "",
+"note": "二段階選抜あり",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "医学部 保健学科",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ1200（国300・地歴公民100・数200・理200・外300・情100）＋数学（甲）100・理科200・面接100 合計1600",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "医学部 保健学科",
+"kubun": "一般",
+"name": "後期",
+"n": 6,
+"subj": "共テ1200＋小論文100・面接200 合計1500",
+"kt": "6教科",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "工学部 工学科",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ1100（国200・地歴公民100・数300・理200（物理必須）・外200・情100）＋数学（甲）300・物理200・調査書150 合計1750",
+"kt": "6教科（理科は物理必須＋1科目）",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "工学部 工学科",
+"kubun": "一般",
+"name": "後期",
+"n": 4,
+"subj": "共テ1100（数400・理400（物理必須）・外200・情100）＋調査書100 合計1200",
+"kt": "4教科（数・理・外・情）",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "農学部 全学科（亜熱帯地域農・亜熱帯農林環境科学・地域農業工・亜熱帯生物資源科学）",
+"kubun": "一般",
+"name": "前期",
+"n": 6,
+"subj": "共テ1000（国200・地歴公民100・数200・理2科目200・外200・情100）＋数学（乙）200・理科1科目200・調査書100 合計1500",
+"kt": "6教科（理科2科目）",
+"eng": "",
+"note": "健康栄養科学コースも同じ配点",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "農学部 亜熱帯地域農・亜熱帯農林環境科学・地域農業工学科",
+"kubun": "一般",
+"name": "後期",
+"n": 4,
+"subj": "共テ700（数200・理2科目200・外200・情100）＋口頭試問を含む面接300・調査書100 合計1100",
+"kt": "4教科（数・理・外・情）",
+"eng": "",
+"note": "",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+},
+{
+"f": "農学部 亜熱帯生物資源科学科（健康栄養科学コースを除く）",
+"kubun": "一般",
+"name": "後期",
+"n": 4,
+"subj": "共テ700（数150・理2科目300・外150・情100）＋口頭試問を含む面接350・調査書50 合計1100",
+"kt": "4教科（数・理・外・情）",
+"eng": "",
+"note": "健康栄養科学コースは前期のみ",
+"url": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
+}
+],
+"note": "大学公式「令和9年度 学生募集要項（選抜要項）」の配点表から。n は共テ＋個別で準備する教科数（面接・小論文・調査書は数えない）"
 }
 },
 "福岡教育大学": {
@@ -199697,7 +200526,9 @@
 "money": "2026-11-09",
 "difficulty": "2026-11-21",
 "kyotsu": "2026-11-21",
-"research": "2026-11-21"
+"research": "2026-11-21",
+"methods": "2026-12-05",
+"scholar": "2026-12-05"
 },
 "departments": [
 {
@@ -199727,7 +200558,12 @@
 "https://www.jrckicn.ac.jp/entrance/entrance01/",
 "https://search.keinet.ne.jp/2721/general/border_rate",
 "https://search.keinet.ne.jp/2721/general/exam_subject",
-"https://manabi.benesse.ne.jp/daigaku/school/3893/gakubu/gakubudt/64.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3893/gakubu/gakubudt/64.html",
+"https://manabi.benesse.ne.jp/daigaku/school/3893/nyushi/",
+"https://manabi.benesse.ne.jp/daigaku/school/3893/nyushi/hoshiki/ippan/",
+"https://manabi.benesse.ne.jp/daigaku/school/3893/nyushi/hoshiki/gakkou-suisen/",
+"https://manabi.benesse.ne.jp/daigaku/school/3893/nyushi/hoshiki/sougou/",
+"https://manabi.benesse.ne.jp/daigaku/school/3893/gakuhi/"
 ],
 "students": {
 "count": 425,
@@ -199834,7 +200670,116 @@
 "赤十字・国際・災害看護（国際看護を学ぶ科目群、海外研修）",
 "高機能シミュレーターやMR（複合現実）を使った看護技術・解剖学の学修",
 "看護研究（4年次に卒業論文）"
-]
+],
+"methods": {
+"year": "2027年度入試",
+"list": [
+{
+"kubun": "一般",
+"name": "一般選抜Ⅰ期",
+"kyotsu": "課さない",
+"niji": "国語（古文・漢文除く）・英語・数学（数Ⅰ・A）または理科（化学基礎・化学／生物基礎・生物）から1",
+"haiten": "個別のみ 300点（各100点）",
+"note": "面接なし。募集約31名"
+},
+{
+"kubun": "一般",
+"name": "一般選抜Ⅱ期",
+"kyotsu": "課さない",
+"niji": "小論文・面接",
+"haiten": "個別のみ 200点（小論文100・面接100）",
+"note": "募集約2名"
+},
+{
+"kubun": "共テ利用",
+"name": "共通テスト利用Ⅰ〜Ⅲ期・赤十字6看護大学連携併願",
+"kyotsu": "3教科3科目〜4教科4科目",
+"note": "Ⅰ期は英語・国語＋数・理から1（300点）、Ⅱ期は4教科4科目（400点）。Ⅱ・Ⅲ期は英語資格の加点あり（既存の Kei-Net 一般選抜科目の記録による）"
+},
+{
+"kubun": "推薦",
+"name": "公募推薦型（一般・離島枠）",
+"content": "書類（作文）・小論文100・面接100",
+"req": "評定平均3.5以上・専願（既卒可）。離島枠は離島・沖縄・奄美・小笠原の高校出身などの地域条件、検定料3万円免除",
+"kyotsu": "課さない",
+"note": "募集約38名＋離島枠若干名。試験会場は福岡・沖縄"
+},
+{
+"kubun": "推薦",
+"name": "赤十字特別推薦型",
+"content": "非公開（選考内容はマナビジョンに掲載なし）",
+"req": "",
+"kyotsu": "課さない",
+"note": "方式があることのみ確認"
+},
+{
+"kubun": "推薦",
+"name": "指定校推薦型",
+"content": "在籍高校経由（詳細は高校に届く要項）",
+"req": "非公開",
+"kyotsu": "課さない",
+"note": ""
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜",
+"content": "書類（活動紹介書）・面接300",
+"req": "専願（既卒可）",
+"kyotsu": "課さない",
+"note": "募集約10名。試験会場は福岡"
+}
+],
+"summary": "看護1学科。総合型は面接中心、公募推薦は評定3.5以上・専願で小論文＋面接。一般Ⅰ期は3教科の学力試験、共テ利用はⅠ〜Ⅲ期と赤十字6大学併願。",
+"note": "一般選抜・推薦・総合型の中身はマナビジョン（2027年度入学者対象・予定）による。公式の入試ページは今回開けず未照合。"
+},
+"scholar": {
+"year": "2027年度",
+"rows": [
+{
+"name": "学部新入特待生制度",
+"kind": "減免",
+"target": "看護学部 看護学科",
+"amount": "1年次の授業料半額免除",
+"timing": "入試時",
+"cond": "一般選抜Ⅰ期の成績上位3名程度、共通テスト利用Ⅰ期の成績上位2名程度"
+},
+{
+"name": "給付奨学金制度",
+"kind": "給付",
+"target": "看護学部 看護学科",
+"amount": "20万円または27万5千円（授業料と相殺）",
+"timing": "在学中（毎年度選考）",
+"cond": "各学年5名程度。経済的困窮度が高く、修学意欲が高く通算GPA2.3以上"
+},
+{
+"name": "公募推薦型選抜（離島枠）検定料免除",
+"kind": "減免",
+"target": "看護学部 看護学科",
+"amount": "入学検定料3万円免除",
+"timing": "入試時",
+"cond": "離島枠の公募推薦型選抜で出願"
+}
+],
+"note": "このほか日本赤十字関係奨学金・赤十字病院の奨学金がある（マナビジョンに名称のみ）。金額等は公式の資料で要確認。"
+},
+"_src": {
+"methods": {
+"u": [
+"https://manabi.benesse.ne.jp/daigaku/school/3893/nyushi/",
+"https://manabi.benesse.ne.jp/daigaku/school/3893/nyushi/hoshiki/ippan/",
+"https://manabi.benesse.ne.jp/daigaku/school/3893/nyushi/hoshiki/gakkou-suisen/",
+"https://manabi.benesse.ne.jp/daigaku/school/3893/nyushi/hoshiki/sougou/",
+"https://search.keinet.ne.jp/2721/general/exam_subject"
+],
+"d": "2026-12-05"
+},
+"scholar": {
+"u": [
+"https://manabi.benesse.ne.jp/daigaku/school/3893/gakuhi/"
+],
+"d": "2026-12-05"
+}
+}
 },
 "沖縄キリスト教学院大学": {
 "faculties": [
@@ -199853,7 +200798,8 @@
 "schedule": "2026-11-19",
 "money": "2026-11-09",
 "difficulty": "2026-11-21",
-"research": "2026-11-21"
+"research": "2026-11-21",
+"methods": "2026-12-05"
 },
 "departments": [
 {
@@ -199894,7 +200840,10 @@
 "https://search.keinet.ne.jp/2804/outline/expense",
 "https://manabi.benesse.ne.jp/daigaku/school/3979/nyushi/",
 "https://search.keinet.ne.jp/2804/outline/department",
-"https://search.keinet.ne.jp/2804/general/border_rate"
+"https://search.keinet.ne.jp/2804/general/border_rate",
+"https://manabi.benesse.ne.jp/daigaku/school/3979/nyushi/hoshiki/ippan/index.html",
+"https://manabi.benesse.ne.jp/daigaku/school/3979/nyushi/hoshiki/gakkou-suisen/",
+"https://manabi.benesse.ne.jp/daigaku/school/3979/nyushi/hoshiki/sougou/"
 ],
 "students": {
 "count": 542,
@@ -199981,7 +200930,56 @@
 "research": [
 "英語コミュニケーション（人文学部 英語コミュニケーション学科）",
 "観光文化（人文学部 観光文化学科）"
-]
+],
+"methods": {
+"year": "2027年度入試",
+"list": [
+{
+"kubun": "総合型",
+"name": "総合型選抜 A日程・B日程",
+"content": "書類（活動報告書・志願理由書）・面接120・調査書80",
+"req": "資格（英語・商業・情報など）・スポーツや芸術の活動・成績などのいずれか1つを満たす。既卒可",
+"kyotsu": "課さない",
+"note": "両学科共通。英語コミュニケーション学科の面接は英語の要素を含む。募集はA日程各60名・B日程各7名"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（一般）",
+"content": "書類（自己申告書・活動報告書）・面接・調査書（英語コミュ：面接80・調査書120／観光文化：面接60・調査書140）",
+"req": "評定平均3.5以上。英語コミュニケーション学科は評定3.5・英語の評定4.0・英語資格（英検準2級など）のいずれか",
+"kyotsu": "課さない",
+"note": "募集各学科10名"
+},
+{
+"kubun": "一般",
+"name": "一般選抜 前期",
+"kyotsu": "課さない",
+"niji": "国語（古文・漢文除く）・英語（リスニングを含む）＋面接・調査書",
+"haiten": "個別のみ 240点（国語100・英語100・面接20・調査書20）",
+"note": "英語資格 CEFR A2以上で英語の試験を免除"
+},
+{
+"kubun": "一般",
+"name": "一般選抜 後期",
+"kyotsu": "課さない",
+"niji": "小論文・面接・調査書",
+"haiten": "個別のみ 200点（小論文100・面接50・調査書50）",
+"note": "募集各学科3名"
+}
+],
+"summary": "人文学部2学科。定員の多くは総合型A日程（面接＋調査書）。推薦は評定3.5以上、一般前期は国語・英語の2教科。",
+"note": "マナビジョンの一般選抜ページに共通テスト利用方式の記載なし。指定校推薦は掲載なし。"
+},
+"_src": {
+"methods": {
+"u": [
+"https://manabi.benesse.ne.jp/daigaku/school/3979/nyushi/hoshiki/ippan/index.html",
+"https://manabi.benesse.ne.jp/daigaku/school/3979/nyushi/hoshiki/gakkou-suisen/",
+"https://manabi.benesse.ne.jp/daigaku/school/3979/nyushi/hoshiki/sougou/"
+],
+"d": "2026-12-05"
+}
+}
 },
 "産業医科大学": {
 "faculties": [
@@ -200259,7 +201257,8 @@
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "difficulty": "2026-11-21",
-"research": "2026-11-21"
+"research": "2026-11-21",
+"scholar": "2026-12-05"
 },
 "departments": [
 {
@@ -200386,7 +201385,9 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3977/nyushi/hoshiki/ippan/",
 "https://manabi.benesse.ne.jp/daigaku/school/3977/nyushi/hoshiki/sougou/",
 "https://manabi.benesse.ne.jp/daigaku/school/3977/nyushi/hoshiki/gakkou-suisen/",
-"https://search.keinet.ne.jp/2801/general/border_rate"
+"https://search.keinet.ne.jp/2801/general/border_rate",
+"https://www.okiu.ac.jp/admissions/special-scholarship",
+"https://search.keinet.ne.jp/2801/outline/scholarship"
 ],
 "students": {
 "count": 5280,
@@ -200404,7 +201405,94 @@
 "法律・地域行政（法学部）",
 "経済・地域環境政策（経済学部）",
 "企業システム・産業情報（産業情報学部）"
-]
+],
+"scholar": {
+"year": "2027年度",
+"rows": [
+{
+"name": "特待生選抜制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料・施設設備資金 年81万円減免（原則4年間・最大324万円、返還不要）＋奨励金最大50万円（在学中1回）",
+"timing": "入試時（一般選抜の成績）",
+"cond": "一般選抜（専門高校・総合学科卒業生選抜を除く）の国語＋英語が170点（85%）以上かつ上位10位以内。総合型A日程・指定競技スポーツ奨学生選抜・学校推薦型の合格者も希望すればエントリー可。毎年度継続審査",
+"src": "https://www.okiu.ac.jp/admissions/special-scholarship"
+},
+{
+"name": "沖縄国際大学一般奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料全額／半額／4分の1相当（第一種〜第三種）",
+"timing": "在学中（9月下旬ころ申込）",
+"cond": "学業・人物優秀で経済的に修学困難。予算の範囲内",
+"src": "https://search.keinet.ne.jp/2801/outline/scholarship"
+},
+{
+"name": "スポーツ奨学金（公募型）",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料全額／半額／4分の1相当",
+"timing": "在学中（9月下旬ころ申込）",
+"cond": "学業・人物良好でスポーツ技能が優秀",
+"src": "https://search.keinet.ne.jp/2801/outline/scholarship"
+},
+{
+"name": "国内協定校派遣留学奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "留学期間の授業料の半額相当",
+"timing": "在学中（派遣決定後）",
+"cond": "2〜4年生。人物・学業優秀",
+"src": "https://search.keinet.ne.jp/2801/outline/scholarship"
+},
+{
+"name": "国外協定校派遣留学奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間授業料・施設設備資金の全額相当",
+"timing": "在学中（派遣決定後）",
+"cond": "2〜4年生。人物・学業優秀",
+"src": "https://search.keinet.ne.jp/2801/outline/scholarship"
+},
+{
+"name": "被災学生奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料全額／半額相当",
+"timing": "在学中（随時）",
+"cond": "自然災害・火災等で家計急変。若干名",
+"src": "https://search.keinet.ne.jp/2801/outline/scholarship"
+},
+{
+"name": "離島遠隔地出身学生支援奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料の半額／4分の1相当",
+"timing": "在学中（9月下旬ころ申込）",
+"cond": "沖縄県内の離島遠隔地出身で家計支持者が同地に居住、学業・人物優秀で経済的に修学困難",
+"src": "https://search.keinet.ne.jp/2801/outline/scholarship"
+},
+{
+"name": "兄弟姉妹等支援奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料全額相当、または入学金全額相当",
+"timing": "入学後（4月申込）",
+"cond": "授業料：家族3人以上が在学（2〜4年次は成績基準あり）。入学金：入学年度に家族2人以上が在学",
+"src": "https://search.keinet.ne.jp/2801/outline/scholarship"
+}
+],
+"note": "特待生選抜制度は大学公式。その他は河合塾Kei-Net（2026年度実施情報、旺文社データ）で大学公式で未確認。文化活動奨学金・入学時離島遠隔地出身学生支援奨学金もあるが詳細不明"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://www.okiu.ac.jp/admissions/special-scholarship",
+"https://search.keinet.ne.jp/2801/outline/scholarship"
+],
+"d": "2026-12-05"
+}
+}
 },
 "沖縄大学": {
 "faculties": [
@@ -200657,7 +201745,8 @@
 "schedule": "2026-11-19",
 "difficulty": "2026-11-21",
 "kyotsu": "2026-11-21",
-"research": "2026-11-21"
+"research": "2026-11-21",
+"methods": "2026-12-05"
 },
 "departments": [
 {
@@ -200784,7 +201873,9 @@
 "https://search.keinet.ne.jp/2739/outline/expense",
 "https://search.keinet.ne.jp/2739/outline/department",
 "https://search.keinet.ne.jp/2739/general/exam_subject",
-"https://search.keinet.ne.jp/2739/general/border_rate"
+"https://search.keinet.ne.jp/2739/general/border_rate",
+"https://manabi.benesse.ne.jp/daigaku/school/3916/nyushi/hoshiki/ippan/",
+"https://manabi.benesse.ne.jp/daigaku/school/3916/nyushi/hoshiki/gakkou-suisen/"
 ],
 "students": {
 "count": 864,
@@ -200867,7 +201958,53 @@
 "国際文化（国際文化学部 国際文化学科）",
 "看護（看護学部 看護学科）",
 "食生活健康・生活デザイン・子ども（健康生活学部）"
-]
+],
+"methods": {
+"year": "2027年度入試",
+"list": [
+{
+"kubun": "一般",
+"name": "一般選抜 A方式",
+"kyotsu": "課さない",
+"niji": "国語・数学（数Ⅰ・A）・英語・理科などから学科指定の科目＋調査書。看護は4教科＋面接",
+"haiten": "個別のみ（国際文化100点、健康生活3学科200点、看護400点）",
+"note": "生活デザイン学科は実技も選択可。看護学科は面接90点あり"
+},
+{
+"kubun": "一般",
+"name": "一般選抜 B方式",
+"kyotsu": "課さない",
+"niji": "小論文・面接・調査書（生活デザインは小論文か実技）",
+"haiten": "個別のみ 100点（看護は200点）",
+"note": ""
+},
+{
+"kubun": "共テ利用",
+"name": "共通テスト利用 A・B・C日程",
+"kyotsu": "2教科（国際文化・生活デザイン・子ども）〜4教科（看護）",
+"note": "個別は調査書10点。看護は面接90点も課す。C日程は国際文化・健康生活学部のみ"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜",
+"content": "書類（作文）・小論文・面接（国際文化は小論文を事前提出）",
+"req": "専願・現役のみ。看護は評定平均3.5以上で男女とも可、他学科は女子のみ",
+"kyotsu": "課さない",
+"note": "試験会場は長崎"
+}
+],
+"summary": "一般はA方式（学力試験）とB方式（小論文・面接）。推薦は専願・現役のみで小論文＋面接、看護は評定3.5以上。",
+"note": "2027年4月に「活水大学」へ名称変更予定（マナビジョン表記）。マナビジョンの一覧に音楽学部・英語学科の記載なし。総合型選抜の中身は今回未確認。"
+},
+"_src": {
+"methods": {
+"u": [
+"https://manabi.benesse.ne.jp/daigaku/school/3916/nyushi/hoshiki/ippan/",
+"https://manabi.benesse.ne.jp/daigaku/school/3916/nyushi/hoshiki/gakkou-suisen/"
+],
+"d": "2026-12-05"
+}
+}
 },
 "熊本保健科学大学": {
 "faculties": [
