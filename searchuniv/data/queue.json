@@ -23869,6 +23869,44 @@
 "extra",
 "partners"
 ]
+},
+{
+"name": "三重大学",
+"keinet": "1265",
+"need": [
+"subjects"
+]
+},
+{
+"name": "鹿屋体育大学",
+"keinet": "1470",
+"need": [
+"subjects"
+]
+},
+{
+"name": "久留米大学",
+"need": [
+"scholar"
+]
+},
+{
+"name": "久留米工業大学",
+"need": [
+"scholar"
+]
+},
+{
+"name": "九州ルーテル学院大学",
+"need": [
+"scholar"
+]
+},
+{
+"name": "九州医療科学大学",
+"need": [
+"scholar"
+]
 }
 ],
 "failed": [],
@@ -24209,7 +24247,9 @@
 "山梨県立大学": 1,
 "岐阜県立看護大学": 2,
 "愛知県立芸術大学": 1,
-"敦賀市立看護大学": 2
+"敦賀市立看護大学": 2,
+"石川県立大学": 1,
+"福井県立大学": 1
 },
 "enrich": [
 {
@@ -26327,20 +26367,6 @@
 "keinet": "1335",
 "need": [
 "methods"
-]
-},
-{
-"name": "三重大学",
-"keinet": "1265",
-"need": [
-"subjects"
-]
-},
-{
-"name": "鹿屋体育大学",
-"keinet": "1470",
-"need": [
-"subjects"
 ]
 },
 {
@@ -29536,22 +29562,6 @@
 ]
 },
 {
-"name": "石川県立大学",
-"keinet": "1547",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "福井県立大学",
-"keinet": "1555",
-"need": [
-"extra",
-"partners"
-]
-},
-{
 "name": "宮崎産業経営大学",
 "keinet": "2777",
 "need": [
@@ -29650,25 +29660,7 @@
 ]
 },
 {
-"name": "久留米大学",
-"need": [
-"scholar"
-]
-},
-{
 "name": "久留米工業大学",
-"need": [
-"methods"
-]
-},
-{
-"name": "久留米工業大学",
-"need": [
-"scholar"
-]
-},
-{
-"name": "九州ルーテル学院大学",
 "need": [
 "methods"
 ]
@@ -29676,7 +29668,7 @@
 {
 "name": "九州ルーテル学院大学",
 "need": [
-"scholar"
+"methods"
 ]
 },
 {
@@ -29695,12 +29687,6 @@
 "name": "九州医療科学大学",
 "need": [
 "methods"
-]
-},
-{
-"name": "九州医療科学大学",
-"need": [
-"scholar"
 ]
 },
 {
@@ -35912,6 +35898,28 @@
 "fails": 1,
 "last_fail": "2026-12-05",
 "note": "2026-12-05 公式で見つかった奨学金の資料は2023年度版のみ（古いため不採用）。Kei-Net 2717/outline/scholarship は取得の許可が得られず"
+},
+{
+"name": "石川県立大学",
+"keinet": "1547",
+"need": [
+"extra",
+"partners"
+],
+"fails": 1,
+"last_fail": "2026-12-06",
+"note": "2026-12-06 2026-12-06 公式（ishikawa-pu.ac.jp・R9ippan-gaiyou-2.pdf）を開けず、検索でも公式の協定校一覧が出ず。partners・検定料は未取得"
+},
+{
+"name": "福井県立大学",
+"keinet": "1555",
+"need": [
+"extra",
+"partners"
+],
+"fails": 1,
+"last_fail": "2026-12-06",
+"note": "2026-12-06 2026-12-06 公式（fpu.ac.jp）・Kei-Net 1555 を開けず、検索でも公式の協定校一覧が出ず。partners は未取得"
 },
 {
 "name": "島根大学",

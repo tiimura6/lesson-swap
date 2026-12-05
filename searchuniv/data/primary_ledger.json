@@ -844,9 +844,10 @@
     "result_nursing": "https://www.fmu.ac.jp/admission/nursing/file/status/kango20260416.pdf",
     "result_0401": "https://www.fmu.ac.jp/admission/medicine/file/status/igaku20260401.pdf",
     "result_health": "https://www.fmu.ac.jp/admission/health_sciences/file/status/hoken20260416.pdf",
-    "status_page": "https://www.fmu.ac.jp/admission/news/info/senbatu20260401.html"
+    "status_page": "https://www.fmu.ac.jp/admission/news/info/senbatu20260401.html",
+    "senbatsu_r8": "https://www.fmu.ac.jp/admission/news/info/file/R8youkou.pdf"
    },
-   "note": "2026-12-05：ratios：看護・保健科学部は公式の選抜状況PDFで全行確認済み。残りは医学部医学科と全学部計（igaku20260416.pdf を開けず未確認）"
+   "note": "2026-12-05：ratios：看護・保健科学部は公式の選抜状況PDFで全行確認済み。残りは医学部医学科と全学部計（igaku20260416.pdf を開けず未確認）／2026-12-06：igaku20260416.pdf は開けたが文字抽出が崩れ、枠ごとの受験者数を特定できず（志願625・合格137のみ読めた）。医学部医学科・全学部計は未確認"
   },
   {
    "name": "新潟大学",
@@ -859,9 +860,14 @@
     "oc": "https://www.niigata-u.ac.jp/opencampus/event/file/library.pdf",
     "senbatsu": "https://www.niigata-u.ac.jp/wp-content/uploads/2026/07/senbatsuyoukou.pdf",
     "disclosure": "https://www.niigata-u.ac.jp/admissions/disclosure/",
-    "scholar_pages": "https://www.niigata-u.ac.jp/campus/economic/scholarship/"
+    "scholar_pages": "https://www.niigata-u.ac.jp/campus/economic/scholarship/",
+    "scholar_excellence": "https://www.niigata-u.ac.jp/campus/economic/scholarship/excellence/",
+    "scholar_special": "https://www.niigata-u.ac.jp/campus/economic/scholarship/special/",
+    "scholar_loan": "https://www.niigata-u.ac.jp/campus/economic/scholarship/loan/",
+    "scholar_admission": "https://www.niigata-u.ac.jp/campus/economic/scholarship/admission/",
+    "admission_data": "https://www.niigata-u.ac.jp/university/about/data/admission/"
    },
-   "note": "2026-12-05：ratios：令和8年度選抜総表で全学前期・前後期計、工（両型）・農・創生の前期倍率が既存値と一致。全学後期は当初合格ベースで3.4（既存3.2）。表が崩れて人文・法・経済・医・歯は学部特定できず未置換。scholar：要項に入学応援奨学金の名称のみ",
+   "note": "2026-12-05：ratios：令和8年度選抜総表で全学前期・前後期計、工（両型）・農・創生の前期倍率が既存値と一致。全学後期は当初合格ベースで3.4（既存3.2）。表が崩れて人文・法・経済・医・歯は学部特定できず未置換。scholar：要項に入学応援奨学金の名称のみ／2026-12-06：scholar：4件すべて公式（奨学金ページ・各制度ページ・要項）で確認。ratios：総表は令和8年度分のみで表が崩れ、学部別前期行を特定できず未置換（令和7年度以前の総表が必要）",
    "wait": {
     "oc": "2027年度の日程は公式に記載なし（例年8月上旬）"
    }
