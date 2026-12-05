@@ -197428,7 +197428,8 @@
 "_via": "2026-11-16",
 "licenses": "2026-11-15",
 "research": "2026-11-15",
-"difficulty": "2026-11-21"
+"difficulty": "2026-11-21",
+"partners": "2026-12-05"
 },
 "departments": [
 {
@@ -197503,7 +197504,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/2094/nyushi/hoshiki/sougou/",
 "https://manabi.benesse.ne.jp/daigaku/school/2094/nyushi/hoshiki/gakkou-suisen/",
 "https://search.keinet.ne.jp/1544/outline/licential",
-"https://www.unii.ac.jp/wp-content/uploads/2026/06/48f5e67f6befb1474378a654382caac4-1.pdf"
+"https://www.unii.ac.jp/wp-content/uploads/2026/06/48f5e67f6befb1474378a654382caac4-1.pdf",
+"https://jpcup.niad.ac.jp/institute/1156.html"
 ],
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）※2025年度大学計・学部計はonikanriまとめ、2025・2026年度学科日程別および2026年度受験者数・合格者数はhokueigo（大学公表値引用）に基づく（国際地域A日程2025年度はマナビジョンでも2.20倍を確認）",
@@ -197902,6 +197904,14 @@
 "hensachi": "47.5〜50.0",
 "kyotei": "57%〜70%",
 "year": "2027年度入試用"
+},
+"partners": {
+"asof": "2026年5月",
+"total": 22,
+"kind": "学生交流協定（海外・単位互換等を伴う）",
+"countries": [],
+"exchange": "",
+"note": "大学ポートレート（英語版）の学生交流協定の海外機関数。研究交流の海外機関は別に16。国別の内訳は未確認（大学公式の協定校一覧 https://www.unii.ac.jp/e/exchange/partner/ は今回開けず）。"
 }
 },
 "鹿児島国際大学": {
@@ -197925,7 +197935,8 @@
 "money": "2026-11-09",
 "difficulty": "2026-11-21",
 "kyotsu": "2026-11-21",
-"research": "2026-11-21"
+"research": "2026-11-21",
+"scholar": "2026-12-05"
 },
 "departments": [
 {
@@ -198025,7 +198036,8 @@
 "https://search.keinet.ne.jp/2788/outline/expense",
 "https://search.keinet.ne.jp/2788/general/border_rate",
 "https://search.keinet.ne.jp/2788/general/exam_subject",
-"https://search.keinet.ne.jp/2788"
+"https://search.keinet.ne.jp/2788",
+"https://search.keinet.ne.jp/2788/outline/scholarship"
 ],
 "students": {
 "count": 2857,
@@ -198106,7 +198118,45 @@
 "国際文化（国際文化学部）",
 "経済・経営（経済学部）",
 "看護（看護学部、2023年開設・伊敷キャンパス）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "鹿児島国際大学特待生",
+"kind": "減免",
+"target": "経済学部・福祉社会学部・国際文化学部（全学年）・看護学部（2〜4年生）",
+"amount": "年間授業料全額免除（1年間）",
+"timing": "在学中（学内選考）",
+"cond": "学業・人物・健康が優れている者。各学年・各学科1名（計26名）。特別奨学生との併用不可"
+},
+{
+"name": "鹿児島国際大学特別奨学生",
+"kind": "給付",
+"target": "経済学部・福祉社会学部・国際文化学部",
+"amount": "年間授業料の半額相当（1年間）",
+"timing": "在学中（後期に学生課へ申請）",
+"cond": "体育・学術文化活動・社会的活動で優秀な業績。10名。特待生との併用不可"
+},
+{
+"name": "入試成績優秀者学費等減免制度（経済・福祉社会・国際文化学部）",
+"kind": "減免",
+"target": "経済学部・福祉社会学部・国際文化学部",
+"amount": "総合型選抜Ⅰ〜Ⅲ・学校推薦型選抜A〜Cは入学金全額。一般選抜・共テ利用（前期）は入学金全額／入学金全額＋初年度授業料全額／入学金全額＋初年度授業料半額のいずれか",
+"timing": "入試時（合格者のうち成績基準を満たす者）",
+"cond": "大学が定める成績基準を満たす合格者全員。免除は入学年度のみ"
+},
+{
+"name": "入試成績優秀者学費等減免制度（看護学部）",
+"kind": "減免",
+"target": "看護学部",
+"amount": "入学金および年間授業料全額免除（入学年度のみ）",
+"timing": "入試時（一般選抜・共テ利用 前期の成績）",
+"cond": "各入試で成績1位の者（各入試区分1名）。2026年度実績"
+}
+],
+"note": "Kei-Net（旺文社作成データ・2026年度実施情報）による。ほかに HONORS特待生、緊急的事情等により修学困難な在学生への学費等減免、鹿児島県外・離島から入学する学生への学費等減免があると記載（内容は未確認）。大学公式では未確認。"
+}
 },
 "鹿児島純心大学": {
 "faculties": [
@@ -198127,7 +198177,8 @@
 "founded": "2026-11-09",
 "difficulty": "2026-11-21",
 "kyotsu": "2026-11-21",
-"research": "2026-11-21"
+"research": "2026-11-21",
+"scholar": "2026-12-05"
 },
 "departments": [
 {
@@ -198282,7 +198333,9 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3967/nyushi/hoshiki/ippan/",
 "https://search.keinet.ne.jp/2791/general/border_rate",
 "https://search.keinet.ne.jp/2791/general/exam_subject",
-"https://search.keinet.ne.jp/2791"
+"https://search.keinet.ne.jp/2791",
+"https://search.keinet.ne.jp/outline/scholarship_sp/2791",
+"https://passnavi.obunsha.co.jp/univ/5175/scholarship/"
 ],
 "students": {
 "count": 573,
@@ -198311,7 +198364,29 @@
 "教育・心理（人間教育学部）",
 "看護（看護栄養学部）",
 "健康栄養（看護栄養学部）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "鹿児島純心大学成績優秀者奨学金",
+"kind": "給付",
+"target": "全学科（各学科1名）",
+"amount": "年額30万円（入学年度のみ）",
+"timing": "入試時（一般選抜 前期で入学する者）",
+"cond": "一般選抜（前期）を受験して入学する成績優秀な新入生。他制度と併用可"
+},
+{
+"name": "鹿児島純心大学白百合奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "月額2万円（1年間、更新は原則1回まで）",
+"timing": "入学後（入学式から2週間以内に申込）",
+"cond": "熱意がありながら経済的理由で修学が著しく困難な者。原則16名以内"
+}
+],
+"note": "Kei-Net・旺文社パスナビ（2026年4月入学者対象）で一致。大学公式では未確認。"
+}
 },
 "日本文理大学": {
 "faculties": [
