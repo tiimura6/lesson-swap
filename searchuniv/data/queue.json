@@ -23907,6 +23907,44 @@
 "need": [
 "scholar"
 ]
+},
+{
+"name": "宮城大学",
+"need": [
+"subjects"
+]
+},
+{
+"name": "名寄市立大学",
+"need": [
+"subjects"
+]
+},
+{
+"name": "九州国際大学",
+"need": [
+"scholar"
+]
+},
+{
+"name": "九州女子大学",
+"need": [
+"scholar"
+]
+},
+{
+"name": "石川県立大学",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "福井県立大学",
+"need": [
+"extra",
+"partners"
+]
 }
 ],
 "failed": [],
@@ -24249,7 +24287,8 @@
 "愛知県立芸術大学": 1,
 "敦賀市立看護大学": 2,
 "石川県立大学": 1,
-"福井県立大学": 1
+"福井県立大学": 1,
+"九州情報大学": 1
 },
 "enrich": [
 {
@@ -26367,20 +26406,6 @@
 "keinet": "1335",
 "need": [
 "methods"
-]
-},
-{
-"name": "宮城大学",
-"keinet": "1514",
-"need": [
-"subjects"
-]
-},
-{
-"name": "名寄市立大学",
-"keinet": "1508",
-"need": [
-"subjects"
 ]
 },
 {
@@ -29696,21 +29721,9 @@
 ]
 },
 {
-"name": "九州国際大学",
-"need": [
-"scholar"
-]
-},
-{
 "name": "九州女子大学",
 "need": [
 "methods"
-]
-},
-{
-"name": "九州女子大学",
-"need": [
-"scholar"
 ]
 },
 {
@@ -29720,21 +29733,9 @@
 ]
 },
 {
-"name": "九州情報大学",
-"need": [
-"scholar"
-]
-},
-{
 "name": "九州栄養福祉大学",
 "need": [
 "methods"
-]
-},
-{
-"name": "九州栄養福祉大学",
-"need": [
-"scholar"
 ]
 },
 {
@@ -35900,26 +35901,22 @@
 "note": "2026-12-05 公式で見つかった奨学金の資料は2023年度版のみ（古いため不採用）。Kei-Net 2717/outline/scholarship は取得の許可が得られず"
 },
 {
-"name": "石川県立大学",
-"keinet": "1547",
+"name": "九州情報大学",
 "need": [
-"extra",
-"partners"
+"scholar"
 ],
 "fails": 1,
 "last_fail": "2026-12-06",
-"note": "2026-12-06 2026-12-06 公式（ishikawa-pu.ac.jp・R9ippan-gaiyou-2.pdf）を開けず、検索でも公式の協定校一覧が出ず。partners・検定料は未取得"
+"note": "2026-12-06 公式 kiis.ac.jp・Kei-Net 2718 を開けず。テレメール進学にのみ記載（使ってよい出典外のため不採用）"
 },
 {
-"name": "福井県立大学",
-"keinet": "1555",
+"name": "九州栄養福祉大学",
 "need": [
-"extra",
-"partners"
+"scholar"
 ],
 "fails": 1,
 "last_fail": "2026-12-06",
-"note": "2026-12-06 2026-12-06 公式（fpu.ac.jp）・Kei-Net 1555 を開けず、検索でも公式の協定校一覧が出ず。partners は未取得"
+"note": "2026-12-06 公式 knwu.ac.jp を開けず、パスナビ・Kei-Net・マナビジョンの同校ページも検索で見つからず"
 },
 {
 "name": "島根大学",
