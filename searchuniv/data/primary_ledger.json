@@ -899,8 +899,8 @@
     "ratios": "入試結果のページは今回見つからず（募集要項ページにリンクなし）。2027年度入試の結果は入試後",
     "oc": "2027年度のオープンキャンパス日程は未発表（公式に公表時期の記載なし）"
    },
-   "note": "2026-12-06：money 公式（一般選抜募集要項・学則別表）で確認。schedule は一般前期・KUGS推薦/総合型を公式で確認（総合型Ⅱ・医学類1次・超然は未確認）。methods は配点・経済推薦Ⅰを公式で追加（人間社会学域の学類別は未照合）。eng は一般前期7試験を公式で確認。選抜要項PDF（yoko）は開けず ／2026-12-06（2回目）：schedule 総合型Ⅱ・医学類1次・超然・女子枠を公式日程ページで確認、methods KUGS総合型Ⅱ・超然を選抜要項で修正、eng 国際学類総合型Ⅰ、scholar 独自奨学制度6件を公式で追加、oc 公式で同内容を確認。subjects 未着手 2026-12-06 一般選抜募集要項PDFが取得許可なしで開けず（subjects 未照合）",
-   "fails": 1
+   "note": "2026-12-06：money 公式（一般選抜募集要項・学則別表）で確認。schedule は一般前期・KUGS推薦/総合型を公式で確認（総合型Ⅱ・医学類1次・超然は未確認）。methods は配点・経済推薦Ⅰを公式で追加（人間社会学域の学類別は未照合）。eng は一般前期7試験を公式で確認。選抜要項PDF（yoko）は開けず ／2026-12-06（2回目）：schedule 総合型Ⅱ・医学類1次・超然・女子枠を公式日程ページで確認、methods KUGS総合型Ⅱ・超然を選抜要項で修正、eng 国際学類総合型Ⅰ、scholar 独自奨学制度6件を公式で追加、oc 公式で同内容を確認。subjects 未着手 2026-12-06 一般選抜募集要項PDFが取得許可なしで開けず（subjects 未照合） / 2026-12-07：subjects 未照合。WebFetch が一般選抜募集要項PDF（R9_ippan_bosyuyoko.pdf）・examination.w3 の募集要項ページ・www の admission/boshuyoko のいずれも許可待ち（PROVENANCE_REQUIRED）で開けず、curl も proxy 403。",
+   "fails": 2
   },
   {
    "name": "信州大学",
@@ -931,10 +931,19 @@
   {
    "name": "静岡大学",
    "pages": {
-    "admission": "",
-    "yoko": "",
-    "result": ""
-   }
+    "admission": "https://www.shizuoka.ac.jp/nyushi/outline/schedule/",
+    "yoko": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf",
+    "result": "https://www.shizuoka.ac.jp/nyushi/information/data/document/r08chousa.pdf",
+    "kamoku": "https://www.shizuoka.ac.jp/nyushi/outline/course/document/kamoku09i_1.pdf",
+    "yoko_sougou": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_yoko_sougou.pdf",
+    "result_zenki": "https://www.shizuoka.ac.jp/nyushi/information/result/document/r8ippan-zenki.pdf",
+    "result_koki": "https://www.shizuoka.ac.jp/nyushi/information/result/document/r8ippan-koki.pdf",
+    "tetsuduki": "https://www.shizuoka.ac.jp/nyushi/information/procedure/document/08_tetsuduki.pdf"
+   },
+   "wait": {
+    "money": "令和9年度の入学料・授業料は選抜要項・令和8年度入学手続案内に金額記載なし（公表時期の記載は未確認）"
+   },
+   "note": "2026-12-07：subjects（科目名・共テ教科数・配点合計）・eng・ratios（2026年度全学部計）を公式で確認。scholar・oc は未着手（WebFetch上限）。学科別倍率は r08chousa.pdf の表が崩れて読めず。"
   },
   {
    "name": "広島大学",

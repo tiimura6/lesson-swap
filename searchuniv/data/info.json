@@ -47784,7 +47784,9 @@
 "https://www.shizuoka.ac.jp/outline/koho/publication/ir/document/2025/suir_21-22.pdf",
 "https://www.shizuoka.ac.jp/nyushi/outline/schedule/",
 "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf",
-"https://search.keinet.ne.jp/1230/general/exam_result"
+"https://search.keinet.ne.jp/1230/general/exam_result",
+"https://www.shizuoka.ac.jp/nyushi/outline/course/document/kamoku09i_1.pdf",
+"https://www.shizuoka.ac.jp/nyushi/information/data/document/r08chousa.pdf"
 ],
 "kyotsu": {
 "kamoku": "人文社会科学部は文型（6教科8科目程度）、教育学部は選択型（6教科7〜8科目）",
@@ -48390,7 +48392,7 @@
 "money": "2026-11-07",
 "departments": "2026-11-06",
 "ratios": "2026-12-06",
-"eng": "2026-11-07",
+"eng": "2026-12-06",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
@@ -48398,7 +48400,7 @@
 "oc": "2026-11-24",
 "methods": "2026-12-05",
 "partners": "2026-11-27",
-"subjects": "2026-11-28"
+"subjects": "2026-12-06"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -48639,6 +48641,20 @@
 }
 },
 {
+"kubun": "推薦",
+"unit": "学校推薦型 全学部計",
+"y": {
+"2026": 1.9
+}
+},
+{
+"kubun": "総合型",
+"unit": "総合型 全学部計",
+"y": {
+"2026": 2.2
+}
+},
+{
 "kubun": "一般",
 "unit": "人文社会科学部 社会 前期",
 "y": {
@@ -48711,44 +48727,53 @@
 }
 }
 ],
-"note": "河合塾Kei-Netの一般選抜入試結果より（倍率＝受験者／合格者）"
+"note": "2026年度の全学部計（前期 受験2,439÷合格1,207＝2.0、後期 1,254÷577＝2.2、前期・後期計 3,693÷1,784＝2.1、推薦 529÷273＝1.9、総合型 151÷70＝2.2）は大学公式「令和8年度 入学試験に関する調査資料」の総括表から計算（計算値）。2025年度と学科別の行は河合塾Kei-Netの一般選抜入試結果より（公式未照合）"
 },
 "eng": {
-"year": "2026年度入試（パスナビ掲載）",
+"year": "2027年度入試",
 "rows": [
 {
-"kubun": "総合型",
-"name": "総合型選抜（専門学科および総合学科枠）",
+"kubun": "推薦",
+"name": "学校推薦型選抜",
 "use": "出願資格",
-"level": "英検準2級",
+"level": "英検2級以上、TOEFL iBT 52点以上、TOEIC L&R 500点以上のいずれか",
+"grade": "2級",
+"tests": "英検・TOEFL iBT・TOEIC L&R",
+"faculties": "教育学部 学校教育教員養成課程 教科教育学専攻〔英語教育専修〕",
+"note": "合否は共通テストと日本語・英語による面接で判定"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（全学科枠）",
+"use": "出願資格",
+"level": "英検準2級以上、TOEFL iBT 40点以上、TOEIC L&R＋S&W 625点以上のいずれか",
+"grade": "準2級",
+"tests": "英検・TOEFL iBT・TOEIC",
+"faculties": "グローバル共創科学部 グローバル共創科学科",
+"note": "英検2級相当以上は加点"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（専門学科及び総合学科枠）",
+"use": "出願資格",
+"level": "日商簿記2級以上（または全商簿記1級）・英検準2級以上・基本情報技術者試験等のうち2つ以上",
 "grade": "準2級",
 "tests": "英検",
 "faculties": "人文社会科学部［昼間コース］経済学科",
-"note": ""
-},
-{
-"kubun": "推薦",
-"name": "学校推薦型選抜（共テを課す）",
-"use": "出願資格",
-"level": "英検2級",
-"grade": "2級",
-"tests": "英検",
-"faculties": "教育学部 学校教育教員養成課程 教科教育学専攻〔英語教育専修〕",
-"note": ""
+"note": "英検は3つの資格のうちの1つ（2つ以上の取得が条件）"
 },
 {
 "kubun": "総合型",
-"name": "総合型選抜（全学科枠、専門学科および総合学科枠）",
-"use": "出願資格",
-"level": "英検準2級",
-"grade": "準2級",
-"tests": "英検",
-"faculties": "グローバル共創科学部 グローバル共創科学科",
+"name": "総合型選抜",
+"use": "判定に利用",
+"level": "基準の記載なし（結果の証明書を提出し書類審査で評価）",
+"tests": "TOEIC・TOEFL・IELTS・英検",
+"faculties": "情報学部 行動情報学科",
 "note": ""
 }
 ],
-"summary": "パスナビ掲載は経済学科・グローバル共創科学部の総合型（英検準2級）と教育学部英語教育専修の推薦（英検2級）を出願資格に使うもののみ。情報・理・工・農学部は掲載なし。",
-"note": "パスナビは「昨年度の入試情報」と表示（表は2026年度入試情報）。最新の募集要項で確認"
+"summary": "一般選抜では英語外部試験を使わない。教育学部英語教育専修の推薦（英検2級等）、グローバル共創科学部と経済学科（専門・総合学科枠）の総合型（英検準2級等）で出願資格、行動情報学科の総合型で書類審査に利用。",
+"note": "大学公式の令和9年度入学者選抜に関する要項による"
 },
 "research": [
 "人文・社会科学の文科系総合学部。現地調査型の実習と少人数教育（人文社会科学部：社会・言語文化・法・経済）",
@@ -48810,9 +48835,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 発達教育学専攻 教育実践学専修",
@@ -48820,9 +48846,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "面接400",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 発達教育学専攻 教育心理学専修",
@@ -48830,9 +48857,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 発達教育学専攻 幼児教育専修",
@@ -48840,9 +48868,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 特別支援教育専攻",
@@ -48850,9 +48879,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 特別支援教育専攻",
@@ -48860,9 +48890,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "面接400",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 国語教育専修",
@@ -48870,9 +48901,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 国語教育専修",
@@ -48880,9 +48912,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "面接400",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 社会科教育専修",
@@ -48890,9 +48923,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 数学教育専修",
@@ -48900,9 +48934,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 数学教育専修",
@@ -48910,9 +48945,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "数学400（数学Ⅲ・C必須）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 理科教育専修",
@@ -48920,9 +48956,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 理科教育専修",
@@ -48930,9 +48967,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "面接400",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 音楽教育専修",
@@ -48940,9 +48978,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "小論文150・実技300（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 美術教育専修",
@@ -48950,9 +48989,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "小論文150・実技300（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 美術教育専修",
@@ -48960,9 +49000,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "面接600",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 保健体育教育専修",
@@ -48970,9 +49011,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "小論文150・実技300（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 技術教育専修",
@@ -48980,9 +49022,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 家庭科教育専修",
@@ -48990,9 +49033,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 家庭科教育専修",
@@ -49000,9 +49044,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "面接400",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 教科教育学専攻 英語教育専修",
@@ -49010,9 +49055,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 初等学習開発学専攻",
@@ -49020,9 +49066,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 養護教育専攻",
@@ -49030,9 +49077,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語・数学・英語から2（各150）＋小論文150（計450）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "教育学部 養護教育専攻",
@@ -49040,9 +49088,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "面接400",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "情報学部 情報科学科",
@@ -49052,7 +49101,8 @@
 "subj": "数学300・英語250（計550）",
 "kt": "6教科8科目（625）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "情報学部 情報科学科",
@@ -49062,7 +49112,8 @@
 "subj": "数学400（数Ⅰ・Ⅱ・Ⅲ・A・B・C）",
 "kt": "6教科8科目（900）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "情報学部 情報社会学科",
@@ -49070,9 +49121,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "英語200・小論文150（計350）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "情報学部 情報社会学科",
@@ -49080,9 +49132,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "英語500",
-"kt": "6教科8・9科目（800）",
+"kt": "7(6)教科8科目（800）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "情報学部 行動情報学科",
@@ -49090,9 +49143,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "英語500・総合問題500（計1000）",
-"kt": "6教科8・9科目（1000）",
+"kt": "7(6)教科8科目（1000）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "情報学部 行動情報学科",
@@ -49100,9 +49154,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "英語400",
-"kt": "6教科8・9科目（1000）",
+"kt": "7(6)教科8科目（1000）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 数学科",
@@ -49112,7 +49167,8 @@
 "subj": "数学400・理科200（計600）",
 "kt": "6教科8科目（940）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 数学科",
@@ -49122,7 +49178,8 @@
 "subj": "数学400・調査書100（計500）",
 "kt": "6教科8科目（940）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 物理学科",
@@ -49132,7 +49189,8 @@
 "subj": "数学200・物理200（計400）",
 "kt": "6教科8科目（940）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 物理学科",
@@ -49142,7 +49200,8 @@
 "subj": "物理400・調査書100（計500）",
 "kt": "6教科8科目（940）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 化学科",
@@ -49152,7 +49211,8 @@
 "subj": "数学100・化学300（計400）",
 "kt": "6教科8科目（940）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 化学科",
@@ -49162,7 +49222,8 @@
 "subj": "化学250",
 "kt": "6教科8科目（940）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 生物科学科",
@@ -49172,7 +49233,8 @@
 "subj": "数学200・理科300（計500）",
 "kt": "6教科8科目（940）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 生物科学科",
@@ -49182,7 +49244,8 @@
 "subj": "理科300・調査書100（計400）",
 "kt": "6教科8科目（940）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 地球科学科",
@@ -49192,7 +49255,8 @@
 "subj": "数学200・理科300（計500）",
 "kt": "6教科8科目（940）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 地球科学科",
@@ -49202,7 +49266,8 @@
 "subj": "小論文200",
 "kt": "6教科8科目（940）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 創造理学コース",
@@ -49212,7 +49277,8 @@
 "subj": "数学100・理科100（計200）",
 "kt": "6教科8科目（575）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "理学部 創造理学コース",
@@ -49222,7 +49288,8 @@
 "subj": "数学・理科・調査書（計300）",
 "kt": "6教科8科目（575）",
 "eng": "",
-"note": "出典の科目別配点（数学200・理科200・調査書100）と合計300が一致しないため合計のみ記載"
+"note": "出典の科目別配点（数学200・理科200・調査書100）と合計300が一致しないため合計のみ記載",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "工学部 機械工学科",
@@ -49232,7 +49299,8 @@
 "subj": "数学400・英語200・物理400（計1000）",
 "kt": "6教科8科目（730）",
 "eng": "",
-"note": "前期・後期とも同じ科目・配点"
+"note": "前期・後期とも同じ科目・配点",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "工学部 電気電子工学科",
@@ -49242,7 +49310,8 @@
 "subj": "数学400・英語200・物理400（計1000）",
 "kt": "6教科8科目（730）",
 "eng": "",
-"note": "前期・後期とも同じ科目・配点"
+"note": "前期・後期とも同じ科目・配点",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "工学部 電子物質科学科",
@@ -49252,7 +49321,8 @@
 "subj": "数学400・英語200・理科（物理・化学から選択）400（計1000）",
 "kt": "6教科8科目（730）",
 "eng": "",
-"note": "前期・後期とも同じ科目・配点"
+"note": "前期・後期とも同じ科目・配点",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "工学部 化学バイオ工学科",
@@ -49262,7 +49332,8 @@
 "subj": "数学400・英語200・理科（物理・化学から選択）400（計1000）",
 "kt": "6教科8科目（730）",
 "eng": "",
-"note": "前期・後期とも同じ科目・配点"
+"note": "前期・後期とも同じ科目・配点",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "工学部 数理システム工学科",
@@ -49272,7 +49343,8 @@
 "subj": "数学400・英語200・理科（物理・化学から選択）400（計1000）",
 "kt": "6教科8科目（730）",
 "eng": "",
-"note": "前期・後期とも同じ科目・配点"
+"note": "前期・後期とも同じ科目・配点",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "農学部 生物資源科学科",
@@ -49282,7 +49354,8 @@
 "subj": "数学200・理科200（計400）",
 "kt": "6教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "農学部 生物資源科学科",
@@ -49292,7 +49365,8 @@
 "subj": "理科300・調査書100（計400）",
 "kt": "6教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "農学部 応用生命科学科",
@@ -49302,7 +49376,8 @@
 "subj": "数学200・理科200（計400）",
 "kt": "6教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "農学部 応用生命科学科",
@@ -49312,7 +49387,8 @@
 "subj": "理科300・調査書100（計400）",
 "kt": "6教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "人文社会科学部 社会学科",
@@ -49320,9 +49396,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語100・英語100・小論文100（計300）",
-"kt": "6教科8・9科目（650）",
+"kt": "7(6)教科8科目（650）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "人文社会科学部 言語文化学科",
@@ -49330,9 +49407,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語200・英語200・小論文100（計500）",
-"kt": "6教科8・9科目（790）",
+"kt": "7(6)教科8科目（790）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "人文社会科学部 法学科",
@@ -49340,9 +49418,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語120・英語200・小論文80（計400）",
-"kt": "6教科8・9科目（625）",
+"kt": "7(6)教科8科目（625）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "人文社会科学部 法学科",
@@ -49350,9 +49429,10 @@
 "name": "後期日程",
 "n": 6,
 "subj": "小論文400",
-"kt": "6教科8・9科目（625）",
+"kt": "7(6)教科8科目（625）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "人文社会科学部 経済学科",
@@ -49360,29 +49440,32 @@
 "name": "前期日程",
 "n": 6,
 "subj": "国語60・英語200・小論文40（計300）",
-"kt": "6教科8・9科目（950）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "グローバル共創科学部 グローバル共創科学科（A方式 文系教科型）",
 "kubun": "一般",
 "name": "前期日程",
 "n": 6,
-"subj": "国語・数学・英語から2教科（各200、計400）",
-"kt": "6教科8・9科目（950）",
+"subj": "国語・数学から1・英語（計400）",
+"kt": "7(6)教科8科目（950）",
 "eng": "",
-"note": "出典の表は国語・数学・英語が各200点、2教科400点"
+"note": "公式「実施教科・科目等」では個別は「国・数から1・英」（二次資料の「国・数・英から2」と異なる）。科目別配点は選抜要項から読み取れず合計400のみ確認",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "グローバル共創科学部 グローバル共創科学科（B方式 理系教科型）",
 "kubun": "一般",
 "name": "前期日程",
 "n": 6,
-"subj": "国語・数学・英語から2教科（各200、計400）",
+"subj": "国語・数学から1・英語（計400）",
 "kt": "6教科8科目（950）",
 "eng": "",
-"note": "出典の表は国語・数学・英語が各200点、2教科400点"
+"note": "公式「実施教科・科目等」では個別は「国・数から1・英」（二次資料の「国・数・英から2」と異なる）。科目別配点は選抜要項から読み取れず合計400のみ確認",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 },
 {
 "f": "グローバル共創科学部 グローバル共創科学科",
@@ -49390,20 +49473,15 @@
 "name": "後期日程",
 "n": 6,
 "subj": "小論文200",
-"kt": "6教科8・9科目（950点を600に換算）",
+"kt": "7(6)教科8科目（950点を600に換算）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
 }
 ],
-"note": "マナビジョン（2027年度入試情報・一般選抜ページ）で確認。公式未照合（大学公式の令和9年度選抜要項では未確認）。人文社会科学部 社会学科・言語文化学科・経済学科の後期日程は出典の読み取り範囲に無く未掲載。工学部の個別理科は出典の表記が不明確なため「物理・化学から選択」とした。推薦・総合型は省略。"
+"note": "大学公式の令和9年度入学者選抜に関する要項（2026年6月）と「一般選抜（前期日程・後期日程）の実施教科・科目等」で照合。科目名・共テ教科数は公式どおり、共テ配点合計と個別配点合計は全学科で公式と一致（教育学部 教育心理学専修の個別合計は公式の表の読み取りで400の可能性があり要確認）。科目別の内訳は人文社会科学部・工学部で公式と一致、教育・理・情報学部は合計のみ照合（内訳はマナビジョンの値）。人文社会科学部の社会学科・言語文化学科・経済学科は後期日程の募集なし（公式）。推薦・総合型は省略。"
 },
 "_src": {
-"subjects": {
-"u": [
-"https://manabi.benesse.ne.jp/daigaku/school/1255/nyushi/hoshiki/ippan/"
-],
-"d": "2026-11-28"
-},
 "schedule": {
 "u": [
 "https://www.shizuoka.ac.jp/nyushi/outline/schedule/"
@@ -49417,9 +49495,22 @@
 ],
 "d": "2026-12-05"
 },
+"subjects": {
+"u": [
+"https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf",
+"https://www.shizuoka.ac.jp/nyushi/outline/course/document/kamoku09i_1.pdf"
+],
+"d": "2026-12-06"
+},
+"eng": {
+"u": [
+"https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
+],
+"d": "2026-12-06"
+},
 "ratios": {
 "u": [
-"https://search.keinet.ne.jp/1230/general/exam_result"
+"https://www.shizuoka.ac.jp/nyushi/information/data/document/r08chousa.pdf"
 ],
 "d": "2026-12-06"
 }
@@ -127166,7 +127257,8 @@
 "https://passnavi.obunsha.co.jp/univ/1880/scholarship/",
 "https://manabi.benesse.ne.jp/daigaku/school/3109/nyushi/",
 "https://search.keinet.ne.jp/2109/recommend/exam_ao",
-"https://manabi.benesse.ne.jp/daigaku/school/3109/nyushi/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3109/nyushi/index.html",
+"https://search.keinet.ne.jp/2109/general/exam_result"
 ],
 "licenses": [
 "教員免許（中・高 社会・公民・地理歴史）",
@@ -127538,7 +127630,7 @@
 "money": "2026-11-08",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-06",
 "qtrend": "2026-11-07",
 "careers": "2026-11-15",
 "research": "2026-11-15",
@@ -127710,7 +127802,7 @@
 "note": "出願締切は各期の締切日（消印有効）。共創社会学部の例、学部・学科により実施期が異なる（Kei-Net）"
 }
 ],
-"note": "2026-12-05 マナビジョン（2027年度入試情報）で一般・共テ利用・給付型奨学生の出願期間・試験日・発表・手続を再確認（変更なし）。Kei-Net（2027年度入試）から総合型選抜の日程を追加。大学公式サイトは今回取得できず未照合。2026-12-06 マナビジョン（2027年度入試）で一般・共テ利用・給付型奨学生の出願締切・試験日・発表・手続を再確認（変更なし。出願開始 一般12/1・共テ12/9）。総合型の行と検定料は今回未照合。大学公式・Kei-Netは今回取得できず未確認"
+"note": "2026-12-05 マナビジョン（2027年度入試情報）で一般・共テ利用・給付型奨学生の出願期間・試験日・発表・手続を再確認（変更なし）。Kei-Net（2027年度入試）から総合型選抜の日程を追加。大学公式サイトは今回取得できず未照合。2026-12-06 マナビジョン（2027年度入試）で一般・共テ利用・給付型奨学生の出願締切・試験日・発表・手続を再確認（変更なし。出願開始 一般12/1・共テ12/9）。総合型の行と検定料は今回未照合。大学公式・Kei-Netは今回取得できず未確認 2026-12-07 Kei-Net（一般選抜の入試日程・総合型選抜）で一般・共テ利用の各期の出願締切・試験日・発表・手続、総合型選抜5方式（共創社会学部の例）の各期の締切・試験日・発表・手続を再確認（変更なし）。出願開始日・検定料はKei-Netに記載なく今回未照合。大学公式サイトは今回も取得できず未照合"
 },
 "money": {
 "year": "2026年度",
@@ -127871,7 +127963,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。受験者数が未判明のため、Kei-Netの倍率は志願者÷合格者で算出されたもの"
+"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。受験者数が未判明のため、Kei-Netの倍率は志願者÷合格者で算出されたもの。2026-12-07 Kei-Net（一般選抜 入試結果）で全行の2025・2026年の倍率を再確認（変更なし）"
 },
 "qtrend": {
 "years": "2027年度入試（Kei-Net掲載の個別試験構成）",
@@ -127952,7 +128044,14 @@
 "_src": {
 "schedule": {
 "u": [
-"https://manabi.benesse.ne.jp/daigaku/school/3109/nyushi/index.html"
+"https://search.keinet.ne.jp/2109/general/schedule",
+"https://search.keinet.ne.jp/2109/recommend/exam_ao"
+],
+"d": "2026-12-06"
+},
+"ratios": {
+"u": [
+"https://search.keinet.ne.jp/2109/general/exam_result"
 ],
 "d": "2026-12-06"
 }
@@ -128474,10 +128573,10 @@
 "url": "https://www.jinji.go.jp/saiyo/siken/sennmonnsyoku_kousotsu/kidai/kisyoudai.html"
 }
 ],
-"note": "2026-12-04 人事院の試験案内ページで受付期間・試験日・1次合格発表（12/4）・2次試験（12/11）・最終発表（2027/1/14、変更の可能性あり）に変更がないことを確認。"
+"note": "2026-12-04 人事院の試験案内ページで受付期間・試験日・1次合格発表（12/4）・2次試験（12/11）・最終発表（2027/1/14、変更の可能性あり）に変更がないことを確認。 2026-12-07 人事院の試験案内ページで受付期間（8/20〜9/7）・1次試験（10/24・25）・1次合格発表（12/4）・2次試験（12/11）・最終発表（2027/1/14、変更の可能性あり）を再確認（変更なし）。"
 },
 "_checked": {
-"schedule": "2026-12-04",
+"schedule": "2026-12-06",
 "money": "2026-11-08",
 "careers": "2026-11-15",
 "research": "2026-11-15",
@@ -128579,12 +128678,6 @@
 "note": "2026年度入試（2025年度試験）：申込者296人・1次受験者230人・1次合格者79人・2次受験者75人・最終合格者62人（人事院、令和8年1月15日時点）。2027年度入試（2026年度試験）は申込者285人・1次受験者234人・1次合格者53人（令和8年12月4日時点、最終合格は2027/1/14発表予定）。"
 },
 "_src": {
-"schedule": {
-"u": [
-"https://www.jinji.go.jp/saiyo/siken/sennmonnsyoku_kousotsu/kidai/kisyoudai.html"
-],
-"d": "2026-12-04"
-},
 "ratios": {
 "u": [
 "https://www.jinji.go.jp/content/000009521.pdf",
@@ -128592,6 +128685,12 @@
 "https://www.jinji.go.jp/saiyo/siken/sennmonnsyoku_kousotsu/kidai/kisyoudai.html"
 ],
 "d": "2026-12-04"
+},
+"schedule": {
+"u": [
+"https://www.jinji.go.jp/saiyo/siken/sennmonnsyoku_kousotsu/kidai/kisyoudai.html"
+],
+"d": "2026-12-06"
 }
 }
 },
@@ -223565,7 +223664,8 @@ null
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "research": "2026-11-21",
-"licenses": "2026-11-21"
+"licenses": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -223682,7 +223782,8 @@ null
 "https://passnavi.obunsha.co.jp/univ/4805/expense/",
 "https://manabi.benesse.ne.jp/daigaku/school/3821/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3821/gakubu/index.html",
-"https://manabi.benesse.ne.jp/daigaku/school/3821/syusyoku/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3821/syusyoku/index.html",
+"https://search.keinet.ne.jp/2656/outline/scholarship"
 ],
 "students": {
 "count": 343,
@@ -223697,7 +223798,53 @@ null
 "養護教諭一種（看護学科）",
 "看護師（受験資格）（看護学科）",
 "保健師（受験資格）（看護学科）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "フロンティア特待生Ⅰ",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間学費の一部（減免後の学費50万円）、1年（成績要件で継続可）",
+"timing": "入試時（一般選抜入試A日程）",
+"cond": "一般選抜入試A日程で各学科の指定教科を選択して受験し、成績順位上位10名以内。推薦奨学生制度以外と併用不可"
+},
+{
+"name": "フロンティア特待生Ⅱ",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間授業料の一部額（1年）",
+"timing": "入試時（A日程は出願時に申込み、他試験は合格発表時に申請）",
+"cond": "学力試験の成績優秀者（採用人数未定）。推薦奨学生制度以外と併用不可"
+},
+{
+"name": "親子・兄弟姉妹奨学金",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間施設設備費全額（1年）",
+"timing": "入学後",
+"cond": "本学卒業生の子・兄弟姉妹、または在学生の兄弟姉妹である入学生。該当者全員"
+},
+{
+"name": "社会的養護出身者特別奨学金",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間施設設備費全額（4年、年次継続審査あり）",
+"timing": "入学後",
+"cond": "児童養護施設の入所者・退所後1年以内の者、または里親等養育児童。該当者全員"
+}
+],
+"note": "（大学公式で未確認）河合塾 Kei-Net（2026年度実施情報）による。対象学部はページに記載が無いため全学部とした。「推薦奨学生」制度もあるが詳細は未掲載。大学公式の奨学金ページ（frontier-u.jp）と募集要項PDFは取得できなかった。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/2656/outline/scholarship"
+],
+"d": "2026-12-06"
+}
+}
 },
 "安田女子大学": {
 "faculties": [
@@ -224093,7 +224240,8 @@ null
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "research": "2026-11-21",
-"licenses": "2026-11-21"
+"licenses": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -224278,7 +224426,10 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3784/nyushi/gokaku-happyo/",
 "https://www.shujitsu.ac.jp/admissions_site/tokutai_payments.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3784/syusyoku/index.html",
-"https://manabi.benesse.ne.jp/daigaku/school/3784/gakubu/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3784/gakubu/index.html",
+"https://www.shujitsu.ac.jp/admissions_site/tokutai_petition.html",
+"https://www.shujitsu.ac.jp/admissions_site/tokutai.html",
+"https://search.keinet.ne.jp/2619/outline/scholarship"
 ],
 "students": {
 "count": 2869,
@@ -224319,7 +224470,126 @@ null
 "社会福祉主事（任用）（全学科（薬学科を除く））",
 "薬剤師（受験資格）（薬学科）",
 "危険物取扱者（甲種）（受験資格）（薬学科）"
-]
+],
+"scholar": {
+"year": "2027年度",
+"rows": [
+{
+"name": "総合50特待生",
+"kind": "減免",
+"target": "薬学部",
+"amount": "授業料50％免除（年84万円×6年＝504万円）",
+"timing": "入試時（総合型選抜・基礎学力型）",
+"cond": "成績上位者5名以内"
+},
+{
+"name": "推薦50特待生",
+"kind": "減免",
+"target": "薬学部",
+"amount": "授業料50％免除（年84万円×6年＝504万円）",
+"timing": "入試時（学校推薦選抜・基礎学力型、特別推薦選抜）",
+"cond": "成績上位者10名"
+},
+{
+"name": "一般100特待生",
+"kind": "減免",
+"target": "薬学部",
+"amount": "授業料・入学金100％免除（6年で1,018万円）",
+"timing": "入試時（一般選抜）",
+"cond": "得点率85％以上（人数制限なし）"
+},
+{
+"name": "一般70特待生",
+"kind": "減免",
+"target": "薬学部",
+"amount": "授業料・入学金70％免除（6年で712.6万円）",
+"timing": "入試時（一般選抜）",
+"cond": "得点率80％以上85％未満（人数制限なし）"
+},
+{
+"name": "一般50特待生",
+"kind": "減免",
+"target": "薬学部",
+"amount": "授業料50％免除（6年で504万円）",
+"timing": "入試時（一般選抜）",
+"cond": "得点率60％以上80％未満（人数制限なし）"
+},
+{
+"name": "共テ100特待生",
+"kind": "減免",
+"target": "薬学部",
+"amount": "授業料・入学金100％免除（6年で1,018万円）",
+"timing": "入試時（共通テスト利用選抜A）",
+"cond": "得点率80％以上（人数制限なし）"
+},
+{
+"name": "共テ70特待生",
+"kind": "減免",
+"target": "薬学部",
+"amount": "授業料・入学金70％免除（6年で712.6万円）",
+"timing": "入試時（共通テスト利用選抜A）",
+"cond": "得点率70％以上80％未満（人数制限なし）"
+},
+{
+"name": "共テ50特待生",
+"kind": "減免",
+"target": "薬学部",
+"amount": "授業料50％免除（6年で504万円）",
+"timing": "入試時（共通テスト利用選抜A）",
+"cond": "得点率60％以上70％未満（人数制限なし）"
+},
+{
+"name": "A特待生",
+"kind": "減免",
+"target": "人文科学部",
+"amount": "授業料減免 年28.5万円×4年（114万円）",
+"timing": "入試時（一般選抜 2月1日・2日）",
+"cond": "各学科の成績上位5名。進級単位の修得と卒業要件科目平均80点以上または学科同学年上位20位以内で継続"
+},
+{
+"name": "A特待生",
+"kind": "減免",
+"target": "教育学部・心理学部・経営学部",
+"amount": "授業料減免（金額は公式ページの表で確認できず）",
+"timing": "入試時（一般選抜 2月1日・2日）",
+"cond": "経営学部は成績上位者10名。教育学部・心理学部は全科目平均80点以上で継続"
+},
+{
+"name": "経済修学支援奨学金",
+"kind": "減免",
+"target": "人文科学部・教育学部・心理学部・経営学部・薬学部",
+"amount": "薬学部76万5,000円、他学部28万5,000円（半期・原則1回）",
+"timing": "在学中（1月・6月に申込み、新入生は後期から）",
+"cond": "入学後の家計急変で納付が困難、学外奨学金を申請中・貸与中、成績中位以上。若干名"
+},
+{
+"name": "海外留学支援奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "30万円以内",
+"timing": "在学中",
+"cond": "成績中位程度以上。若干名"
+},
+{
+"name": "学術・文化・スポーツ奨励金",
+"kind": "給付",
+"target": "全学部",
+"amount": "助成対象経費の半額以内（上限10万円）",
+"timing": "在学中（5月・10月）",
+"cond": "学術研究・文化活動・スポーツ活動で優秀な成果が見込まれること"
+}
+],
+"note": "特待生（薬学部の8種・A特待生）は大学公式「2027年度授業料・入学金減免の特待生制度」による。薬学部特待生は専門必修科目平均80点以上または同学年上位1/3以内などで継続審査。経済修学支援奨学金・海外留学支援奨学金・学術・文化・スポーツ奨励金は河合塾 Kei-Net（2026年度）による（大学公式で未確認）。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://www.shujitsu.ac.jp/admissions_site/tokutai_petition.html",
+"https://search.keinet.ne.jp/2619/outline/scholarship"
+],
+"d": "2026-12-06"
+}
+}
 },
 "山口学芸大学": {
 "faculties": [
@@ -224339,7 +224609,8 @@ null
 "founded": "2026-11-09",
 "money": "2026-11-10",
 "research": "2026-11-21",
-"licenses": "2026-11-21"
+"licenses": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -224461,7 +224732,9 @@ null
 "https://passnavi.obunsha.co.jp/univ/4834/schedule/",
 "https://manabi.benesse.ne.jp/daigaku/school/3822/nyushi/hoshiki/ippan/",
 "https://manabi.benesse.ne.jp/daigaku/school/3822/syusyoku/",
-"https://manabi.benesse.ne.jp/daigaku/school/3822/gakubu/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3822/gakubu/index.html",
+"https://www.y-gakugei.ac.jp/admission/scholarship/",
+"https://search.keinet.ne.jp/2657/outline/scholarship"
 ],
 "students": {
 "count": 313,
@@ -224500,7 +224773,61 @@ null
 "特別支援教諭（病弱）一種（教育学科）",
 "社会福祉主事（任用）（教育学科）",
 "保育士（教育学科）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "兄弟姉妹特別奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "12万5,000円（入学金の1/2相当、1回）",
+"timing": "入学後",
+"cond": "兄弟姉妹が本学の卒業生または在学生で、現役で入学した者（3年次編入を除く）"
+},
+{
+"name": "隣接県特別奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "12万5,000円（入学金の1/2相当、1回）",
+"timing": "入学後",
+"cond": "受験時に島根・広島・愛媛・福岡・大分県に居住し同県内の高校に在籍、現役で入学した者"
+},
+{
+"name": "一人暮らし応援奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "20万円（1回）",
+"timing": "入学後",
+"cond": "新入生（3年次編入含む）で、通学のため新たに家賃を伴う賃貸借契約を結び自宅外から通学する者"
+},
+{
+"name": "連携校特別奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "12万5,000円（入学金の1/2相当、1回）",
+"timing": "入学後",
+"cond": "高大連携協定校（華陵・防府西・宇部中央・聖光・野田学園・山口中村学園の6校）を卒業し、総合型選抜または学校推薦型選抜で現役入学した者"
+},
+{
+"name": "予約制特別奨学金（大学院進学希望者向け）",
+"kind": "給付",
+"target": "全学部",
+"amount": "学納金の半額相当（本学大学院進学後）",
+"timing": "在学中（卒業見込み時に申請）",
+"cond": "本学大学院教育学研究科へ進学を希望し、在学中の成績が優秀な者。学部長推薦書などで選考"
+}
+],
+"note": "大学公式「奨学金・経済支援」による。兄弟姉妹・隣接県・一人暮らし応援・連携校の4つは併用可。特待生制度・学費減免制度の記載は無い。Kei-Net（2026年度）の記載（一人暮らし20万円、隣接県・兄弟姉妹12万5,000円）とも一致。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://www.y-gakugei.ac.jp/admission/scholarship/"
+],
+"d": "2026-12-06"
+}
+}
 },
 "山陽学園大学": {
 "faculties": [
@@ -224522,7 +224849,8 @@ null
 "founded": "2026-11-09",
 "research": "2026-11-21",
 "licenses": "2026-11-21",
-"difficulty": "2026-11-21"
+"difficulty": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -224684,7 +225012,9 @@ null
 "https://www.sguc.ac.jp/admission/fees/",
 "https://www.sguc.ac.jp/_cms/wp-content/uploads/2026/05/guideline-for-application_2027.pdf",
 "https://search.keinet.ne.jp/2622/outline/licential",
-"https://search.keinet.ne.jp/2622/general/border_rate"
+"https://search.keinet.ne.jp/2622/general/border_rate",
+"https://www.sguc.ac.jp/student/feessupport/",
+"https://search.keinet.ne.jp/2622/outline/scholarship"
 ],
 "students": {
 "count": 722,
@@ -224715,6 +225045,165 @@ null
 "hensachi": "BF",
 "kyotei": "45%〜59%",
 "year": "2027年度入試用"
+},
+"scholar": {
+"year": "2027年度",
+"rows": [
+{
+"name": "特別奨学生（新入生）",
+"kind": "給付",
+"target": "全学部",
+"amount": "看護学部 年80万円または40万円／総合人間学部・地域経営学部 年50万円または25万円（1年）",
+"timing": "入試時（学校推薦型選抜・指定校制、一般選抜Ⅰ期、共通テスト利用Ⅰ期）",
+"cond": "特別奨学生を希望し、調査書の成績が優秀で人物良好な者（指定校制は小論文試験を受験）。各区分若干名"
+},
+{
+"name": "在学生対象特別奨学生",
+"kind": "給付",
+"target": "全学部",
+"amount": "看護学部 年80万円または40万円／総合人間学部・地域経営学部 年50万円または25万円（1年）",
+"timing": "在学中（2〜4年次）",
+"cond": "前年度の成績が特に優秀で人物良好な者"
+},
+{
+"name": "看護学部特待生",
+"kind": "給付",
+"target": "看護学部",
+"amount": "年145万円（4年、年度ごとに可否決定）",
+"timing": "入試時（一般選抜Ⅰ期）",
+"cond": "一般選抜Ⅰ期の成績が特に優秀で人物に優れた者。1名"
+},
+{
+"name": "沖縄等遠隔地からの入学者（入学金）",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金免除",
+"timing": "入試時（入学時）",
+"cond": "沖縄等遠隔地からの入学者。該当者全員"
+},
+{
+"name": "沖縄等遠隔地学生支援奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "看護学部 年40万円／総合人間学部・地域経営学部 年25万円（4年、年度ごとに可否決定）",
+"timing": "入学時",
+"cond": "沖縄県全域・他都道府県の離島部出身者で、学力・人物ともに優秀な者"
+},
+{
+"name": "英語資格特待生",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料から年10万円減額（原則4年、成績で年度ごとに可否決定）",
+"timing": "入試時（入学前の資格）／在学中（入学後に取得）",
+"cond": "英検2級相当以上"
+},
+{
+"name": "英語資格 支給（TOEIC・英検準1級）",
+"kind": "給付",
+"target": "全学部",
+"amount": "TOEIC L&R 670点以上 7万円／英検準1級相当以上 10万円",
+"timing": "在学中（取得時に1度）",
+"cond": "在学中に所定のスコア・級を取得"
+},
+{
+"name": "情報・数学系資格特待生",
+"kind": "減免",
+"target": "総合人間学部 ビジネス心理学科",
+"amount": "基本・応用情報技術者 入学金免除／ITパスポート・数学検定2級以上 10万円減額",
+"timing": "入試時（入学時）",
+"cond": "所定の情報・数学系資格を有する者"
+},
+{
+"name": "商業・工業・農業系資格特待生",
+"kind": "減免",
+"target": "地域経営学部",
+"amount": "入学金から10万円減額",
+"timing": "入試時（入学時）",
+"cond": "所定の商業・工業・農業系の資格を有する者"
+},
+{
+"name": "スポーツ・文化活動入学者",
+"kind": "減免",
+"target": "総合人間学部・地域経営学部",
+"amount": "10万円減額",
+"timing": "入試時（入学区分による）",
+"cond": "スポーツ・文化活動の入学区分で入学した者"
+},
+{
+"name": "社会人特別選抜（30歳以上）",
+"kind": "減免",
+"target": "看護学部",
+"amount": "10万円減額＋授業料40万円減額",
+"timing": "入試時（社会人特別選抜）",
+"cond": "入学時30歳以上"
+},
+{
+"name": "社会人特別選抜（30歳以上）",
+"kind": "減免",
+"target": "総合人間学部・地域経営学部",
+"amount": "10万円減額＋授業料30万円減額",
+"timing": "入試時（社会人特別選抜）",
+"cond": "入学時30歳以上"
+},
+{
+"name": "兄弟姉妹入学（同時在籍）",
+"kind": "減免",
+"target": "看護学部",
+"amount": "26万円減額",
+"timing": "入学時",
+"cond": "学園に在籍する兄弟姉妹と同時に在籍する場合"
+},
+{
+"name": "兄弟姉妹入学（同時在籍）",
+"kind": "減免",
+"target": "総合人間学部・地域経営学部",
+"amount": "16万円減額",
+"timing": "入学時",
+"cond": "学園に在籍する兄弟姉妹と同時に在籍する場合"
+},
+{
+"name": "山陽学園大学・短期大学出身者",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金免除",
+"timing": "入学時",
+"cond": "本学・本学短期大学の出身者"
+},
+{
+"name": "山陽学園卒業者の子女",
+"kind": "減免",
+"target": "全学部",
+"amount": "10万円減額（入学後に申請）",
+"timing": "入学後",
+"cond": "山陽学園卒業者の子女"
+},
+{
+"name": "山陽学園大学・山陽学園短期大学協助会奨学金",
+"kind": "貸与",
+"target": "全学部",
+"amount": "月4万円まで（無利子、卒業後10年以内に返還）",
+"timing": "在学中（随時募集）",
+"cond": "経済的理由により修学が困難と認められた者"
+},
+{
+"name": "外国人留学生学習奨励費",
+"kind": "給付",
+"target": "全学部",
+"amount": "月4万8,000円（1年）",
+"timing": "在学中",
+"cond": "私費外国人留学生（在留資格「留学」）。前年度の成績等で選考"
+}
+],
+"note": "大学公式「学費サポート」（入学前の資格による特待生は2027年度入学生対象）による。公式ページの表は列が崩れており、特別奨学生・遠隔地奨学金の学部別の金額の対応は河合塾 Kei-Net（2026年度）で補った（公式では25万〜145万円の金額を確認）。英語資格・商業系の減額が授業料か入学金かは Kei-Net の記載による。Kei-Net は学部名を「地域マネジメント学部」と記載、公式は「地域経営学部」。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://www.sguc.ac.jp/student/feessupport/",
+"https://search.keinet.ne.jp/2622/outline/scholarship"
+],
+"d": "2026-12-06"
+}
 }
 },
 "岡山医療専門職大学": {
@@ -224733,7 +225222,8 @@ null
 "_via": "2026-11-07",
 "money": "2026-11-10",
 "research": "2026-11-21",
-"licenses": "2026-11-21"
+"licenses": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -224845,7 +225335,8 @@ null
 "https://opu.ac.jp/fixednumber/",
 "https://manabi.benesse.ne.jp/daigaku/school/3790/",
 "https://manabi.benesse.ne.jp/daigaku/school/3790/gakubu/index.html",
-"https://manabi.benesse.ne.jp/daigaku/school/3790/syusyoku/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3790/syusyoku/index.html",
+"https://search.keinet.ne.jp/2601/outline/scholarship"
 ],
 "money": {
 "year": "2025年度以降入学生",
@@ -224870,7 +225361,76 @@ null
 "licenses": [
 "理学療法士（受験資格）（理学療法学科）",
 "作業療法士（受験資格）（作業療法学科）"
-]
+],
+"scholar": {
+"year": "2026年度（金額は Kei-Net 2026年度）",
+"rows": [
+{
+"name": "本山学園特待生制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "ランクS 年90万円／A 年60万円／B 年30万円（1年間）（金額は大学公式で未確認）",
+"timing": "入試時（特待生チャレンジ試験・一般選抜(1次)の成績）",
+"cond": "総合型・学校推薦型合格者は特待生チャレンジ試験の成績上位者（S・Aは得点率80%以上）。学校推薦型合格者と一般選抜(1次)はランクBのみ",
+"url": "https://opu.ac.jp/support/"
+},
+{
+"name": "成績優秀者奨学金",
+"kind": "給付",
+"target": "全学部（2〜4年次）",
+"amount": "",
+"timing": "在学中",
+"cond": "前年度の年間成績上位者をGPAで選考（ランクSは学業成績評価が全てS以上）。未来発進奨学金と併用可",
+"url": "https://opu.ac.jp/support/"
+},
+{
+"name": "未来発進奨学金〈岡山一人暮らし新生活スタートアップ応援制度〉",
+"kind": "給付",
+"target": "全学部",
+"amount": "年16.5万円（最長4年）（金額は大学公式で未確認）",
+"timing": "入学後（入学時申請限定）",
+"cond": "入学年度4月上旬までに岡山市内で一人暮らし。OC・説明会等への参加と面接等で学ぶ意欲を示した人。未来発進の他制度と併用不可",
+"url": "https://opu.ac.jp/support/"
+},
+{
+"name": "未来発進奨学金〈ふるさと岡山就学支援制度〉",
+"kind": "給付",
+"target": "全学部",
+"amount": "年10万円（最長4年）（金額は大学公式で未確認）",
+"timing": "入学後（入学時申請限定）",
+"cond": "入学年度4月1日時点で岡山県内在住、卒業後に県内就職を目指す。未来発進の他制度と併用不可",
+"url": "https://opu.ac.jp/support/"
+},
+{
+"name": "未来発進奨学金〈遠距離からの通学応援制度〉",
+"kind": "給付",
+"target": "全学部",
+"amount": "年10万円（最長4年）（金額は大学公式で未確認）",
+"timing": "入学後（入学時申請限定）",
+"cond": "岡山県外または大学が定める県内遠隔地域（新見市・井原市・高梁市など14市町村）から通学。未来発進の他制度と併用不可",
+"url": "https://opu.ac.jp/support/"
+},
+{
+"name": "親族割引奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "",
+"timing": "入学後",
+"cond": "親子・兄弟姉妹が本山学園グループ校に在籍・卒業、または同時入学（2人目から）。特待生制度と併用可",
+"url": "https://opu.ac.jp/support/"
+}
+],
+"note": "制度名・条件は大学公式（学費・奨学金ページ）で確認。公式ページの金額は画像のため読めず、金額は Kei-Net（2026年度、旺文社提供）の値（大学公式で未確認）。親族割引奨学金の金額は不明。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://opu.ac.jp/support/",
+"https://search.keinet.ne.jp/2601/outline/scholarship"
+],
+"d": "2026-12-06"
+}
+}
 },
 "岡山商科大学": {
 "faculties": [
@@ -225361,7 +225921,8 @@ null
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "research": "2026-11-21",
-"licenses": "2026-11-21"
+"licenses": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -225516,7 +226077,8 @@ null
 "https://www.fuksi-kagk-u.ac.jp/campuslife/fee.html",
 "https://www.fuksi-kagk-u.ac.jp/nyushi/nyugaku/center.html",
 "https://search.keinet.ne.jp/2546/outline/licential",
-"https://search.keinet.ne.jp/2546/outline/department"
+"https://search.keinet.ne.jp/2546/outline/department",
+"https://www.fuksi-kagk-u.ac.jp/campuslife/scholarship.html"
 ],
 "students": {
 "count": 1846,
@@ -225552,7 +226114,84 @@ null
 "栄養士（福祉栄養学科）",
 "フードスペシャリスト（福祉栄養学科）",
 "社会福祉主事（全学科）"
-]
+],
+"scholar": {
+"year": "2027年度",
+"rows": [
+{
+"name": "遠隔地学生奨学金（予約制）",
+"kind": "給付",
+"target": "全学部",
+"amount": "月3万円（原則最長4年、2年次以降は修得単位で継続審査）、全期で50名",
+"timing": "入学前予約（2026年6月〜2027年3月の4期に申請、合否に影響なし）",
+"cond": "保護者が指定地域に居住し入学後は下宿・女子寮に入る、調査書の学習成績の状況3.0以上、家計基準（給与・年金収入800万円未満など）",
+"url": "https://www.fuksi-kagk-u.ac.jp/campuslife/scholarship.html"
+},
+{
+"name": "学校推薦型選抜（課外活動）奨学金",
+"kind": "給付",
+"target": "全学部（リハビリテーション学科は対象外）",
+"amount": "30万円／20万円／10万円（競技成績による）",
+"timing": "入試時（学校推薦型選抜（課外活動））",
+"cond": "ハンドボール・吹奏楽・女子バレーボールの大会実績、調査書3.0以上、校長推薦、入学後1年次から入部し継続。玉手山学園ファミリー入学時奨学金と併用不可",
+"url": "https://www.fuksi-kagk-u.ac.jp/campuslife/scholarship.html"
+},
+{
+"name": "学校推薦型選抜（指定校）奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "高校により異なる",
+"timing": "入試時（学校推薦型選抜（指定校））",
+"cond": "対象・基準は在籍高校により異なる（高校に確認）",
+"url": "https://www.fuksi-kagk-u.ac.jp/campuslife/scholarship.html"
+},
+{
+"name": "関西福祉科学大学同窓会「夢と志」奨学金〈予約制〉",
+"kind": "給付",
+"target": "全学部（全入試）",
+"amount": "",
+"timing": "入学前予約（4・5月のオープンキャンパスで面接）",
+"cond": "同窓会による面接と書類で選考、予定10名に達し次第締切",
+"url": "https://www.fuksi-kagk-u.ac.jp/campuslife/scholarship.html"
+},
+{
+"name": "玉手山学園ファミリー入学時奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "10万円",
+"timing": "入学後（申告）",
+"cond": "玉手山学園の高校・短大卒業者（1年以内）、在学生・卒業生の親子・孫・兄弟姉妹、兄弟姉妹の同時入学など",
+"url": "https://www.fuksi-kagk-u.ac.jp/campuslife/scholarship.html"
+},
+{
+"name": "関西福祉科学大学修学資金",
+"kind": "貸与",
+"target": "全学部",
+"amount": "無利子",
+"timing": "在学中",
+"cond": "学業・人物ともに優秀で、家計急変により修学が困難な学生",
+"url": "https://www.fuksi-kagk-u.ac.jp/campuslife/scholarship.html"
+},
+{
+"name": "関西福祉科学大学教育後援会奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "",
+"timing": "在学中",
+"cond": "修学意欲があり、家計急変により修学が困難な学生",
+"url": "https://www.fuksi-kagk-u.ac.jp/campuslife/scholarship.html"
+}
+],
+"note": "大学公式の奨学金制度ページで確認。「夢と志」奨学金・教育後援会奨学金の金額、指定校奨学金・夢と志の給付/減免の別は公式ページに明記なし（給付として記載、要確認）。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://www.fuksi-kagk-u.ac.jp/campuslife/scholarship.html"
+],
+"d": "2026-12-06"
+}
+}
 },
 "阪南大学": {
 "faculties": [
@@ -225575,7 +226214,8 @@ null
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "research": "2026-11-21",
-"licenses": "2026-11-21"
+"licenses": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -225711,7 +226351,9 @@ null
 "https://www.hannan-u.ac.jp/corp/st9plj0000001nq7.html",
 "https://www.hannan-u.ac.jp/entrance/information/2026/b4uvf80000002ggs-att/ihm6cm00000010vb.pdf",
 "https://search.keinet.ne.jp/2543/outline/department",
-"https://search.keinet.ne.jp/2543/outline/licential"
+"https://search.keinet.ne.jp/2543/outline/licential",
+"https://www.hannan-u.ac.jp/entrance/about/expenses.html",
+"https://www.hannan-u.ac.jp/support/mrrf43000001pkcd.html"
 ],
 "students": {
 "count": 4448,
@@ -225736,7 +226378,58 @@ null
 "学校図書館司書教諭一種（全学科）",
 "司書（全学科）",
 "学芸員（全学科）"
-]
+],
+"scholar": {
+"year": "",
+"rows": [
+{
+"name": "遠隔地出身学生援助奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "1年次 年40万円（70名）、2年次以上 年24万円（4年間で最大112万円）",
+"timing": "在学中（毎年出願可）",
+"cond": "実家最寄り駅から電車で概ね片道3時間以上で下宿、JASSO第一種奨学金の貸与を受けている。1年次は調査書4.0以上、2年次以上は所定単位とGPA2.7以上",
+"url": "https://www.hannan-u.ac.jp/entrance/about/expenses.html"
+},
+{
+"name": "学部成績優秀者奨学金",
+"kind": "給付",
+"target": "全学部（2〜4年次）",
+"amount": "年40万円（各学科・学年の首位15名）／年20万円（成績上位63名）",
+"timing": "在学中",
+"cond": "前年度GPA3.5以上、所定単位（2年40・3年80・4年120単位）を修得、前年度30単位以上修得",
+"url": "https://www.hannan-u.ac.jp/support/mrrf43000001pkcd.html"
+},
+{
+"name": "後援会給付奨学金 学部奨励金",
+"kind": "給付",
+"target": "全学部（2〜4年次）",
+"amount": "年3万〜40万円",
+"timing": "在学中",
+"cond": "各学部・学科が人物優秀と選考した学生",
+"url": "https://www.hannan-u.ac.jp/support/mrrf43000001pkcd.html"
+},
+{
+"name": "後援会給付奨学金 クラブ奨学金",
+"kind": "給付",
+"target": "全学部（1〜4年次）",
+"amount": "年40万円（A）／年20万円（B）、全学年で16名",
+"timing": "在学中",
+"cond": "体育・文化活動で優秀な実績があり今後も活躍が期待でき、学業成績・人物とも良好なクラブ所属学生",
+"url": "https://www.hannan-u.ac.jp/support/mrrf43000001pkcd.html"
+}
+],
+"note": "大学公式ページで確認（年度表記なし、内容は変更の可能性ありと記載）。入試成績による給付型奨学金（併願制・専願制）と指定資格取得者奨学金は公式ページ https://www.hannan-u.ac.jp/entrance/exam/scholarship.html にあるが表が画像のため内容未取得。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://www.hannan-u.ac.jp/entrance/about/expenses.html",
+"https://www.hannan-u.ac.jp/support/mrrf43000001pkcd.html"
+],
+"d": "2026-12-06"
+}
+}
 },
 "高野山大学": {
 "faculties": [
@@ -225753,7 +226446,8 @@ null
 "schedule": "2026-11-10",
 "money": "2026-11-10",
 "research": "2026-11-21",
-"licenses": "2026-11-21"
+"licenses": "2026-11-21",
+"methods": "2026-12-06"
 },
 "departments": [
 {
@@ -225883,7 +226577,58 @@ null
 "高野山金剛峯寺・高野山大学書道師範",
 "社会福祉主事任用資格",
 "認定心理士"
-]
+],
+"methods": {
+"year": "2027年度入試",
+"list": [
+{
+"kubun": "総合型",
+"name": "総合型選抜（一般・寺院後継）Ⅰ〜Ⅲ期",
+"content": "事前課題（論述＋口頭試問100）・自己アピール書（50）・調査書（50）・面接（50、オンライン可）",
+"req": "事前説明会への参加が必要",
+"kyotsu": "課さない",
+"note": "試験日 Ⅰ期10/17・Ⅱ期12/5・Ⅲ期2/2。総合型全体で30名",
+"url": "https://www.koyasan-u.ac.jp/pdf/2027%E5%B9%B4%E5%BA%A6%E5%AF%86%E6%95%99%E5%AD%A6%E7%A7%91%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（書道）Ⅰ〜Ⅲ期",
+"content": "書道実技（100、120分）・面接・調査書",
+"req": "芸術(書道)の評定平均4.0以上、毛筆書写検定2級以上、書道コンクール入賞のいずれか",
+"kyotsu": "課さない",
+"note": "",
+"url": "https://www.koyasan-u.ac.jp/pdf/2027%E5%B9%B4%E5%BA%A6%E5%AF%86%E6%95%99%E5%AD%A6%E7%A7%91%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（併設校・指定校）",
+"content": "在籍高校経由（詳細は高校に届く要項）",
+"req": "",
+"kyotsu": "課さない",
+"note": "試験日11/22。公募推薦は実施なし",
+"url": "https://www.koyasan-u.ac.jp/pdf/2027%E5%B9%B4%E5%BA%A6%E5%AF%86%E6%95%99%E5%AD%A6%E7%A7%91%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf"
+},
+{
+"kubun": "一般",
+"name": "一般選抜Ⅰ〜Ⅲ期",
+"kyotsu": "課さない",
+"niji": "国語（現代の国語・言語文化、古文・漢文を除く、50分100点）＋調査書（50点）",
+"haiten": "個別試験のみ（国語100・調査書50）",
+"note": "試験日 Ⅰ期2/2（高野山・東京・河内長野）・Ⅱ期3/6・Ⅲ期3/20。募集20名",
+"url": "https://www.koyasan-u.ac.jp/pdf/2027%E5%B9%B4%E5%BA%A6%E5%AF%86%E6%95%99%E5%AD%A6%E7%A7%91%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf"
+}
+],
+"summary": "密教学科は共通テストを使わない。総合型（事前課題・面接、書道は実技）と国語1科目の一般選抜がそれぞれ3回。推薦は併設校・指定校のみ。",
+"note": "2027年度学生募集要項（文学部密教学科）による。教育学科は2027年度の要項に掲載なし（公式の教育学科入試ページは2022年度の内容のまま）。ほかに社会人・留学生・編入学選抜あり。"
+},
+"_src": {
+"methods": {
+"u": [
+"https://www.koyasan-u.ac.jp/pdf/2027%E5%B9%B4%E5%BA%A6%E5%AF%86%E6%95%99%E5%AD%A6%E7%A7%91%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf"
+],
+"d": "2026-12-06"
+}
+}
 },
 "龍谷大学": {
 "faculties": [
