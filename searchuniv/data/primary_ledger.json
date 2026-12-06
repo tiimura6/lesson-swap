@@ -879,18 +879,22 @@
    "pages": {
     "admission": "https://www.kanazawa-u.ac.jp/adm",
     "yoko": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/07/2027_r9_nyugakusyasenbatsuyoko.pdf",
-    "result": "",
+    "result": "https://www.kanazawa-u.ac.jp/admission/data/",
     "boshuyoko_list": "https://www.kanazawa-u.ac.jp/admission/boshuyoko",
     "ippan": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
     "kugs": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf",
     "chozen": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/09/R9tokubetsu_boshuyoko_chozen.pdf",
     "joshi": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/09/R9tokubetsu_boshuyoko_joshi.pdf",
-    "payment": "https://www.kanazawa-u.ac.jp/university/jyouhoukoukai/gyoumu/payment/"
+    "payment": "https://www.kanazawa-u.ac.jp/university/jyouhoukoukai/gyoumu/payment/",
+    "schedule": "https://www.kanazawa-u.ac.jp/admission/schedule/",
+    "scholar": "https://www.kanazawa-u.ac.jp/students/economic/special_support/",
+    "oc": "https://examination.w3.kanazawa-u.ac.jp/event/"
    },
    "wait": {
-    "ratios": "入試結果のページは今回見つからず（募集要項ページにリンクなし）。2027年度入試の結果は入試後"
+    "ratios": "入試結果のページは今回見つからず（募集要項ページにリンクなし）。2027年度入試の結果は入試後",
+    "oc": "2027年度のオープンキャンパス日程は未発表（公式に公表時期の記載なし）"
    },
-   "note": "2026-12-06：money 公式（一般選抜募集要項・学則別表）で確認。schedule は一般前期・KUGS推薦/総合型を公式で確認（総合型Ⅱ・医学類1次・超然は未確認）。methods は配点・経済推薦Ⅰを公式で追加（人間社会学域の学類別は未照合）。eng は一般前期7試験を公式で確認。選抜要項PDF（yoko）は開けず"
+   "note": "2026-12-06：money 公式（一般選抜募集要項・学則別表）で確認。schedule は一般前期・KUGS推薦/総合型を公式で確認（総合型Ⅱ・医学類1次・超然は未確認）。methods は配点・経済推薦Ⅰを公式で追加（人間社会学域の学類別は未照合）。eng は一般前期7試験を公式で確認。選抜要項PDF（yoko）は開けず ／2026-12-06（2回目）：schedule 総合型Ⅱ・医学類1次・超然・女子枠を公式日程ページで確認、methods KUGS総合型Ⅱ・超然を選抜要項で修正、eng 国際学類総合型Ⅰ、scholar 独自奨学制度6件を公式で追加、oc 公式で同内容を確認。subjects 未着手"
   },
   {
    "name": "信州大学",
@@ -902,9 +906,12 @@
     "sougou_suisen": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09Download_yoko_sougousuisen.pdf",
     "suisen_igaku": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09Download_yoko_suisen_igaku.pdf",
     "tuition": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html",
-    "science_ippan": "https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html"
+    "science_ippan": "https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html",
+    "yoko_suisen": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09gakuseiboshuyoko_sougousuisen.pdf",
+    "result_r08": "https://www.shinshu-u.ac.jp/ad_portal/past-selection/R08toukei1_1.pdf",
+    "scholar": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/27_youkou.pdf"
    },
-   "note": "2026-12-06：money 公式（入試ポータル 入学料・授業料）で確認。schedule は理学部の一般選抜ページで前期・後期を確認（推薦・2/26実施学部・検定料は未確認）。一般選抜募集要項の全文PDFのリンクは見つからず。選抜要項PDF（yoko）は開けず"
+   "note": "2026-12-06：money 公式（入試ポータル 入学料・授業料）で確認。schedule は理学部の一般選抜ページで前期・後期を確認（推薦・2/26実施学部・検定料は未確認）。一般選抜募集要項の全文PDFのリンクは見つからず。選抜要項PDF（yoko）は開けず ／2026-12-06（2回目）：schedule 前期・推薦・総合型、methods 推薦・総合型4行、scholar 入学サポート奨学金を公式で確認。ratios は公式PDF（R08toukei1_1）の表が崩れて読めず、subjects 未着手"
   },
   {
    "name": "静岡大学",

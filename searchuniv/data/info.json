@@ -44305,7 +44305,10 @@
 "https://www.kanazawa-u.ac.jp/admission/boshuyoko",
 "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
 "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf",
-"https://www.kanazawa-u.ac.jp/university/jyouhoukoukai/gyoumu/payment/"
+"https://www.kanazawa-u.ac.jp/university/jyouhoukoukai/gyoumu/payment/",
+"https://www.kanazawa-u.ac.jp/admission/schedule/",
+"https://www.kanazawa-u.ac.jp/students/economic/special_support/",
+"https://examination.w3.kanazawa-u.ac.jp/event/"
 ],
 "kyotsu": {
 "kamoku": "多くの学類は文型・理型、文系一括は2〜3教科3〜4科目、理系一括は2教科3科目",
@@ -44379,22 +44382,24 @@
 {
 "kubun": "総合型",
 "name": "KUGS総合型Ⅱ・女子枠・地域枠（共テあり）",
-"content": "書類・面接（一部プレゼン）＋共通テスト",
-"req": "卒後2年以内・専願・活動歴。地域創造は評定3.5以上。女子枠は女子のみ",
-"kyotsu": "課す（3教科3科目〜6教科8科目）",
-"note": "人文・法・学校教育・地域創造・理工学域の各学類など。デジタル人材選抜Ⅱ（スマート創成科学類・電子情報通信学類情報通信コース）・防災・復興人材選抜Ⅱもある（KUGS要項）。女子枠は今回未照合"
+"content": "出願書類（調査書・志願理由書・活動報告書等）と高大接続プログラム課題を参考に口述試験（多くの学類でプレゼンテーションを含む）＋共通テストの総合評価",
+"req": "KUGS高大接続プログラムでの出願認定、グローバルサイエンスキャンパス等の修了、科目等履修生制度での1単位以上の修得のいずれか（出願資格）。出願要件は学類により異なる。女子枠は女子のみ",
+"kyotsu": "課す（学類により異なる。例：人文3教科3科目／法4教科5科目／融合学域6教科7科目／美術2教科2科目）",
+"note": "人文・法・学校教育・地域創造・理工学域・融合学域の各学類など。デジタル人材選抜Ⅱ（スマート創成科学類・電子情報通信学類）・防災・復興人材選抜Ⅱもある。女子枠特別入試は理工学域6学類で実施（詳細の要件は未照合）",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/07/2027_r9_nyugakusyasenbatsuyoko.pdf"
 },
 {
 "kubun": "総合型",
 "name": "超然特別入試",
-"content": "面接・プレゼン（一部小論文）",
-"req": "専願・活動歴（科学オリンピック等の実績）",
-"kyotsu": "課さない",
-"note": "多くの学類で実施"
+"content": "口述試験（プレゼンテーションを含む）と出願書類による多面的・総合的評価",
+"req": "A-lympiad選抜は数学、超然文学選抜は文学に特異な才能と社会的課題に取り組む意欲がある人。一部学類で「日本数学A-lympiad」の受賞を参考にする",
+"kyotsu": "A-lympiad選抜Ⅰ・超然文学選抜は課さない／A-lympiad選抜Ⅱ（医学類・保健学類）は課す",
+"note": "A-lympiad選抜Ⅰは多くの学類、超然文学選抜は融合学域3学類と人文・学校教育・国際学類。学類別の出願要件・募集人員は今回未照合",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/07/2027_r9_nyugakusyasenbatsuyoko.pdf"
 }
 ],
 "summary": "一般は前期のみ（後期なし）で二次重視（共テ:個別≒1:1.5〜1.8）、文系・理系一括入試もある。推薦は共テなしの経済学類と共テありの学校教育・保健・医学類、総合型が多彩。",
-"note": "2027年度入試。一般選抜・KUGS特別入試の学生募集要項（大学公式）で照合。超然特別入試・女子枠の行は今回未照合"
+"note": "2027年度入試。一般選抜・KUGS特別入試の学生募集要項、入学者選抜要項、入試日程ページ（大学公式）で照合。超然特別入試・女子枠の学類別の出願要件は未照合"
 },
 "departments": [
 {
@@ -44709,8 +44714,8 @@
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
-"scholar": "2026-11-19",
-"oc": "2026-11-23",
+"scholar": "2026-12-06",
+"oc": "2026-12-06",
 "methods": "2026-12-06",
 "partners": "2026-11-26",
 "subjects": "2026-11-27"
@@ -44755,22 +44760,23 @@
 "kubun": "総合型",
 "name": "KUGS特別-総合型Ⅰ（経済学類・国際学類）",
 "apply": "11/2〜11/9",
-"exam": "12/5",
+"exam": "11/30・12/5",
 "result": "12/23",
 "proc": null,
 "fee": null,
-"note": "志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。入学手続の日程は今回の公式読み取りで未確認（KUGS特別入試学生募集要項）",
+"note": "第1次選考11/30、最終選考12/5（志願者が募集人員を大幅に上回る場合は12/6にも実施することがある）。入学手続の日程は今回の公式読み取りで未確認（入試日程ページ・KUGS特別入試学生募集要項）",
 "url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
 },
 {
 "kubun": "総合型",
 "name": "KUGS特別-総合型Ⅱ（医学類以外）",
 "apply": "11/2〜11/9",
-"exam": "11/30・12/5",
+"exam": "12/5",
 "result": "2/10",
 "proc": "2/10〜2/17",
 "fee": null,
-"note": "選抜期日12/5（志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。選抜期日は11/16にWebで掲載）。デジタル人材選抜Ⅱ・防災・復興人材選抜Ⅱも同じ日程。1次選考11/30は公式で未確認（二次資料の値）"
+"note": "選抜期日12/5（志願者が募集人員を大幅に上回る場合は12/6にも実施することがある）。第1次選考11/30があるのは人文学類・医薬科学類・デジタル人材選抜Ⅱ（スマート創成科学類・電子情報通信学類）・防災・復興人材選抜Ⅱの地球社会基盤学類（大学公式の入試日程ページ）",
+"url": "https://www.kanazawa-u.ac.jp/admission/schedule/"
 },
 {
 "kubun": "総合型",
@@ -44780,7 +44786,8 @@
 "result": "2/10",
 "proc": "2/10〜2/17",
 "fee": null,
-"note": "出願・最終選考2/7・発表・手続はKUGS特別入試学生募集要項で確認。1次選考2/5は公式で未確認（二次資料の値）"
+"note": "出願12/16〜12/22（事前登録12/9から）、第1次選考2/5、最終選考2/7、最終合格発表2/10、手続2/10〜2/17（入試日程ページ・KUGS特別入試学生募集要項）",
+"url": "https://www.kanazawa-u.ac.jp/admission/schedule/"
 },
 {
 "kubun": "総合型",
@@ -44790,7 +44797,19 @@
 "result": "12/23",
 "proc": null,
 "fee": null,
-"note": "志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。A-lympiad選抜Ⅱ（医学類）は出願12/16〜12/22、試験2/7、発表2/10。A-lympiad選抜Ⅱ（保健学類）は出願11/2〜11/9、試験12/5（超然特別入試の募集要項は今回未照合）"
+"note": "A-lympiad選抜Ⅰ・超然文学選抜：出願11/2〜11/9、試験12/5、発表12/23。A-lympiad選抜Ⅱ（共テ課す）：医学類は出願12/16〜12/22、試験2/7、発表2/10／保健学類は出願11/2〜11/9、試験12/5、発表2/10（大学公式の入試日程ページ）。入学手続の日程は未確認",
+"url": "https://www.kanazawa-u.ac.jp/admission/schedule/"
+},
+{
+"kubun": "総合型",
+"name": "女子枠特別入試（理工学域）",
+"apply": "11/2〜11/9",
+"exam": "11/30・12/5",
+"result": "2/10",
+"proc": null,
+"fee": null,
+"note": "数物科学類・物質化学類・機械工学類・フロンティア工学類・電子情報通信学類・地球社会基盤学類。第1次選考11/30、最終選考12/5、最終合格発表2/10（大学公式の入試日程ページ）",
+"url": "https://www.kanazawa-u.ac.jp/admission/schedule/"
 }
 ]
 },
@@ -44907,15 +44926,16 @@
 {
 "kubun": "総合型",
 "name": "総合型選抜Ⅰ",
-"use": "加点",
-"level": "スコア指定なし",
-"tests": "英検・TEAP・IELTS",
+"use": "判定に利用",
+"level": "スコア提出（第1次選考100点の出願書類評価に含め、最終選考の口述試験でも参考）",
+"tests": "ケンブリッジ（リンガスキル含む）・英検・GTEC（CBT）・GTEC検定版（Advanced）・IELTS・TEAP（4技能）・TOEFL iBT（Home Edition含む）",
 "faculties": "人間社会学域 国際学類",
-"note": "出願書類で優遇"
+"note": "共通テスト・個別学力検査は免除（入学者選抜要項）",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/07/2027_r9_nyugakusyasenbatsuyoko.pdf"
 }
 ],
 "summary": "一般前期と共テを課す総合型Ⅱなどで、英検CSE1950・IELTS4.0等以上を得点化し共テ英語と比べ高い方を使う。経済学類の総合型Ⅰ・推薦Ⅰはスコア提出が必須。",
-"note": "一般選抜・KUGS特別入試の学生募集要項（大学公式）で照合。国際学類の行は今回未照合"
+"note": "一般選抜・KUGS特別入試の学生募集要項と入学者選抜要項（大学公式）で照合"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -45041,21 +45061,69 @@
 "year": "2026年度",
 "rows": [
 {
+"name": "融合学域入試成績優秀者修学支援制度（イノベーションプログラム修学支援）",
+"kind": "減免",
+"target": "融合学域",
+"amount": "入学料・授業料免除",
+"timing": "入試時",
+"cond": "融合学域の入試成績優秀者"
+},
+{
+"name": "融合学域入試成績優秀者修学支援制度（社会人修学支援）",
+"kind": "減免",
+"target": "融合学域",
+"amount": "入学料・授業料免除",
+"timing": "入試時",
+"cond": "融合学域の入試成績優秀者（社会人）"
+},
+{
+"name": "保健学類 理学・作業療法ダブルプロフェッショナルプログラム奨学制度",
+"kind": "減免",
+"target": "医薬保健学域 保健学類",
+"amount": "検定料返付・入学料・授業料免除",
+"timing": "入学後",
+"cond": "同プログラムの対象者"
+},
+{
+"name": "法曹連携プログラム支援制度",
+"kind": "減免",
+"target": "人間社会学域 法学類",
+"amount": "検定料返付・入学料・授業料免除",
+"timing": "在学中",
+"cond": "法学類・法学研究科の法曹連携プログラム（主に法科大学院進学時）"
+},
+{
+"name": "入学料・授業料免除（修学支援新制度の対象外の者など）",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学料・授業料の全額または半額免除",
+"timing": "入学後",
+"cond": "家計基準による"
+},
+{
+"name": "災害救助法適用地域等の受験者の検定料返付",
+"kind": "減免",
+"target": "全学部",
+"amount": "検定料を返付",
+"timing": "入試時",
+"cond": "災害救助法適用・激甚災害指定の市町村に居住し受験する者"
+},
+{
 "name": "金沢大学留学支援制度（スタディアブロード奨学金）",
 "kind": "給付",
 "target": "全学部",
 "amount": "月8万〜12万円（1〜12か月）",
 "timing": "在学中（年2回程度）",
-"cond": "大学の公式海外派遣プログラムなどで海外の大学に留学する者。他制度と併用可"
+"cond": "大学の公式海外派遣プログラムなどで海外の大学に留学する者。他制度と併用可（パスナビによる。大学公式では未照合）"
 }
 ],
-"note": "パスナビによる（掲載は留学支援の1件のみ）。対象学部の記載がないため「全学部」とした"
+"note": "大学公式「金沢大学独自奨学制度」（2026年4月1日時点）による。学士課程向けの制度を掲載（募集時期・人数はページに記載なし）。留学支援の1件はパスナビによる"
 },
 "oc": {
 "year": "2027年度",
 "events": [],
-"url": "https://search.keinet.ne.jp/1200/outline/opencampus",
-"note": "2026年度はキャンパスビジット（来場・要申込、5/16・5/23）とオンラインオープンキャンパス（7/31〜8/14・要申込）を実施し終了。2027年度の日程は未発表"
+"url": "https://examination.w3.kanazawa-u.ac.jp/event/",
+"note": "2026年度は春季対面型キャンパスビジット（5/16・5/23、要申込）と夏季WEBキャンパスビジット（7/31〜8/14、要申込）を実施し終了。2027年度の日程は未発表（大学公式 受験生特設サイト）"
 },
 "partners": {
 "asof": "2026年11月16日",
@@ -45501,13 +45569,6 @@
 ],
 "d": "2026-11-27"
 },
-"schedule": {
-"u": [
-"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
-"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
-],
-"d": "2026-12-06"
-},
 "money": {
 "u": [
 "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
@@ -45515,17 +45576,39 @@
 ],
 "d": "2026-12-06"
 },
+"schedule": {
+"u": [
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf",
+"https://www.kanazawa-u.ac.jp/admission/schedule/"
+],
+"d": "2026-12-06"
+},
 "methods": {
 "u": [
 "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
-"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf",
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/07/2027_r9_nyugakusyasenbatsuyoko.pdf"
 ],
 "d": "2026-12-06"
 },
 "eng": {
 "u": [
 "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
-"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf",
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/07/2027_r9_nyugakusyasenbatsuyoko.pdf"
+],
+"d": "2026-12-06"
+},
+"scholar": {
+"u": [
+"https://www.kanazawa-u.ac.jp/students/economic/special_support/"
+],
+"d": "2026-12-06"
+},
+"oc": {
+"u": [
+"https://examination.w3.kanazawa-u.ac.jp/event/"
 ],
 "d": "2026-12-06"
 }
@@ -45869,7 +45952,9 @@
 "https://www.shinshu-u.ac.jp/ad_portal/selection/",
 "https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html",
 "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html",
-"https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R9Download_yoko_ippan.pdf"
+"https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R9Download_yoko_ippan.pdf",
+"https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09gakuseiboshuyoko_sougousuisen.pdf",
+"https://www.shinshu-u.ac.jp/campus_life/studentsupport/27_youkou.pdf"
 ],
 "kyotsu": {
 "kamoku": "人文学部前期は3〜4教科3〜4科目、経法学部は5〜6教科7科目、教育学部は選択型",
@@ -45893,7 +45978,8 @@
 "kyotsu": "多くの学部・学科で8科目（6教科8科目相当）。経法・医（理学療法・作業療法）は7科目、人文は6科目（大学資料の表から数えた目安）",
 "niji": "人文：総合問題／経法：英・数・国から1科目／教育：総合問題または実技・面接（数学・理科等は教科）／理：数学科は数学、物理・化学は物理・化学、地球・生物は理科1科目／工：数学＋理科（物理または化学、コースにより物理）、情報系2コースは数学のみ／農：数学・理科（計400点）／繊維：数学＋理科1科目（応用生物科学科は理科2科目）／医学科：数学・理科・外国語・面接／保健学科：看護は数学または英語、検査技術・理学療法は数学＋英語、作業療法は英語＋面接",
 "haiten": "共テ重視の学部が多い（人文 500:450、経法 900:250、教育 950:350、理 925:415〜615、工 700:590、農 900:450、繊維 950:830、医学科 500:600、保健学科 500:250〜450、学環 950:400）",
-"note": "理・工・農・繊維・保健学科などは調査書を点数化（15〜50点、学習成績の状況の概評で加点率A100%〜E36%）。医学科は志願者が募集人員の約4倍を超えると共テで第1段階選抜、志願調書は面接の参考"
+"note": "理・工・農・繊維・保健学科などは調査書を点数化（15〜50点、学習成績の状況の概評で加点率A100%〜E36%）。医学科は志願者が募集人員の約4倍を超えると共テで第1段階選抜、志願調書は面接の参考",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou.pdf"
 },
 {
 "kubun": "一般",
@@ -45901,43 +45987,48 @@
 "kyotsu": "7〜8科目（大学資料の表から数えた目安）",
 "niji": "人文：小論文／教育：面接（一部専攻）／理：数学科は数学＋理科、理学科は数学＋理科／工：数学（応用化学・環境エネルギー材料は数学または化学）／農：化学または生物（地域協創特別コースは前期のみ）／繊維：数学＋理科／保健学科（看護・検査技術・作業療法）：面接",
 "haiten": "人文 450:250、教育 950:400、理 925:515〜815、工 800:300、農 900:250、繊維 950:515、保健学科 500:200（検査技術 850:200）",
-"note": "経法・医学科・保健学科理学療法学専攻・サステナブル社会協創学環は後期なし。教育学部の後期配点は大学資料内で1300点と1350点の記載があり要確認"
+"note": "経法・医学科・保健学科理学療法学専攻・サステナブル社会協創学環は後期なし。教育学部の後期配点は大学資料内で1300点と1350点の記載があり要確認",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou.pdf"
 },
 {
 "kubun": "推薦",
 "name": "学校推薦型Ⅰ（共テなし）",
-"content": "面接中心（書類審査、建築・美術は実技）",
-"req": "専願。学部により評定平均4.0以上（経法・農）、3.6以上（学環）、または活動実績・資格",
+"content": "面接（口頭試問を含む）と書類。教育学部図画工作・美術教育コースは実技（鉛筆デッサン）、工学部建築学コースはスケッチ、農学部は理科・英語の口頭試問、繊維学部は数学・理科・英語の基礎を含む口頭試問",
+"req": "教育（図工・美術）・農は全体の学習成績の状況4.0以上、経法は4.0以上など推薦要件(a)〜(f)のいずれか、工は学業優秀で課外活動・資格などのいずれかに該当。卒後1年以内。学環の基準・専願の扱いは今回未照合",
 "kyotsu": "課さない",
-"note": "経法・工・繊維・農・美術・サステナブル社会協創学環"
+"note": "経法・工・繊維・農・教育（図画工作・美術）・サステナブル社会協創学環（学環は今回未照合）",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09gakuseiboshuyoko_sougousuisen.pdf"
 },
 {
 "kubun": "推薦",
 "name": "学校推薦型Ⅱ（共テあり）",
-"content": "面接・書類審査＋共通テスト",
+"content": "面接・書類＋共通テスト（経法は共テ900点＋書類200点で面接なし、教育は面接・実技の第1次＋共テ得点率50%以上）",
 "req": "専願。医学科は評定平均4.3以上（長野県地元枠など地域枠あり）",
 "kyotsu": "課す（3教科4科目〜6教科8科目）",
-"note": "経法・教育・理（数学科）・繊維・農・医"
+"note": "経法・教育・理（数学科）・繊維・農・医（医学科・保健学科）。医学科は長野県地元出身者枠・全国募集地域枠（医学科の要件は今回未照合）",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09gakuseiboshuyoko_sougousuisen.pdf"
 },
 {
 "kubun": "総合型",
 "name": "総合型選抜（共テなし）",
-"content": "書類・面接に、プレゼン・グループディスカッション（教育）、小論文（工）、プレゼン（農）",
-"req": "卒後1年以内・専願・評定平均3.5以上",
+"content": "教育：面接（プレゼンテーション・口頭試問を含む）／工（先鋭融合）：小論文・面接／工（職業学科対象）：面接（建築はスケッチ）／農（地域協創特別）：書類＋面接（プレゼンテーション・口頭試問を含む）",
+"req": "卒後1年以内・全体の学習成績の状況3.5以上（工の職業学科対象は4.0以上）。教育は長野県内での教職志望。専願の扱いは今回未照合",
 "kyotsu": "課さない",
-"note": "教育（10専攻）・工（先鋭融合）・農（地域協創特別）"
+"note": "教育・工（先鋭融合コース、職業学科対象）・農（地域協創特別コース）。教育のグループディスカッションは今回の募集要項の読み取りでは確認できず",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09gakuseiboshuyoko_sougousuisen.pdf"
 },
 {
 "kubun": "総合型",
 "name": "総合型選抜（共テあり）",
-"content": "書類・面接（地球学は講義、学環はプレゼン）＋共通テスト",
-"req": "専願（一部卒後1年以内）。学環は評定平均3.6以上。理は分野の探究・学習経験",
+"content": "書類・面接（地球学コースは実地試験・面接、化学は書類で第1次選考、学環はプレゼン）＋共通テスト",
+"req": "卒後1年以内（生物学コースは卒業見込み等）。地球学は地学の学習経験。学環は評定平均3.6以上（学環は今回未照合）",
 "kyotsu": "課す（4教科5科目〜6教科8科目）",
-"note": "理（物理・化学・地球・生物）・サステナブル社会協創学環"
+"note": "理（物理・化学・地球・生物）・サステナブル社会協創学環",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09gakuseiboshuyoko_sougousuisen.pdf"
 }
 ],
 "summary": "一般は共テ重視型の学部が多く（医学科・繊維は個別の比重も大きい）、理・工・農・繊維・保健学科などは調査書も点数化。推薦・総合型とも共テなし型とあり型が学部ごとに並ぶ。",
-"note": "一般選抜は令和9年度選抜要項・教科科目表（大学公式）で全学部の配点を確認。推薦・総合型の行は今回は再確認しておらず従来の記述のまま（未確認）"
+"note": "一般選抜は令和9年度選抜要項・教科科目表、推薦・総合型は令和9年度 総合型選抜・学校推薦型選抜 学生募集要項（大学公式）で確認。医学部医学科・サステナブル社会協創学環の推薦・総合型の要件は未照合"
 },
 "departments": [
 {
@@ -46479,9 +46570,9 @@
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
-"scholar": "2026-11-19",
+"scholar": "2026-12-06",
 "oc": "2026-11-24",
-"methods": "2026-11-24",
+"methods": "2026-12-06",
 "partners": "2026-11-26",
 "subjects": "2026-11-27"
 },
@@ -46492,11 +46583,11 @@
 "kubun": "一般",
 "name": "一般選抜（前期日程）",
 "apply": "1/25〜2/3",
-"exam": "2/25",
+"exam": "2/25・2/26",
 "result": "3/8",
 "proc": "3/15",
 "fee": null,
-"note": "出願は1/25〜2/3 17時必着、合格発表3/8 14時、手続は3/15 17時まで（理学部の入試ページ）。教育学部・医学部医学科・保健学科作業療法学専攻は2/25・2/26とする記載は公式で未確認（二次資料の値）。共通テスト1/16・1/17。検定料は今回の公式読み取りで未確認",
+"note": "出願1/25〜2/3 17時必着、選抜期日2/25（教育学部学校教育教員養成課程・医学部医学科・保健学科作業療法学専攻は2/25・2/26）、合格発表3/8 14時、手続は3/15 17時まで（理学部の入試ページ・令和9年度入学者選抜要項）。共通テスト1/16・1/17。一般選抜の検定料は今回の公式読み取りで未確認",
 "url": "https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html"
 },
 {
@@ -46507,25 +46598,51 @@
 "result": "3/20",
 "proc": "3/27",
 "fee": null,
-"note": "試験3/12、合格発表3/20 14時、手続は3/27 17時まで（理学部の入試ページ）。経法学部・サステナブル社会協創学環は前期のみ（一般選抜学生募集要項の目次）。実施学部の詳細は二次資料の値。検定料は今回未確認",
+"note": "試験3/12、合格発表3/20 14時、手続は3/27 17時まで（理学部の入試ページ・入学者選抜要項）。経法学部・医学部医学科・保健学科理学療法学専攻・サステナブル社会協創学環は前期のみ。検定料は今回未確認",
 "url": "https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html"
 },
 {
 "kubun": "推薦",
 "name": "学校推薦型Ⅰ（共テなし・経法学部応用経済学科）",
-"apply": "〜11/6（必着）",
+"apply": "11/2〜11/6",
 "exam": "11/28",
 "result": "12/3",
 "proc": "12/10",
-"note": "学部により異なる"
+"note": "教育学部（図画工作・美術教育コース）は試験11/21・発表12/3・手続12/10。工・農・繊維などの日程は今回未照合。検定料17,000円（別にシステム利用料900円）（入学者選抜要項・総合型/学校推薦型の学生募集要項）",
+"fee": 17000,
+"url": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou.pdf"
 },
 {
 "kubun": "推薦",
 "name": "学校推薦型Ⅱ（共テ課す・経法学部応用経済学科）",
-"apply": "〜12/22（必着）",
+"apply": "12/17〜12/22",
 "result": "2/10",
 "proc": "2/17",
-"note": "医学科長野県地元出身者枠は出願〜11/19・試験12/4。繊維学部は出願〜12/7"
+"note": "経法学部は共通テスト後に選考。医学科は出願11/13〜11/19・試験12/4、保健学科は出願11/2〜11/6・試験11/28、教育学部は出願11/2〜11/6・第1次11/21（結果12/3）、理学部数学科は出願11/2〜11/6・第1次11/21。繊維学部応用生物科学科の選抜期日12/21。いずれも発表2/10・手続2/17。繊維学部の出願〜12/7は今回未確認。検定料17,000円（入学者選抜要項・学生募集要項）",
+"fee": 17000,
+"url": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜Ⅰ（共テなし・教育／工／農）",
+"apply": "9/1〜9/4",
+"exam": "9/18",
+"result": "11/2",
+"proc": "11/10",
+"fee": 17000,
+"note": "教育学部は試験9/18。工学部先鋭融合コースは出願9/14〜9/18・試験10/17、農学部は出願9/1〜9/4・試験10/17。いずれも発表11/2・手続11/10（入学者選抜要項）",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜Ⅱ（共テ課す・理／サステナブル社会協創学環）",
+"apply": "9/1〜9/4",
+"exam": "10/17",
+"result": "2/10",
+"proc": "2/17",
+"fee": 17000,
+"note": "理学部は出願9/1〜9/4、サステナブル社会協創学環は出願9/24〜9/30。選抜期日10/17、発表2/10、手続2/17（入学者選抜要項）",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou.pdf"
 }
 ]
 },
@@ -46824,18 +46941,18 @@
 ],
 "careers": "2024年度卒業者は人文学部で就職73.4%、経法学部87.4〜91.3%、教育学部84.9%（卒業者224人のうち教員就職139人＝62.1%）、医学部保健学科81.0%。理学部理学科（進学62.9%）・工学部（進学43.9〜78.8%）・繊維学部（進学76.1〜84.3%）は大学院等への進学が多く、農学部は就職45.7%・進学48.9%。",
 "scholar": {
-"year": "2026年度",
+"year": "2027年度",
 "rows": [
 {
 "name": "信州大学知の森基金 信州大学入学サポート奨学金",
 "kind": "給付",
 "target": "全学部",
-"amount": "10万〜40万円（1回）",
-"timing": "入学前予約（11月下旬〜12月上旬に申込、1月上旬ころ内定通知）",
-"cond": "3月に高校卒業見込みで、世帯の前年年収が基準以下。学校推薦型・総合型・一般選抜（前期）に合格したら入学を確約できる者。20名。他制度と併用可"
+"amount": "10万〜40万円（一時金。JASSO給付奨学金の区分で異なり、対象外は40万円）",
+"timing": "入学前予約（申請2026/11/16〜11/27必着、受給内定者の通知1/6発送、最終結果3/8発送）",
+"cond": "2027年3月高校卒業見込み。父母の住民税課税標準額の合計125万円以下。総合型・学校推薦型・一般選抜（前期）に出願し合格したら入学を確約できる者。20人程度。他の奨学金と併用可"
 }
 ],
-"note": "パスナビ（原則2026年4月入学者対象、予約採用型は2027年。表は2026年度実績）による"
+"note": "大学公式「2027年度 信州大学入学サポート奨学金 募集要項」による。2027年度入学者の申請受付は終了"
 },
 "oc": {
 "year": "2027年度",
@@ -47156,12 +47273,6 @@
 ],
 "d": "2026-11-27"
 },
-"schedule": {
-"u": [
-"https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html"
-],
-"d": "2026-12-06"
-},
 "money": {
 "u": [
 "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
@@ -47171,6 +47282,27 @@
 "eng": {
 "u": [
 "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou.pdf"
+],
+"d": "2026-12-06"
+},
+"schedule": {
+"u": [
+"https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html",
+"https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou.pdf",
+"https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09gakuseiboshuyoko_sougousuisen.pdf"
+],
+"d": "2026-12-06"
+},
+"methods": {
+"u": [
+"https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou.pdf",
+"https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09gakuseiboshuyoko_sougousuisen.pdf"
+],
+"d": "2026-12-06"
+},
+"scholar": {
+"u": [
+"https://www.shinshu-u.ac.jp/campus_life/studentsupport/27_youkou.pdf"
 ],
 "d": "2026-12-06"
 }
@@ -49306,7 +49438,8 @@
 "https://www.hiroshima-u.ac.jp/index.php/system/files/297499/09_senbatsu_youkou.pdf",
 "https://www.hiroshima-u.ac.jp/system/files/297800/OC2026%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC.pdf",
 "https://manabi.benesse.ne.jp/daigaku/school/1380/nyushi/",
-"https://manabi.benesse.ne.jp/daigaku/school/1380/nyushi/hoshiki/ippan/"
+"https://manabi.benesse.ne.jp/daigaku/school/1380/nyushi/hoshiki/ippan/",
+"https://www.hiroshima-u.ac.jp/system/files/297499/09_senbatsu_youkou.pdf"
 ],
 "kyotsu": {
 "kamoku": "前期は文型・理型・6教科7科目など、後期は3教科4科目〜5教科7科目",
@@ -49957,7 +50090,7 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-11-24",
+"schedule": "2026-12-06",
 "money": "2026-11-07",
 "departments": "2026-11-06",
 "ratios": "2026-11-06",
@@ -50401,7 +50534,8 @@
 "result": "3/8",
 "proc": "3/15",
 "fee": 17000,
-"note": "学部により異なる（医学科・保健学科理学療法学/作業療法学専攻・歯学部・教育学部音楽教育学プログラムは2/25・2/26）。共通テスト1/16・1/17。検定料17,000円（法・経済学部夜間主コースは10,000円）、ほかにインターネット出願手数料990円"
+"note": "医学部（医学科・保健学科）・歯学部（歯学科・口腔健康科学科）は2/25・2/26。教育学部音楽教育学プログラムの実技は受験者数により2/26まで。手続期間3/8〜3/15。共通テスト1/16・1/17。検定料17,000円（法・経済学部夜間主コースは10,000円）、ほかにインターネット出願手数料990円",
+"url": "https://www.hiroshima-u.ac.jp/system/files/297499/09_senbatsu_youkou.pdf"
 },
 {
 "kubun": "一般",
@@ -50411,7 +50545,8 @@
 "result": "3/20",
 "proc": "3/27",
 "fee": 17000,
-"note": "総合科学・文・教育（一部）・経済・理（生物科学科以外）・歯・薬（薬科学科）・工・情報科学部で実施。歯学科は3/12・3/13。共通テスト1/16・1/17。検定料17,000円"
+"note": "後期は募集を行わない学部・学科あり（総合科学・文・教育（一部）・経済・理（生物科学科以外）・歯・薬（薬科学科）・工・情報科学部で実施）。歯学部歯学科は3/12・3/13。手続期間3/20〜3/27。共通テスト1/16・1/17。検定料17,000円",
+"url": "https://www.hiroshima-u.ac.jp/system/files/297499/09_senbatsu_youkou.pdf"
 },
 {
 "kubun": "推薦",
@@ -50420,7 +50555,8 @@
 "exam": "11/22",
 "result": "2/10",
 "proc": "2/17",
-"note": "学部により異なる（教育学部は1次試験11/19または11/20・1次発表12/4、医学部医学科は出願〜12/4・試験12/19〜12/20、情報科学部は試験11/21・発表12/4・手続12/11）"
+"note": "学部により異なる（教育学部は1次試験11/19または11/20・1次発表12/4、医学部医学科は出願〜12/4・試験12/19〜12/20、情報科学部は試験11/21・発表12/4・手続12/11）",
+"url": "https://www.hiroshima-u.ac.jp/system/files/297499/09_senbatsu_youkou.pdf"
 },
 {
 "kubun": "総合型",
@@ -51532,6 +51668,12 @@
 "https://manabi.benesse.ne.jp/daigaku/school/1380/nyushi/hoshiki/ippan/"
 ],
 "d": "2026-11-28"
+},
+"schedule": {
+"u": [
+"https://www.hiroshima-u.ac.jp/system/files/297499/09_senbatsu_youkou.pdf"
+],
+"d": "2026-12-06"
 }
 }
 },
@@ -51595,7 +51737,8 @@
 "https://www.okayama-u.ac.jp/tp/cooperation/society-05.html",
 "https://edu.okayama-u.ac.jp/page-11291/",
 "https://www.okayama-u.ac.jp/tp/life/seikatu_a1.html",
-"https://manabi.benesse.ne.jp/daigaku/school/1375/nyushi/keizai/"
+"https://manabi.benesse.ne.jp/daigaku/school/1375/nyushi/keizai/",
+"https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 ],
 "kyotsu": {
 "kamoku": "6教科8科目（全学部）",
@@ -51616,13 +51759,14 @@
 "kubun": "一般",
 "name": "前期日程",
 "kyotsu": "6教科8科目（情報含む）が中心",
-"niji": "文・法：英・国／経済：英・数・国から2科目／教育：2科目または実技・小論文／理・工・農・歯・薬：数・英・理／医学科：数・英・理＋面接／保健学科：看護は英＋面接、放射線・検査は数・英・理＋面接",
-"haiten": "共テ:二次＝925:800（法）、925:600（経済）、775:400（文）、950:400（教育）、理950:1400・工950:1300と二次重視。農475:600、医学科550:1100（＋面接、2段階選抜あり）、歯950:800、薬950:800、保健775〜900:300〜600",
+"niji": "文・法：国・英／経済：国・数・英から2教科／教育：専攻により国・英、数・理、教科選択または実技、小論文＋ペーパーインタビュー（特別支援・養護）／理・工・農・薬：数・理・英／医学科：数・理・英＋面接／保健学科：看護は英＋面接、放射線は数・理・英＋面接、検査は数または理・英＋面接／歯：数・理・英＋面接",
+"haiten": "共テ:二次＝法925:800、経済925:600、文775:400、教育950:400（実技系850:400）、理950:1400・工950:1300と二次重視。農475:600、医学科550:1100（＋面接、2段階選抜あり）、歯950:800（面接200含む）、薬950:800、保健775〜900:300〜600",
 "kn": [
 1.16,
 1
 ],
-"note": "代表値は定員最大の法学部。工・農・医・歯・薬の配点はベネッセ マナビジョン（2027年度入試情報）で確認"
+"note": "代表値は定員最大の法学部。共テ・二次の配点は2027年度一般選抜（前期日程）学生募集要項で確認。後期日程は実施しない",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "kubun": "推薦",
@@ -51658,7 +51802,7 @@
 }
 ],
 "summary": "一般前期は文系で共テ寄り、理・工は二次重視。推薦Ⅰは評定4.3以上が必須、総合型は共テ必須で文・法の枠が大きい。",
-"note": "後期日程：マナビジョンの2027年度入試情報には全学部で前期のみ掲載（後期の掲載なし）。大学公式・Kei-Netでは未確認"
+"note": "2026-12-06 大学公式の2027年度一般選抜（前期日程）学生募集要項で前期の配点・二次科目を確認。後期日程は実施しない（募集要項は前期のみ）。推薦・総合型の行は今回未再確認"
 },
 "departments": [
 {
@@ -51984,7 +52128,7 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-11-15",
+"schedule": "2026-12-06",
 "money": "2026-11-25",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
@@ -51993,7 +52137,7 @@
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
 "oc": "2026-11-24",
-"methods": "2026-11-24",
+"methods": "2026-12-06",
 "_via": "2026-11-25",
 "scholar": "2026-11-27",
 "subjects": "2026-11-28"
@@ -52217,8 +52361,9 @@
 "exam": "2/25",
 "result": "3/8",
 "proc": "3/15",
-"fee": null,
-"note": "学部により異なる（医学部・歯学部・薬学部薬学科は2/25・2/26）。後期日程は出典に掲載なし。共通テスト1/16・1/17。検定料はパスナビに掲載なし"
+"fee": 17000,
+"note": "医学部（医学科・保健学科）・歯学部・薬学部薬学科は2/25・2/26（面接等）。後期日程は実施しない（2027年度一般選抜の募集要項は前期日程のみ）。医学科は2段階選抜（共テ得点率68%を原則、約3倍、第1段階発表2/10）。手続は3/15 17:00必着。共通テスト1/16・1/17。検定料17,000円",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "kubun": "推薦",
@@ -52606,6 +52751,18 @@
 "https://www.okayama-u.ac.jp/tp/life/seikatu_a1.html"
 ],
 "d": "2026-11-27"
+},
+"schedule": {
+"u": [
+"https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
+],
+"d": "2026-12-06"
+},
+"methods": {
+"u": [
+"https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
+],
+"d": "2026-12-06"
 }
 },
 "subjects": {
@@ -216116,7 +216273,8 @@
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "licenses": "2026-11-21",
-"kyotsu": "2026-11-21"
+"kyotsu": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -216254,7 +216412,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3799/nyushi/",
 "https://search.keinet.ne.jp/2633",
 "https://search.keinet.ne.jp/2633/outline/licential",
-"https://search.keinet.ne.jp/2633/general/exam_subject"
+"https://search.keinet.ne.jp/2633/general/exam_subject",
+"https://search.keinet.ne.jp/2633/outline/scholarship"
 ],
 "students": {
 "count": 2993,
@@ -216281,6 +216440,60 @@
 "rl_text": "英語はリーディング160点・リスニング40点（4:1）。英語は必須ではなく他教科との選択",
 "note": "共通テスト利用 1期（英・数2・国・理2・地公2・情から2科目、400点満点）、2期（同じ中から3科目、600点満点）。全学部・全学科共通。英語資格・検定試験の換算あり",
 "year": "2027年度入試"
+},
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "入学試験成績優秀奨学生奨学金",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料・施設費の全額または半額（1年ごと、継続要件を満たせば最長4年）",
+"timing": "入試時（一般選抜1・2期、国公立受験生支援入試、共通テスト利用選抜1・2期、学校推薦型選抜（一般公募制））",
+"cond": "対象入試で優秀な成績で合格した新入生。他制度との併用は一部不可"
+},
+{
+"name": "資格スカラシップ奨学生奨学金",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料・施設費の全額または授業料の半額（1年ごと、継続要件を満たせば最長4年）",
+"timing": "入試時（学校推薦型選抜（資格スカラシップ））",
+"cond": "学校推薦型選抜（資格スカラシップ）の合格者。他制度との併用は一部不可"
+},
+{
+"name": "石田学園学業奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "月1万円（1年間）",
+"timing": "在学中（2〜4年次、4〜5月に学生課から対象者へ案内）",
+"cond": "学業成績・人物ともに優秀な者。約21名"
+},
+{
+"name": "石田学園アクティブ奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "月1万〜6万円（申請内容で決定、1年間）",
+"timing": "在学中（4〜5月に学生課へ申込）",
+"cond": "多様な分野で積極的に活動し学生の模範となる者。10名以内"
+},
+{
+"name": "石田学園 学部との5年プログラム生奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "月3万円（原則2年：4年次と大学院進学後1年）",
+"timing": "在学中（4年次、4〜5月に学生課へ申込）",
+"cond": "5年プログラム所属で学業・人物ともに優秀、専門的研究を志す者。若干名"
+}
+],
+"note": "Kei-Net（旺文社データ、2026年度実施）による。大学公式で未確認。2027年度の内容は募集要項で確認が必要。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/2633/outline/scholarship"
+],
+"d": "2026-12-06"
+}
 }
 },
 "広島都市学園大学": {
@@ -216302,7 +216515,8 @@
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "research": "2026-11-21",
-"licenses": "2026-11-21"
+"licenses": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -216474,7 +216688,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3811/nyushi/gokaku-happyo/",
 "https://passnavi.obunsha.co.jp/univ/4775/expense/",
 "https://search.keinet.ne.jp/2647/outline/department",
-"https://search.keinet.ne.jp/2647/outline/licential"
+"https://search.keinet.ne.jp/2647/outline/licential",
+"https://search.keinet.ne.jp/2647/outline/scholarship"
 ],
 "students": {
 "count": 816,
@@ -216500,7 +216715,61 @@ null
 "養護教諭二種（看護学科）",
 "理学療法士（受験資格）（理学療法学専攻）",
 "作業療法士（受験資格）（作業療法学専攻）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "チャレンジ奨学生（SS特待生）",
+"kind": "給付",
+"target": "全学部",
+"amount": "1年次 年80万円（2年次以降は成績により80万・50万・25万円、継続可）",
+"timing": "入試時（大学入学共通テスト利用前期）",
+"cond": "共テ利用前期合格者で、指定科目の高得点2教科合計（100点換算）135点以上。該当者全員"
+},
+{
+"name": "チャレンジ奨学生（S特待生）",
+"kind": "給付",
+"target": "全学部",
+"amount": "1年次 年50万円（2年次以降は成績により50万・25万円、継続可）",
+"timing": "入試時（大学入学共通テスト利用前期）",
+"cond": "同上の合計120点以上。該当者全員"
+},
+{
+"name": "チャレンジ奨学生（A特待生）",
+"kind": "給付",
+"target": "全学部",
+"amount": "年25万円（成績要件で継続可）",
+"timing": "入試時（大学入学共通テスト利用前期）",
+"cond": "同上の合計100点以上。該当者全員"
+},
+{
+"name": "一般選抜奨学生（S特待生）",
+"kind": "給付",
+"target": "全学部（前期D日程は子ども教育学部のみ）",
+"amount": "1年次 年50万円（2年次以降は成績により50万・25万円、継続可）",
+"timing": "入試時（一般選抜前期A〜D日程）",
+"cond": "一般選抜前期の成績優秀者。若干名"
+},
+{
+"name": "一般選抜奨学生（A特待生）",
+"kind": "給付",
+"target": "全学部（前期D日程は子ども教育学部のみ）",
+"amount": "年25万円（成績要件で継続可）",
+"timing": "入試時（一般選抜前期A〜D日程）",
+"cond": "一般選抜前期の成績優秀者。若干名"
+}
+],
+"note": "Kei-Net（旺文社データ、2026年度実施）による。大学公式で未確認。2027年度の内容は学生募集要項で確認が必要。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/2647/outline/scholarship"
+],
+"d": "2026-12-06"
+}
+}
 },
 "徳島文理大学": {
 "faculties": [
@@ -216525,7 +216794,8 @@ null
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "licenses": "2026-11-21",
-"kyotsu": "2026-11-21"
+"kyotsu": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -216845,7 +217115,8 @@ null
 "https://jyuken.bunri-u.ac.jp/admissions/ex-admissions/exam-common.html",
 "https://search.keinet.ne.jp/2665/outline/expense",
 "https://search.keinet.ne.jp/2665sp/outline/licential_sp",
-"https://search.keinet.ne.jp/general/exam_subject_sp/2665"
+"https://search.keinet.ne.jp/general/exam_subject_sp/2665",
+"https://search.keinet.ne.jp/2665/outline/scholarship"
 ],
 "students": {
 "count": 3869,
@@ -216944,6 +217215,56 @@ null
 "rl_text": "英語はリーディング100点・リスニング100点（R:L＝1:1）。薬学部・香川薬学部のⅡ期・Ⅲ期はR・Lの配点表示なし",
 "note": "共通テスト利用入試。多くの学科は2教科2科目、理工学部（香川）は1〜2教科2科目、音楽学部は1教科1科目、薬学部・香川薬学部はⅠ期3教科4科目・Ⅱ期2教科（3科目／香川薬学部は2科目）・Ⅲ期1教科1科目。総合政策学部はⅠ〜Ⅲ期とも2教科2科目",
 "year": "2027年度入試"
+},
+"scholar": {
+"year": "2026年度（Kei-Net掲載・旺文社データ）",
+"rows": [
+{
+"name": "学園創立130周年記念特待生",
+"kind": "給付",
+"target": "薬学部・人間生活学部・保健福祉学部・総合政策学部・香川薬学部・理工学部・文学部",
+"amount": "年20万円（4年間、継続要件あり）",
+"timing": "入試時（一般入試Ⅰ期A日程）",
+"cond": "一般入試Ⅰ期A日程に合格し入試成績が基準以上。30名程度。他制度と併用不可",
+"url": "https://search.keinet.ne.jp/2665/outline/scholarship"
+},
+{
+"name": "「ミライのわたし」予約型応援奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年20万円（4年または6年、継続要件あり）",
+"timing": "入学前予約（総合型選抜Ⅰ期の出願時に申込）",
+"cond": "総合型選抜Ⅰ期の受験者を書類・面接で選考。100名程度。併用不可",
+"url": "https://search.keinet.ne.jp/2665/outline/scholarship"
+},
+{
+"name": "薬学部・香川薬学部特待生",
+"kind": "減免",
+"target": "薬学部・香川薬学部",
+"amount": "Ⅰ型 年135万円／Ⅱ型 年50万円 免除（6年間、継続審査あり）",
+"timing": "入試時（公募制推薦Ⅰ期・一般Ⅰ期A日程・特待生特別入試）",
+"cond": "左の入試で優秀な成績。Ⅰ・Ⅱ型合計38名。併用不可",
+"url": "https://search.keinet.ne.jp/2665/outline/scholarship"
+},
+{
+"name": "創立者村崎さい奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間授業料相当額（1年間）",
+"timing": "在学中（担任を通じ学生支援課へ申込）",
+"cond": "学費負担者の死亡等で修学困難・成績優秀。若干名。併用不可",
+"url": "https://search.keinet.ne.jp/2665/outline/scholarship"
+}
+],
+"note": "大学公式で未確認（Kei-Netの2026年度実施情報のみ）。2027年度の内容は募集要項・学生支援課で確認。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/2665/outline/scholarship"
+],
+"d": "2026-12-06"
+}
 }
 },
 "日本赤十字広島看護大学": {
@@ -217424,7 +217745,8 @@ null
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "research": "2026-11-21",
-"licenses": "2026-11-21"
+"licenses": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -217621,7 +217943,10 @@ null
 "https://search.keinet.ne.jp/2688/outline/expense",
 "https://search.keinet.ne.jp/2688/outline/department",
 "https://search.keinet.ne.jp/2688/outline/licential",
-"https://search.keinet.ne.jp/2688"
+"https://search.keinet.ne.jp/2688",
+"https://yakugaku.matsuyama-u.ac.jp/entranceexam/scholarship.html",
+"https://nyushi.matsuyama-u.ac.jp/admission/support/",
+"https://search.keinet.ne.jp/2688/outline/scholarship"
 ],
 "students": {
 "count": 6014,
@@ -217662,7 +217987,86 @@ null
 "高等学校教諭（情報）一種（情報学科）",
 "学校図書館司書教諭一種（資格）（情報学科）",
 "司書（資格）（情報学科）"
-]
+],
+"scholar": {
+"year": "2026年度（公式の一部・Kei-Net）",
+"rows": [
+{
+"name": "入学試験成績優秀者スカラシップ奨学金",
+"kind": "給付",
+"target": "薬学部",
+"amount": "授業料の全額相当（6年で最大840万円）または半額相当（最大420万円）",
+"timing": "入試時（該当入試の成績上位）",
+"cond": "該当入学試験の成績優秀者。返還不要",
+"url": "https://yakugaku.matsuyama-u.ac.jp/entranceexam/scholarship.html"
+},
+{
+"name": "スカラシップ制度（学業・課外活動）",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料の全額または半額相当",
+"timing": "入試時／在学中",
+"cond": "学業または課外活動の成績による（受験生向け・在学生向けあり）",
+"url": "https://nyushi.matsuyama-u.ac.jp/admission/support/"
+},
+{
+"name": "成績優秀者スカラシップ制度特別奨学金",
+"kind": "給付",
+"target": "薬学部",
+"amount": "授業料の半額相当（1年ごと、5年間で最大350万円）",
+"timing": "在学中",
+"cond": "前年度の成績優秀者。返還不要",
+"url": "https://yakugaku.matsuyama-u.ac.jp/entranceexam/scholarship.html"
+},
+{
+"name": "松山大学奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "月3万円（1年間）",
+"timing": "在学中（4月申込）",
+"cond": "学業・人物ともに優れ経済的に困難な者。30名程度。学内他奨学金・修学支援新制度と併用不可",
+"url": "https://search.keinet.ne.jp/2688/outline/scholarship"
+},
+{
+"name": "松山大学温山会奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "月1万円（1年間）",
+"timing": "在学中（4月申込）",
+"cond": "学業・人物ともに優れ経済的に困難な者。10名。学内他奨学金・修学支援新制度と併用不可",
+"url": "https://search.keinet.ne.jp/2688/outline/scholarship"
+},
+{
+"name": "松山大学特別奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "学費の全額または半額相当（1〜2年以内）",
+"timing": "在学中（随時）",
+"cond": "突発的な事由で学費の支弁が著しく困難な者。若干名",
+"url": "https://search.keinet.ne.jp/2688/outline/scholarship"
+},
+{
+"name": "薬学部提携特別教育ローン利子給付奨学金",
+"kind": "給付",
+"target": "薬学部",
+"amount": "在学中の利子相当額（最短修業年限内）",
+"timing": "入学後（10月上旬申請）",
+"cond": "保証人等が薬学部提携特別教育ローンで学費を納入。申請者全員",
+"url": "https://search.keinet.ne.jp/2688/outline/scholarship"
+}
+],
+"note": "薬学部のスカラシップと全学のスカラシップ（授業料全額・半額）は大学公式で確認。松山大学奨学金・温山会・特別奨学金・教育ローン利子給付は大学公式で未確認（Kei-Net 2026年度）。他にスカラシップ入試・スポーツスカラシップ入試・父母の会奨学金あり（詳細未確認）。2027年度の在学生向け募集は2027年3月中旬掲載予定（公式）。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://yakugaku.matsuyama-u.ac.jp/entranceexam/scholarship.html",
+"https://nyushi.matsuyama-u.ac.jp/admission/support/",
+"https://search.keinet.ne.jp/2688/outline/scholarship"
+],
+"d": "2026-12-06"
+}
+}
 },
 "松山東雲女子大学": {
 "faculties": [
@@ -217682,7 +218086,8 @@ null
 "founded": "2026-11-09",
 "research": "2026-11-21",
 "licenses": "2026-11-21",
-"kyotsu": "2026-11-21"
+"kyotsu": "2026-11-21",
+"scholar": "2026-12-06"
 },
 "departments": [
 {
@@ -217827,7 +218232,9 @@ null
 "https://search.keinet.ne.jp/2689/outline/expense",
 "https://search.keinet.ne.jp/2689/outline/department",
 "https://search.keinet.ne.jp/2689/outline/licential",
-"https://search.keinet.ne.jp/2689/general/exam_subject"
+"https://search.keinet.ne.jp/2689/general/exam_subject",
+"https://search.keinet.ne.jp/2689/outline/scholarship",
+"https://passnavi.obunsha.co.jp/univ/4885/scholarship/"
 ],
 "students": {
 "count": 257,
@@ -217860,6 +218267,84 @@ null
 "rl_text": "英語はR:L=1:1",
 "note": "英・数・国・理・地公・情から英語か国語を含む2科目（各45点、計90点）。3専攻とも同じ",
 "year": "2027年度入試"
+},
+"scholar": {
+"year": "2026年度（2026年4月入学者対象、Kei-Net・パスナビ）",
+"rows": [
+{
+"name": "成績優秀特待生",
+"kind": "給付",
+"target": "全学部（各専攻1名）",
+"amount": "年間授業料の半額相当（4年間、年次審査）",
+"timing": "入試時（一般選抜A日程）",
+"cond": "一般選抜A日程の成績優秀者。3名",
+"url": "https://search.keinet.ne.jp/2689/outline/scholarship"
+},
+{
+"name": "学校推薦型選抜［スポーツ］特待生",
+"kind": "給付",
+"target": "全学部",
+"amount": "大会実績等で学内審査（4年間、年次審査）",
+"timing": "入試時（学校推薦型選抜［スポーツ］、予備審査あり）",
+"cond": "各種大会で顕著な成績。各クラブ範囲内で調整",
+"url": "https://search.keinet.ne.jp/2689/outline/scholarship"
+},
+{
+"name": "しののめ修学奨励金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年20万円（4年間、年次審査）",
+"timing": "入学前予約（出願時に申請）",
+"cond": "学習成績の状況3.3以上の卒業見込み者で家計基準に該当。15名",
+"url": "https://search.keinet.ne.jp/2689/outline/scholarship"
+},
+{
+"name": "ひとり暮らし応援奨励金",
+"kind": "給付",
+"target": "全学部",
+"amount": "10万円（入学時1回）",
+"timing": "入学前予約（出願時に申請）",
+"cond": "愛媛県外・県内島しょ部在住、または県外から県内高校に進学し寮・ひとり暮らし。15名（短大含む）",
+"url": "https://search.keinet.ne.jp/2689/outline/scholarship"
+},
+{
+"name": "しののめ姉妹奨励金",
+"kind": "給付",
+"target": "全学部",
+"amount": "20万円（入学時1回）",
+"timing": "入学前予約（出願時に申請）",
+"cond": "姉または妹が在学・卒業（同時入学はどちらか1名）。10名（短大含む）",
+"url": "https://search.keinet.ne.jp/2689/outline/scholarship"
+},
+{
+"name": "児童養護施設入所者奨励金",
+"kind": "給付",
+"target": "全学部",
+"amount": "12万円（入学時1回）",
+"timing": "入試時（総合型選抜［児童養護施設推薦枠］）",
+"cond": "同枠の受験者。若干名",
+"url": "https://search.keinet.ne.jp/2689/outline/scholarship"
+},
+{
+"name": "教職・保育実践奨励金",
+"kind": "給付",
+"target": "人文科学部 心理子ども学科 子ども専攻",
+"amount": "3万円（入学時1回）",
+"timing": "入試時（総合型選抜［自己推薦枠］Ⅰ・Ⅱ期「教職・保育実践型」）",
+"cond": "教職課程コース所属または保育所・幼稚園・小学校等で規定時間のインターンシップ。3名",
+"url": "https://search.keinet.ne.jp/2689/outline/scholarship"
+}
+],
+"note": "大学公式で未確認（Kei-Net・パスナビの2026年4月入学者向け情報で一致）。併用可否は入試課に問い合わせ。"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/2689/outline/scholarship",
+"https://passnavi.obunsha.co.jp/univ/4885/scholarship/"
+],
+"d": "2026-12-06"
+}
 }
 },
 "梅光学院大学": {
