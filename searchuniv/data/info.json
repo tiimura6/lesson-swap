@@ -34104,7 +34104,9 @@
 "https://www.gunma-u.ac.jp/studentlife/stu003/g76111-2",
 "https://www.gunma-u.ac.jp/studentlife/stu003/stu003_001/g67797",
 "https://www.gunma-u.ac.jp/admission/adm001/g2125",
-"https://www.gunma-u.ac.jp/wp-content/uploads/2026/04/cf6b26d7f242a68ed27f77d265c602b7.pdf"
+"https://www.gunma-u.ac.jp/wp-content/uploads/2026/04/cf6b26d7f242a68ed27f77d265c602b7.pdf",
+"https://search.keinet.ne.jp/1095/general/exam_result",
+"https://www.gunma-u.ac.jp/wp-content/uploads/2026/06/nyushi2026.pdf"
 ],
 "licenses": [
 "医師国家試験受験資格（医学科）",
@@ -34476,7 +34478,7 @@
 "schedule": "2026-12-05",
 "eng": "2026-12-02",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-06",
 "research": "2026-11-14",
 "methods": "2026-12-03",
 "oc": "2026-12-05",
@@ -34977,6 +34979,12 @@
 "https://www.gunma-u.ac.jp/prospective/html/event_oc.html"
 ],
 "d": "2026-12-05"
+},
+"ratios": {
+"u": [
+"https://search.keinet.ne.jp/1095/general/exam_result"
+],
+"d": "2026-12-06"
 }
 },
 "subjects": {
@@ -44293,7 +44301,11 @@
 "https://manabi.benesse.ne.jp/daigaku/school/1220/nyushi/ningenshakai/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/1220/nyushi/rikougakuiki/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/1220/nyushi/iyakuhoken/index.html",
-"https://manabi.benesse.ne.jp/daigaku/school/1220/nyushi/yuugouakiraiki/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/1220/nyushi/yuugouakiraiki/index.html",
+"https://www.kanazawa-u.ac.jp/admission/boshuyoko",
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf",
+"https://www.kanazawa-u.ac.jp/university/jyouhoukoukai/gyoumu/payment/"
 ],
 "kyotsu": {
 "kamoku": "多くの学類は文型・理型、文系一括は2〜3教科3〜4科目、理系一括は2教科3科目",
@@ -44316,12 +44328,13 @@
 "name": "前期日程（学類別）",
 "kyotsu": "6教科8科目（文型・理型、情報含む）が中心",
 "niji": "文系：英・国＋数または総合問題（法・経済は英・数・国）／理工：英・数・理1科目",
-"haiten": "共テ:二次＝950:1500（法・理工）、700:1050（経済）、525:800（人文）など二次重視",
+"haiten": "共テ:個別＝950:1700（融合学域）、950:1500（理工学域）、800:1200（薬学類・医薬科学類）、950:2100（医学類、個別に口述試験300を含む）。人間社会学域は 525:800・950:1500・700:1050・400:600・1050:1800 の表があり、従来どおり 950:1500（法）、700:1050（経済）、525:800（人文）としているが学類との対応は公式で読み切れず",
 "kn": [
 1,
 1.58
 ],
-"note": "代表値は定員最大の法学類（共テ6教科9科目950点・個別は国・数・英各500点）。医学類は2段階選抜、個別は数学・英語・理科（物理・化学）・面接の計2100点"
+"note": "医学類は予告倍率3倍程度を超えると共テで第1段階選抜（2/10発表）、個別は数学・英語・理科・口述試験の計2100点（共テ950と合わせ3050点）。英語外部試験は一定スコア以上で得点化し共テ英語と比べ高い方を利用",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf"
 },
 {
 "kubun": "一般",
@@ -44333,23 +44346,35 @@
 1,
 1.5
 ],
-"note": "入学後に学類を選ぶ一括入試"
+"note": "入学後に学類を選ぶ一括入試。共テ400点・個別600点（計1000点）",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf"
 },
 {
 "kubun": "推薦",
-"name": "学校推薦型（共テあり）",
-"content": "書類・面接（音楽は実技）＋共通テスト",
-"req": "現役・専願、活動歴等（高大接続プログラム参加など）。医学類は評定4.3以上（石川県枠・富山県枠は知事推薦）",
+"name": "学校推薦型Ⅱ（共テあり）",
+"content": "口述試験（音楽は実技も）＋共通テストの総合評価。医学類は第1次選考（共テ・書類）→最終選考（口述）",
+"req": "学校長推薦。音楽は評定3.5以上。医学類は学習成績概評A段階（石川県枠・富山県枠は県知事推薦・修学資金貸与など）",
 "kyotsu": "課す（2教科2科目〜6教科8科目）",
-"note": "学校教育学類（教科枠）・医学類・保健学類のみ"
+"note": "学校教育学類（教科枠）・保健学類各専攻・医学類（一般枠15人・石川県枠10人・富山県枠1人）",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型Ⅰ（共テなし）",
+"content": "小論文・TOEIC（L&R）スコア・口述試験（各100点）",
+"req": "学習成績概評A段階（4.3以上）、1校2名以内",
+"kyotsu": "課さない",
+"note": "経済学類（募集10人）",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
 },
 {
 "kubun": "総合型",
 "name": "KUGS総合型Ⅰ（共テなし）",
-"content": "書類・面接（経済は小論文・英語資格も）",
-"req": "卒後2年以内・専願・活動歴。経済は評定4.3以上、国際は評定4.0相当以上",
+"content": "経済：小論文・英語外部試験スコア・口述試験（各100点）／国際：第1次選考（書類等）→最終選考（口述）",
+"req": "経済は学習成績4.3以上、国際は5教科の条件（4.3または4.0の基準）。英語外部試験スコアの提出が必要",
 "kyotsu": "課さない",
-"note": "経済・国際学類"
+"note": "経済学類（募集5人）・国際学類（募集20人）",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
 },
 {
 "kubun": "総合型",
@@ -44357,7 +44382,7 @@
 "content": "書類・面接（一部プレゼン）＋共通テスト",
 "req": "卒後2年以内・専願・活動歴。地域創造は評定3.5以上。女子枠は女子のみ",
 "kyotsu": "課す（3教科3科目〜6教科8科目）",
-"note": "人文・法・学校教育・地域創造・理工学域の各学類など"
+"note": "人文・法・学校教育・地域創造・理工学域の各学類など。デジタル人材選抜Ⅱ（スマート創成科学類・電子情報通信学類情報通信コース）・防災・復興人材選抜Ⅱもある（KUGS要項）。女子枠は今回未照合"
 },
 {
 "kubun": "総合型",
@@ -44368,8 +44393,8 @@
 "note": "多くの学類で実施"
 }
 ],
-"summary": "一般前期は二次重視（共テ:二次≒1:1.5）で一括入試もある。推薦は共テ必須の一部学類のみ、総合型が多彩。",
-"note": "2027年度入試。マナビジョンの一般選抜ページ（2027年度）には前期日程のみ掲載され、後期日程の掲載は確認できず"
+"summary": "一般は前期のみ（後期なし）で二次重視（共テ:個別≒1:1.5〜1.8）、文系・理系一括入試もある。推薦は共テなしの経済学類と共テありの学校教育・保健・医学類、総合型が多彩。",
+"note": "2027年度入試。一般選抜・KUGS特別入試の学生募集要項（大学公式）で照合。超然特別入試・女子枠の行は今回未照合"
 },
 "departments": [
 {
@@ -44676,17 +44701,17 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"schedule": "2026-11-23",
-"money": "2026-11-07",
+"schedule": "2026-12-06",
+"money": "2026-12-06",
 "departments": "2026-11-06",
-"eng": "2026-11-06",
+"eng": "2026-12-06",
 "ratios": "2026-11-23",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
 "scholar": "2026-11-19",
 "oc": "2026-11-23",
-"methods": "2026-11-23",
+"methods": "2026-12-06",
 "partners": "2026-11-26",
 "subjects": "2026-11-27"
 },
@@ -44700,8 +44725,9 @@
 "exam": "2/25・2/26",
 "result": "3/9",
 "proc": "3/15",
-"fee": null,
-"note": "2/26は一部の学類のみ（理工学域・医薬保健学域（医学類以外）・融合学域理系は2/25のみ）。医学類は第1段階選抜の発表2/10。共通テスト1/16・1/17。後期日程は実施しない。手続期間3/9〜3/15。検定料は入学者選抜要項に記載なし（学生募集要項で確認）（2027年度入学者選抜要項）"
+"fee": 17000,
+"note": "2/26は融合学域文系傾斜・人間社会学域（人文・法・経済・学校教育・地域創造・国際）・文系一括・医学類（口述試験）。理系傾斜・理工学域・薬学類・医薬科学類・保健学類・理系一括は2/25のみ。医学類は第1段階選抜の発表2/10。共通テスト1/16・1/17。後期日程は募集しない。手続期間3/9〜3/15 17時必着。追加合格は3/28以降に通知することがある。検定料17,000円（別にWeb出願サービス利用料880円）（令和9年度一般選抜学生募集要項）",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf"
 },
 {
 "kubun": "推薦",
@@ -44711,7 +44737,8 @@
 "result": "2/10",
 "proc": "2/10〜2/17",
 "fee": null,
-"note": "志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。医学類（一般枠・石川県枠・富山県枠）は出願12/16〜12/22、1次選考2/5、最終選考2/7、発表2/10、手続2/10〜2/17"
+"note": "志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。医学類（一般枠・石川県枠・富山県枠）は出願12/16〜12/22、最終選考2/7、発表2/10、手続2/10〜2/17（第1次選考の日付は今回の公式読み取りで未確認）（KUGS特別入試学生募集要項）",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
 },
 {
 "kubun": "推薦",
@@ -44721,7 +44748,8 @@
 "result": "12/23",
 "proc": null,
 "fee": null,
-"note": "志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。入学手続の日程は要項の該当箇所で読み取れず"
+"note": "志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。入学手続の日程は今回の公式読み取りで未確認（KUGS特別入試学生募集要項）",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
 },
 {
 "kubun": "総合型",
@@ -44731,7 +44759,8 @@
 "result": "12/23",
 "proc": null,
 "fee": null,
-"note": "最終選考12/5。志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。入学手続の日程は要項の該当箇所で読み取れず"
+"note": "志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。入学手続の日程は今回の公式読み取りで未確認（KUGS特別入試学生募集要項）",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
 },
 {
 "kubun": "総合型",
@@ -44741,7 +44770,7 @@
 "result": "2/10",
 "proc": "2/10〜2/17",
 "fee": null,
-"note": "1次選考11/30、選抜期日12/5（志願者が募集人員を大幅に上回る場合は12/6にも実施することがある）。デジタル人材選抜Ⅱ・防災・復興人材選抜Ⅱも同じ日程"
+"note": "選抜期日12/5（志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。選抜期日は11/16にWebで掲載）。デジタル人材選抜Ⅱ・防災・復興人材選抜Ⅱも同じ日程。1次選考11/30は公式で未確認（二次資料の値）"
 },
 {
 "kubun": "総合型",
@@ -44751,7 +44780,7 @@
 "result": "2/10",
 "proc": "2/10〜2/17",
 "fee": null,
-"note": "1次選考2/5、最終選考2/7"
+"note": "出願・最終選考2/7・発表・手続はKUGS特別入試学生募集要項で確認。1次選考2/5は公式で未確認（二次資料の値）"
 },
 {
 "kubun": "総合型",
@@ -44761,21 +44790,21 @@
 "result": "12/23",
 "proc": null,
 "fee": null,
-"note": "志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。A-lympiad選抜Ⅱ（医学類）は出願12/16〜12/22、試験2/7、発表2/10。A-lympiad選抜Ⅱ（保健学類）は出願11/2〜11/9、試験12/5"
+"note": "志願者が募集人員を大幅に上回る場合は12/6にも実施することがある。A-lympiad選抜Ⅱ（医学類）は出願12/16〜12/22、試験2/7、発表2/10。A-lympiad選抜Ⅱ（保健学類）は出願11/2〜11/9、試験12/5（超然特別入試の募集要項は今回未照合）"
 }
 ]
 },
 "money": {
-"year": "2026年度",
+"year": "2027年度（予定）",
 "total4": 2425200,
 "total4_note": "入学金＋授業料4年（保険料等含まず）。医学類は6年制で3,496,800円",
 "admission": 282000,
 "annual": 535800,
-"note": "全学共通。保険料・ノートパソコンが別途必要 学部別内訳：2027年度（予定）：旺文社パスナビ（2026年9月調査）。国立大学は他に諸費用が必要な場合あり（パスナビ注記）。",
+"note": "全学共通。入学料282,000円（予定）・授業料前期267,900円／後期267,900円（予定）（令和9年度一般選抜学生募集要項）。学則別表第2（学域）も入学料282,000円・授業料年額535,800円・検定料17,000円。保険料・ノートパソコンが別途必要（二次資料の記載・公式未確認）。",
 "scholarships": [
 {
 "name": "金沢大学留学支援制度（スタディアブロード奨学金）",
-"what": "給付。大学公式海外派遣プログラム等で海外の大学に留学する学生に月額8万〜12万円（1〜12か月）"
+"what": "給付。大学公式海外派遣プログラム等で海外の大学に留学する学生に月額8万〜12万円（1〜12か月）（公式未確認）"
 }
 ],
 "rows": [
@@ -44788,7 +44817,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定（一般選抜学生募集要項・学則別表第2）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf"
 },
 {
 "f": "人間社会学域",
@@ -44799,7 +44829,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定（一般選抜学生募集要項・学則別表第2）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf"
 },
 {
 "f": "理工学域",
@@ -44810,7 +44841,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし"
+"note": "2027年度予定（一般選抜学生募集要項・学則別表第2）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf"
 },
 {
 "f": "医薬保健学域",
@@ -44821,43 +44853,56 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし。医学類は6年制"
+"note": "2027年度予定（一般選抜学生募集要項・学則別表第2）。施設費・実習費・諸会費は記載なし。医学類は6年制",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf"
 }
-]
+],
+"exam_fee": 17000
 },
 "eng": {
-"year": "2027年度入試（一般選抜は2026年度の情報）",
+"year": "2027年度入試",
 "rows": [
 {
 "kubun": "一般",
 "name": "一般選抜（前期）",
 "use": "得点換算",
-"level": "英検CSE 1950（2級以上のCSEスコアで判定）／TEAP 225（RLWS）／IELTS 4.0",
+"level": "ケンブリッジ英語検定（リンガスキル含む）140／英検CSE 1950／GTEC（CBT）960／GTEC検定版（Advanced）960／IELTS 4.0／TEAP（4技能）225／TOEFL iBT（Home Edition含む）42",
 "cse": 1950,
-"grade": "2級",
-"tests": "英検・TEAP・IELTS",
+"tests": "ケンブリッジ・英検・GTEC・IELTS・TEAP・TOEFL iBT",
 "faculties": "全学域・学類（文系・理系一括を含む）",
-"note": "共テ英語の得点に換算して優遇。共テ「英語」の受験は必須。2026年度の情報"
+"note": "得点化した結果と共テ「英語」を比べ高い方を利用。共テ「英語」の受験は必須。TOEFLのMy Best Scoreは不可",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf"
 },
 {
 "kubun": "総合型",
-"name": "総合型選抜Ⅱ・学校推薦型選抜Ⅱほか",
+"name": "総合型選抜Ⅱ・デジタル人材選抜Ⅱ・防災・復興人材選抜Ⅱ",
 "use": "得点換算",
-"level": "英検CSE 1950（2級以上のCSEスコアで判定）／TEAP 225／IELTS 4.0",
+"level": "ケンブリッジ英語検定（リンガスキル含む）140／英検CSE 1950／GTEC（CBT）960／GTEC検定版（Advanced）960／IELTS 4.0／TEAP（4技能）225／TOEFL iBT（Home Edition含む）42",
 "cse": 1950,
-"grade": "2級",
-"tests": "英検・TEAP・IELTS",
+"tests": "ケンブリッジ・英検・GTEC・IELTS・TEAP・TOEFL iBT",
 "faculties": "多数の学類（融合・人間社会・理工・医薬保健）",
-"note": "共テ英語の得点に換算して優遇"
+"note": "共テ「英語」の代替として利用できる（共テ英語の受験は必須）。学校推薦型Ⅱでの扱いは今回の公式読み取りで未確認",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
 },
 {
 "kubun": "総合型",
 "name": "総合型選抜Ⅰ",
-"use": "得点換算",
-"level": "スコア指定なし（英検は2級以上のCSEスコアで判定）",
+"use": "判定に利用",
+"level": "スコア提出必須（小論文・口述試験と並ぶ100点の評価項目）",
 "tests": "英検・TEAP・IELTS",
 "faculties": "人間社会学域 経済学類",
-"note": "換算欄「100」"
+"note": "出願時に英語外部試験スコアを提出",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜Ⅰ",
+"use": "判定に利用",
+"level": "TOEIC（L&R）スコア提出必須（100点の評価項目）",
+"tests": "TOEIC（L&R）",
+"faculties": "人間社会学域 経済学類",
+"note": "出願時にスコアを提出",
+"url": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
 },
 {
 "kubun": "総合型",
@@ -44869,8 +44914,8 @@
 "note": "出願書類で優遇"
 }
 ],
-"summary": "一般前期と共テを課す推薦・総合型で、英検CSE1950等以上を共テ英語の得点に換算して優遇する。",
-"note": "最新の募集要項で確認"
+"summary": "一般前期と共テを課す総合型Ⅱなどで、英検CSE1950・IELTS4.0等以上を得点化し共テ英語と比べ高い方を使う。経済学類の総合型Ⅰ・推薦Ⅰはスコア提出が必須。",
+"note": "一般選抜・KUGS特別入試の学生募集要項（大学公式）で照合。国際学類の行は今回未照合"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -45455,6 +45500,34 @@
 "https://manabi.benesse.ne.jp/daigaku/school/1220/nyushi/yuugouakiraiki/index.html"
 ],
 "d": "2026-11-27"
+},
+"schedule": {
+"u": [
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
+],
+"d": "2026-12-06"
+},
+"money": {
+"u": [
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
+"https://www.kanazawa-u.ac.jp/university/jyouhoukoukai/gyoumu/payment/"
+],
+"d": "2026-12-06"
+},
+"methods": {
+"u": [
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
+],
+"d": "2026-12-06"
+},
+"eng": {
+"u": [
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
+"https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf"
+],
+"d": "2026-12-06"
 }
 },
 "subjects": {
@@ -45792,7 +45865,11 @@
 "https://www.shinshu-u.ac.jp/faculty/education/news/docs/R8opencampus.pdf",
 "https://www.shinshu-u.ac.jp/ad_portal/docs/R9kyoukakamoku.pdf",
 "https://www.shinshu-u.ac.jp/institution/gec/academic_agreements/",
-"https://manabi.benesse.ne.jp/daigaku/school/1245/nyushi/hoshiki/ippan/"
+"https://manabi.benesse.ne.jp/daigaku/school/1245/nyushi/hoshiki/ippan/",
+"https://www.shinshu-u.ac.jp/ad_portal/selection/",
+"https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html",
+"https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html",
+"https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R9Download_yoko_ippan.pdf"
 ],
 "kyotsu": {
 "kamoku": "人文学部前期は3〜4教科3〜4科目、経法学部は5〜6教科7科目、教育学部は選択型",
@@ -46394,8 +46471,8 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"schedule": "2026-11-23",
-"money": "2026-11-07",
+"schedule": "2026-12-06",
+"money": "2026-12-06",
 "departments": "2026-11-06",
 "eng": "2026-11-06",
 "ratios": "2026-11-23",
@@ -46419,7 +46496,8 @@
 "result": "3/8",
 "proc": "3/15",
 "fee": null,
-"note": "学部により異なる（教育学部・医学部医学科・保健学科作業療法学専攻は2/25・2/26）。共通テスト1/16・1/17。検定料はパスナビに掲載なし"
+"note": "出願は1/25〜2/3 17時必着、合格発表3/8 14時、手続は3/15 17時まで（理学部の入試ページ）。教育学部・医学部医学科・保健学科作業療法学専攻は2/25・2/26とする記載は公式で未確認（二次資料の値）。共通テスト1/16・1/17。検定料は今回の公式読み取りで未確認",
+"url": "https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html"
 },
 {
 "kubun": "一般",
@@ -46429,7 +46507,8 @@
 "result": "3/20",
 "proc": "3/27",
 "fee": null,
-"note": "人文・教育（一部コース）・理・医（保健学科の一部専攻）・工・農（一部コース）・繊維学部で実施。共通テスト1/16・1/17。検定料はパスナビに掲載なし"
+"note": "試験3/12、合格発表3/20 14時、手続は3/27 17時まで（理学部の入試ページ）。経法学部・サステナブル社会協創学環は前期のみ（一般選抜学生募集要項の目次）。実施学部の詳細は二次資料の値。検定料は今回未確認",
+"url": "https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html"
 },
 {
 "kubun": "推薦",
@@ -46451,16 +46530,16 @@
 ]
 },
 "money": {
-"year": "2026年度",
+"year": "2026年度（公式ページに年度の明記なし）",
 "total4": 2425200,
 "total4_note": "入学金＋授業料4年（諸会費等含まず）。医学部医学科は6年制で3,496,800円",
 "admission": 282000,
 "annual": 535800,
-"note": "全学共通。入学金・授業料は2025年度の額。初年度は別に諸会費等55,000円（保険料・後援会費含む）。システム利用料・TOEIC受験料等・ノートパソコンが別途必要 学部別内訳：2027年度予定：旺文社パスナビ（2026年9月調査）。",
+"note": "全学共通。入学料282,000円（入学手続時）・授業料年額535,800円（前期267,900円5月下旬／後期267,900円11月下旬）、初年度817,800円（入試ポータル「入学料・授業料」）。公式ページに対象年度の明記なし。改定時は新しい金額を適用。書籍・実験実習費・学生会費などが別にかかる（金額の記載なし）。初年度の諸会費等55,000円・システム利用料等は二次資料の記載（公式未確認）。",
 "scholarships": [
 {
 "name": "信州大学知の森基金信州大学入学サポート奨学金",
-"what": "給付・予約採用型。世帯年収基準内で学校推薦型・総合型・一般前期に合格した場合に入学を確約できる高校生に10万〜40万円を1回、20名"
+"what": "給付・予約採用型。世帯年収基準内で学校推薦型・総合型・一般前期に合格した場合に入学を確約できる高校生に10万〜40万円を1回、20名（公式未確認）"
 }
 ],
 "rows": [
@@ -46473,7 +46552,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし（国立大学のため別に諸費用が必要な場合あり）"
+"note": "大学公式（入学料・授業料ページ、年度の明記なし）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
 },
 {
 "f": "教育学部",
@@ -46484,7 +46564,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし（国立大学のため別に諸費用が必要な場合あり）"
+"note": "大学公式（入学料・授業料ページ、年度の明記なし）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
 },
 {
 "f": "経法学部",
@@ -46495,7 +46576,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし（国立大学のため別に諸費用が必要な場合あり）"
+"note": "大学公式（入学料・授業料ページ、年度の明記なし）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
 },
 {
 "f": "理学部",
@@ -46506,7 +46588,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし（国立大学のため別に諸費用が必要な場合あり）"
+"note": "大学公式（入学料・授業料ページ、年度の明記なし）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
 },
 {
 "f": "医学部",
@@ -46517,7 +46600,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし（国立大学のため別に諸費用が必要な場合あり）"
+"note": "大学公式（入学料・授業料ページ、年度の明記なし）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
 },
 {
 "f": "工学部",
@@ -46528,7 +46612,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし（国立大学のため別に諸費用が必要な場合あり）"
+"note": "大学公式（入学料・授業料ページ、年度の明記なし）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
 },
 {
 "f": "農学部",
@@ -46539,7 +46624,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし（国立大学のため別に諸費用が必要な場合あり）"
+"note": "大学公式（入学料・授業料ページ、年度の明記なし）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
 },
 {
 "f": "繊維学部",
@@ -46550,7 +46636,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし（国立大学のため別に諸費用が必要な場合あり）"
+"note": "大学公式（入学料・授業料ページ、年度の明記なし）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
 },
 {
 "f": "サステナブル社会協創学環",
@@ -46561,7 +46648,8 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2027年度予定。施設費・実習費・諸会費は掲載なし（国立大学のため別に諸費用が必要な場合あり）"
+"note": "大学公式（入学料・授業料ページ、年度の明記なし）。施設費・実習費・諸会費は記載なし",
+"url": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
 }
 ]
 },
@@ -47046,6 +47134,18 @@
 "https://manabi.benesse.ne.jp/daigaku/school/1245/nyushi/hoshiki/ippan/"
 ],
 "d": "2026-11-27"
+},
+"schedule": {
+"u": [
+"https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html"
+],
+"d": "2026-12-06"
+},
+"money": {
+"u": [
+"https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html"
+],
+"d": "2026-12-06"
 }
 },
 "subjects": {
@@ -47476,7 +47576,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/1255/nyushi/hoshiki/ippan/",
 "https://www.shizuoka.ac.jp/outline/koho/publication/ir/document/2025/suir_21-22.pdf",
 "https://www.shizuoka.ac.jp/nyushi/outline/schedule/",
-"https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf"
+"https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf",
+"https://search.keinet.ne.jp/1230/general/exam_result"
 ],
 "kyotsu": {
 "kamoku": "人文社会科学部は文型（6教科8科目程度）、教育学部は選択型（6教科7〜8科目）",
@@ -48081,7 +48182,7 @@
 "schedule": "2026-12-05",
 "money": "2026-11-07",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-06",
 "eng": "2026-11-07",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
@@ -49108,6 +49209,12 @@
 "https://www.shizuoka.ac.jp/nyushi/outline/schedule/"
 ],
 "d": "2026-12-05"
+},
+"ratios": {
+"u": [
+"https://search.keinet.ne.jp/1230/general/exam_result"
+],
+"d": "2026-12-06"
 }
 }
 },
@@ -188330,7 +188437,8 @@
 "careers": "2026-11-15",
 "kyotsu": "2026-11-15",
 "oc": "2026-11-25",
-"scholar": "2026-12-04"
+"scholar": "2026-12-04",
+"subjects": "2026-12-06"
 },
 "faculties": [
 "システム科学技術学部",
@@ -188672,6 +188780,101 @@
 }
 ],
 "note": "河合塾Kei-Net（2026年度実施情報）より。大学公式で未確認"
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "システム科学技術学部",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ900＋個別：数学（ⅠⅡⅢABC）300・理科（物理基礎・物理／化学基礎・化学から1）300（計1500）",
+"kt": "6教科8科目（国100・数ⅠA/ⅡBC200・英200・地歴公民1科目100・理200・情Ⅰ100＝900）",
+"eng": "記載なし",
+"note": "全5学科共通。調査書は合計点の0.5%"
+},
+{
+"f": "システム科学技術学部",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ900＋個別：小論文300（計1200）",
+"kt": "6教科8科目（国100・数ⅠA/ⅡBC200・英200・地歴公民1科目100・理200・情Ⅰ100＝900）",
+"eng": "記載なし",
+"note": "全5学科共通。調査書は合計点の0.5%"
+},
+{
+"f": "システム科学技術学部",
+"kubun": "推薦",
+"name": "推薦選抜Ⅰ・Ⅱ",
+"n": 0,
+"subj": "小論文300・面接700（数・理の要素を含む）",
+"kt": "",
+"eng": "記載なし",
+"note": "共テなし。学習成績の状況3.8以上・単願・現役。Ⅰは工業等の専門学科、Ⅱはそれ以外の学科対象"
+},
+{
+"f": "システム科学技術学部",
+"kubun": "総合型",
+"name": "総合型選抜",
+"n": 0,
+"subj": "面接400（数・理の要素を含む）・プレゼンテーション600",
+"kt": "",
+"eng": "記載なし",
+"note": "共テなし。単願・現役"
+},
+{
+"f": "生物資源科学部",
+"kubun": "一般",
+"name": "前期日程",
+"n": 6,
+"subj": "共テ800＋個別：英語200・理科（化学基礎・化学／生物基礎・生物から1）300（計1300）",
+"kt": "6教科8科目（国100・数ⅠA/ⅡBC200・英100〔R50・L50〕・地歴公民1科目100・理200・情Ⅰ100＝800）",
+"eng": "記載なし",
+"note": "全4学科共通。調査書は合計点の0.5%"
+},
+{
+"f": "生物資源科学部",
+"kubun": "一般",
+"name": "後期日程",
+"n": 6,
+"subj": "共テ800＋個別：小論文300（計1100）",
+"kt": "6教科8科目（国100・数ⅠA/ⅡBC200・英100〔R50・L50〕・地歴公民1科目100・理200・情Ⅰ100＝800）",
+"eng": "記載なし",
+"note": "全4学科共通。調査書は合計点の0.5%"
+},
+{
+"f": "生物資源科学部",
+"kubun": "推薦",
+"name": "推薦選抜Ⅰ・Ⅱ",
+"n": 0,
+"subj": "小論文400・面接600",
+"kt": "",
+"eng": "記載なし",
+"note": "共テなし。アグリビジネス学科は推薦Ⅰが全国・県内に分かれる（試験内容は同じ）"
+},
+{
+"f": "生物資源科学部",
+"kubun": "総合型",
+"name": "総合型選抜",
+"n": 1,
+"subj": "理科（化学基礎・化学／生物基礎・生物）250・面接250・プレゼンテーション500",
+"kt": "",
+"eng": "記載なし",
+"note": "共テなし"
+}
+],
+"note": "ベネッセ マナビジョン（2027年度入試情報）による。大学公式では未確認（大学公式サイトは今回開けず）。システム科学技術学部の共テ英語のR:L配分は表が崩れて判読できず未記載。"
+},
+"_src": {
+"subjects": {
+"u": [
+"https://manabi.benesse.ne.jp/daigaku/school/2028/nyushi/shisutemu/",
+"https://manabi.benesse.ne.jp/daigaku/school/2028/nyushi/seibutushigen/"
+],
+"d": "2026-12-06"
+}
 }
 },
 "釧路公立大学": {
@@ -188695,7 +188898,8 @@
 "kyotsu": "2026-11-15",
 "difficulty": "2026-11-20",
 "scholar": "2026-12-04",
-"partners": "2026-12-04"
+"partners": "2026-12-04",
+"subjects": "2026-12-06"
 },
 "departments": [
 {
@@ -188948,6 +189152,41 @@
 ],
 "exchange": "姉妹校のキャピラノ大学（英語EAP）・牧園大学・南台科技大学へ半年または1年の派遣留学がある。カザフ国立大学で約3週間のロシア語短期研修（8月・3月）もある。",
 "note": "サイモンフレーザー大学は姉妹校だが派遣は行っていない。サハリン人文工業大学は2020年度、明道大学は2024年度で協定終了。asof はページの更新日。"
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "経済学部",
+"kubun": "一般",
+"name": "前期日程",
+"n": 3,
+"subj": "共テ600のみ（個別試験なし）",
+"kt": "3教科3科目（国200・英200〔R160・L40〕・数/地歴公民/情Ⅰから1 200＝600）",
+"eng": "記載なし",
+"note": "募集85人"
+},
+{
+"f": "経済学部",
+"kubun": "一般",
+"name": "中期日程",
+"n": 3,
+"subj": "共テ600＋個別：英語300・数学（ⅠⅡA）または国語300（計1200）",
+"kt": "3教科3科目（国200・英200〔R160・L40〕・数/地歴公民/情Ⅰから1 200＝600）",
+"eng": "記載なし",
+"note": "募集85人。共テと個別の選択の組み合わせで準備教科は3〜4"
+}
+],
+"note": "河合塾 Kei-Net（2027年度入試）による。マナビジョンの中期の記載とも一致（科目・配点）。大学公式では未確認（大学公式サイトは今回開けず）。推薦は未収集。"
+},
+"_src": {
+"subjects": {
+"u": [
+"https://search.keinet.ne.jp/1510/general/exam_subject",
+"https://manabi.benesse.ne.jp/daigaku/school/2005/nyushi/hoshiki/ippan/"
+],
+"d": "2026-12-06"
+}
 }
 },
 "青森公立大学": {
@@ -212784,7 +213023,8 @@
 "careers": "2026-11-21",
 "kyotsu": "2026-11-21",
 "fdiff": "2026-12-06",
-"money": "2026-12-06"
+"money": "2026-12-06",
+"partners": "2026-12-06"
 },
 "faculties": [
 "こども教育学部",
@@ -212975,6 +213215,45 @@
 ],
 "d": "2026-12-06"
 }
+},
+"partners": {
+"asof": "",
+"total": 6,
+"kind": "大学間協定（全学）",
+"countries": [
+{
+"c": "台湾",
+"n": 2,
+"u": [
+"慈済大学",
+"高雄大学"
+]
+},
+{
+"c": "韓国",
+"n": 2,
+"u": [
+"仁徳大学校",
+"済州大学校"
+]
+},
+{
+"c": "中国",
+"n": 1,
+"u": [
+"上海杉達学院"
+]
+},
+{
+"c": "マレーシア",
+"n": 1,
+"u": [
+"Southern University College"
+]
+}
+],
+"exchange": "6校すべてに交換留学（6か月または1年、4年で卒業可、授業料・寮費は大学負担）。短期語学留学（2〜4週間）と相互研修（約6日）もあり、留学奨学金（最大10万円）あり。",
+"note": "グローバル化推進センターのページに掲載の協定校（済州大学校は2020年7月締結）。"
 }
 },
 "崇城大学": {
@@ -212995,7 +213274,8 @@
 "careers": "2026-11-21",
 "kyotsu": "2026-11-21",
 "fdiff": "2026-12-06",
-"money": "2026-12-06"
+"money": "2026-12-06",
+"partners": "2026-12-06"
 },
 "faculties": [
 "工学部",
@@ -213525,6 +213805,57 @@
 ],
 "d": "2026-12-06"
 }
+},
+"partners": {
+"asof": "",
+"kind": "大学間協定（公式ページで確認できた分のみ）",
+"countries": [
+{
+"c": "台湾",
+"n": 2,
+"u": [
+"義守大学",
+"高苑科技大学"
+]
+},
+{
+"c": "ポーランド",
+"n": 1,
+"u": [
+"ルブリン工科大学"
+]
+},
+{
+"c": "スリランカ",
+"n": 1,
+"u": [
+"UVPA"
+]
+},
+{
+"c": "マレーシア",
+"n": 1,
+"u": [
+"ペトロナス工科大学"
+]
+},
+{
+"c": "インド",
+"n": 1,
+"u": [
+"アルバ工科大学"
+]
+},
+{
+"c": "韓国",
+"n": 1,
+"u": [
+"蔚山大学"
+]
+}
+],
+"exchange": "協定校での文化研修・語学研修（約2〜3週間、条件付きで5万〜10万円の奨学金）や学科別研修あり。交換留学は個別対応（例：薬学部の香港大学派遣）。",
+"note": "公式に協定校の一覧ページが無く、海外留学ページで「協定校」とある研修先と、協定締結のお知らせ（アルバ工科大学 2024年12月、蔚山大学）から数えた。全数ではない。"
 }
 },
 "平成音楽大学": {

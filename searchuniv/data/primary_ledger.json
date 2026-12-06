@@ -877,18 +877,34 @@
   {
    "name": "金沢大学",
    "pages": {
-    "admission": "",
+    "admission": "https://www.kanazawa-u.ac.jp/adm",
     "yoko": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/07/2027_r9_nyugakusyasenbatsuyoko.pdf",
-    "result": ""
-   }
+    "result": "",
+    "boshuyoko_list": "https://www.kanazawa-u.ac.jp/admission/boshuyoko",
+    "ippan": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/R9_ippan_bosyuyoko.pdf",
+    "kugs": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/10/R9tokubetsu_boshuyoko_kugs_ninkago.pdf",
+    "chozen": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/09/R9tokubetsu_boshuyoko_chozen.pdf",
+    "joshi": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/09/R9tokubetsu_boshuyoko_joshi.pdf",
+    "payment": "https://www.kanazawa-u.ac.jp/university/jyouhoukoukai/gyoumu/payment/"
+   },
+   "wait": {
+    "ratios": "入試結果のページは今回見つからず（募集要項ページにリンクなし）。2027年度入試の結果は入試後"
+   },
+   "note": "2026-12-06：money 公式（一般選抜募集要項・学則別表）で確認。schedule は一般前期・KUGS推薦/総合型を公式で確認（総合型Ⅱ・医学類1次・超然は未確認）。methods は配点・経済推薦Ⅰを公式で追加（人間社会学域の学類別は未照合）。eng は一般前期7試験を公式で確認。選抜要項PDF（yoko）は開けず"
   },
   {
    "name": "信州大学",
    "pages": {
-    "admission": "",
+    "admission": "https://www.shinshu-u.ac.jp/ad_portal/selection/",
     "yoko": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou.pdf",
-    "result": ""
-   }
+    "result": "https://www.shinshu-u.ac.jp/ad_portal/past-selection/index.html",
+    "ippan": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R9Download_yoko_ippan.pdf",
+    "sougou_suisen": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09Download_yoko_sougousuisen.pdf",
+    "suisen_igaku": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09Download_yoko_suisen_igaku.pdf",
+    "tuition": "https://www.shinshu-u.ac.jp/ad_portal/tuition/index.html",
+    "science_ippan": "https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html"
+   },
+   "note": "2026-12-06：money 公式（入試ポータル 入学料・授業料）で確認。schedule は理学部の一般選抜ページで前期・後期を確認（推薦・2/26実施学部・検定料は未確認）。一般選抜募集要項の全文PDFのリンクは見つからず。選抜要項PDF（yoko）は開けず"
   },
   {
    "name": "静岡大学",
