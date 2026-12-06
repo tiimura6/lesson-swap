@@ -888,7 +888,12 @@
     "payment": "https://www.kanazawa-u.ac.jp/university/jyouhoukoukai/gyoumu/payment/",
     "schedule": "https://www.kanazawa-u.ac.jp/admission/schedule/",
     "scholar": "https://www.kanazawa-u.ac.jp/students/economic/special_support/",
-    "oc": "https://examination.w3.kanazawa-u.ac.jp/event/"
+    "oc": "https://examination.w3.kanazawa-u.ac.jp/event/",
+    "senbatsu_press": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/07/260717.pdf",
+    "se_adm": "https://www.se.kanazawa-u.ac.jp/admission",
+    "yaku_adm": "https://yakugaku.w3.kanazawa-u.ac.jp/admission/undergraduate/",
+    "econ_adm": "https://econ.w3.kanazawa-u.ac.jp/admission/",
+    "exam_boshuyoko": "https://examination.w3.kanazawa-u.ac.jp/admission/boshuyoko/"
    },
    "wait": {
     "ratios": "入試結果のページは今回見つからず（募集要項ページにリンクなし）。2027年度入試の結果は入試後",
@@ -910,10 +915,18 @@
     "science_ippan": "https://www.shinshu-u.ac.jp/faculty/science/admission/current/admission-general.html",
     "yoko_suisen": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09gakuseiboshuyoko_sougousuisen.pdf",
     "result_r08": "https://www.shinshu-u.ac.jp/ad_portal/past-selection/R08toukei1_1.pdf",
-    "scholar": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/27_youkou.pdf"
+    "scholar": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/27_youkou.pdf",
+    "henkouten": "https://www.shinshu-u.ac.jp/ad_portal/selection/uploads/R09senbatsuyoukou_henkouten.pdf",
+    "agri_ippan": "https://www.shinshu-u.ac.jp/faculty/agriculture/admissions/general.php",
+    "textiles": "https://www.shinshu-u.ac.jp/faculty/textiles/admissions/faculty.html",
+    "textiles_past": "https://www.shinshu-u.ac.jp/faculty/textiles/admissions/fast-test/",
+    "medic_past": "https://www.shinshu-u.ac.jp/faculty/medicine/medic/admission/disclosure.html"
    },
    "note": "2026-12-06：money 公式（入試ポータル 入学料・授業料）で確認。schedule は理学部の一般選抜ページで前期・後期を確認（推薦・2/26実施学部・検定料は未確認）。一般選抜募集要項の全文PDFのリンクは見つからず。選抜要項PDF（yoko）は開けず ／2026-12-06（2回目）：schedule 前期・推薦・総合型、methods 推薦・総合型4行、scholar 入学サポート奨学金を公式で確認。ratios は公式PDF（R08toukei1_1）の表が崩れて読めず、subjects 未着手 2026-12-06 一般選抜募集要項PDFが取得許可なしで開けず（subjects 未照合）",
-   "fails": 1
+   "fails": 1,
+   "wait": {
+    "ratios": "公式 R08toukei1_1.pdf は表が崩れて学部別の数字を読めず（2026-12-07）"
+   }
   },
   {
    "name": "静岡大学",
