@@ -933,15 +933,20 @@
    "pages": {
     "admission": "https://www.shizuoka.ac.jp/nyushi/outline/schedule/",
     "yoko": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_kansuru.pdf",
-    "result": "https://www.shizuoka.ac.jp/nyushi/information/data/document/r08chousa.pdf",
+    "result": "https://www.shizuoka.ac.jp/nyushi/information/data/",
     "kamoku": "https://www.shizuoka.ac.jp/nyushi/outline/course/document/kamoku09i_1.pdf",
     "yoko_sougou": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/document/09_yoko_sougou.pdf",
     "result_zenki": "https://www.shizuoka.ac.jp/nyushi/information/result/document/r8ippan-zenki.pdf",
     "result_koki": "https://www.shizuoka.ac.jp/nyushi/information/result/document/r8ippan-koki.pdf",
-    "tetsuduki": "https://www.shizuoka.ac.jp/nyushi/information/procedure/document/08_tetsuduki.pdf"
+    "tetsuduki": "https://www.shizuoka.ac.jp/nyushi/information/procedure/document/08_tetsuduki.pdf",
+    "boshu": "https://www.shizuoka.ac.jp/nyushi/guide/boshu/",
+    "top": "https://www.shizuoka.ac.jp/nyushi/",
+    "oc": "https://www.shizuoka.ac.jp/nyushi/opencampus/",
+    "scholar": "https://www.shizuoka.ac.jp/education/tuition/exemption/document/results1.pdf"
    },
    "wait": {
-    "money": "令和9年度の入学料・授業料は選抜要項・令和8年度入学手続案内に金額記載なし（公表時期の記載は未確認）"
+    "money": "令和9年度の入学料・授業料は選抜要項・令和8年度入学手続案内に金額記載なし（公表時期の記載は未確認）",
+    "oc": "2027年度オープンキャンパスの日程は未掲載（公式に公表時期の記載なし。「新たに予定が決定し次第，随時掲載」）"
    },
    "note": "2026-12-07：subjects（科目名・共テ教科数・配点合計）・eng・ratios（2026年度全学部計）を公式で確認。scholar・oc は未着手（WebFetch上限）。学科別倍率は r08chousa.pdf の表が崩れて読めず。"
   },
@@ -950,7 +955,12 @@
    "pages": {
     "admission": "",
     "yoko": "https://www.hiroshima-u.ac.jp/index.php/system/files/297499/09_senbatsu_youkou.pdf",
-    "result": ""
+    "result": "https://www.hiroshima-u.ac.jp/system/files/290712/R08_kekkajoho.pdf",
+    "result_prev": "https://www.hiroshima-u.ac.jp/system/files/260445/R07_kekkajoho.pdf",
+    "shigan": "https://www.hiroshima-u.ac.jp/system/files/281979/r8ippan_shigansyajoukyou_0212kakutei.pdf"
+   },
+   "wait": {
+    "ratios": "2027年度入試の結果は入試後に公表（令和8年度分は R08_kekkajoho.pdf として掲載済み。公式に公表月の記載は未確認）"
    }
   },
   {
