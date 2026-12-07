@@ -1028,19 +1028,34 @@
     "nyugakusyasu": "https://www.kumamoto-u.ac.jp/nyuushi/gakubunyushi/nyugakusyasu",
     "scholar_guide": "https://www.kumamoto-u.ac.jp/nyuushi/whatnew/oshirase-file/guide/faculty/r8_04syogakukin_v3.pdf",
     "fee_menjo": "https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/nyugakuryo_menjo/menjo",
-    "oc": "https://www.kumamoto-u.ac.jp/opencampus/"
+    "oc": "https://www.kumamoto-u.ac.jp/opencampus/",
+    "scholar_list": "https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/ap9vpd/ap9vpd",
+    "event": "https://iesa.kumamoto-u.ac.jp/ADPORTAL/event/index.html",
+    "setumeikai": "https://www.kumamoto-u.ac.jp/nyuushi/daigakuannai/setumeikai-1"
    },
    "wait": {
-    "ratios": "令和9年度入試の結果は入試後に公表（2027年3月以降）。令和8年度以前は result（入試実施状況）で次回確認"
+    "ratios": "令和9年度入試の結果は入試後に公表（2027年3月以降）。令和8年度以前は result（入試実施状況）で次回確認",
+    "oc": "2027年度のオープンキャンパスは未発表（大学公式の受験情報ポータルに2027年の予定の記載なし。2026年度は2026/6/18に公表されており、例年6月ごろ公表）"
    }
   },
   {
    "name": "奈良女子大学",
    "pages": {
-    "admission": "",
-    "yoko": "https://www.nara-wu.ac.jp/nyusi/qnyusi/download/pdf/R9sougougatabosyuuyoukou.pdf",
-    "result": ""
-   }
+    "admission": "https://www.nara-wu.ac.jp/nyusi/nyusi2_a.html",
+    "yoko": "https://www.nara-wu.ac.jp/nyusi/R9ippanbosyuuyoukou.pdf",
+    "result": "https://www.nara-wu.ac.jp/nyusi/toukei.html",
+    "yoko_sogo": "https://www.nara-wu.ac.jp/nyusi/qnyusi/download/pdf/R9sougougatabosyuuyoukou.pdf",
+    "yoko_suisen": "https://www.nara-wu.ac.jp/nyusi/2027suisenyoko.pdf",
+    "suisen": "https://www.nara-wu.ac.jp/nyusi/suisen.html",
+    "senbatsu_yoko": "https://www.nara-wu.ac.jp/nyusi/Senbatsuyoukou.pdf",
+    "nittei": "https://www.nara-wu.ac.jp/nyusi/gakubunittei.html",
+    "kyoukakamoku": "https://www.nara-wu.ac.jp/nyusi/R9kyoukakamoku.pdf",
+    "news": "https://www.nara-wu.ac.jp/nyusi/news/newest_gakubu.html"
+   },
+   "wait": {
+    "ratios": "令和9年度入試の結果は入試後に公表（2027年3月以降。現在の入試実施状況 toukei.html は2026/4/27更新の令和8年度分）"
+   },
+   "note": "nyusi2_a.html と Senbatsuyoukou.pdf は https→http のリダイレクトで WebFetch では開けない（R9ippanbosyuuyoukou.pdf・suisen.html・gakubunittei.html は開ける）"
   },
   {
    "name": "長岡技術科学大学",
