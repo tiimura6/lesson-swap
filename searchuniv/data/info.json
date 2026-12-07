@@ -49645,20 +49645,22 @@
 "name": "前期日程",
 "kyotsu": "6教科8〜9科目（850〜1200点）",
 "niji": "文：国・英／法：国・英／経済：数・英／教育：2教科（プログラムにより国・数・外、数・理など）／工：数・英・理／医学科：数・理・英＋面接／看護：国・英（文科系）または数・英（理科系）",
-"haiten": "共テ:二次＝文1200:800、法900:400、経済1000:800、教育1000:800、工1000:1200〜1600（応化系850:1200）、医学科1000:2000＋面接200（数理英の配点3パターン）",
+"haiten": "共テ:二次＝文1200:800、法900:400、経済1000:800、教育1000:800、工1000:1200〜1600（応化系850:1200）、医学科1000:2000＋面接200（数理英の配点3パターン）、生物生産1000:2000",
 "kn": [
 1.25,
 1
 ],
-"note": "kn は掲載分で定員最大の教育学部の値。理・歯・薬・生物生産・情報科学・総合科学の二次配点はマナビジョンで未確認"
+"note": "kn は掲載分で定員最大の教育学部の値。理・歯・薬・生物生産・情報科学・総合科学の二次配点はマナビジョンで未確認。大学公式の令和9年度入学者選抜要項で確認：医学科は共テ1000（2段階選抜は募集人員の約3倍を超えた場合に共テ1000点で実施）・面接200点満点、配点はA(s)理科重視型・A(em)英数重視型・B一般型の3パターン／生物生産は共テ1000・個別2000／総合科学部は文科系・理科系に分けて募集／情報科学部はA型・B型を出願時に選択／薬学部は個別の化学が平均点の60%未満なら不合格。その他の科目別配点は要項の表が読み取れず公式未照合",
+"url": "https://www.hiroshima-u.ac.jp/system/files/297499/09_senbatsu_youkou.pdf"
 },
 {
 "kubun": "一般",
 "name": "後期日程",
 "kyotsu": "課す",
-"niji": "小論文・総合問題（経済・人間）、面接・実技（教育の一部）、数学・総合問題（理）",
+"niji": "総合科学：面接／文：面接／経済：小論文／理：物理は総合問題、化学・地球惑星システムは面接／歯学科：小論文・面接／薬科学科：面接／教育（一部）：面接・実技など",
 "haiten": "学科により共テ重視〜二次重視（例 経済 共テ2200:二次400、理・数学 500:500）",
-"note": "文・経済（昼・夜間主）・教育（一部プログラム）・理（化・数・地球惑星・物理）・工（4類）・総合科学で実施を確認。法・工学特別コースは前期のみ"
+"note": "大学公式の令和9年度入学者選抜要項で、後期は総合科学・文・教育（一部プログラム）・経済（昼間）・理・歯（歯学科）・薬（薬科学科）・工・情報科学で募集を確認。医学科・法学部は前期のみ。後期の配点（例の数値）はマナビジョンによる（要項の表が読み取れず公式未照合）。経済学部夜間主コースの後期は今回の読み取りで未確認",
+"url": "https://www.hiroshima-u.ac.jp/system/files/297499/09_senbatsu_youkou.pdf"
 },
 {
 "kubun": "推薦",
@@ -49694,7 +49696,7 @@
 }
 ],
 "summary": "一般前期は学部で共テ・二次の比重差が大。推薦は一部学部のみで、総合型（光り輝き入試）が全学的に主力。",
-"note": "2026-11-24 マナビジョン（2027年度入試情報）で前期の共テ・二次と後期の実施学部を再確認。理・歯・薬・生物生産・情報科学・総合科学の二次配点、医・生物生産の後期の有無は未確認。総合型の医学科は共通テスト有無を確認できず"
+"note": "2026-11-24 マナビジョン（2027年度入試情報）で前期の共テ・二次と後期の実施学部を再確認。理・歯・薬・生物生産・情報科学・総合科学の二次配点、医・生物生産の後期の有無は未確認。総合型の医学科は共通テスト有無を確認できず。2026-12-07 大学公式の令和9年度入学者選抜要項（令和8年7月時点）で前期・後期の実施学部、医学科の面接・2段階選抜、後期の個別試験の種類を確認（科目別配点の多くは表が読み取れず未照合）"
 },
 "departments": [
 {
@@ -50277,14 +50279,14 @@
 "money": "2026-12-07",
 "departments": "2026-11-06",
 "ratios": "2026-12-06",
-"eng": "2026-11-07",
+"eng": "2026-12-07",
 "qtrend": "2026-11-07",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
 "scholar": "2026-12-07",
 "oc": "2026-11-24",
-"methods": "2026-11-24",
+"methods": "2026-12-07",
 "subjects": "2026-11-28"
 },
 "fdiff": {
@@ -51186,16 +51188,17 @@
 "note": "「全学部計（前期）」「全学部計（後期）」と「〇〇学部 前期（学部全体）」は大学公式「令和8年度 入試結果情報」の競争率（受験者数／合格者数）推移（合格者数に追加合格者を含まない）による2022〜2026年度。全学部計（前期・後期）と学科・類ごとの行（教育学部 初等教育教員養成・理学部 物理・工学部 第一類/第二類・医学部 医・歯学部 歯・薬学部 薬）は河合塾Kei-Netの一般選抜入試結果による（大学公式で未確認）"
 },
 "eng": {
-"year": "2027年度入試（一般選抜は2026年度の情報）",
+"year": "2027年度入試",
 "rows": [
 {
 "kubun": "一般",
-"name": "一般選抜（前期・一部後期）",
+"name": "一般選抜（前期日程）",
 "use": "みなし満点",
-"level": "CEFR B2（英検・TEAP(RLWS)・IELTS）",
+"level": "CEFR B2以上",
 "tests": "英検・TEAP・IELTS",
-"faculties": "教育学部 第一類〜第五類",
-"note": "共テ外国語（英語）を満点に換算（パスナビ表記「換算 満点」）。CEFRの詳細は募集要項参照。2026年度の情報"
+"faculties": "前期日程の全学部（出願要件にはしない）",
+"note": "CEFR B2以上の場合、大学入学共通テストの「英語」の得点を満点とみなす（大学公式 令和9年度入学者選抜要項 3-3）。学部ごとの対象試験・スコア表（要項p.12）と後期日程の扱い（総合科学・文などでCEFRを合否判定に使う記載あり）は表が読み取れず要確認",
+"url": "https://www.hiroshima-u.ac.jp/system/files/297499/09_senbatsu_youkou.pdf"
 },
 {
 "kubun": "推薦",
@@ -51237,8 +51240,8 @@
 "note": "パスナビ表記「出願 参考」"
 }
 ],
-"summary": "教育学部では一般選抜でCEFR B2以上、推薦・総合型Ⅱ型で英検準1級等以上を共テ英語の満点に換算。英語文化教育学プログラムは級に応じて加点もある。",
-"note": "取得できたのはパスナビの教育学部ページのみ。大学トップのページでは他学部（総合科学・文・法・経済・理・医・歯・薬・工・生物生産・情報科学）に掲載が見当たらなかったが、学部別ページは未確認。最新の募集要項で確認"
+"summary": "一般選抜前期は全学部でCEFR B2以上なら共テ英語を満点とみなす（提出任意）。推薦・総合型Ⅱ型は教育学部で英検準1級等以上を共テ英語の満点に換算、英語文化教育学プログラムは加点もある。",
+"note": "一般選抜（前期）の行は大学公式の令和9年度入学者選抜要項で確認（パスナビは教育学部のみ掲載だったが、公式は前期全体）。推薦・総合型の行はパスナビによる（大学公式で未確認）"
 },
 "qtrend": {
 "years": "2021〜2026年度",
@@ -52007,6 +52010,18 @@
 "https://www.hiroshima-u.ac.jp/nyugaku/gakuhi/nyugakuryo"
 ],
 "d": "2026-12-07"
+},
+"methods": {
+"u": [
+"https://www.hiroshima-u.ac.jp/system/files/297499/09_senbatsu_youkou.pdf"
+],
+"d": "2026-12-07"
+},
+"eng": {
+"u": [
+"https://www.hiroshima-u.ac.jp/system/files/297499/09_senbatsu_youkou.pdf"
+],
+"d": "2026-12-07"
 }
 }
 },
@@ -52467,7 +52482,7 @@
 "fdiff": "2026-11-06",
 "schedule": "2026-12-06",
 "money": "2026-12-07",
-"eng": "2026-11-06",
+"eng": "2026-12-07",
 "departments": "2026-11-06",
 "ratios": "2026-12-07",
 "research": "2026-11-14",
@@ -52477,7 +52492,7 @@
 "methods": "2026-12-06",
 "_via": "2026-11-25",
 "scholar": "2026-11-27",
-"subjects": "2026-11-28"
+"subjects": "2026-12-07"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -52883,16 +52898,17 @@
 ]
 },
 "eng": {
-"year": "2026年度入試（パスナビ掲載。2027年度は未掲載で昨年度情報）",
+"year": "2027年度入試（一般選抜は大学公式の募集要項、推薦・総合型は2026年度のパスナビ情報）",
 "rows": [
 {
 "kubun": "一般",
 "name": "一般選抜 前期日程",
 "use": "みなし満点",
-"level": "CEFR C1（英検CSE・TEAP(RLWS)・TEAP CBT・IELTSでCEFR C1相当。詳細は募集要項）",
-"tests": "英検・TEAP・TEAP CBT・IELTSなど4技能試験",
-"faculties": "全学部（文・教育・法・経済・理・医・歯・薬・工・農）",
-"note": "優遇対象は共通テストの外国語(英語)（換算満点）。提出は任意。共通テスト英語は受験必須"
+"level": "CEFR C1・C2（C1未満は提出不可）",
+"tests": "ケンブリッジ英検（C2 Proficiency・C1 Advanced・B2 First）・英検1級（従来型・S-Interview）・GTEC（CBT）・IELTS（Academic）・TEAP（4技能）・TOEFL iBT（Test Date スコア）・TOEIC L&R＋S&W（両方必要）",
+"faculties": "共通テストで英語を課す全学部・学科（前期日程）",
+"note": "2025年4月以降に受験した4技能のスコアを任意提出。CEFR C1以上で共通テストの外国語（英語）を満点とみなす（大学公式 2027年度一般選抜学生募集要項）",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "kubun": "総合型",
@@ -52923,7 +52939,7 @@
 }
 ],
 "summary": "一般前期は全学部でCEFR C1相当のスコアがあれば共テ英語を満点換算（提出任意）。推薦・総合型は多くがスコア指定なしの参考利用。",
-"note": "パスナビ掲載は2026年度入試情報（昨年度）。2027年度は募集要項で要確認"
+"note": "一般選抜の行は大学公式の2027年度一般選抜（前期日程）学生募集要項で確認（CEFR C1相当はパスナビと一致）。推薦・総合型の行はパスナビ（2026年度）による（大学公式で未確認）"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -53113,6 +53129,18 @@
 "https://www.okayama-u.ac.jp/tp/life/jyugyouryou1_1.html"
 ],
 "d": "2026-12-07"
+},
+"subjects": {
+"u": [
+"https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
+],
+"d": "2026-12-07"
+},
+"eng": {
+"u": [
+"https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
+],
+"d": "2026-12-07"
 }
 },
 "subjects": {
@@ -53213,10 +53241,11 @@
 "kubun": "一般",
 "name": "前期日程",
 "n": 6,
-"subj": "個別試験 計600（国語・数学・英語のうちの選択方法は出典の表示が不明瞭で読み取れず）",
+"subj": "国語・数学・英語から2教科（各300、計600）。国語・数学／国語・英語／数学・英語の組合せ別の目安人数20・60・60で選抜し、残りは全体の上位から",
 "kt": "6教科8〜9科目 計925（国200・数200・外200・地歴公民理科から3科目各100・情25）",
 "eng": "",
-"note": "選択方法は表示が乱れており要項で要確認"
+"note": "",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "f": "理学部 数学科",
@@ -53323,10 +53352,11 @@
 "kubun": "一般",
 "name": "前期日程",
 "n": 6,
-"subj": "数学200・英語200・理科200（物・化・生から1）（計600）",
+"subj": "数学200・英語200・理科200（物・化・生から2）（計600）",
 "kt": "6教科8科目 計475（国100・数100・外100（R80・L20）・地歴公民50・理科100・情25）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "f": "医学部 医学科",
@@ -53334,9 +53364,10 @@
 "name": "前期日程",
 "n": 6,
 "subj": "数学400・英語400・理科300（物・化・生から選択）・面接（計1100）",
-"kt": "6教科8科目 計550（国100・数100・外100（R80・L20）・地歴公民100・理科2科目200・情50）",
+"kt": "6教科8科目 計550（国100・地歴公民100・数100・理科100・外100・情50）",
 "eng": "",
-"note": "2段階選抜あり"
+"note": "2段階選抜（共テ68%〈374/550〉以上を原則、約3倍）。面接は配点なし（総合判定の参考）",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "f": "医学部 保健学科 看護学専攻（文系）",
@@ -53346,7 +53377,8 @@
 "subj": "英語200・面接100（計300）",
 "kt": "6教科 計775（国200・数150・外200・地歴公民100・理科100・情25）",
 "eng": "",
-"note": "募集人員は文系・理系あわせて53と掲載"
+"note": "募集人員は文系・理系あわせて53と掲載。面接50点未満は不合格",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "f": "医学部 保健学科 看護学専攻（理系）",
@@ -53356,7 +53388,8 @@
 "subj": "英語200・面接100（計300）",
 "kt": "6教科 計775（国100・数200・外200・地歴公民50・理科2科目200・情25）",
 "eng": "",
-"note": ""
+"note": "面接50点未満は不合格",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "f": "医学部 保健学科 放射線技術科学専攻",
@@ -53366,7 +53399,8 @@
 "subj": "数学200・英語200・理科200（物理必須）・面接（計600）",
 "kt": "6教科8科目 計900（国200・数200・外200・地歴公民50・理科200（物理必須）・情50）",
 "eng": "",
-"note": ""
+"note": "面接は配点なし（参考）",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "f": "医学部 保健学科 検査技術科学専攻",
@@ -53376,7 +53410,8 @@
 "subj": "数学・英語・理科から2教科（各200）・面接（計400）",
 "kt": "6教科8科目 計800（国100・数200・外200・地歴公民50・理科2科目200・情50）",
 "eng": "",
-"note": ""
+"note": "面接は配点なし（参考）。個別400の科目別内訳は要項の表が読み取れず",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "f": "歯学部 歯学科",
@@ -53386,7 +53421,8 @@
 "subj": "数学・英語・理科（物・化・生から選択）・面接（計800。配点の内訳は出典の表示が不明瞭）",
 "kt": "6教科8科目 計950（国200・数200・外200・地歴公民1科目100・理科2科目200・情50）",
 "eng": "",
-"note": "面接・数学の配点は掲載表の表示が不明瞭"
+"note": "個別800（面接を含む）。面接100点未満は不合格。科目別内訳は要項の表が読み取れず",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "f": "薬学部 創薬科学科",
@@ -53396,7 +53432,8 @@
 "subj": "数学200・英語200・理科400（化学必須＋物・生から1）（計800）",
 "kt": "6教科8科目 計950（国200・数200・外200・地歴公民100・理科200（化学必須）・情50）",
 "eng": "",
-"note": ""
+"note": "",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 },
 {
 "f": "薬学部 薬学科",
@@ -53406,10 +53443,11 @@
 "subj": "数学200・英語200・理科400（化学必須＋物・生から1）・面接（計800）",
 "kt": "6教科8科目 計950（国200・数200・外200・地歴公民100・理科200（化学必須）・情50）",
 "eng": "",
-"note": ""
+"note": "面接は配点なし（参考）",
+"url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/bosyuyoko/ippan2027.pdf"
 }
 ],
-"note": "ベネッセ マナビジョン（2027年度入試・一般選抜ページ、経済学科は学部ページでも確認）のみで、大学公式の令和9年度要項とは未照合（公式の一般選抜要項PDFを開けなかったため url なし）。後期日程はマナビジョンに掲載なし（実施有無は公式未確認）。n は共テ6教科を数えた値。面接・ペーパーインタビューは配点の記載なし。経済学科の選択方法・歯学科の面接配点は掲載表の表示が不明瞭。"
+"note": "2026-12-07 大学公式の2027年度一般選抜（前期日程）学生募集要項で、経済・医（医学科・保健学科）・歯・薬・農の行を確認（url つきの行）。文・教育・法・理・工の行はマナビジョンによる（公式未照合）。後期日程は実施しない（一般選抜は前期日程のみ）。n は共テ6教科を数えた値"
 }
 },
 "熊本大学": {
@@ -57297,7 +57335,7 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-11-24",
+"schedule": "2026-12-07",
 "money": "2026-11-07",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
@@ -57816,7 +57854,7 @@
 "proc": "1次 法・社会科学・国際教養2/18、政治経済・人間科学2/22、スポーツ科学2/24"
 }
 ],
-"note": "第2次手続（学費・諸会費の春学期分）の締切は全学部3/24。Kei-Net（2027年4月入学の入試日程 https://search.keinet.ne.jp/2293/topics/12）で全日程を再確認（2026-11-24、変更なし）。検定料は2027年度の掲載前のため未記入"
+"note": "第2次手続（学費・諸会費の春学期分）の締切は全学部3/24。Kei-Net（大学からのお知らせ「一般選抜の特徴」 https://search.keinet.ne.jp/2293/topics/12）で全日程を再確認（2026-12-07、変更なし）。共テの実施日はこのページに記載なし。検定料は掲載が確認できないため未記入"
 },
 "money": {
 "year": "2025年度の額（2027年度は未確認・参考）",
@@ -58327,6 +58365,12 @@
 "https://www.waseda.jp/inst/admission/undergraduate/system/center/"
 ],
 "d": "2026-11-25"
+},
+"schedule": {
+"u": [
+"https://search.keinet.ne.jp/2293/topics/12"
+],
+"d": "2026-12-07"
 }
 },
 "subjects": {
@@ -62718,7 +62762,7 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-11-25",
+"schedule": "2026-12-07",
 "money": "2026-11-07",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
@@ -63233,7 +63277,8 @@
 "note": "一括納入のみ"
 }
 ],
-"url": "https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
+"url": "https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf",
+"note": "大学公式の2027年度一般選抜要項で再確認（2026-12-07、変更なし）。B方式2/3・2/6試験日の1次手続は2/22〜2/26。2次手続は国公立中後期受験者で延納申請者のみ3/25。共テの実施日は要項に記載なし"
 },
 "money": {
 "year": "2027年度",
@@ -63588,12 +63633,6 @@
 "note": "2026年は夏の神楽坂オープンキャンパスを8/9（9:30〜15:30）に実施（終了。プログラムにより申込制）。2027年度入試オンライン説明会の案内あり（日時は確認したページに記載なし）。2027年度のオープンキャンパス日程は未掲載"
 },
 "_src": {
-"schedule": {
-"u": [
-"https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
-],
-"d": "2026-11-25"
-},
 "oc": {
 "u": [
 "https://www.tus.ac.jp/admissions/"
@@ -63611,6 +63650,12 @@
 "https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
 ],
 "d": "2026-11-28"
+},
+"schedule": {
+"u": [
+"https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
+],
+"d": "2026-12-07"
 }
 },
 "subjects": {
@@ -232225,7 +232270,8 @@ null
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "research": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-07"
 },
 "departments": [
 {
@@ -232350,7 +232396,8 @@ null
 "https://www.weblio.jp/content/%E7%A5%9E%E6%88%B8%E8%96%AC%E7%A7%91%E5%A4%A7%E5%AD%A6",
 "https://manabi.benesse.ne.jp/daigaku/school/3704/nyushi/",
 "https://passnavi.obunsha.co.jp/univ/4480/department/",
-"https://passnavi.obunsha.co.jp/univ/4480/shinro/"
+"https://passnavi.obunsha.co.jp/univ/4480/shinro/",
+"https://passnavi.obunsha.co.jp/univ/4480/scholarship/"
 ],
 "students": {
 "count": 1825,
@@ -232362,7 +232409,85 @@ null
 ],
 "licenses": [
 "薬剤師（薬学科）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "特待生制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間授業料等相当額（最長4年間、継続要件あり）",
+"timing": "入試時（一般選抜A日程）",
+"cond": "一般選抜A日程の成績上位5名以内。学内奨学金との併用不可"
+},
+{
+"name": "地域枠制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "年140万円減免（最長6年、継続要件あり）＋寮費月3万円（男子給付・女子減免）",
+"timing": "入試時（地域選抜入試）",
+"cond": "鳥取・島根・高知・福井の高校出身（見込み）で住所を有し、卒業後に対象地域へ薬剤師としてUターン就職を志す者。10名程度。学内奨学金との併用不可"
+},
+{
+"name": "奨学生制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "年30万円（各学年1名）／年20万円（9名）／年10万円（15名）",
+"timing": "在学中（2〜6年次、成績順位で選考）",
+"cond": "学年内の成績順位1位／2〜10位／11〜25位"
+},
+{
+"name": "同窓会奨学生制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "年30万円",
+"timing": "在学中（5・6年次、毎年4月申込）",
+"cond": "学業・人物優秀で経済的理由により学業専念が困難な者。各学年3名。地域枠制度と併用不可"
+},
+{
+"name": "同窓子弟奨学生制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "入学金の半額相当（1回）",
+"timing": "入学後（新入生、4月申込）",
+"cond": "2親等以内の親族が本学卒業生または本人入学前から在学"
+},
+{
+"name": "応急援助奨学生制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "半期授業料等相当額（1回）",
+"timing": "在学中（随時）",
+"cond": "家計急変で納付金の支弁が困難かつ成績優秀な者。若干名"
+},
+{
+"name": "桔梗育友会奨学生制度",
+"kind": "貸与",
+"target": "全学部",
+"amount": "JASSO私大第一種と同額（卒業後10年以内に返還）",
+"timing": "在学中（随時）",
+"cond": "入学後の家計支持者の死亡・天災等で学費支弁が困難な学力・人物優秀者。若干名"
+},
+{
+"name": "桔梗育友会特別奨学生制度",
+"kind": "貸与",
+"target": "全学部",
+"amount": "半期授業料以内（1回）",
+"timing": "在学中（4・5年次、随時）",
+"cond": "同一世帯に教育機関在学者3名以上、成績優秀で経済的に困難な者。若干名"
+}
+],
+"note": "パスナビ掲載（原則2026年4月入学者対象）。大学公式で未確認"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://passnavi.obunsha.co.jp/univ/4480/scholarship/"
+],
+"d": "2026-12-07"
+}
+}
 },
 "神戸親和大学": {
 "faculties": [
@@ -232598,7 +232723,8 @@ null
 "founded": "2026-11-09",
 "money": "2026-11-10",
 "research": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-07"
 },
 "departments": [
 {
@@ -232732,7 +232858,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3601/nyushi/gokaku-happyo/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3601/nyushi/index.html",
 "https://passnavi.obunsha.co.jp/univ/3980/department/",
-"https://passnavi.obunsha.co.jp/univ/3980/shinro/"
+"https://passnavi.obunsha.co.jp/univ/3980/shinro/",
+"https://search.keinet.ne.jp/2496/outline/scholarship"
 ],
 "students": {
 "count": 109,
@@ -232763,7 +232890,69 @@ null
 "社会福祉主事（任用）（人文学部）",
 "社会福祉士（社会福祉学科）",
 "精神保健福祉士（社会福祉学科）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "新入生奨学金制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "初年度授業料全額相当（75万円）・半額相当（37.5万円）または入学金全額相当（20万円）",
+"timing": "入試時（大学指定の入試の成績優秀者、入学後に給付）",
+"cond": "大学指定の入学試験が選抜を兼ねる。若干名。学内制度と併用不可"
+},
+{
+"name": "特待生",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間授業料の全額または一部相当（1年）",
+"timing": "在学中（2〜4年次、毎年4月申込）",
+"cond": "人物・学業成績が特に優れ意欲が際立つ者。各学科1名以内"
+},
+{
+"name": "パドマ生活支援奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間授業料の全額または一部相当（1年）",
+"timing": "在学中（2〜4年次、4月申込）",
+"cond": "経済的理由で修学が著しく困難で特待生に準じる者。2名以内"
+},
+{
+"name": "同窓会奨学生",
+"kind": "給付",
+"target": "全学部",
+"amount": "年20万円",
+"timing": "在学中（毎年4月申込）",
+"cond": "同窓会学生会員、経済的に修学継続困難、学長推薦。2名"
+},
+{
+"name": "兄弟姉妹授業料減免",
+"kind": "減免",
+"target": "全学部",
+"amount": "上位学年の授業料半額",
+"timing": "入学後",
+"cond": "兄弟姉妹が同時在籍・生計同一、家計がJASSO第一種基準に準ずる世帯。若干名"
+},
+{
+"name": "ひとり親世帯等の学費減免",
+"kind": "減免",
+"target": "全学部",
+"amount": "新入生：学費等と入学金の半額／2〜4年：学費等の半額（1年）",
+"timing": "入学前・在学中（随時）",
+"cond": "母子・父子家庭または両親のいない家庭、入学時21歳未満、家計支持者の就労年収360万円以下。基準を満たす者全員"
+}
+],
+"note": "河合塾Kei-Net掲載（2026年度実施情報）。大学公式で未確認"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/2496/outline/scholarship"
+],
+"d": "2026-12-07"
+}
+}
 },
 "羽衣国際大学": {
 "faculties": [
@@ -232784,7 +232973,8 @@ null
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "research": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-07"
 },
 "departments": [
 {
@@ -232947,7 +233137,8 @@ null
 "https://search.keinet.ne.jp/2514",
 "https://manabi.benesse.ne.jp/daigaku/school/3661/nyushi/",
 "https://search.keinet.ne.jp/2514/outline/licential",
-"https://passnavi.obunsha.co.jp/univ/4335/department/"
+"https://passnavi.obunsha.co.jp/univ/4335/department/",
+"https://passnavi.obunsha.co.jp/univ/4335/scholarship/"
 ],
 "students": {
 "count": 1173,
@@ -232977,7 +233168,45 @@ null
 "管理栄養士（受験資格）（食物栄養学科）",
 "栄養士（資格）（食物栄養学科）",
 "フードスペシャリスト（資格）（食物栄養学科）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "Be the One特別給付奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間授業料相当額（1年）",
+"timing": "在学中（2〜4年次、4月）",
+"cond": "成績優秀で他の学生の模範となる者。15名。給付型奨学金と併用不可"
+},
+{
+"name": "緊急給付型奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年30万円上限（1年）",
+"timing": "在学中（5月・9月）",
+"cond": "家計支持者の失職・破産・病気・死亡や災害等で家計急変し修学継続困難な者。若干名"
+},
+{
+"name": "羽衣国際大学奨学金",
+"kind": "貸与",
+"target": "全学部",
+"amount": "年間授業料の範囲内（無利子、1年）",
+"timing": "在学中（原則4年次、各学期申請・緊急時随時）",
+"cond": "経済的理由で修学継続困難な者。公的制度の活用が先。若干名。返還は在学中月1万円・卒業後月2万円"
+}
+],
+"note": "パスナビ掲載（原則2026年4月入学者対象）。大学公式で未確認"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://passnavi.obunsha.co.jp/univ/4335/scholarship/"
+],
+"d": "2026-12-07"
+}
+}
 },
 "聖泉大学": {
 "faculties": [
@@ -232997,7 +233226,8 @@ null
 "_via": "2026-11-07",
 "students": "2026-11-09",
 "founded": "2026-11-09",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-07"
 },
 "departments": [
 {
@@ -233171,7 +233401,8 @@ null
 "https://passnavi.obunsha.co.jp/univ/3884/top/",
 "https://www.seisen.ac.jp/intro/message",
 "https://manabi.benesse.ne.jp/daigaku/school/3585/nyushi/kango/index.html",
-"https://search.keinet.ne.jp/2483/outline/licential"
+"https://search.keinet.ne.jp/2483/outline/licential",
+"https://search.keinet.ne.jp/2483/outline/scholarship"
 ],
 "students": {
 "count": 331,
@@ -233182,7 +233413,48 @@ null
 "養護教諭二種（看護学科）",
 "看護師（受験資格）（看護学科）",
 "保健師（受験資格）（看護学科）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "看護学部特別奨学金A",
+"kind": "減免",
+"target": "看護学部",
+"amount": "年間授業料全額免除（105万円、最長4年間）",
+"timing": "入試時（一般選抜A日程）",
+"cond": "高校の学習成績の状況おおむね3.8以上の現役生で入試成績上位者。3名。学内の給付型奨学金を除き併用可",
+"url": "https://search.keinet.ne.jp/2483/outline/scholarship"
+},
+{
+"name": "看護学部特別奨学金B",
+"kind": "減免",
+"target": "看護学部",
+"amount": "年間授業料半額免除（52万5,000円、最長4年間）",
+"timing": "入試時（学校推薦型選抜公募制A日程・指定校推薦）",
+"cond": "高校の学習成績の状況おおむね3.8以上の現役生で入試成績上位者。6名。学内の給付型奨学金を除き併用可",
+"url": "https://search.keinet.ne.jp/2483/outline/scholarship"
+},
+{
+"name": "看護学部成績優秀者特別奨学金",
+"kind": "減免",
+"target": "看護学部",
+"amount": "年間授業料半額免除（52万5,000円、1年間）",
+"timing": "在学中（2年生以上）",
+"cond": "在学中に優秀な成績を修めた者。各学年6名。学内選考",
+"url": "https://search.keinet.ne.jp/2483/outline/scholarship"
+}
+],
+"note": "河合塾Kei-Net掲載（旺文社作成データ、2026年度実施情報）。公式の募集要項で要確認"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/2483/outline/scholarship"
+],
+"d": "2026-12-07"
+}
+}
 },
 "芦屋大学": {
 "faculties": [
@@ -233347,7 +233619,8 @@ null
 "_via": "2026-11-07",
 "students": "2026-11-22",
 "founded": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-07"
 },
 "departments": [
 {
@@ -233522,7 +233795,8 @@ null
 "https://search.keinet.ne.jp/general/schedule_sp/2502",
 "https://search.keinet.ne.jp/2502",
 "https://search.keinet.ne.jp/2502/outline/department",
-"https://search.keinet.ne.jp/2502/outline/licential"
+"https://search.keinet.ne.jp/2502/outline/licential",
+"https://search.keinet.ne.jp/2502/outline/scholarship"
 ],
 "students": {
 "count": 1234,
@@ -233550,7 +233824,48 @@ null
 "精神保健福祉士（受験資格）（社会福祉学科）",
 "公認心理師（受験資格）（臨床心理学科）",
 "認定心理士（臨床心理学科）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "学業特待生奨学金",
+"kind": "減免",
+"target": "文学部・社会福祉学部",
+"amount": "入学金全額＋年間授業料・教育充実費全額免除（最長4年間）",
+"timing": "入試時（一般選抜A日程・共通テスト利用前期・自己推薦A日程）",
+"cond": "一般選抜A日程で各学部上位10名以内、共通テスト利用前期で各学部上位5名以内、自己推薦A日程で各学部上位10名以内",
+"url": "https://search.keinet.ne.jp/2502/outline/scholarship"
+},
+{
+"name": "学業特待生奨学金",
+"kind": "減免",
+"target": "教育学部",
+"amount": "入学金全額＋年間授業料・教育充実費全額免除（最長4年間）",
+"timing": "入試時（一般選抜A・B日程・共通テスト利用前期・自己推薦A・B日程）",
+"cond": "一般選抜A・B日程で上位10名以内、共通テスト利用前期で上位5名以内、自己推薦A・B日程で上位10名以内",
+"url": "https://search.keinet.ne.jp/2502/outline/scholarship"
+},
+{
+"name": "ファミリー奨学金",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金全額免除＋後期授業料全額免除（先に入学した兄弟姉妹の最短修業年限分）",
+"timing": "入学時",
+"cond": "在学生の兄弟姉妹、または同窓会・後援会員の二親等以内。該当者全員。他制度と併用不可",
+"url": "https://search.keinet.ne.jp/2502/outline/scholarship"
+}
+],
+"note": "河合塾Kei-Net掲載（2026年度実施情報）。公式の募集要項で要確認"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/2502/outline/scholarship"
+],
+"d": "2026-12-07"
+}
+}
 },
 "畿央大学": {
 "faculties": [
@@ -233570,7 +233885,8 @@ null
 "_via": "2026-11-07",
 "students": "2026-11-09",
 "founded": "2026-11-09",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-07"
 },
 "departments": [
 {
@@ -233726,7 +234042,9 @@ null
 "https://search.keinet.ne.jp/2587/outline/department",
 "https://www.kio.ac.jp/guide/outline/history/",
 "https://search.keinet.ne.jp/2587/general/schedule",
-"https://search.keinet.ne.jp/2587/outline/licential"
+"https://search.keinet.ne.jp/2587/outline/licential",
+"https://search.keinet.ne.jp/2587/outline/scholarship",
+"https://passnavi.obunsha.co.jp/univ/4585/scholarship/"
 ],
 "students": {
 "count": 2098,
@@ -233756,7 +234074,49 @@ null
 "一級建築士（受験資格）（人間環境デザイン学科）",
 "二級建築士（受験資格）（人間環境デザイン学科）",
 "木造建築士（受験資格）（人間環境デザイン学科）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "入学時成績優秀者特別奨学金",
+"kind": "給付",
+"target": "全学部（各学科）",
+"amount": "年間授業料の半額相当（原則4年間）",
+"timing": "入試時（公募推薦・一般選抜前期・共通テスト利用前期）",
+"cond": "各学科の合格者の上位10％程度。他制度と併用可",
+"url": "https://search.keinet.ne.jp/2587/outline/scholarship"
+},
+{
+"name": "遠隔地出身学生支援特別奨学金",
+"kind": "給付",
+"target": "全学部（各学科）",
+"amount": "年額24万円（原則4年間）",
+"timing": "入試時（公募推薦・一般選抜前期・共通テスト利用前期）",
+"cond": "大学からおおむね100km以上離れた高校出身で上記選抜の成績上位者。各学科合格者の上位20％以内。併用可",
+"url": "https://search.keinet.ne.jp/2587/outline/scholarship"
+},
+{
+"name": "畿央大学特別奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額20万円（1年間、再申請可）",
+"timing": "在学中（2～4年生）",
+"cond": "経済的理由で就学困難かつ学業成績優秀な者。50名",
+"url": "https://search.keinet.ne.jp/2587/outline/scholarship"
+}
+],
+"note": "ほかに「冬木智子特別奨励賞」「畿央大学特別奨励賞」あり（詳細未掲載）。Kei-Net・パスナビ掲載（2026年度）"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/2587/outline/scholarship",
+"https://passnavi.obunsha.co.jp/univ/4585/scholarship/"
+],
+"d": "2026-12-07"
+}
+}
 },
 "皇學館大学": {
 "faculties": [
@@ -233777,7 +234137,8 @@ null
 "students": "2026-11-09",
 "founded": "2026-11-09",
 "schedule": "2026-11-10",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-07"
 },
 "departments": [
 {
@@ -233886,7 +234247,8 @@ null
 "https://www.kogakkan-u.ac.jp/campusview/admissions/pdf/schedule/r9_p26.pdf",
 "https://www.kogakkan-u.ac.jp/campusview/admissions/pdf/schedule/r9_p27.pdf",
 "https://search.keinet.ne.jp/2473/general/schedule",
-"https://search.keinet.ne.jp/2473/outline/licential"
+"https://search.keinet.ne.jp/2473/outline/licential",
+"https://search.keinet.ne.jp/2473/outline/scholarship"
 ],
 "students": {
 "count": 2425,
@@ -234007,7 +234369,129 @@ null
 "社会福祉士（受験資格）（現代日本社会学科）",
 "社会福祉主事（資格）（現代日本社会学科）",
 "精神保健福祉士（受験資格）（現代日本社会学科）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "特別奨学生",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間学費（授業料・教育充実費）の全額または半額相当（4年間、年次継続審査）",
+"timing": "入試時",
+"cond": "入試成績等が特に優秀な新入生。人数は審議のうえ決定",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "特待生（入学時）",
+"kind": "給付",
+"target": "全学部",
+"amount": "学費の半額相当（1年）",
+"timing": "入試時",
+"cond": "入試成績などで選考",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "特待生（在学時）",
+"kind": "給付",
+"target": "全学部",
+"amount": "学費の全額相当（1年）",
+"timing": "在学中",
+"cond": "学業成績優秀者。学内推薦",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "授業料の減免",
+"kind": "減免",
+"target": "全学部",
+"amount": "修学支援新制度による減免後の授業料の全額または半額",
+"timing": "在学中（事由発生の翌期。申込は4月・10月）",
+"cond": "家計支持者の急変で学費支弁が著しく困難な者（修学支援減免を受けている者）",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "皇學館大学給付奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額10万円（1年）",
+"timing": "在学中（3・4年生）",
+"cond": "学業・人物優秀者。学内選考による推薦",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "皇學館大学貸与奨学金",
+"kind": "貸与",
+"target": "全学部",
+"amount": "学費全額または半額相当（3回以内・総額100万円以内）",
+"timing": "在学中（申込は4月・10月）",
+"cond": "学費支弁が困難で標準修業年限で卒業見込みの者。JASSO返還予定総額300万円超は対象外。卒業翌月から1年経過後、5年以内に返還",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "長谷奨学金",
+"kind": "給付",
+"target": "文学部",
+"amount": "年額10万円（1年）",
+"timing": "在学中（3・4年生）",
+"cond": "神道研究に取り組み、卒業後も神道研究や神社業務に進む優秀な者。2名以内。学内推薦",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "慶光院俊奨学金",
+"kind": "給付",
+"target": "文学部",
+"amount": "年額10万円（1年）",
+"timing": "在学中（3・4年生）",
+"cond": "神職課程を履修し神道を研究、卒業後に神職または神社業務に進む優秀な者。2名以内。学内推薦",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "安部奨学金",
+"kind": "給付",
+"target": "文学部（専攻科生も可）",
+"amount": "年額10万円（1年）",
+"timing": "在学中（2～4年生）",
+"cond": "神職課程を履修し神道を研究する学業・人物優秀者。2名以内。学内推薦",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "館友会奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額10万円（1年）",
+"timing": "在学中（2～4年生）",
+"cond": "成績優秀・品行方正な者、または学友会活動で顕著な成果を挙げた者。学内推薦",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "萼の会グローバル人材育成支援奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "海外留学費用の一部",
+"timing": "在学中（随時申請）",
+"cond": "本学主催の短期海外派遣の対象者",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+},
+{
+"name": "萼の会教育奨励賞",
+"kind": "給付",
+"target": "全学部",
+"amount": "図書カード3万円分（1年）",
+"timing": "在学中（2～4年生）",
+"cond": "学業・人物が優秀な者。学内選考。21名",
+"url": "https://search.keinet.ne.jp/2473/outline/scholarship"
+}
+],
+"note": "河合塾Kei-Net掲載（2026年度実施情報）。公式の募集要項で要確認"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://search.keinet.ne.jp/2473/outline/scholarship"
+],
+"d": "2026-12-07"
+}
+}
 },
 "相愛大学": {
 "faculties": [
