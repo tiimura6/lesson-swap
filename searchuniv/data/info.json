@@ -53714,7 +53714,9 @@
 "https://www.kumamoto-u.ac.jp/nyuushi/gakubunyushi/index_file/R9senbatuyoukou.pdf",
 "https://www.kumamoto-u.ac.jp/nyuushi/gakubunyushi/bosyuyoukou/jemy7y/a1s0x/R9_ippan_bosyuyoko.pdf",
 "https://www.kumamoto-u.ac.jp/nyuushi/gakubunyushi/bosyuyoukou/jemy7y/vtf2rx/09_suisen1_application_guidelines.pdf",
-"https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/ap9vpd/ap9vpd"
+"https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/ap9vpd/ap9vpd",
+"https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/rhrdf6/kpcblf",
+"https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/nyugakuryo_menjo/menjo"
 ],
 "kyotsu": {
 "kamoku": "6教科8科目（前期・後期とも）〜6教科7科目（教育）",
@@ -55173,6 +55175,14 @@
 "https://www.kumamoto-u.ac.jp/nyuushi/gakubunyushi/bosyuyoukou/jemy7y/vtf2rx/09_suisen1_application_guidelines.pdf"
 ],
 "d": "2026-12-07"
+},
+"scholar": {
+"u": [
+"https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/copy2_of_ap9vpd",
+"https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/rhrdf6/kpcblf",
+"https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/nyugakuryo_menjo/menjo"
+],
+"d": "2026-12-07"
 }
 },
 "scholar": {
@@ -55181,13 +55191,23 @@
 {
 "name": "熊本大学新庄鷹義基金修学支援奨学金",
 "kind": "給付",
-"target": "医学部 医学科・薬学部 薬学科（6年課程の高学年）",
-"amount": "記載なし（大学公式ページに金額の記載なし）",
-"timing": "在学中（所属学部で募集・選考）",
-"cond": "1年以上在学する学業優秀な学部生。2023年4月の改正で募集対象は令和4年度入学者までとなり、令和8年度は6年課程の5〜6年次、令和9年度は6年次のみ（予定）。2027年度の新入生は対象外"
+"target": "医学部 医学科・薬学部 薬学科（5・6年次 各1名）",
+"amount": "年50万円（前期・後期に各25万円）",
+"timing": "在学中",
+"cond": "1年以上在学の学業優秀な学部生。募集対象は令和4年度入学者まで（2027年度新入生は対象外）。原則返還不要",
+"url": "https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/rhrdf6/kpcblf"
+},
+{
+"name": "本学独自の入学料・授業料免除（学資負担者死亡等・災害・修学支援新制度要件外などの枠）",
+"kind": "減免",
+"target": "学部新入生（一定の条件を満たす者）",
+"amount": "全額または半額免除",
+"timing": "入学後",
+"cond": "日本人学部生は原則国の修学支援新制度に申請。一定の条件を満たす場合に本学独自の枠へ申請できる",
+"url": "https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/nyugakuryo_menjo/menjo"
 }
 ],
-"note": "大学公式「奨学金（大学独自）」ページに載る学部生向けの大学独自の奨学金はこの1件のみ（ほかは大学院博士課程向けのKDS・KFD）。新入生が使える大学独自の給付奨学金は同ページに掲載なし。入学料・授業料免除、アマビエ給付奨学金、入試ガイドの奨学金資料（r8_04syogakukin_v3.pdf）は今回取得できず未確認"
+"note": "大学公式の「奨学金（大学独自）」令和8年度版に載る学部生向けの大学独自の奨学金は新庄鷹義基金のみ（ほかは大学院向け）。"
 }
 },
 "奈良女子大学": {
@@ -55237,7 +55257,9 @@
 "https://www.nara-wu.ac.jp/nyusi/R9ippanbosyuuyoukou.pdf",
 "https://www.nara-wu.ac.jp/nyusi/suisen.html",
 "https://www.nara-wu.ac.jp/nyusi/gakubunittei.html",
-"https://www.nara-wu.ac.jp/nyusi/news/newest_gakubu.html"
+"https://www.nara-wu.ac.jp/nyusi/news/newest_gakubu.html",
+"https://www.nara-wu.ac.jp/nwu/campuslife/campusLife/pdf/2025/C.pdf",
+"https://www.nara-wu.ac.jp/life/jyuken_shogaku.html"
 ],
 "kyotsu": {
 "kamoku": "6教科8科目（前期）〜5教科7科目（文学部後期）",
@@ -55517,7 +55539,7 @@
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
-"scholar": "2026-11-19",
+"scholar": "2026-12-07",
 "methods": "2026-12-07",
 "oc": "2026-11-24",
 "subjects": "2026-12-07"
@@ -55930,58 +55952,37 @@
 ],
 "careers": "2024年度卒業者は文学部で就職69.6〜79.4%、生活環境学部の食物栄養学科75.7%・生活文化学科76.7%。理学部は大学院等への進学が多く（数物科学科56.1%、化学生物環境学科65.9%）、生活環境学部の住環境学科も進学54.1%。",
 "scholar": {
-"year": "2026年度",
+"year": "2025年度（学生生活の手引き）",
 "rows": [
 {
 "name": "廣岡奨学金",
 "kind": "給付",
-"target": "全学部",
-"amount": "月額1万5千円（最長3年）",
-"timing": "在学中（2年生以上、毎年4月に願書提出）",
-"cond": "両親がいない・母子父子家庭などで経済的に特に困窮し、学業・人物とも特に優秀。計9名（各学年3名）"
-},
-{
-"name": "広部奨学金",
-"kind": "給付",
-"target": "各学部",
-"amount": "1万円（1回）",
-"timing": "在学中（3年生以上、学内推薦）",
-"cond": "人物・学業とも優秀で学部長の推薦を受けた者。各学部1〜2名"
-},
-{
-"name": "福栄鋼材奨学金",
-"kind": "給付",
-"target": "全学部（学部長推薦）",
-"amount": "5万円（1回）",
-"timing": "在学中（2年生、学内推薦）",
-"cond": "人物・学業とも優秀で学部長の推薦を受けた者"
-},
-{
-"name": "佐保会奨学金",
-"kind": "給付",
-"target": "各学部",
-"amount": "3万円（1回）",
-"timing": "在学中（2年生以上、学内選考）",
-"cond": "学業・人物とも優秀で研究意欲が旺盛として学部長の推薦を受けた者。各学部1〜4名"
-},
-{
-"name": "なでしこ基金による留学奨学金",
-"kind": "給付",
-"target": "全学部",
-"amount": "交換留学：月8万〜12万円または一時金10万円／短期留学：一時金4万〜8万円（地域により異なる）",
-"timing": "在学中（随時）",
-"cond": "本学の交換留学（1学期以上、成績基準あり）または本学主催の短期留学に参加する者。交換留学は年10名以内"
+"target": "全学部（2回生以上）",
+"amount": "月1万5,000円",
+"timing": "在学中（4月初旬に募集）",
+"cond": "経済的に特に修学が困難で、人物・学業ともに優秀",
+"url": "https://www.nara-wu.ac.jp/nwu/campuslife/campusLife/pdf/2025/C.pdf"
 },
 {
 "name": "育児奨学金",
 "kind": "給付",
-"target": "全学部",
-"amount": "利用実費（原則2万円上限、4〜9月・10〜3月に各1回）",
+"target": "全学部（正規学生）",
+"amount": "申請1回につき上限2万円（実費）",
 "timing": "在学中（9月下旬・3月下旬に申請）",
-"cond": "本学の子育て支援システムに登録した育児中の学生で、小学6年生以下の子どもに関わる支援を利用した者"
+"cond": "学内の子育て支援システム「ならっこネット」に登録し対象期間に利用",
+"url": "https://www.nara-wu.ac.jp/nwu/campuslife/campusLife/pdf/2025/C.pdf"
+},
+{
+"name": "入学料免除",
+"kind": "減免",
+"target": "全学部（新入生）",
+"amount": "全額または半額",
+"timing": "入学時",
+"cond": "出願前1年以内に学資負担者の死亡・風水害等で入学料の納付が著しく困難（選考あり）",
+"url": "https://www.nara-wu.ac.jp/life/jyuken_shogaku.html"
 }
 ],
-"note": "パスナビ（パスナビ：原則2026年4月入学者対象、予約採用型は2027年）による。対象学部の記載がないものは「全学部」とした"
+"note": "学部生の授業料免除は国の修学支援新制度のみ（手引きの記載）。入学料免除・授業料免除の案内ページは今回開けず。"
 },
 "oc": {
 "year": "2026年度",
@@ -56149,6 +56150,13 @@
 "eng": {
 "u": [
 "https://www.nara-wu.ac.jp/nyusi/R9ippanbosyuuyoukou.pdf"
+],
+"d": "2026-12-07"
+},
+"scholar": {
+"u": [
+"https://www.nara-wu.ac.jp/nwu/campuslife/campusLife/pdf/2025/C.pdf",
+"https://www.nara-wu.ac.jp/life/jyuken_shogaku.html"
 ],
 "d": "2026-12-07"
 }
@@ -57684,7 +57692,7 @@
 "_via": "2026-11-07",
 "scholar": "2026-11-19",
 "research": "2026-11-20",
-"oc": "2026-11-25",
+"oc": "2026-12-07",
 "methods": "2026-11-25",
 "subjects": "2026-11-28"
 },
@@ -58684,20 +58692,13 @@
 "year": "2027年度",
 "events": [],
 "url": "https://www.waseda.jp/inst/admission/visiting/opencampus/",
-"note": "2026年のオープンキャンパスは8/1・8/2に早稲田・西早稲田キャンパスで実施（予約不要・一部プログラムは予約制）、仙台7/20・大阪7/26の地方会場、人間科学部のオンライン型8/29も実施済み。2027年の日程は未発表（2026-11-25 公式で確認）。動画はDISCOVER WASEDAで常時公開。",
+"note": "2026年のオープンキャンパスは8/1・8/2に早稲田・西早稲田・戸山・TWInsで実施、地方会場は仙台7/20・大阪7/26（広島・福岡も掲載、日付記載なし）、人間科学部のオンライン型8/29。2027年の日程は未発表（2026-12-08 公式で確認）。動画はDISCOVER WASEDAで常時公開。",
 "sources": [
 "https://www.waseda.jp/inst/admission/visiting/opencampus/",
 "https://www.waseda.jp/inst/admission/visiting/whole/"
 ]
 },
 "_src": {
-"oc": {
-"u": [
-"https://www.waseda.jp/inst/admission/visiting/opencampus/",
-"https://www.waseda.jp/inst/admission/visiting/whole/"
-],
-"d": "2026-11-25"
-},
 "methods": {
 "u": [
 "https://www.waseda.jp/inst/admission/undergraduate/system/designated/",
@@ -58709,6 +58710,12 @@
 "schedule": {
 "u": [
 "https://search.keinet.ne.jp/2293/topics/12"
+],
+"d": "2026-12-07"
+},
+"oc": {
+"u": [
+"https://www.waseda.jp/inst/admission/visiting/opencampus/"
 ],
 "d": "2026-12-07"
 }
@@ -63993,6 +64000,7 @@
 },
 "schedule": {
 "u": [
+"https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027_01.pdf",
 "https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
 ],
 "d": "2026-12-07"
@@ -248788,7 +248796,8 @@ null
 "money": "2026-11-09",
 "_via": "2026-11-17",
 "research": "2026-11-22",
-"difficulty": "2026-11-22"
+"difficulty": "2026-11-22",
+"partners": "2026-12-07"
 },
 "departments": [
 {
@@ -249026,6 +249035,30 @@ null
 "hensachi": "47.5",
 "kyotei": "53%〜63%",
 "year": "2027年度入試用"
+},
+"partners": {
+"asof": "",
+"total": 3,
+"kind": "国際交流協定（看護学部）",
+"countries": [
+{
+"c": "タイ",
+"n": 2,
+"u": [
+"マヒドン大学シリラート校",
+"マヒドン大学ラマティボディ校"
+]
+},
+{
+"c": "イギリス",
+"n": 1,
+"u": [
+"グラスゴー大学"
+]
+}
+],
+"exchange": "マヒドン大学とは2001年から学生の短期研修を相互に実施（2023年に協定を見直し）。グラスゴー大学とは2015年に交換留学協定（2週間の研修とホームステイ）を結んだが、コロナの影響で現在は交流停止。",
+"note": ""
 }
 },
 "京都市立芸術大学": {
@@ -249049,7 +249082,8 @@ null
 "money": "2026-11-09",
 "_via": "2026-11-17",
 "research": "2026-11-22",
-"difficulty": "2026-11-22"
+"difficulty": "2026-11-22",
+"partners": "2026-12-07"
 },
 "departments": [
 {
@@ -249392,6 +249426,119 @@ null
 "hensachi": "55.0",
 "kyotei": "59%〜77%",
 "year": "2027年度入試用"
+},
+"partners": {
+"asof": "",
+"total": 20,
+"kind": "交換留学協定校（美術学部10校・音楽学部10校）",
+"countries": [
+{
+"c": "ドイツ",
+"n": 3,
+"u": [
+"デュッセルドルフ芸術アカデミー",
+"ブレーメン芸術大学",
+"フライブルク音楽大学"
+]
+},
+{
+"c": "フランス",
+"n": 2,
+"u": [
+"国立高等美術学校（ENSBA）",
+"国立高等装飾美術学校（ENSAD）"
+]
+},
+{
+"c": "イタリア",
+"n": 2,
+"u": [
+"ミラノ工科大学 デザイン学部",
+"レッチェ音楽院"
+]
+},
+{
+"c": "韓国",
+"n": 2,
+"u": [
+"韓国芸術総合学校 美術学部",
+"檀国大学校音楽大学"
+]
+},
+{
+"c": "ノルウェー",
+"n": 2,
+"u": [
+"ベルゲン大学 美術・音楽・デザイン学部",
+"ベルゲン大学 グリーグ・アカデミー音楽学部"
+]
+},
+{
+"c": "カナダ",
+"n": 1,
+"u": [
+"ナスカド大学"
+]
+},
+{
+"c": "フィンランド",
+"n": 1,
+"u": [
+"アールト大学 芸術・デザイン・建築学部"
+]
+},
+{
+"c": "中国",
+"n": 1,
+"u": [
+"中央美術学院"
+]
+},
+{
+"c": "ポーランド",
+"n": 1,
+"u": [
+"マグダレナ・アバカノヴィチ芸術大学"
+]
+},
+{
+"c": "オーストリア",
+"n": 1,
+"u": [
+"ウィーン国立音楽大学"
+]
+},
+{
+"c": "イギリス",
+"n": 1,
+"u": [
+"英国王立音楽大学"
+]
+},
+{
+"c": "台湾",
+"n": 1,
+"u": [
+"国立台北芸術大学音楽学院"
+]
+},
+{
+"c": "チェコ",
+"n": 1,
+"u": [
+"プラハ芸術アカデミー"
+]
+},
+{
+"c": "スイス",
+"n": 1,
+"u": [
+"ジュネーブ高等音楽学校"
+]
+}
+],
+"exchange": "美術は毎年学部〜博士課程で約10名が協定校で3〜4か月学ぶ。音楽は毎年1〜2名が1〜2セメスター派遣。",
+"note": "国際交流ページには2025年度からザルツブルク・モーツァルテウム大学と協定とあるが、音楽の協定校一覧には載っていない（未確認）。"
 }
 },
 "京都府立医科大学": {
@@ -249415,7 +249562,8 @@ null
 "research": "2026-11-22",
 "difficulty": "2026-11-22",
 "oc": "2026-11-25",
-"money": "2026-11-25"
+"money": "2026-11-25",
+"partners": "2026-12-07"
 },
 "departments": [
 {
@@ -249670,6 +249818,45 @@ null
 "four_year": null
 }
 ]
+},
+"partners": {
+"asof": "",
+"total": 6,
+"kind": "交換留学協定校（医学部）＋ダブルディグリー1校（大学院）",
+"countries": [
+{
+"c": "イギリス",
+"n": 3,
+"u": [
+"Leeds University",
+"Edinburgh University",
+"Cardiff University"
+]
+},
+{
+"c": "アメリカ",
+"n": 1,
+"u": [
+"Oklahoma University"
+]
+},
+{
+"c": "韓国",
+"n": 1,
+"u": [
+"Hallym University"
+]
+},
+{
+"c": "オランダ",
+"n": 1,
+"u": [
+"Maastricht University"
+]
+}
+],
+"exchange": "医学部は協定校と交換留学・選択実習（エレクティブ）の受け入れなどで交流。",
+"note": "英語ページの記載（更新日なし・古い可能性あり）。日本語ページに協定校一覧なし。"
 }
 },
 "京都府立大学": {
@@ -249694,7 +249881,9 @@ null
 "ratios": "2026-11-09",
 "schedule": "2026-11-17",
 "_via": "2026-11-17",
-"difficulty": "2026-11-22"
+"difficulty": "2026-11-22",
+"partners": "2026-12-07",
+"money": "2026-12-07"
 },
 "departments": [
 {
@@ -249789,7 +249978,8 @@ null
 "https://onikanri.singeki.com/kyotohuritsu_charts/",
 "https://www.keinet.ne.jp/exam/2028/change/national/1595.html",
 "https://www.kpu.ac.jp/media/R9_senbatsu_0828.pdf",
-"https://manabi.benesse.ne.jp/daigaku/school/2170/nyushi/gokaku-happyo/"
+"https://manabi.benesse.ne.jp/daigaku/school/2170/nyushi/gokaku-happyo/",
+"https://www.kpu.ac.jp/admissions/tuition/"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -250095,6 +250285,201 @@ null
 "hensachi": "50.0〜65.0",
 "kyotei": "67%〜85%",
 "year": "2027年度入試用"
+},
+"partners": {
+"asof": "令和8年5月1日現在",
+"total": 55,
+"kind": "大学間協定＋部局間協定",
+"countries": [
+{
+"c": "アメリカ",
+"n": 6,
+"u": [
+"ポートランド州立大学",
+"サンディエゴ州立大学",
+"テキサス大学ダラス校",
+"ハワイ大学マノア校",
+"ハワイ大学カピオラニコミュニティカレッジ"
+]
+},
+{
+"c": "ブラジル",
+"n": 6,
+"u": [
+"西パラナ州立大学",
+"ミッドウエスタンパラナ州立大学",
+"マリンガ州立大学",
+"マッケンジー・プレスビテリアン大学"
+]
+},
+{
+"c": "中国",
+"n": 5,
+"u": [
+"西安外国語大学",
+"雲南農業大学",
+"陝西師範大学",
+"国立華僑大学",
+"南京林業大学"
+]
+},
+{
+"c": "タイ",
+"n": 4,
+"u": [
+"キングモンクット工科大学トンブリ校",
+"Mahidol大学",
+"タクシン大学",
+"プリンスオブソンクラー大学"
+]
+},
+{
+"c": "韓国",
+"n": 4,
+"u": [
+"漢城大学校",
+"檀国大学校",
+"釜山大学校",
+"ソウル市立大学校"
+]
+},
+{
+"c": "ベトナム",
+"n": 4,
+"u": [
+"ハノイ医科大学",
+"フエ大学",
+"FPT大学"
+]
+},
+{
+"c": "イタリア",
+"n": 4,
+"u": [
+"ナポリ東洋大学",
+"ブレシア大学",
+"食科学大学",
+"フィレンツェ大学"
+]
+},
+{
+"c": "台湾",
+"n": 3,
+"u": [
+"義守大学",
+"国立成功大学",
+"国立政治大学"
+]
+},
+{
+"c": "フィリピン",
+"n": 3,
+"u": [
+"フィリピン大学ロスバニョス校",
+"ラプラプセブ国際大学"
+]
+},
+{
+"c": "インドネシア",
+"n": 3,
+"u": [
+"タデュラコ大学",
+"ムラワルマン大学",
+"ガジャマダ大学"
+]
+},
+{
+"c": "ドイツ",
+"n": 3,
+"u": [
+"レーゲンスブルク大学",
+"フライブルク大学言語教育センター",
+"カイザースラウテルン・ランダウ大学"
+]
+},
+{
+"c": "オーストラリア",
+"n": 2,
+"u": [
+"マッコーリー大学",
+"西オーストラリア連邦州立大学"
+]
+},
+{
+"c": "イギリス",
+"n": 2,
+"u": [
+"ティーサイド大学",
+"リージェンツ大学ロンドン"
+]
+},
+{
+"c": "フランス",
+"n": 1,
+"u": [
+"トゥール大学"
+]
+},
+{
+"c": "カナダ",
+"n": 1,
+"u": [
+"ラヴァル大学"
+]
+},
+{
+"c": "アイルランド",
+"n": 1,
+"u": [
+"リムリック大学"
+]
+},
+{
+"c": "ラトビア",
+"n": 1,
+"u": [
+"リガ工科大学"
+]
+},
+{
+"c": "オーストリア",
+"n": 1,
+"u": [
+"ウィーン農科大学"
+]
+}
+],
+"exchange": "協定校への学生派遣は令和7年度46人（大学公式の国際交流ページ）。釜山大学校などへの交換留学プログラムの募集あり。",
+"note": "総数55には財団・研究機関（アラウカリア財団・SEAFDEC など）と多国間協定1件を含む。国別は校名の国名から数えた。"
+},
+"money": {
+"year": "2026年度（ページに年度表記なし・2026-12-08確認）",
+"admission": 282000,
+"annual": 535800,
+"total4": 2425200,
+"total4_note": "入学料（府外）＋授業料4年。京都府内額適用者の入学料は169,200円",
+"scholarships": [
+{
+"name": "本学独自の授業料減免制度",
+"what": "経済的理由により就学が困難な学生の授業料を減免"
+},
+{
+"name": "入学料の減免・徴収猶予",
+"what": "学費負担者の死亡等の場合に入学料を減免または猶予"
+}
+],
+"note": "施設費の記載なし。入学時に学研災保険等（学部4,660円）と後援会費（学部40,000円）。学科により実験・実習費を徴収することがある。",
+"sources": [
+"https://www.kpu.ac.jp/admissions/tuition/"
+]
+},
+"_src": {
+"money": {
+"u": [
+"https://www.kpu.ac.jp/admissions/tuition/"
+],
+"d": "2026-12-07"
+}
 }
 },
 "大阪信愛学院大学": {
@@ -250116,7 +250501,8 @@ null
 "founded": "2026-11-22",
 "students": "2026-11-22",
 "research": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-07"
 },
 "departments": [
 {
@@ -250310,7 +250696,148 @@ null
 "児童指導員任用資格（教育学科）",
 "看護師（受験資格）（看護学科）",
 "養護教諭１種（看護学科）"
-]
+],
+"scholar": {
+"year": "2027年度入学者（マナビジョン）／2026年度（Kei-Net）",
+"rows": [
+{
+"name": "総合型選抜入学者奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "入学金相当額",
+"timing": "入試時",
+"cond": "総合型選抜で合格し入学",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3682/gakuhi/"
+},
+{
+"name": "教育学部 総合型選抜Ⅰ期（OC参加型）対象奨学金",
+"kind": "給付",
+"target": "教育学部",
+"amount": "25万円",
+"timing": "入試時",
+"cond": "教育学部 総合型Ⅰ期（OC参加型）で合格し入学",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3682/gakuhi/"
+},
+{
+"name": "指定校制推薦選抜入学者奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "入学金相当額",
+"timing": "入試時",
+"cond": "指定校制推薦選抜で合格し入学",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3682/gakuhi/"
+},
+{
+"name": "指定校制推薦選抜特別奨学金Aタイプ",
+"kind": "給付",
+"target": "全学部",
+"amount": "25万円",
+"timing": "入試時",
+"cond": "指定校制推薦で入学し、調査書の学習成績の状況4.3以上",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3682/gakuhi/"
+},
+{
+"name": "指定校制推薦選抜特別奨学金Bタイプ（カトリック系高校）",
+"kind": "給付",
+"target": "全学部",
+"amount": "15万円",
+"timing": "入試時",
+"cond": "カトリック系高校からの指定校制推薦で入学し、学習成績の状況3.5以上4.3未満",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3682/gakuhi/"
+},
+{
+"name": "教育学部特別奨学金",
+"kind": "給付",
+"target": "教育学部",
+"amount": "入学金相当額",
+"timing": "入試時",
+"cond": "公募制推薦・一般選抜・共テ利用などの対象入試で教育学部に入学",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3682/gakuhi/"
+},
+{
+"name": "併設・姉妹校特別奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "入学金相当額",
+"timing": "入試時",
+"cond": "併設高校・姉妹校（和歌山信愛・久留米信愛・熊本信愛）からの特別選抜で入学",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3682/gakuhi/"
+},
+{
+"name": "一般選抜特待生奨学金（信愛大学かがやき奨学金）",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金全額＋半期授業料相当額",
+"timing": "入試時",
+"cond": "一般選抜前期で各学部の合格者の上位20%以内の成績で入学",
+"url": "https://search.keinet.ne.jp/2608/outline/scholarship"
+},
+{
+"name": "遠隔地就学家賃補助奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "家賃の3分の1（月2万円まで）、最長4年",
+"timing": "入学後",
+"cond": "自宅から1時限に間に合わない地域に住み、提携不動産会社の物件に下宿",
+"url": "https://search.keinet.ne.jp/2608/outline/scholarship"
+},
+{
+"name": "姉妹兄弟同時入学奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "入学金の1/2相当額",
+"timing": "入学後",
+"cond": "法人の設置校に姉妹・兄弟2人以上が同時入学",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3682/gakuhi/"
+},
+{
+"name": "在学時成績優秀者奨学金（レーヌ・アンティエ奨学金）",
+"kind": "給付",
+"target": "全学部（2〜4年生）",
+"amount": "年20万円",
+"timing": "在学中",
+"cond": "前年度の成績・生活態度が優秀（各学年各学部2名以内）",
+"url": "https://search.keinet.ne.jp/2608/outline/scholarship"
+},
+{
+"name": "育英奨学金（100周年記念奨学金）",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料年額相当を上限",
+"timing": "在学中",
+"cond": "入学後の家計急変などで学費の支弁が困難（マナビジョンでは貸与の記載もあり要確認）",
+"url": "https://search.keinet.ne.jp/2608/outline/scholarship"
+},
+{
+"name": "「安悦子・安在祐」奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料年額相当以内",
+"timing": "在学中",
+"cond": "経済的理由で修学困難",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3682/gakuhi/"
+},
+{
+"name": "大阪信愛125周年記念奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間授業料の半額（上限50万円）",
+"timing": "在学中",
+"cond": "経済的理由で修学困難",
+"url": "https://search.keinet.ne.jp/2608/outline/scholarship"
+},
+{
+"name": "幼きイエズス修道会・アンティエ奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年30万円",
+"timing": "在学中",
+"cond": "カトリック信徒で学資の負担が困難",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3682/gakuhi/"
+}
+],
+"note": "大学公式で未確認（Kei-Net・マナビジョンで確認）"
+}
 },
 "大阪医科薬科大学": {
 "faculties": [
@@ -250330,7 +250857,8 @@ null
 "careers": "2026-11-07",
 "_via": "2026-11-07",
 "students": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-07"
 },
 "departments": [
 {
@@ -250584,7 +251112,112 @@ null
 "看護師（受験資格）（看護学科）",
 "保健師（受験資格）（看護学科）",
 "助産師（受験資格）（看護学科）"
-]
+],
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "大阪医科薬科大学医学部奨学金",
+"kind": "貸与",
+"target": "医学部",
+"amount": "年約170万円",
+"timing": "在学中",
+"cond": "成績・人物優秀で経済的に修学困難。採用30名以内。卒業翌年度から12年で返還",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+},
+{
+"name": "仁泉会奨学金",
+"kind": "貸与",
+"target": "医学部",
+"amount": "年約60万円",
+"timing": "在学中",
+"cond": "成績・人物優秀で経済的に修学困難。5〜7名程度",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+},
+{
+"name": "四方朋子記念奨学基金修学給付金",
+"kind": "給付",
+"target": "医学部",
+"amount": "年80万円",
+"timing": "在学中",
+"cond": "学業・人物優秀で経済的に修学困難。5名以内",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+},
+{
+"name": "鈎奨学基金",
+"kind": "給付",
+"target": "医学部（女子学生）",
+"amount": "年50万円",
+"timing": "在学中",
+"cond": "学業・人物優秀で経済的に修学困難な女子学生。2名以内",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+},
+{
+"name": "久野友子奨学基金",
+"kind": "給付",
+"target": "医学部",
+"amount": "年80万円",
+"timing": "在学中",
+"cond": "学業・人物優秀で経済的に修学困難。2名以内",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+},
+{
+"name": "看護学部入学時特待生制度",
+"kind": "給付",
+"target": "看護学部",
+"amount": "年50万円",
+"timing": "入試時",
+"cond": "一般選抜（3科目入試）の合格者から4名",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+},
+{
+"name": "看護学部給付奨学金",
+"kind": "給付",
+"target": "看護学部（2年次以降）",
+"amount": "年50万円",
+"timing": "在学中",
+"cond": "経済的事由があり成績・人物優秀。各学年4名",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+},
+{
+"name": "薬学部入学時特待生制度",
+"kind": "給付",
+"target": "薬学部",
+"amount": "年60万円",
+"timing": "入試時",
+"cond": "公募制推薦の成績上位30名・一般入試Aの成績上位40名",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+},
+{
+"name": "薬学部特待奨学金",
+"kind": "給付",
+"target": "薬学部（2〜5年生）",
+"amount": "年10万〜30万円",
+"timing": "在学中",
+"cond": "学業成績優秀（各学年若干名）",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+},
+{
+"name": "薬学部一般奨学金",
+"kind": "給付",
+"target": "薬学部",
+"amount": "月3万円",
+"timing": "在学中",
+"cond": "新入生は評定3.5以上、在校生は成績優秀かつ家計基準。各学年20名",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+},
+{
+"name": "薬学部特別奨学金",
+"kind": "給付",
+"target": "薬学部",
+"amount": "月1万5,000円",
+"timing": "在学中",
+"cond": "経済的事情で修学に著しく支障。各学年若干名",
+"url": "https://passnavi.obunsha.co.jp/univ/4070/scholarship/"
+}
+],
+"note": "大学公式で未確認（Kei-Net・パスナビで一致）"
+}
 },
 "大阪商業大学": {
 "faculties": [
