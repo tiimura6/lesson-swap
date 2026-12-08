@@ -54247,7 +54247,7 @@
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
-"oc": "2026-12-07",
+"oc": "2026-12-08",
 "methods": "2026-12-06",
 "_via": "2026-11-25",
 "subjects": "2026-11-28",
@@ -55183,6 +55183,12 @@
 "https://www.kumamoto-u.ac.jp/daigakuseikatsu/nyugaku_zyugyou/nyugakuryo_menjo/menjo"
 ],
 "d": "2026-12-07"
+},
+"oc": {
+"u": [
+"https://passnavi.obunsha.co.jp/univ/0880/opencampus/"
+],
+"d": "2026-12-08"
 }
 },
 "scholar": {
@@ -55533,7 +55539,7 @@
 "fdiff": "2026-11-06",
 "schedule": "2026-12-07",
 "money": "2026-12-07",
-"eng": "2026-12-07",
+"eng": "2026-12-08",
 "departments": "2026-11-06",
 "ratios": "2026-11-24",
 "research": "2026-11-14",
@@ -55826,6 +55832,16 @@
 "url": "https://www.nara-wu.ac.jp/nyusi/R9ippanbosyuuyoukou.pdf"
 },
 {
+"kubun": "推薦",
+"name": "学校推薦型選抜",
+"use": "利用しない",
+"level": "",
+"tests": "",
+"faculties": "全学部",
+"note": "2027年度学校推薦型選抜学生募集要項（全学部共通注意点）に「英語に係る民間の資格・検定試験の成績やそれに代わる書類の提出は求めない」と記載。英語は共通テストで評価",
+"url": "https://www.nara-wu.ac.jp/nyusi/2027suisenyoko.pdf"
+},
+{
 "kubun": "総合型",
 "name": "総合型選抜 探究力入試「Q」",
 "use": "任意提出（参考）",
@@ -55835,8 +55851,8 @@
 "note": "出願資格や評価方法としての記載はなし"
 }
 ],
-"summary": "一般選抜（全学部）は英語外部試験を利用しない（大学公式で確認）。総合型「Q」の生活文化学コースで外部試験の実績があれば提出する扱い（基準スコアなし）。",
-"note": "一般選抜は令和9年度一般選抜学生募集要項で確認。総合型の扱いは令和8年4月時点の予告版募集要項による（今回は再確認していない）。学校推薦型の扱いは未確認"
+"summary": "一般選抜・学校推薦型選抜（全学部）は英語外部試験を利用しない（大学公式で確認）。総合型「Q」の生活文化学コースで外部試験の実績があれば提出する扱い（基準スコアなし）。",
+"note": "一般選抜は令和9年度一般選抜学生募集要項、学校推薦型は2027年度学校推薦型選抜学生募集要項で確認。総合型の扱いは令和8年4月時点の予告版募集要項による（今回は再確認していない）"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者。受験者未判明時は志願者÷合格者）",
@@ -56147,18 +56163,19 @@
 ],
 "d": "2026-12-07"
 },
-"eng": {
-"u": [
-"https://www.nara-wu.ac.jp/nyusi/R9ippanbosyuuyoukou.pdf"
-],
-"d": "2026-12-07"
-},
 "scholar": {
 "u": [
 "https://www.nara-wu.ac.jp/nwu/campuslife/campusLife/pdf/2025/C.pdf",
 "https://www.nara-wu.ac.jp/life/jyuken_shogaku.html"
 ],
 "d": "2026-12-07"
+},
+"eng": {
+"u": [
+"https://www.nara-wu.ac.jp/nyusi/2027suisenyoko.pdf",
+"https://www.nara-wu.ac.jp/nyusi/R9ippanbosyuuyoukou.pdf"
+],
+"d": "2026-12-08"
 }
 }
 },
@@ -255380,7 +255397,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"difficulty": "2026-11-22"
+"difficulty": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -255463,6 +255481,39 @@ null
 "difficulty": {
 "hensachi": "45.0〜47.5",
 "year": "2027年度入試用"
+},
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "スポーツ奨学生",
+"kind": "給付",
+"target": "全学部（学年制限なし）",
+"amount": "年間または半期の授業料・施設費全額相当額を上限（1か年または半期）",
+"timing": "在学中（学内選考）",
+"cond": "特に競技能力が優秀と認められる者。強化クラブがクラブごとの枠内で推薦",
+"url": "https://search.keinet.ne.jp/2527/outline/scholarship"
+},
+{
+"name": "学業成績優秀者奨学生",
+"kind": "給付",
+"target": "全学部（2年次以上）",
+"amount": "年間授業料全額相当額（1か年）",
+"timing": "在学中（学内選考）",
+"cond": "各学年の学業成績優秀者でGPA上位の者。若干名",
+"url": "https://search.keinet.ne.jp/2527/outline/scholarship"
+},
+{
+"name": "浪商学園創立100周年記念奨学金",
+"kind": "給付",
+"target": "全学部（2年次以上）",
+"amount": "年20万円（1か年）",
+"timing": "在学中（学内選考）",
+"cond": "GPA上位の者（学業成績優秀者奨学生を除く）。各学年10名程度",
+"url": "https://search.keinet.ne.jp/2527/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社作成データ、2026年度実施情報）による。大学公式で未確認。"
 }
 },
 "大阪保健医療大学": {
@@ -255676,7 +255727,8 @@ null
 "_via": "2026-11-07",
 "students": "2026-11-22",
 "research": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -255814,7 +255866,31 @@ null
 ],
 "licenses": [
 "薬剤師（薬学部）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "特待生授業料減免",
+"kind": "減免",
+"target": "薬学部（新入生）",
+"amount": "減免 年100万円（最長6年、年次継続要件あり）＋成績優秀者は給付 年40万円（1年）",
+"timing": "入試時",
+"cond": "一般選抜・共通テスト利用方式の成績上位者。10名程度",
+"url": "https://search.keinet.ne.jp/2494/outline/scholarship"
+},
+{
+"name": "成績優秀者奨学金",
+"kind": "給付",
+"target": "薬学部（学年制限なし）",
+"amount": "年40万円・30万円・20万円（1か年）",
+"timing": "在学中（学内選考）",
+"cond": "1年次は特待生入学者、2年次以降は前年度の学内成績上位者。1年次10名程度、2年次以降各学年60名以内",
+"url": "https://search.keinet.ne.jp/2494/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社作成データ、2026年度実施情報）による。大学公式で未確認。"
+}
 },
 "佛教大学": {
 "faculties": [
@@ -255841,7 +255917,8 @@ null
 "founded": "2026-11-22",
 "students": "2026-11-22",
 "research": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -256095,7 +256172,94 @@ null
 "養護教諭二種（看護学科）",
 "看護師（受験資格）（看護学科）",
 "保健師（受験資格）（看護学科）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "佛教大学入学試験成績優秀者奨学金",
+"kind": "給付",
+"target": "全学部（新入生）",
+"amount": "半期学費相当額（最長4年、継続条件あり）",
+"timing": "入試時",
+"cond": "一般選抜B日程または共通テスト利用選抜（前期）で得点率80%以上かつ各学部合格者の上位5%以内。条件を満たす申込者全員",
+"url": "https://search.keinet.ne.jp/2501/outline/scholarship"
+},
+{
+"name": "佛教大学奨学金",
+"kind": "給付",
+"target": "全学部（2〜4年次）",
+"amount": "年30万円（1か年）",
+"timing": "在学中（学内選考による推薦）",
+"cond": "学業・人物ともに優秀な者。22名（2025年度実績）",
+"url": "https://search.keinet.ne.jp/2501/outline/scholarship"
+},
+{
+"name": "佛教大学障害学生奨学金",
+"kind": "給付",
+"target": "全学部（2〜4年次）",
+"amount": "年30万円（1か年）",
+"timing": "在学中（学内選考による推薦）",
+"cond": "障がいがあり学業・人物ともに優秀な者。4名（2025年度実績）",
+"url": "https://search.keinet.ne.jp/2501/outline/scholarship"
+},
+{
+"name": "佛教大学育英奨学金",
+"kind": "給付",
+"target": "全学部（2〜4年次）",
+"amount": "年30万円（1か年）",
+"timing": "在学中（6月募集）",
+"cond": "学業・人物ともに優秀で経済的支援を必要とする者。18名（2025年度実績）。修学支援新制度と併用不可",
+"url": "https://search.keinet.ne.jp/2501/outline/scholarship"
+},
+{
+"name": "佛教大学課外活動奨学金",
+"kind": "給付",
+"target": "全学部（2〜4年次）",
+"amount": "年30万円（1か年）",
+"timing": "在学中（6月募集）",
+"cond": "課外活動で卓越した成果をあげた者。1名（2025年度実績）",
+"url": "https://search.keinet.ne.jp/2501/outline/scholarship"
+},
+{
+"name": "佛教大学教職員互助会奨学金",
+"kind": "給付",
+"target": "全学部（最終学年）",
+"amount": "半期授業料相当額",
+"timing": "在学中（4月・9月申込）",
+"cond": "当該年度に卒業可能で、学費支弁者に不測の事態が生じ納付が困難な者。15名以内",
+"url": "https://search.keinet.ne.jp/2501/outline/scholarship"
+},
+{
+"name": "佛教大学教育後援会奨学金",
+"kind": "給付",
+"target": "全学部（春学期は2〜4年次、秋学期は制限なし）",
+"amount": "1種10万円・2種20万円（半期）",
+"timing": "在学中（4月・9月申込）",
+"cond": "最短年限で卒業見込みで学費納入が困難な者。1種 各学期10名、2種 各学期20名",
+"url": "https://search.keinet.ne.jp/2501/outline/scholarship"
+},
+{
+"name": "佛教大学同窓会奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年10万円（1か年）",
+"timing": "在学中（9月申込）",
+"cond": "標準単位を修得し卒業見込みで学費納入が困難な者。20名以内",
+"url": "https://search.keinet.ne.jp/2501/outline/scholarship"
+},
+{
+"name": "佛教大学緊急奨学金",
+"kind": "給付",
+"target": "全学部（1年次は秋学期のみ）",
+"amount": "半期授業料相当額（半期）",
+"timing": "在学中（4月・9月申込）",
+"cond": "学資支弁者に不測の事態が生じ授業料納付が困難な者。条件を満たす者全員",
+"url": "https://search.keinet.ne.jp/2501/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社作成データ、2026年度実施情報）による。大学公式で未確認。"
+}
 },
 "兵庫医科大学": {
 "faculties": [
@@ -256117,7 +256281,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"research": "2026-11-22"
+"research": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -256352,7 +256517,58 @@ null
 "医療薬学科（薬学部6年制：基礎薬学から臨床薬学まで学び、高学年で研究室に所属）",
 "看護学科（看護学部：多職種連携を実践できる看護師を養成し、子どもから高齢者までの各領域を学ぶ）",
 "理学療法学科・作業療法学科（リハビリテーション学部：兵庫医科大学病院などで臨床実習）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "兵庫医科大学特待生制度",
+"kind": "減免",
+"target": "医学部（新入生）",
+"amount": "215万円免除（入学時1回）",
+"timing": "入試時",
+"cond": "一般選抜A（4科目型）の成績上位5名",
+"url": "https://search.keinet.ne.jp/2574/outline/scholarship"
+},
+{
+"name": "特定診療科医師養成奨学制度",
+"kind": "貸与",
+"target": "医学部（新入生）",
+"amount": "年285万円（6年）",
+"timing": "出願時",
+"cond": "総合型選抜（エキスパート養成入試）で入学した者。3名。卒業後、兵庫医科大学の当該診療科医師として通算5年以上勤務で返還免除",
+"url": "https://search.keinet.ne.jp/2574/outline/scholarship"
+},
+{
+"name": "兵庫医科大学新入生支援奨学金制度",
+"kind": "減免",
+"target": "薬学部・看護学部・リハビリテーション学部（新入生）",
+"amount": "入学金を除く初年度学費全額（1年）",
+"timing": "入試時",
+"cond": "一般選抜前期A日程の成績上位者（薬8位以内・看護5位以内・リハビリ各学科2位以内）",
+"url": "https://search.keinet.ne.jp/2574/outline/scholarship"
+},
+{
+"name": "兵庫医科大学在学生支援奨学金制度",
+"kind": "給付",
+"target": "薬学部・看護学部・リハビリテーション学部（2年次以上）",
+"amount": "年20万円（1年、毎年申請可）",
+"timing": "在学中（4月申込）",
+"cond": "学業成績・家計・学内活動の基準を満たす者。薬 各学年5名・看護 各学年4名・リハビリ 各学科各学年2名以内",
+"url": "https://search.keinet.ne.jp/2574/outline/scholarship"
+},
+{
+"name": "兵庫医科大学病院奨学金",
+"kind": "貸与",
+"target": "薬学部（5・6年次）・看護学部（3・4年次）",
+"amount": "年50万円（最長2年）",
+"timing": "在学中",
+"cond": "卒業後、兵庫医科大学病院で薬剤師・看護師・助産師として従事する意思のある者。一定期間従事で返還免除",
+"url": "https://search.keinet.ne.jp/2574/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社作成データ、2026年度実施情報）による。大学公式で未確認。"
+}
 },
 "兵庫大学": {
 "faculties": [
@@ -256374,7 +256590,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -256577,7 +256794,31 @@ null
 "フードスペシャリスト（資格）（栄養学科）",
 "中学校教諭（保健体育）一種（健康スポーツ学科）",
 "高等学校教諭（保健体育）一種（健康スポーツ学科）"
-]
+],
+"scholar": {
+"year": "2026年度（パスナビ）",
+"rows": [
+{
+"name": "兵庫大学河野教育振興基金奨学金",
+"kind": "給付",
+"target": "全学部（学年制限なし）",
+"amount": "年20万円（当該年度限り）",
+"timing": "在学中（10月申込）",
+"cond": "心身・学術ともに優れ、経済的理由で修学が困難な者。若干名",
+"url": "https://passnavi.obunsha.co.jp/univ/4545/scholarship/"
+},
+{
+"name": "兵庫大学兵鸞奨学金A",
+"kind": "給付",
+"target": "全学部（学年制限なし）",
+"amount": "年20万円（当該年度限り）",
+"timing": "在学中",
+"cond": "学力・人物が特に優れ、経済的理由で修学が困難な者。若干名",
+"url": "https://passnavi.obunsha.co.jp/univ/4545/scholarship/"
+}
+],
+"note": "旺文社パスナビ（原則2026年4月入学者対象）による。大学公式で未確認。"
+}
 },
 "千里金蘭大学": {
 "faculties": [
@@ -256794,7 +257035,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"research": "2026-11-22"
+"research": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -257077,7 +257319,121 @@ null
 "医療薬学科（薬学部6年制：基礎と臨床をバランスよく学び薬剤師を育成）",
 "看護学科（看護学部：実習とシミュレーションで実践力を段階的に養う）",
 "人間生活学科・食物栄養科学科（生活科学部：すまい・よそおい・つながりから生活文化を学ぶ、食と栄養）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "同志社女子大学奨学金",
+"kind": "給付",
+"target": "全学部（学年制限なし）",
+"amount": "年間授業料相当額の半額以内（1か年、毎年出願可）",
+"timing": "在学中（卒業年次は4月、他は9月下旬）",
+"cond": "経済上の補助を必要とする優秀な者。22名（2025年度実績）",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "同志社女子大学サポーターズ募金“ぶどうの樹”奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料相当額の半額以内（1か年）",
+"timing": "在学中（9月下旬）",
+"cond": "経済上の補助を必要とする優秀な者。6名。修学支援新制度と併用不可",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "松下紀美子記念奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料相当額の半額以内（1か年）",
+"timing": "在学中（9月下旬）",
+"cond": "経済上の補助を必要とする優秀な者。1名。修学支援新制度と併用不可",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "花谷明子記念奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料相当額の半額以内（1か年）",
+"timing": "在学中（9月下旬）",
+"cond": "経済上の補助を必要とする優秀な者。修学支援新制度と併用不可",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "同志社女子大学同窓会＜vineの会＞奨学金",
+"kind": "給付",
+"target": "全学部（卒業年次）",
+"amount": "授業料相当額の半額以内（1か年）",
+"timing": "在学中（4月）",
+"cond": "経済上の補助を必要とする優秀な者。2名",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "同志社女子大学英語英文学会奨学金",
+"kind": "給付",
+"target": "英語英文学科（2年次以上）",
+"amount": "年5万円（1か年）",
+"timing": "在学中（9月下旬）",
+"cond": "経済上の補助を必要とする学習態度優秀な学会員。4名",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "同志社女子大学生活科学会奨学金",
+"kind": "給付",
+"target": "生活科学部",
+"amount": "年10万円（1か年）",
+"timing": "在学中（9月下旬）",
+"cond": "経済上の援助を必要とする学力優秀な学会員。6名",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "同志社女子大学日本語日本文学会奨学金",
+"kind": "給付",
+"target": "日本語日本文学科",
+"amount": "年5万円（1か年）",
+"timing": "在学中（9月下旬）",
+"cond": "経済上の補助を必要とする学習態度優秀な学会員。1名",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "同志社女子大学現代社会学会奨学金",
+"kind": "給付",
+"target": "現代社会学部",
+"amount": "年7万円（1か年）",
+"timing": "在学中（9月下旬）",
+"cond": "経済上の補助を必要とする学力優秀な学会員。18名",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "同志社同窓会奨学金",
+"kind": "給付",
+"target": "全学部（2年次以上）",
+"amount": "年15万円（1か年）",
+"timing": "在学中（4月下旬）",
+"cond": "成績・人物ともに優秀な者。5名",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "同志社女子大学新島賞",
+"kind": "給付",
+"target": "全学部（最終年次）",
+"amount": "年20万円（1か年）",
+"timing": "在学中（学部長・学科主任の推薦）",
+"cond": "学力・人物ともに特に優秀な者。16名",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+},
+{
+"name": "同志社女子大学指定奨学金（傘の制度）",
+"kind": "給付",
+"target": "奨学金により異なる",
+"amount": "年5万円（1か年）",
+"timing": "在学中（推薦または公募）",
+"cond": "瀧山徳三・新島八重記念など19種の指定奨学金。27名",
+"url": "https://search.keinet.ne.jp/2499/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社作成データ、2026年度実施情報）による。大学公式で未確認。人数は2025年度実績。英語英文学科の所属学部は学部名の記載がないため学科名で表記の部分あり。ほかに瀧山徳三・季乃記念海外留学奨励金、E.L.ヒバード記念奨学金、石村雅子賞、中瀬古和記念音楽賞、紫苑賞、阿部登茂子奨学金、短期貸付制度の名称あり（詳細の記載なし）"
+}
 },
 "和歌山リハビリテーション専門職大学": {
 "faculties": [
@@ -257095,7 +257451,8 @@ null
 "careers": "2026-11-07",
 "_via": "2026-11-07",
 "research": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -257303,7 +257660,22 @@ null
 "licenses": [
 "理学療法士",
 "作業療法士"
-]
+],
+"scholar": {
+"year": "2026年度（パスナビ）",
+"rows": [
+{
+"name": "成績優秀者給付奨学金",
+"kind": "給付",
+"target": "健康科学部（2〜4年次）",
+"amount": "年20万円（1か年）",
+"timing": "在学中（学内選考）",
+"cond": "前年度GPA3.5以上かつ各学年上位10%以内。各学年各専攻1名",
+"url": "https://passnavi.obunsha.co.jp/univ/9219/scholarship/"
+}
+],
+"note": "旺文社パスナビ（原則2026年4月入学者対象）による。大学公式で未確認。ほかに「総合型選抜（AO入試）における奨学金」「下宿生支援奨学金」の名称あり（詳細の記載なし）"
+}
 },
 "和歌山信愛大学": {
 "faculties": [
@@ -257322,7 +257694,8 @@ null
 "founded": "2026-11-22",
 "students": "2026-11-22",
 "research": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -257494,7 +257867,49 @@ null
 "幼稚園教諭一種（子ども教育学科）",
 "小学校教諭一種（子ども教育学科）",
 "社会福祉主事（資格）（子ども教育学科）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "入学試験成績優秀者奨学金",
+"kind": "給付",
+"target": "全学部（新入生）",
+"amount": "20万円（1回）",
+"timing": "入試時",
+"cond": "学校推薦型（公募）前期、一般選抜Ⅰ期・共通テスト利用選抜Ⅰ期で成績上位10%程度以内かつ優秀な者",
+"url": "https://search.keinet.ne.jp/2607/outline/scholarship"
+},
+{
+"name": "遠隔地学生奨学金",
+"kind": "給付",
+"target": "全学部（新入生）",
+"amount": "年12万円（最長4年、年次継続審査）",
+"timing": "出願時",
+"cond": "本学の定める遠隔地に住所があり第一志望で各入試区分の成績優秀な者。受験者の10%程度",
+"url": "https://search.keinet.ne.jp/2607/outline/scholarship"
+},
+{
+"name": "幼保人材拡充奨学金",
+"kind": "給付",
+"target": "教育学部（新入生）",
+"amount": "年12万円（最長4年、年次継続審査）",
+"timing": "入試時",
+"cond": "総合型選抜前期［幼保福祉型］の成績上位20%程度",
+"url": "https://search.keinet.ne.jp/2607/outline/scholarship"
+},
+{
+"name": "兄弟姉妹・同窓生奨学金",
+"kind": "給付",
+"target": "全学部（新入生）",
+"amount": "20万円以内（1回）",
+"timing": "出願時",
+"cond": "兄弟姉妹または父母が本学の在学生・卒業生。該当者全員",
+"url": "https://search.keinet.ne.jp/2607/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社作成データ、2026年度実施情報）による。大学公式で未確認。"
+}
 },
 "四天王寺大学": {
 "faculties": [
