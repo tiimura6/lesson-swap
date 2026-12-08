@@ -1055,7 +1055,8 @@
    "wait": {
     "ratios": "令和9年度入試の結果は入試後に公表（2027年3月以降。現在の入試実施状況 toukei.html は2026/4/27更新の令和8年度分）"
    },
-   "note": "nyusi2_a.html と Senbatsuyoukou.pdf は https→http のリダイレクトで WebFetch では開けない（R9ippanbosyuuyoukou.pdf・suisen.html・gakubunittei.html は開ける）"
+   "note": "nyusi2_a.html と Senbatsuyoukou.pdf は https→http のリダイレクトで WebFetch では開けない（R9ippanbosyuuyoukou.pdf・suisen.html・gakubunittei.html は開ける）／2026-12-08 公式の要項PDF・入試ページがWebFetchの権限エラーで開けず（eng・ratios・scholar 未確認）。長岡の倍率は Kei-Net 1175 で既存値（2025 1.1・2026 2.2）と一致",
+   "fails": 1
   },
   {
    "name": "長岡技術科学大学",
@@ -1070,7 +1071,9 @@
    },
    "wait": {
     "oc": "2027年度のオープンキャンパスは未発表（2026年度は7/26実施）"
-   }
+   },
+   "fails": 1,
+   "note": "2026-12-08 公式の要項PDF・入試ページがWebFetchの権限エラーで開けず（eng・ratios・scholar 未確認）。長岡の倍率は Kei-Net 1175 で既存値（2025 1.1・2026 2.2）と一致"
   },
   {
    "name": "豊橋技術科学大学",
