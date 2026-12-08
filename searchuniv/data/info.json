@@ -63173,7 +63173,7 @@
 "money": "2026-11-07",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-08",
 "qtrend": "2026-11-07",
 "_via": "2026-11-07",
 "licenses": "2026-11-14",
@@ -63967,7 +63967,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載値（2025・2026年度入試）。全学計はページ取得範囲で確認できず。各学部の代表学科・B方式（一般）の行"
+"note": "河合塾Kei-Net掲載値（2025・2026年度入試）。全学計はページ取得範囲で確認できず。各学部の代表学科・B方式（一般）の行 2026-12-08 Kei-Netで再確認（6学科は一致。薬学科は今回ページ全文を読めず前回値のまま）。"
 },
 "qtrend": {
 "years": "2026年度",
@@ -65573,7 +65573,7 @@
 "money": "2026-11-07",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-08",
 "_via": "2026-11-07",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
@@ -66271,7 +66271,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載値。2026年度は受験者数未判明のため志願者÷合格者、2025年度は受験者÷合格者で、定義が異なる点に注意"
+"note": "河合塾Kei-Net掲載値。2026年度は受験者数未判明のため志願者÷合格者、2025年度は受験者÷合格者で、定義が異なる点に注意 2026-12-08 Kei-Netで再確認（大学計・一般方式計・共テ利用方式計は一致。2026年度の大学計志願者28,558人は大学公式の志願者数速報と一致）。"
 },
 "_via": "external-ai",
 "licenses": [
@@ -257932,7 +257932,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -258191,7 +258192,112 @@ null
 "看護師（受験資格）（看護学科）",
 "保健師（受験資格）（看護学科）",
 "助産師（受験資格）（看護学科）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "入学試験成績優秀者奨学金",
+"kind": "給付",
+"target": "全学部（各学科）",
+"amount": "入学金全額相当額（1回）",
+"timing": "入試時",
+"cond": "一般選抜前期日程で各学科合格者の上位10%以内",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+},
+{
+"name": "入学試験成績優秀者遠隔地奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "入学金全額相当額（1回）",
+"timing": "入試時",
+"cond": "出身校・保護者現住所が近畿地方・三重県以外で、一般選抜前期日程の各学科上位20%以内",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+},
+{
+"name": "経営学部総合奨学金",
+"kind": "減免",
+"target": "経営学部（公共経営・企業経営・ライフビジネス専攻）",
+"amount": "公共経営：年間授業料全額または半額／企業経営・ライフビジネス：半額（最長4年、再選考あり）",
+"timing": "入試時",
+"cond": "一般選抜前期日程で各専攻に入学した成績上位者（公共経営 全額2名・半額6名、企業経営10名、ライフビジネス8名）。ライフビジネス専攻は2027年4月開設予定",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+},
+{
+"name": "教育学部特別奨学金",
+"kind": "減免",
+"target": "教育学部",
+"amount": "年間授業料半額相当額（最長4年、再選考あり）",
+"timing": "入試時",
+"cond": "一般選抜前期日程で入学した成績上位14名（得点率60%程度）",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+},
+{
+"name": "看護学部特別奨学金",
+"kind": "減免",
+"target": "看護学部",
+"amount": "年間授業料全額（2名）または半額（10名）（最長4年、再選考あり）",
+"timing": "入試時",
+"cond": "一般選抜前期日程で入学した成績上位者（全額は65%程度、半額は60%程度）",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+},
+{
+"name": "四天王寺大学学内奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "30万円（1回）",
+"timing": "在学中（5月申込）",
+"cond": "①2年生以上の学業成績特に優秀な者10名 ②経済的理由で修学困難な者62名（短大含む）",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+},
+{
+"name": "緊急・応急奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "20万円（10名）・10万円（30名）",
+"timing": "在学中（随時）",
+"cond": "入学後に家計支持者の死亡・失職・病気等で家計が急変し修学困難になった者",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+},
+{
+"name": "海外留学および長期研修奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "122万円〜15万円",
+"timing": "在学中（4月・9月申込）",
+"cond": "2セメスター以上在学し、本学が認める外国の教育機関で半年以上留学・研修。13名",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+},
+{
+"name": "グローバル教育奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "海外30万〜20万円／国内・オンライン5万円（費用の半額が上限）",
+"timing": "在学中（4月・9月申込）",
+"cond": "本学指定の海外留学・研修参加者から成績・書類で選考",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+},
+{
+"name": "海外語学研修奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "10万円",
+"timing": "在学中（4月・9月申込）",
+"cond": "本学認定の外国教育機関で4週間以上の語学研修。20名",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+},
+{
+"name": "国際コミュニケーション学科海外研修奨学金",
+"kind": "給付",
+"target": "国際コミュニケーション学科",
+"amount": "研修先の授業料・宿泊費相当額（1回）",
+"timing": "入学後（1年生・4月申込）",
+"cond": "「海外体験実践演習」を履修し学科指定プログラムに参加する者全員",
+"url": "https://search.keinet.ne.jp/2537/outline/scholarship"
+}
+],
+"note": "ほかに「国際コミュニケーション学科海外留学・長期研修奨学金」「学長表彰」がある（詳細はKei-Netに記載なし）。大学公式で未確認。"
+}
 },
 "京都医療科学大学": {
 "faculties": [
@@ -258323,7 +258429,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -258496,7 +258603,58 @@ null
 "学校図書館司書教諭一種（資格）",
 "司書（資格）",
 "学芸員（資格）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "森田基金奨学金",
+"kind": "給付",
+"target": "外国語学部・国際貢献学部",
+"amount": "年額30万円",
+"timing": "在学中（2〜4年生、5月中旬申込）",
+"cond": "学業成績が特に優秀で他の学生の模範と認められる者（外国語学部39名・国際貢献学部10名）",
+"url": "https://search.keinet.ne.jp/2488/outline/scholarship"
+},
+{
+"name": "交換留学プログラム奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "留学先大学の授業料免除＋留学奨学金50万円または25万円",
+"timing": "在学中（2〜4年生）",
+"cond": "海外の協定大学へ派遣される者（80〜160名程度、短大含む）",
+"url": "https://search.keinet.ne.jp/2488/outline/scholarship"
+},
+{
+"name": "学費補助奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額30万円（在学中最大2回）",
+"timing": "在学中（秋学期申込）",
+"cond": "勉学に励みながら家計が厳しく修学困難な者（29名程度）",
+"url": "https://search.keinet.ne.jp/2488/outline/scholarship"
+},
+{
+"name": "校友会「輝く星となる学生」奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額10万円",
+"timing": "在学中（1〜3年生、11月ころ申込）",
+"cond": "学業成績優秀で潜在的能力を有する者（5名、短大含む）",
+"url": "https://search.keinet.ne.jp/2488/outline/scholarship"
+},
+{
+"name": "石間裕奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額40万円",
+"timing": "在学中（3年生、12月ころ申込）",
+"cond": "学業成績優秀で就職意欲があり、経済的理由で修学困難な次年度卒業見込み者（1名）",
+"url": "https://search.keinet.ne.jp/2488/outline/scholarship"
+}
+],
+"note": "大学公式で未確認。"
+}
 },
 "京都女子大学": {
 "faculties": [
@@ -258522,7 +258680,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -258831,7 +258990,76 @@ null
 "二級建築士（受験資格）",
 "木造建築士（受験資格）",
 "衣料管理士１級（受験資格）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "京女スピリッツ奨学金（入学時成績優秀特別奨学生）",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間授業料・教育充実費全額（京都府・大阪府・滋賀県以外の出身で指定寮入寮者は寮費も免除）、最長4年（継続要件あり）",
+"timing": "入試時",
+"cond": "一般選抜前期3科目型（2科目判定型除く）で入学し、合計得点80%以上の者全員",
+"url": "https://search.keinet.ne.jp/2491/outline/scholarship"
+},
+{
+"name": "京女チャレンジ奨学金（入学時成績優秀特別奨学生）",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間授業料全額（1年）",
+"timing": "入試時",
+"cond": "一般選抜前期3科目型で入学し、合計得点75%以上80%未満の者全員",
+"url": "https://search.keinet.ne.jp/2491/outline/scholarship"
+},
+{
+"name": "京都で学ぶ特待生制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間教育充実費全額（指定寮入寮者は寮費も免除）、最長4年",
+"timing": "入試時",
+"cond": "京女チャレンジ奨学金受給者のうち京都府・大阪府・滋賀県以外の出身者",
+"url": "https://search.keinet.ne.jp/2491/outline/scholarship"
+},
+{
+"name": "京都女子大学ふじのはな奨学金（予約採用型）",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金・年間授業料・教育充実費・実験実習料・育友会費の全額（修業年限内、継続審査あり）",
+"timing": "入学前予約（8月申込・9月中旬に候補者決定予定）",
+"cond": "総合型選抜を受験する者で、児童養護施設等の入所者・退所後2年以内、または養育里親家庭に委託されている者等で、入学後に独立して生計を営む予定の者（1名）",
+"url": "https://search.keinet.ne.jp/2491/outline/scholarship"
+},
+{
+"name": "京都女子大学奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "20万・15万・10万・5万円",
+"timing": "在学中（5月・10月申込）",
+"cond": "修学の熱意があり経済的に修学困難な者（2025年度実績 前期135名・後期120名）",
+"url": "https://search.keinet.ne.jp/2491/outline/scholarship"
+},
+{
+"name": "京都女子大学育友会奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "5万円程度",
+"timing": "在学中（後期）",
+"cond": "修学の熱意があり、経済的困窮などで学資の支弁が困難になった者",
+"url": "https://search.keinet.ne.jp/2491/outline/scholarship"
+},
+{
+"name": "成績優秀賞奨学金",
+"kind": "給付",
+"target": "全学部（各学年各学科・専攻）",
+"amount": "年額20万円",
+"timing": "在学中（2〜4年生）",
+"cond": "各学年各学科・専攻の成績上位3%以内",
+"url": "https://search.keinet.ne.jp/2491/outline/scholarship"
+}
+],
+"note": "大学公式で未確認。"
+}
 },
 "京都文教大学": {
 "faculties": [
@@ -258851,7 +259079,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -259062,7 +259291,22 @@ null
 "精神保健福祉士（受験資格）",
 "公認心理師（受験資格）",
 "社会調査士（資格）"
-]
+],
+"scholar": {
+"year": "2026年度（パスナビ）",
+"rows": [
+{
+"name": "教育後援会奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "30万円（半期）",
+"timing": "在学中（2〜3月、9〜10月に学生課へ申込）",
+"cond": "経済的理由により学費納入が困難な者（2025年度実績22名）",
+"url": "https://passnavi.obunsha.co.jp/univ/3955/scholarship/"
+}
+],
+"note": "パスナビ掲載の大学独自の制度はこの1件。大学公式で未確認。"
+}
 },
 "京都橘大学": {
 "faculties": [
@@ -259091,7 +259335,8 @@ null
 "founded": "2026-11-22",
 "students": "2026-11-22",
 "research": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -259452,7 +259697,103 @@ null
 "臨床検査技師（受験資格）（臨床検査学科）",
 "細胞検査士（受験資格）（臨床検査学科）",
 "臨床工学技士（受験資格）（臨床工学科）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "S特待生制度",
+"kind": "減免",
+"target": "全学部（文学部日本語日本文学科書道コースを除く）",
+"amount": "年間授業料全額（4年、継続審査あり）",
+"timing": "入試時",
+"cond": "一般選抜前期A・B日程［3科目方式］の成績優秀者30名",
+"url": "https://search.keinet.ne.jp/2497/outline/scholarship"
+},
+{
+"name": "特待生制度",
+"kind": "減免",
+"target": "全学部（文学部日本語日本文学科書道コースを除く）",
+"amount": "年額40万円（1年）",
+"timing": "入試時",
+"cond": "一般選抜前期A・B日程［3科目方式］の成績優秀者300名",
+"url": "https://search.keinet.ne.jp/2497/outline/scholarship"
+},
+{
+"name": "たちばな超AI時代特待生制度",
+"kind": "減免",
+"target": "工学部 情報工学科・ロボティクス学科、デジタルメディア学部",
+"amount": "年額95万円（4年、継続審査あり）",
+"timing": "入試時",
+"cond": "一般選抜前期A・B日程［3科目方式］の合格者で得点率75%以上の者全員",
+"url": "https://search.keinet.ne.jp/2497/outline/scholarship"
+},
+{
+"name": "京都橘大学共通テスト受験奨励奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額40万円（4年、継続審査あり）",
+"timing": "入試時",
+"cond": "共通テスト利用選抜［4科目方式］の合格者全員（300名以内）",
+"url": "https://search.keinet.ne.jp/2497/outline/scholarship"
+},
+{
+"name": "京都橘大学経済援助給付奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "半期授業料相当額が上限",
+"timing": "在学中（1年次前期を除く、年2回申込）",
+"cond": "経済的理由で修学困難な、人物・学業ともに優れた者（各期50名程度）",
+"url": "https://search.keinet.ne.jp/2497/outline/scholarship"
+},
+{
+"name": "つながるたちばな修学支援給付奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "半期の授業料・教育充実費相当額の80%が上限（修学支援新制度の減免額を差し引く）",
+"timing": "在学中（1年次前期を除く、年2回申込）",
+"cond": "修学支援新制度の対象者のうち、なお経済的に困難で成績等が特に優秀な者（各期40名程度）",
+"url": "https://search.keinet.ne.jp/2497/outline/scholarship"
+},
+{
+"name": "京都橘大学緊急就学援助奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "授業料（または授業料・教育充実費）相当額以内（1回）",
+"timing": "在学中（随時）",
+"cond": "家計が急変し経済状況が困窮している者（若干名）",
+"url": "https://search.keinet.ne.jp/2497/outline/scholarship"
+},
+{
+"name": "交換留学生・認定留学生の学費免除制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "交換留学は派遣先大学の授業料、認定留学は留学期間中の授業料全額",
+"timing": "在学中（2〜4年生）",
+"cond": "交換留学・認定留学の選考に通った者",
+"url": "https://search.keinet.ne.jp/2497/outline/scholarship"
+},
+{
+"name": "京都橘大学SAP奨学金",
+"kind": "給付",
+"target": "国際学部・文学部・総合心理学部・経済学部・経営学部",
+"amount": "留学先授業料相当額（本学年間授業料相当額が上限、在学中1回）",
+"timing": "在学中（国際学部2年生、文学部等2・3年生）",
+"cond": "国際学部はSAP参加者全員。文学部等はSAP参加者で指定科目の単位修得とTOEIC400点以上",
+"url": "https://search.keinet.ne.jp/2497/outline/scholarship"
+},
+{
+"name": "留学先授業料支援制度",
+"kind": "給付",
+"target": "国際学部 グローバルスタディーズ専攻",
+"amount": "留学先授業料の自己負担分の全額〜半額相当",
+"timing": "在学中（2年生、9月申込）",
+"cond": "SAP参加者の成績上位25%以内からIELTS・TOEICスコアで選考",
+"url": "https://search.keinet.ne.jp/2497/outline/scholarship"
+}
+],
+"note": "大学公式で未確認。"
+}
 },
 "京都産業大学": {
 "faculties": [
@@ -259480,7 +259821,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -259804,7 +260146,85 @@ null
 "公認心理師（受験資格）",
 "認定心理士（資格）",
 "食品衛生監視員（資格）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "京都産業大学むすびわざ支援奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年間または半期学費相当額",
+"timing": "在学中（2〜4年生、4月申込）",
+"cond": "学業成績が特に優秀で、経済的理由により修学の継続が困難な者（21名以内）",
+"url": "https://search.keinet.ne.jp/2489/outline/scholarship"
+},
+{
+"name": "京都産業大学応急育英給付奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "半期学費相当額が上限（在学中1回）",
+"timing": "在学中（随時、家計急変から原則3か月以内）",
+"cond": "入学後に家計支持者の死亡・失職・廃業等で家計が著しく減少し修学困難となった者",
+"url": "https://search.keinet.ne.jp/2489/outline/scholarship"
+},
+{
+"name": "京都産業大学災害給付奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "半期授業料が上限（被災状況に応じる）",
+"timing": "在学中（随時）",
+"cond": "災害救助法適用地域に住む学費支弁者が被災し、学費納入が困難となった者",
+"url": "https://search.keinet.ne.jp/2489/outline/scholarship"
+},
+{
+"name": "京都産業大学教育ローン利子給付奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額5万円が上限",
+"timing": "在学中（1月申込）",
+"cond": "金融機関の教育ローンで学費等を納入した学生（100名以内）",
+"url": "https://search.keinet.ne.jp/2489/outline/scholarship"
+},
+{
+"name": "京都産業大学貸与奨学金",
+"kind": "貸与",
+"target": "全学部",
+"amount": "自宅通学 月額4万円／自宅外 月額5万円",
+"timing": "在学中",
+"cond": "JASSO第二種に出願し基準を満たしたが不採用となった学生（20名以内）",
+"url": "https://search.keinet.ne.jp/2489/outline/scholarship"
+},
+{
+"name": "京都産業大学特別貸与奨学金",
+"kind": "貸与",
+"target": "全学部",
+"amount": "半期学費相当額が上限（在学中1回）",
+"timing": "在学中（随時）",
+"cond": "家計支持者の死亡・失業・疾病・災害などで学費納入が困難となった学生（100名以内）",
+"url": "https://search.keinet.ne.jp/2489/outline/scholarship"
+},
+{
+"name": "京都産業大学課外活動奨励貸与奨学金",
+"kind": "貸与",
+"target": "全学部",
+"amount": "体育系 年額30万円・文化系 年額15万円が上限",
+"timing": "在学中（6月・10月申込）",
+"cond": "公認団体に所属し、経済的理由で課外活動の継続が困難な学生（毎学期50名以内）",
+"url": "https://search.keinet.ne.jp/2489/outline/scholarship"
+},
+{
+"name": "サギタリウス基金 京のまち下宿支援奨学金",
+"kind": "給付",
+"target": "全学部（新入生）",
+"amount": "20万円（大学体育寮入寮者は10万円）（1回）",
+"timing": "入学後（10月申込）",
+"cond": "経済的理由で修学困難な京都市内居住の下宿生の新入生（100名以内）",
+"url": "https://search.keinet.ne.jp/2489/outline/scholarship"
+}
+],
+"note": "ほかに京都産業大学短期貸付金、サギタリウス基金の2世代・3世代支援奨学金、同時在学支援奨学金、熊本・山鹿フィールド支援奨学金、グローバル人材育成支援奨学金、KSUコース支援奨学金がある（詳細はKei-Netに記載なし）。入試の特待生制度はKei-Netに掲載なし。大学公式で未確認。"
+}
 },
 "京都看護大学": {
 "faculties": [
@@ -259822,7 +260242,8 @@ null
 "careers": "2026-11-07",
 "_via": "2026-11-07",
 "students": "2026-11-22",
-"research": "2026-11-22"
+"research": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -259958,7 +260379,31 @@ null
 "タブレットを使ったICT教育",
 "看護技術の領域別の実習室を整備",
 "看護の智協働開発センターで卒後・リカレント教育"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "京都看護大学特別奨学金Ⅰ",
+"kind": "貸与",
+"target": "看護学部",
+"amount": "年額120万円が上限（京都市看護師修学資金融資制度の利用を含む、最長4年）",
+"timing": "在学中（5月中旬ころ申込）",
+"cond": "学業・人物ともに優れ経済的支援が必要で、京都市看護師修学資金融資制度に申し込んだ者（同制度採用者全員）。返還は同制度に準じ、返還免除制度あり",
+"url": "https://search.keinet.ne.jp/2597/outline/scholarship"
+},
+{
+"name": "京都看護大学特別奨学金Ⅱ",
+"kind": "給付",
+"target": "看護学部",
+"amount": "年額30万〜20万円（1回）",
+"timing": "在学中（2〜4年生）",
+"cond": "成績優秀者（各学年若干名、学内選考）",
+"url": "https://search.keinet.ne.jp/2597/outline/scholarship"
+}
+],
+"note": "大学公式で未確認。"
+}
 },
 "京都精華大学": {
 "faculties": [
@@ -259980,7 +260425,8 @@ null
 "careers": "2026-11-07",
 "_via": "2026-11-07",
 "founded": "2026-11-22",
-"students": "2026-11-22"
+"students": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -260211,6 +260657,48 @@ null
 "students": {
 "count": 4041,
 "year": 2025
+},
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "入学試験成績優秀特待生",
+"kind": "減免",
+"target": "人文学部・芸術学部",
+"amount": "人文学部：入学金と年間授業料全額／芸術学部：入学金と年間授業料全額、または入学金全額と年間授業料半額（4年）",
+"timing": "入試時",
+"cond": "対象となる入試の成績優秀者から選考（人文学部5名以内、芸術学部若干名）",
+"url": "https://search.keinet.ne.jp/2492/outline/scholarship"
+},
+{
+"name": "SEIKA AWARD奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "入学金全額相当額（1回）",
+"timing": "入学後（5〜6月申込）",
+"cond": "高校生対象の制作コンペ SEIKA AWARD で対象の賞を受賞し、受賞日から3年以内に入学した者全員",
+"url": "https://search.keinet.ne.jp/2492/outline/scholarship"
+},
+{
+"name": "英語資格取得奨学金",
+"kind": "給付",
+"target": "人文学部 国際教養学科",
+"amount": "50万円（年1回）",
+"timing": "在学中（5〜6月申込）",
+"cond": "英語検定等で本学が定める検定・資格等を取得した者全員",
+"url": "https://search.keinet.ne.jp/2492/outline/scholarship"
+},
+{
+"name": "成績優秀奨学金",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間授業料の4分の1（1年）",
+"timing": "在学中（2〜4年生）",
+"cond": "単位取得・成績が一定条件を満たす成績上位者（各学年15名）",
+"url": "https://search.keinet.ne.jp/2492/outline/scholarship"
+}
+],
+"note": "ほかに「海外プログラム学修奨励奨学金」がある（詳細はKei-Netに記載なし）。大学公式で未確認。"
 }
 },
 "京都美術工芸大学": {
