@@ -56206,7 +56206,10 @@
 "https://www.nagaokaut.ac.jp/admissions/exam/bachelor1/schedule/index.html",
 "https://www.nagaokaut.ac.jp/admissions/exam/bachelor1/outline/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/1200/nyushi/",
-"https://search.keinet.ne.jp/1175/general/exam_result"
+"https://search.keinet.ne.jp/1175/general/exam_result",
+"https://www.nagaokaut.ac.jp/admissions/tuition/index.html",
+"https://www.nagaokaut.ac.jp/event/20260629_4646.html",
+"https://www.nagaokaut.ac.jp/admissions/actions/specially-treat/index.html"
 ],
 "kyotsu": {
 "kamoku": "6教科8科目（工学部前期）",
@@ -56282,19 +56285,19 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"schedule": "2026-12-06",
-"money": "2026-11-07",
+"schedule": "2026-12-08",
+"money": "2026-12-08",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
 "ratios": "2026-12-07",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
-"scholar": "2026-11-19",
-"oc": "2026-11-24",
+"scholar": "2026-12-08",
+"oc": "2026-12-08",
 "methods": "2026-12-06",
 "partners": "2026-11-27",
-"subjects": "2026-11-28"
+"subjects": "2026-12-08"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -56306,8 +56309,9 @@
 "exam": "2/25",
 "result": "3/8",
 "proc": "3/15",
-"fee": null,
-"note": "工学部（募集50人、分野を区別せず一括募集）。後期日程なし。共通テスト1/16・1/17。検定料は出典に掲載なし"
+"fee": 17000,
+"note": "工学部（募集50人、分野を区別せず一括募集）。後期日程なし。共通テスト1/16・1/17。検定料は大学公式「入学料・授業料等」による",
+"url": "https://www.nagaokaut.ac.jp/admissions/exam/bachelor1/schedule/index.html"
 },
 {
 "kubun": "推薦",
@@ -56316,7 +56320,8 @@
 "exam": "11/14",
 "result": "12/3",
 "proc": "12/16",
-"note": "募集10人。入学手続期限は大学公式の入試日程ページに掲載なし"
+"note": "募集10人。入学手続期限は大学公式の入試日程ページに掲載なし",
+"url": "https://www.nagaokaut.ac.jp/admissions/exam/bachelor1/schedule/index.html"
 },
 {
 "kubun": "推薦",
@@ -56326,7 +56331,8 @@
 "result": "12/3",
 "proc": null,
 "fee": null,
-"note": "募集20人（5分野各4人）"
+"note": "募集20人（5分野各4人）",
+"url": "https://www.nagaokaut.ac.jp/admissions/exam/bachelor1/schedule/index.html"
 }
 ]
 },
@@ -56336,7 +56342,7 @@
 "total4_note": "入学金＋授業料4年（諸会費等含まず）",
 "admission": 282000,
 "annual": 535800,
-"note": "Kei-Netは2025年度入学者用の掲載 学部別内訳：2026年度：旺文社パスナビ（2026年5月調査）。",
+"note": "大学公式「入学料・授業料等」で確認（入学料282,000円・授業料年535,800円〈前期・後期各267,900円〉・検定料17,000円）。",
 "rows": [
 {
 "f": "工学部",
@@ -56347,9 +56353,11 @@
 "other": null,
 "first_year": 817800,
 "four_year": null,
-"note": "2026年度。施設費・実習費・諸会費は掲載なし（国立大学のため別に諸費用が必要な場合あり）"
+"note": "大学公式で確認。施設費・実習費・諸会費は掲載なし",
+"url": "https://www.nagaokaut.ac.jp/admissions/tuition/index.html"
 }
-]
+],
+"url": "https://www.nagaokaut.ac.jp/admissions/tuition/index.html"
 },
 "eng": {
 "year": "2027年度入試",
@@ -56395,15 +56403,24 @@
 "amount": "上限60万円（事由により異なる、同一事由で1回）",
 "timing": "在学中（事由発生から6か月以内に申込）",
 "cond": "学資負担者の死亡・破産、または地震・水害・火災などで家屋が全壊・半壊・床上浸水などの被害を受けた者"
+},
+{
+"name": "vos特待生（1年入学特待生）",
+"kind": "減免",
+"target": "工学部（第1学年入学者）",
+"amount": "学部3年次から2年間の授業料半額免除（スーパーvos特待生は大学院まで免除を拡大）",
+"timing": "在学中",
+"cond": "1年入学の特待生。スーパーvos特待生を含め8名以内（選考方法は掲載なし）",
+"url": "https://www.nagaokaut.ac.jp/admissions/actions/specially-treat/index.html"
 }
 ],
-"note": "パスナビ（パスナビ：原則2026年4月入学者対象、予約採用型は2027年）による。貸与・減免の独自制度の掲載はなし"
+"note": "基金奨学金はパスナビ、特待生制度は大学公式「特待生制度」による"
 },
 "oc": {
-"year": "2026年度",
+"year": "2027年度",
 "events": [],
-"url": "https://passnavi.obunsha.co.jp/univ/0360/opencampus/",
-"note": "2026年度のオープンキャンパスは7月26日（日）10:00〜15:30に来場型で実施済み（要事前予約、模擬講義・研究室見学・宿舎見学・学食体験、長岡駅から無料バス〈行きのみ〉）。2027年度の日程は未発表。公式サイトで要確認"
+"url": "https://www.nagaokaut.ac.jp/event/20260629_4646.html",
+"note": "2026年度のオープンキャンパスは7/26（日）10:00〜15:30に来場型で実施済み（特設サイトから申込、ミニ講義・宿舎見学・約70の公開研究室、長岡駅から無料バス〈往路のみ〉）。2027年度の日程は未発表（例年7月下旬）"
 },
 "partners": {
 "asof": "",
@@ -56421,26 +56438,52 @@
 "kubun": "一般",
 "name": "前期日程",
 "n": 6,
-"subj": "数学150（数Ⅰ・Ⅱ・Ⅲ・A・B・C）・理科150（物理/化学から1）・調査書等50（志望調書含む）（計350）",
-"kt": "6教科8科目（国語110〈近代以降の文章〉・数ⅠA/ⅡBC 200・英語R100/L100・理科 物化生から2 200・地歴公民1 100・情報Ⅰ100、計910）",
+"subj": "数学150（数Ⅰ・Ⅱ・Ⅲ・A・B・C）・理科150（物理/化学から1）・書類審査50（志望調書・調査書等）（計350）",
+"kt": "6教科8科目（国語110〈近代以降の文章〉・数ⅠA/ⅡBC 200・外国語200〈英語はR100/L100、独・仏・中・韓も選択可〉・理科 物化生から2 200・地歴公民1 100・情報Ⅰ100、計910）",
 "eng": "",
-"note": "公式未確認（Kei-Net・マナビジョンで一致）。地歴公民は第1解答科目で判定"
+"note": "大学公式の募集概要で配点を確認。地歴公民は第1解答科目で判定",
+"url": "https://www.nagaokaut.ac.jp/admissions/exam/bachelor1/outline/index.html"
 }
 ],
 "note": "後期日程は掲載なし（Kei-Net・マナビジョン）。個別試験に英語・国語なし"
 },
 "_src": {
-"schedule": {
-"u": [
-"https://www.nagaokaut.ac.jp/admissions/exam/bachelor1/schedule/index.html"
-],
-"d": "2026-12-06"
-},
 "methods": {
 "u": [
 "https://www.nagaokaut.ac.jp/admissions/exam/bachelor1/outline/index.html"
 ],
 "d": "2026-12-06"
+},
+"money": {
+"u": [
+"https://www.nagaokaut.ac.jp/admissions/tuition/index.html"
+],
+"d": "2026-12-08"
+},
+"subjects": {
+"u": [
+"https://www.nagaokaut.ac.jp/admissions/exam/bachelor1/outline/index.html"
+],
+"d": "2026-12-08"
+},
+"schedule": {
+"u": [
+"https://www.nagaokaut.ac.jp/admissions/exam/bachelor1/schedule/index.html",
+"https://www.nagaokaut.ac.jp/admissions/tuition/index.html"
+],
+"d": "2026-12-08"
+},
+"oc": {
+"u": [
+"https://www.nagaokaut.ac.jp/event/20260629_4646.html"
+],
+"d": "2026-12-08"
+},
+"scholar": {
+"u": [
+"https://www.nagaokaut.ac.jp/admissions/actions/specially-treat/index.html"
+],
+"d": "2026-12-08"
 }
 }
 },
@@ -65520,7 +65563,7 @@
 "research": "2026-11-15",
 "scholar": "2026-11-19",
 "methods": "2026-11-25",
-"oc": "2026-11-25",
+"oc": "2026-12-08",
 "subjects": "2026-11-28"
 },
 "fdiff": {
@@ -66336,14 +66379,14 @@
 "u": [
 "https://www.univ.gakushuin.ac.jp/events/cat/"
 ],
-"d": "2026-11-25"
+"d": "2026-12-08"
 }
 },
 "oc": {
 "year": "2027年度",
 "events": [],
 "url": "https://www.univ.gakushuin.ac.jp/events/cat/",
-"note": "2026年度のオープンキャンパスは終了（夏：2026/7/31・8/1、秋：10/24・10/25。目白キャンパス来場型は要予約、オンライン動画配信あり。国際文化交流学部は戸山キャンパスで6/6にOC、9/28・10/21に夕方の説明会。11/21に予約制キャンパス見学会）。2027年度の日程は未発表"
+"note": "2026年度のオープンキャンパスは終了（夏：2026/7/31・8/1、秋：10/24・10/25。目白キャンパス来場型は要予約、オンライン動画配信あり。国際文化交流学部は戸山キャンパスで6/6にOC、9/28・10/21に夕方の説明会。11/21に予約制キャンパス見学会）。2027年度の日程は未発表（2026-12-08 大学公式のイベント一覧で確認）"
 },
 "subjects": {
 "year": "2027年度入試",
@@ -66888,7 +66931,8 @@
 "https://www.meiji.ac.jp/exam/information/guidelines/index.html",
 "https://passnavi.obunsha.co.jp/univ/3120/opencampus/",
 "https://manabi.benesse.ne.jp/daigaku/school/3318/nyushi/keiei/",
-"https://manabi.benesse.ne.jp/daigaku/school/3318/nyushi/sougousuuri/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3318/nyushi/sougousuuri/index.html",
+"https://www.meiji.ac.jp/exam/event/opencampus/index.html"
 ],
 "kyotsu": {
 "kamoku": "1教科1科目（国際日本学部併用）〜6教科7科目（政経7科目型）",
@@ -67554,7 +67598,7 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-11-25",
+"schedule": "2026-12-08",
 "money": "2026-11-07",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
@@ -67565,7 +67609,7 @@
 "careers": "2026-11-14",
 "research": "2026-11-15",
 "scholar": "2026-11-19",
-"oc": "2026-11-26",
+"oc": "2026-12-08",
 "methods": "2026-11-26",
 "subjects": "2026-11-28"
 },
@@ -68493,12 +68537,6 @@
 "note": "パスナビ（原則2026年4月入学者対象、予約採用型は2027年。人数は出典の実績年度）による。対象学部の記載がないものは「全学部」とした"
 },
 "_src": {
-"schedule": {
-"u": [
-"https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
-],
-"d": "2026-11-25"
-},
 "methods": {
 "u": [
 "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf",
@@ -68512,20 +68550,44 @@
 "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
 ],
 "d": "2026-11-28"
+},
+"oc": {
+"u": [
+"https://www.meiji.ac.jp/exam/event/opencampus/index.html"
+],
+"d": "2026-12-08"
+},
+"schedule": {
+"u": [
+"https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
+],
+"d": "2026-12-08"
 }
 },
 "oc": {
 "year": "2027年度",
 "events": [
 {
-"date": "常時公開",
-"type": "オンライン",
-"title": "オープンキャンパス@home",
-"note": "パスナビ掲載（2026年4〜6月時点の大学回答）"
+"date": "2027/8/2・8/3",
+"type": "来場型",
+"title": "オープンキャンパス（生田キャンパス：理工・農・総合数理）",
+"note": "10:00〜16:00。入学センターLINE公式アカウントで事前参加登録が必要（当日来場不可）"
+},
+{
+"date": "2027/8/6・8/7",
+"type": "来場型",
+"title": "オープンキャンパス（駿河台キャンパス：法・商・政治経済・文・経営・情報コミュニケーション・農〈食料環境政策〉）",
+"note": "10:00〜16:00。事前参加登録が必要"
+},
+{
+"date": "2027/8/6・8/7",
+"type": "来場型",
+"title": "オープンキャンパス（中野キャンパス：国際日本・総合数理・理工〈情報科学〉）",
+"note": "10:00〜16:00。事前参加登録が必要"
 }
 ],
-"url": "https://passnavi.obunsha.co.jp/univ/3120/opencampus/",
-"note": "2026年度の来場型オープンキャンパス（生田 8/2・8/3、駿河台・中野 8/6・8/7、要事前予約）は終了。2027年度の日程は未掲載（例年8月上旬）。大学公式で未確認"
+"url": "https://www.meiji.ac.jp/exam/event/opencampus/index.html",
+"note": "2027年の日程は2026/11/27に大学公式で公開。参加登録の開始日は未発表（2026年は7月上旬に開始）"
 },
 "subjects": {
 "year": "2027年度入試",
@@ -251765,7 +251827,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -251989,7 +252052,49 @@ null
 "フードスペシャリスト（資格）（スポーツ健康学科）",
 "薬剤師（受験資格）（薬学科）",
 "食品衛生監視員（資格）（薬学科）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "入学試験成績優秀特別奨学金",
+"kind": "給付",
+"target": "文学部・教育学部・人間社会学部（新入生）",
+"amount": "年20万円（最長4年間、継続審査あり）",
+"timing": "入試時",
+"cond": "公募制推薦（前期A日程）上位22名・一般（前期）上位18名・共テ利用（前期）上位7名",
+"url": "https://search.keinet.ne.jp/2531/outline/scholarship"
+},
+{
+"name": "薬学部特待生制度",
+"kind": "減免",
+"target": "薬学部（新入生）",
+"amount": "年間授業料の全額または半額（6年間、継続審査あり）",
+"timing": "入試時",
+"cond": "一般前期スタンダード方式・公募制推薦前期A・B日程の成績上位者（全額 各2名、半額 一般8名・推薦各6名）。薬剤師国家試験を受験する者",
+"url": "https://search.keinet.ne.jp/2531/outline/scholarship"
+},
+{
+"name": "修学支援給付奨学金",
+"kind": "給付",
+"target": "全学部（2年生以上）",
+"amount": "前期または後期の納付金（授業料・施設費）、在学中1回",
+"timing": "在学中（5月・10月申込）",
+"cond": "経済的理由で修学が困難な者。年6名以内",
+"url": "https://search.keinet.ne.jp/2531/outline/scholarship"
+},
+{
+"name": "修学支援貸与奨学金",
+"kind": "貸与",
+"target": "全学部（2年生以上）",
+"amount": "上限50万円（薬学部90万円）、在学中1回",
+"timing": "在学中（5月・10月申込）",
+"cond": "経済的理由で修学が困難な者。年20名以内。卒業後3年以内に返還",
+"url": "https://search.keinet.ne.jp/2531/outline/scholarship"
+}
+],
+"note": "Kei-Net（2026年度実施情報）による。大学公式で未確認。ほかに「薬学部学修奨励金」の名称あり（詳細の記載なし）。本学独自の奨学金どうしは併用不可"
+}
 },
 "大阪女学院大学": {
 "faculties": [
@@ -252007,7 +252112,8 @@ null
 "careers": "2026-11-07",
 "_via": "2026-11-07",
 "founded": "2026-11-22",
-"students": "2026-11-22"
+"students": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -252103,6 +252209,57 @@ null
 "students": {
 "count": 403,
 "year": 2025
+},
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "特別給付奨学金",
+"kind": "給付",
+"target": "全学部（新入生）",
+"amount": "A 年80万円・B 年40万円・C 年20万円（4年間）",
+"timing": "入試時",
+"cond": "A：一般選抜の総合得点率80%以上または受給資格試験80%以上＋語学資格（英検1級等）、B：70%以上＋英検準1級等、C：公募制推薦の総合得点率70%以上など＋英検2級等",
+"url": "https://search.keinet.ne.jp/2512/outline/scholarship"
+},
+{
+"name": "グルーブ・ライダー・シオン奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年50万円（1年間）",
+"timing": "在学中（6月申込）",
+"cond": "修学の熱意があり学資の援助が必要な者。3名以内",
+"url": "https://search.keinet.ne.jp/2512/outline/scholarship"
+},
+{
+"name": "大阪女学院大学（同短期大学）奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年45万円（1年間）",
+"timing": "在学中（6月申込）",
+"cond": "修学の熱意があり学資の援助が必要な者。2名以内",
+"url": "https://search.keinet.ne.jp/2512/outline/scholarship"
+},
+{
+"name": "大阪女学院大学（同短期大学）貸与奨学金",
+"kind": "貸与",
+"target": "全学部",
+"amount": "年45万円（1年間）",
+"timing": "在学中（6月申込）",
+"cond": "学資の援助が必要な者。16名以内。卒業後に半年賦で返還",
+"url": "https://search.keinet.ne.jp/2512/outline/scholarship"
+},
+{
+"name": "学修奨励学費減免奨学金",
+"kind": "減免",
+"target": "全学部（3・4年次）",
+"amount": "年5万円減免（1年間）",
+"timing": "在学中",
+"cond": "3・4年次各10名。GPA上位者から学内選考",
+"url": "https://search.keinet.ne.jp/2512/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社作成データ、2026年度実施情報）による。大学公式で未確認。ほかに「自宅通学圏外学生支援奨学金」の名称あり（詳細の記載なし）"
 }
 },
 "大阪学院大学": {
@@ -252128,7 +252285,8 @@ null
 "_via": "2026-11-07",
 "founded": "2026-11-22",
 "students": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -252374,7 +252532,31 @@ null
 "高等学校教諭（公民）一種（国際学科・法学科・経済学科）",
 "高等学校教諭（商業）一種（経営学科・商学科）",
 "高等学校教諭（情報）一種（情報学科）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "学校法人大阪学院大学白井奨学生制度",
+"kind": "減免",
+"target": "全学部（1〜3年生）",
+"amount": "学費の全額・7割・半額・3割・2割・1割（第1〜6種、1年間）",
+"timing": "在学中（11〜12月ごろ申請）",
+"cond": "学業・スポーツ・社会文化活動で模範となる優秀な学生。約200名",
+"url": "https://search.keinet.ne.jp/2518/outline/scholarship"
+},
+{
+"name": "企業後援会奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年20万〜10万円（1年間）",
+"timing": "在学中（4月申込）",
+"cond": "学業成績・人物優秀で所定の学力基準を満たす者。40名程度",
+"url": "https://search.keinet.ne.jp/2518/outline/scholarship"
+}
+],
+"note": "Kei-Net（2026年度実施情報）による。大学公式で未確認"
+}
 },
 "大阪工業大学": {
 "faculties": [
@@ -252395,7 +252577,8 @@ null
 "careers": "2026-11-07",
 "_via": "2026-11-07",
 "students": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -252643,7 +252826,67 @@ null
 "高等学校教諭（理科）一種（応用化学科・環境工学科・生命工学科）",
 "臨床工学技士（受験資格）（生命工学科）",
 "食品衛生監視員（資格）（生命工学科）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "特待奨学金",
+"kind": "給付",
+"target": "全学部（新入生）",
+"amount": "年間授業料の全額相当（4年間、継続審査あり）",
+"timing": "入試時",
+"cond": "所定の入学試験で成績がきわめて優秀な者。35名（2026年度実績）",
+"url": "https://search.keinet.ne.jp/2523/outline/scholarship"
+},
+{
+"name": "入試選抜奨学金",
+"kind": "給付",
+"target": "全学部（新入生）",
+"amount": "年間授業料の半額相当（1年間）",
+"timing": "入試時",
+"cond": "所定の入学試験で成績が特に優秀な者。218名（2026年度実績）",
+"url": "https://search.keinet.ne.jp/2523/outline/scholarship"
+},
+{
+"name": "成績優秀奨学金",
+"kind": "給付",
+"target": "工学部・ロボティクス＆デザイン工学部・情報科学部／知的財産学部",
+"amount": "年30万円（知的財産学部は年23万円）",
+"timing": "在学中（2〜4年生）",
+"cond": "学業成績・人物優秀者。約200名、学内選考",
+"url": "https://search.keinet.ne.jp/2523/outline/scholarship"
+},
+{
+"name": "テラサキ奨学金",
+"kind": "給付",
+"target": "工学部 電気電子システム工学科・電子情報システム工学科",
+"amount": "年間授業料の半額相当",
+"timing": "在学中（2〜4年生）",
+"cond": "学業・人物優秀で経済的理由により必要と認められる者。1名（2025年度実績）",
+"url": "https://search.keinet.ne.jp/2523/outline/scholarship"
+},
+{
+"name": "特別奨学金",
+"kind": "給付",
+"target": "工学部 都市デザイン工学科・応用化学科",
+"amount": "年8万5,000円",
+"timing": "在学中",
+"cond": "学業成績・人物ともに優れた者。1名（2025年度実績）",
+"url": "https://search.keinet.ne.jp/2523/outline/scholarship"
+},
+{
+"name": "柴山奨学金",
+"kind": "給付",
+"target": "工学部 電気電子システム工学科",
+"amount": "年4万〜3万円",
+"timing": "在学中（2年生以上、7月ごろ申込）",
+"cond": "学業成績・人物ともに優れた者。7名（2025年度実績）",
+"url": "https://search.keinet.ne.jp/2523/outline/scholarship"
+}
+],
+"note": "Kei-Net（2026年度実施情報）による。大学公式で未確認"
+}
 },
 "大阪成蹊大学": {
 "faculties": [
