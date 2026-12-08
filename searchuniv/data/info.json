@@ -56547,7 +56547,8 @@
 "https://www.tut.ac.jp/exam/entrance/docs/R09saihen_yokoku.pdf",
 "https://search.keinet.ne.jp/1245/general/exam_result",
 "https://www.tut.ac.jp/exam/entrance/docs/R9_taikou.pdf",
-"https://www.tut.ac.jp/exam/entrance/docs/guidebook1.pdf"
+"https://www.tut.ac.jp/exam/entrance/docs/guidebook1.pdf",
+"https://www.tut.ac.jp/exam/entrance/docs/B1jokyo.pdf"
 ],
 "kyotsu": {
 "kamoku": "6教科8科目（工学部学際共創課程前期）",
@@ -56635,7 +56636,7 @@
 "money": "2026-12-08",
 "eng": "2026-12-08",
 "departments": "2026-11-06",
-"ratios": "2026-11-25",
+"ratios": "2026-12-08",
 "research": "2026-11-14",
 "careers": "2026-11-14",
 "scholar": "2026-11-19",
@@ -56713,18 +56714,46 @@
 ]
 },
 "ratios": {
-"kind": "実質倍率（受験者÷合格者。受験者未判明時は志願者÷合格者）",
+"kind": "実質倍率（受験者÷合格者。計算値）",
 "rows": [
 {
 "kubun": "一般",
-"unit": "大学計（工学部 前期）",
+"unit": "工学部 一般選抜（前期日程）",
 "y": {
+"2022": 2.1,
+"2023": 3.4,
+"2024": 1.6,
 "2025": 2.1,
 "2026": 2.2
-}
+},
+"url": "https://www.tut.ac.jp/exam/entrance/docs/B1jokyo.pdf"
+},
+{
+"kubun": "推薦",
+"unit": "学校推薦型（工業に関する学科等）",
+"y": {
+"2022": 2.7,
+"2023": 2.9,
+"2024": 2.3,
+"2025": 1.9,
+"2026": 2.0
+},
+"url": "https://www.tut.ac.jp/exam/entrance/docs/B1jokyo.pdf"
+},
+{
+"kubun": "推薦",
+"unit": "学校推薦型（普通科・理数に関する学科等）",
+"y": {
+"2022": 4.0,
+"2023": 4.0,
+"2024": 2.2,
+"2025": 2.3,
+"2026": 2.4
+},
+"url": "https://www.tut.ac.jp/exam/entrance/docs/B1jokyo.pdf"
 }
 ],
-"note": "河合塾Kei-Net掲載値（2025・2026年度入試）。一般選抜は工学部前期のみ"
+"note": "大学公式「入学者選抜状況（第1年次）」の受験者数・合格者数から計算（2026年度入試＝令和8年度）。一般前期 2026年度：志願114・受験109・合格50（募集45）。推薦（工業）は第2志望課程での合格があり合格者が多くなることがある。後期日程は掲載なし。Kei-Net掲載値（2025:2.1, 2026:2.2）と一致"
 },
 "research": [
 "学際分野・新分野に対応したコース制で、将来を見据えて自由にコースを選べる（工学部）",
@@ -56801,6 +56830,12 @@
 "money": {
 "u": [
 "https://www.tut.ac.jp/exam/entrance/docs/guidebook1.pdf"
+],
+"d": "2026-12-08"
+},
+"ratios": {
+"u": [
+"https://www.tut.ac.jp/exam/entrance/docs/B1jokyo.pdf"
 ],
 "d": "2026-12-08"
 }
@@ -128907,7 +128942,7 @@
 "_checked": {
 "departments": "2026-11-06",
 "money": "2026-11-08",
-"schedule": "2026-12-07",
+"schedule": "2026-12-08",
 "careers": "2026-11-15",
 "research": "2026-11-15",
 "scholar": "2026-11-19",
@@ -128915,7 +128950,7 @@
 "subjects": "2026-11-25",
 "oc": "2026-12-07",
 "_via": "2026-11-25",
-"methods": "2026-12-06"
+"methods": "2026-12-08"
 },
 "money": {
 "year": "2027年度入校",
@@ -128969,7 +129004,7 @@
 "url": "https://www.mod.go.jp/nda/admissions/info/requirements/"
 }
 ],
-"note": "2026-11-17 防衛大学校公式の募集要項ページで受付期間・試験日・発表日を確認。2026-12-05 マナビジョンで入学手続締切（推薦11/13・総合選抜12/11・一般2027/2/19）を追加。2026-12-07 防衛大学校公式の募集要項ページ（令和9年度入校）で3試験の受付期間・試験日・合格発表日を再確認（変更なし）。入学手続締切・受験料は公式ページに記載なし（入学手続締切はマナビジョンの値）"
+"note": "2026-11-17 防衛大学校公式の募集要項ページで受付期間・試験日・発表日を確認。2026-12-05 マナビジョンで入学手続締切（推薦11/13・総合選抜12/11・一般2027/2/19）を追加。2026-12-07 防衛大学校公式の募集要項ページ（令和9年度入校）で3試験の受付期間・試験日・合格発表日を再確認（変更なし）。入学手続締切・受験料は公式ページに記載なし（入学手続締切はマナビジョンの値）。2026-12-09 防衛大学校公式の受験要項ページ（第75期・令和9年度入校）で3試験の受付期間・試験日・合格発表日を再確認（変更なし）"
 },
 "careers": "卒業後は陸上・海上・航空の各幹部候補生学校へ進み、幹部自衛官を目指す（学生は在学中から特別職の国家公務員）。",
 "research": [
@@ -129032,23 +129067,23 @@
 },
 "_via": "external-ai",
 "_src": {
-"methods": {
-"u": [
-"https://www.mod.go.jp/nda/admissions/info/requirements/"
-],
-"d": "2026-12-06"
-},
-"schedule": {
-"u": [
-"https://www.mod.go.jp/nda/admissions/info/requirements/"
-],
-"d": "2026-12-07"
-},
 "oc": {
 "u": [
 "https://www.mod.go.jp/nda/admissions/event/opencampus/"
 ],
 "d": "2026-12-07"
+},
+"schedule": {
+"u": [
+"https://www.mod.go.jp/nda/admissions/info/requirements/"
+],
+"d": "2026-12-08"
+},
+"methods": {
+"u": [
+"https://www.mod.go.jp/nda/admissions/info/requirements/"
+],
+"d": "2026-12-08"
 }
 }
 },
