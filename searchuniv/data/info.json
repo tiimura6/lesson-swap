@@ -54243,7 +54243,7 @@
 "money": "2026-12-07",
 "eng": "2026-12-07",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-08",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
@@ -56546,7 +56546,8 @@
 "https://www.tut.ac.jp/exam/applications/docs/OpenCampus2026summer.pdf",
 "https://www.tut.ac.jp/exam/entrance/docs/R09saihen_yokoku.pdf",
 "https://search.keinet.ne.jp/1245/general/exam_result",
-"https://www.tut.ac.jp/exam/entrance/docs/R9_taikou.pdf"
+"https://www.tut.ac.jp/exam/entrance/docs/R9_taikou.pdf",
+"https://www.tut.ac.jp/exam/entrance/docs/guidebook1.pdf"
 ],
 "kyotsu": {
 "kamoku": "6教科8科目（工学部学際共創課程前期）",
@@ -56631,7 +56632,7 @@
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
 "schedule": "2026-12-08",
-"money": "2026-11-07",
+"money": "2026-12-08",
 "eng": "2026-12-08",
 "departments": "2026-11-06",
 "ratios": "2026-11-25",
@@ -56687,7 +56688,7 @@
 "total4_note": "入学金＋授業料4年（諸会費等含まず）",
 "admission": 282000,
 "annual": 535800,
-"note": "学部別内訳：2027年度予定：旺文社パスナビ（2026年9月調査）。",
+"note": "学部別内訳：2027年度予定：旺文社パスナビ（2026年9月調査）。 大学公式「令和7年度 入学ガイドブック①入学手続編」で入学料282,000円・授業料年額535,800円（前期・後期各267,900円、改定時は改定後の額）を確認（2026-12-09）。2027年度の額は公式で未掲載。",
 "rows": [
 {
 "f": "工学部",
@@ -56794,6 +56795,12 @@
 "eng": {
 "u": [
 "https://www.tut.ac.jp/exam/entrance/docs/R9_taikou.pdf"
+],
+"d": "2026-12-08"
+},
+"money": {
+"u": [
+"https://www.tut.ac.jp/exam/entrance/docs/guidebook1.pdf"
 ],
 "d": "2026-12-08"
 }
@@ -67642,7 +67649,7 @@
 "money": "2026-11-07",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-08",
 "qtrend": "2026-11-07",
 "_via": "2026-11-07",
 "licenses": "2026-11-14",
@@ -263893,7 +263900,8 @@ null
 "careers": "2026-11-07",
 "_via": "2026-11-07",
 "students": "2026-11-22",
-"founded": "2026-11-22"
+"founded": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -264049,7 +264057,49 @@ null
 "count": 977,
 "year": 2025
 },
-"founded": "1972年 金沢医科大学開学／2007年 看護学部設置"
+"founded": "1972年 金沢医科大学開学／2007年 看護学部設置",
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "医学部特別奨学金貸与制度",
+"kind": "貸与",
+"target": "医学部",
+"amount": "年額330万円、6年間（卒業後すぐ本学に勤務すれば返還猶予、5年間勤務で全額免除）",
+"timing": "入試時（出願時に申請）",
+"cond": "学校推薦型選抜（指定地域）で入学し、卒業後に本学勤務の意志がある者。約1名",
+"url": "https://search.keinet.ne.jp/2357/outline/scholarship"
+},
+{
+"name": "医学部特待生制度",
+"kind": "減免",
+"target": "医学部",
+"amount": "年額450万円（授業料・設備更新費・教育充実費）、1年間",
+"timing": "入試時",
+"cond": "一般選抜（前期）の成績上位者10名以内",
+"url": "https://search.keinet.ne.jp/2357/outline/scholarship"
+},
+{
+"name": "看護学部特別奨学金貸与制度",
+"kind": "貸与",
+"target": "看護学部",
+"amount": "年額90万円、4年間（4年間継続勤務で全額免除）",
+"timing": "入試時（学校推薦型・一般選抜の出願時に申請）",
+"cond": "学業・人物ともに優秀で卒業後に本学勤務の意志がある者。2名以内。他制度と併用可",
+"url": "https://search.keinet.ne.jp/2357/outline/scholarship"
+},
+{
+"name": "看護学部一般奨学金貸与制度",
+"kind": "貸与",
+"target": "看護学部",
+"amount": "年額40万円、4年間（4年間継続勤務で全額免除）",
+"timing": "入学前（入学手続時に申請）",
+"cond": "学業・人物ともに優秀で卒業後に本学勤務の意志がある者。50名以内",
+"url": "https://search.keinet.ne.jp/2357/outline/scholarship"
+}
+],
+"note": "ほかに「医学部研究医枠奨学金貸与制度」等がある（詳細はKei-Netに記載なし）。大学公式で未確認。"
+}
 },
 "金沢学院大学": {
 "faculties": [
@@ -264332,7 +264382,8 @@ null
 "access": "2026-11-07",
 "careers": "2026-11-07",
 "_via": "2026-11-07",
-"founded": "2026-11-22"
+"founded": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -264493,7 +264544,40 @@ null
 "https://search.keinet.ne.jp/2359/outline/expense",
 "https://search.keinet.ne.jp/2359"
 ],
-"founded": "1957年 北陸電波学校開校／1965年 金沢工業大学開学（工学部）"
+"founded": "1957年 北陸電波学校開校／1965年 金沢工業大学開学（工学部）",
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "特別奨学生制度（スカラーシップフェロー）",
+"kind": "給付",
+"target": "全学部",
+"amount": "国立大学標準額との差額（年額）、4年間（年次継続審査あり）",
+"timing": "入試時",
+"cond": "一般試験前期と共通テスト利用Aの同時出願、専門高校特別試験、総合型選抜（専願型・課外活動型）、推薦試験、自己推薦試験で選考。50名。他制度と併用可",
+"url": "https://search.keinet.ne.jp/2359/outline/scholarship"
+},
+{
+"name": "特別奨学生制度（スカラーシップメンバー）",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額25万円、4年間（年次継続審査あり）",
+"timing": "入試時",
+"cond": "特別奨学生と同じ入試で選考。65名。他制度と併用可",
+"url": "https://search.keinet.ne.jp/2359/outline/scholarship"
+},
+{
+"name": "奨学生制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額25万円、最長4年",
+"timing": "入試時",
+"cond": "総合型選抜（女子奨学生・Uターン型奨学生）、一般試験前期・共通テストプラス（大学院進学奨学生）で入学した者のうち採用条件に該当する者全員。他制度と併用可",
+"url": "https://search.keinet.ne.jp/2359/outline/scholarship"
+}
+],
+"note": "大学公式で未確認。"
+}
 },
 "金沢星稜大学": {
 "faculties": [
@@ -264511,7 +264595,8 @@ null
 "access": "2026-11-07",
 "careers": "2026-11-07",
 "_via": "2026-11-07",
-"founded": "2026-11-22"
+"founded": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -264650,7 +264735,40 @@ null
 "https://search.keinet.ne.jp/2358/outline/expense",
 "https://search.keinet.ne.jp/2358"
 ],
-"founded": "1967年 金沢経済大学開学／2002年 金沢星稜大学に改称"
+"founded": "1967年 金沢経済大学開学／2002年 金沢星稜大学に改称",
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "成績優秀特待生制度（新入生）",
+"kind": "減免",
+"target": "全学部",
+"amount": "年額96万円（2年次以降は年額72万円）、最長4年",
+"timing": "入試時",
+"cond": "共通テスト利用方式（A日程）の優秀合格者。人文学部はCEFR B1以上を持ち学校推薦型（指定校・公募制）または総合型プラス1方式で優秀合格した者も対象。人数は規定による",
+"url": "https://search.keinet.ne.jp/2358/outline/scholarship"
+},
+{
+"name": "成績優秀特待生制度（在学生）",
+"kind": "減免",
+"target": "全学部",
+"amount": "年額72万円",
+"timing": "在学中",
+"cond": "前年度の学業成績が優秀な者（学内選考）",
+"url": "https://search.keinet.ne.jp/2358/outline/scholarship"
+},
+{
+"name": "家賃・遠距離通学費支援制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "通学費またはアパート等の住居費（月額2万円上限）、最長4年",
+"timing": "入試時（2年次以上は在学中）",
+"cond": "石川県外居住者。新入生は一般方式（A日程）の成績上位合格者、2年次以上は前年度の学業成績が優秀な者。人数は規定による",
+"url": "https://search.keinet.ne.jp/2358/outline/scholarship"
+}
+],
+"note": "ほかに「CDP優秀者報奨制度」がある（詳細はKei-Netに記載なし）。大学公式で未確認。"
+}
 },
 "長岡大学": {
 "faculties": [
@@ -265049,7 +265167,8 @@ null
 "_via": "2026-11-07",
 "students": "2026-11-22",
 "founded": "2026-11-22",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -265225,7 +265344,49 @@ null
 "保健師(受験資格）",
 "理学療法士(受験資格）",
 "作業療法士(受験資格）"
-]
+],
+"scholar": {
+"year": "2026年度実績（Kei-Net）",
+"rows": [
+{
+"name": "奨学金入学金免除制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金全額（20万円）、1回",
+"timing": "入試時",
+"cond": "学校推薦型選抜公募制・総合型選抜AO方式の成績上位合格者で、経済的事情で修学困難と認められる者。若干名。他制度と併用可",
+"url": "https://search.keinet.ne.jp/2398/outline/scholarship"
+},
+{
+"name": "特別奨学生S",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料4年間全額（3・4年次は継続要件あり）",
+"timing": "入試時",
+"cond": "一般選抜Ⅰ期の成績最優秀合格者。1名",
+"url": "https://search.keinet.ne.jp/2398/outline/scholarship"
+},
+{
+"name": "特別奨学生A",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間授業料の3分の1（1年間）",
+"timing": "入試時",
+"cond": "一般選抜Ⅰ期・共通テスト利用Ⅰ期の成績優秀合格者。3名",
+"url": "https://search.keinet.ne.jp/2398/outline/scholarship"
+},
+{
+"name": "特別奨学生B",
+"kind": "減免",
+"target": "全学部",
+"amount": "半期授業料の3分の1（半期）",
+"timing": "在学中（2年生以降）",
+"cond": "各学年の前年の学業成績最優秀者。各学年1名",
+"url": "https://search.keinet.ne.jp/2398/outline/scholarship"
+}
+],
+"note": "ほかに「遠隔地奨学生」「兄弟姉妹入学金減免」制度がある（詳細はKei-Netに記載なし）。大学公式で未確認。"
+}
 },
 "静岡理工科大学": {
 "faculties": [
@@ -265244,7 +265405,8 @@ null
 "access": "2026-11-07",
 "careers": "2026-11-07",
 "_via": "2026-11-07",
-"licenses": "2026-11-22"
+"licenses": "2026-11-22",
+"scholar": "2026-12-08"
 },
 "departments": [
 {
@@ -265432,7 +265594,40 @@ null
 "測量士補(資格）",
 "高等学校教諭（数学）一種",
 "高等学校教諭（情報）一種"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "給費型奨学生 授業料サポート100",
+"kind": "減免",
+"target": "全学部",
+"amount": "年額100万円、最長4年（成績による継続要件あり）",
+"timing": "入試時",
+"cond": "一般前期（A）・共通テストプラスの成績上位30名以内",
+"url": "https://search.keinet.ne.jp/2422/outline/scholarship"
+},
+{
+"name": "給費型奨学生 授業料サポート50",
+"kind": "減免",
+"target": "全学部",
+"amount": "年額50万円、最長4年（成績による継続要件あり）",
+"timing": "入試時",
+"cond": "専願制総合型給費奨学生選抜 約10名、専門高校・総合学科推薦 約10名、公募制 約30名、前期共通テスト利用（S・A）で採用条件を満たす者全員",
+"url": "https://search.keinet.ne.jp/2422/outline/scholarship"
+},
+{
+"name": "女子学生入学金サポート",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金全額（入学時1回）",
+"timing": "入試時",
+"cond": "総合型選抜（最早期・前期）で合格した女子全員",
+"url": "https://search.keinet.ne.jp/2422/outline/scholarship"
+}
+],
+"note": "大学公式で未確認。"
+}
 },
 "浜松学院大学": {
 "faculties": [
