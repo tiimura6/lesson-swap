@@ -25088,6 +25088,48 @@
 "extra",
 "partners"
 ]
+},
+{
+"name": "奈良県立医科大学",
+"keinet": "1635",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "神戸市外国語大学",
+"keinet": "1620",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "神戸市看護大学",
+"keinet": "1619",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "愛知大学",
+"need": [
+"scholar"
+]
+},
+{
+"name": "愛知学院大学",
+"need": [
+"scholar"
+]
+},
+{
+"name": "愛知工業大学",
+"need": [
+"scholar"
+]
 }
 ],
 "failed": [],
@@ -25443,7 +25485,8 @@
 "大阪総合保育大学": 2,
 "大阪行岡医療大学": 2,
 "大阪成蹊大学": 1,
-"びわこリハビリテーション専門職大学": 2
+"びわこリハビリテーション専門職大学": 2,
+"奈良県立大学": 1
 },
 "enrich": [
 {
@@ -32266,47 +32309,9 @@
 ]
 },
 {
-"name": "奈良県立医科大学",
-"keinet": "1635",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "奈良県立大学",
-"keinet": "1640",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "神戸市外国語大学",
-"keinet": "1620",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "神戸市看護大学",
-"keinet": "1619",
-"need": [
-"extra",
-"partners"
-]
-},
-{
 "name": "愛知大学",
 "need": [
 "methods"
-]
-},
-{
-"name": "愛知大学",
-"need": [
-"scholar"
 ]
 },
 {
@@ -32316,25 +32321,7 @@
 ]
 },
 {
-"name": "愛知学泉大学",
-"need": [
-"scholar"
-]
-},
-{
 "name": "愛知学院大学",
-"need": [
-"methods"
-]
-},
-{
-"name": "愛知学院大学",
-"need": [
-"scholar"
-]
-},
-{
-"name": "愛知工業大学",
 "need": [
 "methods"
 ]
@@ -32342,7 +32329,7 @@
 {
 "name": "愛知工業大学",
 "need": [
-"scholar"
+"methods"
 ]
 },
 {
@@ -35873,6 +35860,26 @@
 "fails": 1,
 "last_fail": "2026-12-05",
 "note": "2026-12-05 公式で見つかった奨学金の資料は2023年度版のみ（古いため不採用）。Kei-Net 2717/outline/scholarship は取得の許可が得られず"
+},
+{
+"name": "奈良県立大学",
+"keinet": "1640",
+"need": [
+"extra",
+"partners"
+],
+"fails": 1,
+"last_fail": "2026-12-09",
+"note": "2026-12-09 公式サイトの国際交流ページを開けず、検索でも協定校一覧が見つからない"
+},
+{
+"name": "愛知学泉大学",
+"need": [
+"scholar"
+],
+"fails": 1,
+"last_fail": "2026-12-09",
+"note": "2026-12-09 Kei-Net（2442）の奨学金ページを開けず"
 },
 {
 "name": "島根大学",
