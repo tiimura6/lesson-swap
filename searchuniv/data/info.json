@@ -64724,7 +64724,8 @@
 "kyotsu": "課さない",
 "niji": "総合教養80＋面接（英語は資格・検定試験）",
 "haiten": "個別試験のみ",
-"note": ""
+"note": "出願要件（2027年度、大学公式）：IELTS6.5以上／TOEFL iBT79以上（2026/1/20以前の受験）・4.5以上（2026/1/21以降の新スコア）／Cambridge English175以上／GTEC CBT1300以上",
+"url": "https://www.icu.ac.jp/admissions/undergraduate/images/27nyushi.pdf"
 },
 {
 "kubun": "総合型",
@@ -64764,7 +64765,7 @@
 }
 ],
 "summary": "1学科のみ。一般は共テを使わず英語＋総合教養の独自試験。総合型は専願で評定4.0〜4.1以上が目安。",
-"note": "Kei-Netに共通テスト利用方式・学校推薦型の掲載はない。指定校推薦の有無は未確認。 学校推薦型（国際基督教大学高校・本学が指定する高等学校・キリスト教学校教育同盟加盟校）は大学公式の募集人員表に記載あり（内容は未確認）。大学公式「2027・2028年度以降の教養学部入学者選抜の変更について」に、総合型の英語外部試験利用を探究学習利用に変更・理数探究利用を統合と記載（2027年度入試要項は従来の区分名）。"
+"note": "Kei-Netに共通テスト利用方式・学校推薦型の掲載はない。指定校推薦の有無は未確認。 学校推薦型（国際基督教大学高校・本学が指定する高等学校・キリスト教学校教育同盟加盟校）は大学公式の募集人員表に記載あり（内容は未確認）。大学公式「2027・2028年度以降の教養学部入学者選抜の変更について」に、総合型の英語外部試験利用を探究学習利用に変更・理数探究利用を統合と記載（2027年度入試要項は従来の区分名）。 大学公式の変更通知（27nyushi.pdf）の募集人員表：一般選抜 人文・社会科学選択110・数理・自然科学選択40・日英バイリンガル面接利用20・英語外部試験利用10（適用年度の明記なし）。一般選抜の科目・配点は2027年度要項PDFを開けず未確認。"
 },
 "departments": [
 {
@@ -64827,7 +64828,7 @@
 "research": "2026-11-15",
 "scholar": "2026-12-09",
 "kyotsu": "2026-11-20",
-"methods": "2026-11-25",
+"methods": "2026-12-09",
 "oc": "2026-11-25",
 "subjects": "2026-11-28"
 },
@@ -211562,7 +211563,8 @@
 "founded": "2026-11-09",
 "licenses": "2026-11-21",
 "research": "2026-11-21",
-"scholar": "2026-12-05"
+"scholar": "2026-12-05",
+"oc": "2026-12-09"
 },
 "departments": [
 {
@@ -211846,6 +211848,25 @@
 ],
 "d": "2026-12-05"
 }
+},
+"oc": {
+"year": "2027年度",
+"events": [
+{
+"date": "2026/12/19",
+"type": "来場型",
+"title": "キャンパス見学会",
+"note": "13:00〜15:00。学科の教員と話せる見学会（体験型ではない）"
+},
+{
+"date": "2027/3/20",
+"type": "来場型",
+"title": "春のオープンキャンパス",
+"note": "13:00〜15:00。キャンパスツアー・模擬授業・入試説明（個別ブース）・学部学科紹介。要事前予約（開催前日まで）"
+}
+],
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3959/opencampus/",
+"note": "2026年度は6/21・7/12・8/8に体験型OC（無料バスあり）、9〜11月に見学会を実施（マナビジョン・パスナビ）。大学公式で未確認。"
 }
 },
 "九州国際大学": {
@@ -211860,7 +211881,7 @@
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
-"schedule": "2026-11-10",
+"schedule": "2026-12-09",
 "money": "2026-11-11",
 "eng": "2026-11-07",
 "access": "2026-11-07",
@@ -211988,7 +212009,71 @@
 "proc": "3/25",
 "fee": null,
 "note": "法学部・現代ビジネス学部のみ（看護学部は共テ利用なし）"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜 前期（一般推薦・専門課程推薦）",
+"apply": "11/1〜11/6",
+"exam": "11/14",
+"result": "12/1",
+"proc": "12/18",
+"fee": null,
+"note": "看護学科は一般推薦のみ"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜 後期（一般推薦・専門課程推薦）",
+"apply": "11/24〜12/1",
+"exam": "12/12",
+"result": "12/25",
+"proc": "1/18",
+"fee": null,
+"note": "法学部・現代ビジネス学部のみ"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜 第1期",
+"apply": "9/21〜10/1",
+"exam": "10/10",
+"result": "11/2",
+"proc": "11/20",
+"fee": null,
+"note": "全学部"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜 第2期",
+"apply": "11/2〜11/13",
+"exam": "11/21",
+"result": "12/1",
+"proc": "12/18",
+"fee": null,
+"note": "法学部・現代ビジネス学部のみ。出願締切は学部別表では11/12（マナビジョン内で不一致）"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜 第3期",
+"apply": "11/30〜12/10",
+"exam": "12/19",
+"result": "12/25",
+"proc": "1/18",
+"fee": null,
+"note": "全学部"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜 第4期",
+"apply": "1/12〜1/28",
+"exam": "2/9",
+"result": "2/12",
+"proc": "2/26",
+"fee": null,
+"note": "法学部・現代ビジネス学部のみ"
 }
+],
+"sources": [
+"https://manabi.benesse.ne.jp/daigaku/school/3872/nyushi/index.html",
+"https://manabi.benesse.ne.jp/daigaku/school/3872/nyushi/hoshiki/ippan/index.html"
 ]
 },
 "money": {
@@ -280317,7 +280402,8 @@ null
 "research": "2026-11-23",
 "students": "2026-11-23",
 "difficulty": "2026-11-23",
-"kyotsu": "2026-11-23"
+"kyotsu": "2026-11-23",
+"scholar": "2026-12-09"
 },
 "departments": [
 {
@@ -280496,6 +280582,57 @@ null
 "rl_text": "英語100点のうちリスニング50点（R:L=1:1）",
 "note": "共テ利用（前・中・後期）は個別試験なし。健康栄養学科のみ理科2科目の選択可",
 "year": "2027年度入試"
+},
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "岐阜女子大学特別奨学金（専願入試対象）",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額40万〜20万円（1年、継続可）",
+"timing": "入試時",
+"cond": "総合型専願選抜・学校推薦型（指定校制）合格者の成績上位者。採用20名",
+"url": "https://search.keinet.ne.jp/2409/outline/scholarship"
+},
+{
+"name": "岐阜女子大学特別奨学金（在学生）",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額40万〜20万円（1年、再申請可）",
+"timing": "在学中",
+"cond": "学業成績が優秀、または様々な活動に取り組む者。40名程度",
+"url": "https://search.keinet.ne.jp/2409/outline/scholarship"
+},
+{
+"name": "沖縄教育基金",
+"kind": "給付",
+"target": "太郎丸キャンパスの学部",
+"amount": "1年次 年20万円・2年次以降 年10万円（4年間）",
+"timing": "入学後（5月申込）",
+"cond": "沖縄・奄美出身で太郎丸キャンパスの学部に入学する者（該当者全員）",
+"url": "https://search.keinet.ne.jp/2409/outline/scholarship"
+},
+{
+"name": "遠隔者特別奨学金",
+"kind": "給付",
+"target": "太郎丸キャンパスの学部",
+"amount": "年4万円（帰省費用の一部、4年間）",
+"timing": "入学後",
+"cond": "大学が指定する国内遠隔地から入学した者（該当者全員）",
+"url": "https://search.keinet.ne.jp/2409/outline/scholarship"
+},
+{
+"name": "特例入学金制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金半額（1回）",
+"timing": "入学後",
+"cond": "実母または実姉が本学の卒業生・在学生",
+"url": "https://search.keinet.ne.jp/2409/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社調べ）による（大学公式で未確認）。ほかに同窓会員の子女等の奨学金あり（詳細はKei-Netに記載なし）。"
 }
 },
 "岐阜聖徳学園大学": {
@@ -280520,7 +280657,8 @@ null
 "research": "2026-11-23",
 "students": "2026-11-23",
 "founded": "2026-11-23",
-"licenses": "2026-11-23"
+"licenses": "2026-11-23",
+"scholar": "2026-12-09"
 },
 "departments": [
 {
@@ -280729,7 +280867,103 @@ null
 "養護教諭一種",
 "看護師",
 "保健師"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "スカラシップ（教育学部）",
+"kind": "減免",
+"target": "教育学部",
+"amount": "年間学費全額（106万円、4年間・毎年継続審査）",
+"timing": "入試時",
+"cond": "一般選抜前期 標準科目方式の合格者の成績上位者",
+"url": "https://search.keinet.ne.jp/2410/outline/scholarship"
+},
+{
+"name": "スカラシップ（人文学部）",
+"kind": "減免",
+"target": "人文学部",
+"amount": "年間授業料半額（35万円、4年間・毎年継続審査）",
+"timing": "入試時",
+"cond": "一般選抜前期 基礎科目方式の合格者の成績上位者",
+"url": "https://search.keinet.ne.jp/2410/outline/scholarship"
+},
+{
+"name": "スカラシップ（経済情報学部）",
+"kind": "減免",
+"target": "経済情報学部",
+"amount": "年間授業料全額（70万円）または半額（35万円）（4年間・毎年継続審査）",
+"timing": "入試時",
+"cond": "一般選抜前期 基礎科目方式・標準科目方式の合格者の成績優秀者",
+"url": "https://search.keinet.ne.jp/2410/outline/scholarship"
+},
+{
+"name": "スカラシップ（看護学部）",
+"kind": "減免",
+"target": "看護学部",
+"amount": "年間学費全額（160万円）または年間授業料半額（45万円）（4年間・毎年継続審査）",
+"timing": "入試時",
+"cond": "一般選抜前期 標準科目方式の合格者の成績上位者",
+"url": "https://search.keinet.ne.jp/2410/outline/scholarship"
+},
+{
+"name": "Yawaragi奨学金",
+"kind": "減免",
+"target": "人文学部・経済情報学部・看護学部",
+"amount": "年間授業料半額（人文・経済情報35万円、看護45万円。4年間・毎年継続審査）",
+"timing": "入試時",
+"cond": "総合型選抜Yawaragi方式で「Yawaragi合格」となった者",
+"url": "https://search.keinet.ne.jp/2410/outline/scholarship"
+},
+{
+"name": "公募制推薦特別奨学金",
+"kind": "減免",
+"target": "人文学部・経済情報学部",
+"amount": "年間授業料半額（35万円、4年間・毎年継続審査）",
+"timing": "入試時",
+"cond": "学校推薦型選抜 公募制推薦方式の合格者の成績上位者",
+"url": "https://search.keinet.ne.jp/2410/outline/scholarship"
+},
+{
+"name": "課外活動特別奨学金",
+"kind": "給付",
+"target": "人文学部・経済情報学部",
+"amount": "年30万円（入学年度のみ）",
+"timing": "入試時",
+"cond": "学校推薦型選抜 課外活動特別推薦方式で入学した者（全員）",
+"url": "https://search.keinet.ne.jp/2410/outline/scholarship"
+},
+{
+"name": "課外活動奨励奨学金",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間学費を上限に免除（4年間・毎年継続審査）",
+"timing": "入学前・在学中（学内選考）",
+"cond": "全国大会レベルで特に顕著な成績を収め、勉学と両立できると大学が認める者",
+"url": "https://search.keinet.ne.jp/2410/outline/scholarship"
+},
+{
+"name": "特別奨学生奨学金",
+"kind": "減免",
+"target": "看護学部",
+"amount": "年間授業料半額（45万円、4年間・毎年継続審査）",
+"timing": "入試時",
+"cond": "特別奨学生推薦方式の合格者の成績上位者",
+"url": "https://search.keinet.ne.jp/2410/outline/scholarship"
+},
+{
+"name": "学生外国留学奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "留学中に大学へ納める授業料の一部・航空運賃の一部（派遣留学のみ）",
+"timing": "在学中（留学前に申込）",
+"cond": "派遣・認定留学する者",
+"url": "https://search.keinet.ne.jp/2410/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社調べ）による（大学公式で未確認）。ほかに指定校制奨学金あり（詳細はKei-Netに記載なし）。"
+}
 },
 "岡崎女子大学": {
 "faculties": [
@@ -280748,7 +280982,8 @@ null
 "founded": "2026-11-23",
 "licenses": "2026-11-23",
 "kyotsu": "2026-11-23",
-"difficulty": "2026-11-23"
+"difficulty": "2026-11-23",
+"scholar": "2026-12-09"
 },
 "departments": [
 {
@@ -280866,6 +281101,48 @@ null
 "hensachi": "BF",
 "kyotei": "43%",
 "year": "2027年度入試用"
+},
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "岡崎大学奨学生制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "S：4年間の年間授業料半額／A：入学金全額＋年間授業料半額／B：年間授業料半額（A・Bは1年、基準を満たせば継続可）",
+"timing": "入試時",
+"cond": "対象となる入試の成績優秀者（S 5名程度、A・B 各若干名）",
+"url": "https://search.keinet.ne.jp/2432/outline/scholarship"
+},
+{
+"name": "エール奨学生",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間授業料半額（1年）",
+"timing": "入試時（入学手続後の奨学生選抜）",
+"cond": "オープンキャンパス利用入試Ⅰ〜Ⅲ期・自己アピール入試Ⅰ〜Ⅲ期・指定校推薦の合格・手続者のうち、奨学生選抜で基準の成績を収めた者",
+"url": "https://search.keinet.ne.jp/2432/outline/scholarship"
+},
+{
+"name": "愛知県外出身者支援奨学金制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "年24万円（4年間、進級時に継続審査）",
+"timing": "入学手続時に申込",
+"cond": "愛知県外に在住し、入学後は自宅外または県外の自宅から通学する者で、家計の基準を満たす者（該当者全員）",
+"url": "https://search.keinet.ne.jp/2432/outline/scholarship"
+},
+{
+"name": "オカダイ奨学生",
+"kind": "減免",
+"target": "全学部",
+"amount": "年間授業料半額（1年）",
+"timing": "在学中（2年生以上・学内選考）",
+"cond": "各年度に優秀な成績を収めた者（若干名）",
+"url": "https://search.keinet.ne.jp/2432/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社調べ）による（大学公式で未確認）。Kei-Net に「2026年4月に岡崎女子大学から岡崎大学へ名称変更・男女共学化」と記載。"
 }
 },
 "常葉大学": {
@@ -280895,7 +281172,8 @@ null
 "research": "2026-11-23",
 "students": "2026-11-23",
 "founded": "2026-11-23",
-"licenses": "2026-11-23"
+"licenses": "2026-11-23",
+"scholar": "2026-12-09"
 },
 "departments": [
 {
@@ -281284,7 +281562,49 @@ null
 "社会福祉主事",
 "はり師・きゅう師（受験資格）",
 "柔道整復師（受験資格）"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "奨学生",
+"kind": "減免",
+"target": "全学部（各学科）",
+"amount": "A：年間授業料全額／B：年間授業料半額（原則2年、最長4年。3年進級時に継続審査）",
+"timing": "入試時",
+"cond": "規定の入学試験で奨学生合格者に選ばれた者（A 各学科2〜10名、B 各学科4〜30名、計342名）",
+"url": "https://search.keinet.ne.jp/2427/outline/scholarship"
+},
+{
+"name": "特別奨学生",
+"kind": "減免",
+"target": "全学部",
+"amount": "初年度授業料から20万円（初年度のみ）",
+"timing": "入試時",
+"cond": "一般入試・共通テスト利用入試 前期日程の合格者のうち成績上位の各30名（計60名）",
+"url": "https://search.keinet.ne.jp/2427/outline/scholarship"
+},
+{
+"name": "学業成績優秀奨学生",
+"kind": "給付",
+"target": "全学部",
+"amount": "年20万円（1年）",
+"timing": "在学中（2〜4年、教務課に申込）",
+"cond": "前年度の学業成績が優秀な者（各学部各学年1〜3名）",
+"url": "https://search.keinet.ne.jp/2427/outline/scholarship"
+},
+{
+"name": "リーダー育成型入試奨学生",
+"kind": "給付",
+"target": "全学部",
+"amount": "年50万円（原則2年、最長4年。3年進級時に継続審査）",
+"timing": "入試時",
+"cond": "対象の入学試験で奨学生合格者に選ばれた者（9名）",
+"url": "https://search.keinet.ne.jp/2427/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社調べ）による（大学公式で未確認）。"
+}
 },
 "愛知みずほ大学": {
 "faculties": [
@@ -281304,7 +281624,8 @@ null
 "research": "2026-11-23",
 "students": "2026-11-23",
 "founded": "2026-11-23",
-"licenses": "2026-11-23"
+"licenses": "2026-11-23",
+"scholar": "2026-12-09"
 },
 "departments": [
 {
@@ -281431,7 +281752,31 @@ null
 "licenses": [
 "養護教諭一種",
 "社会福祉主事（任用）"
-]
+],
+"scholar": {
+"year": "2026年度（パスナビ）",
+"rows": [
+{
+"name": "愛知みずほ大学奨学A制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "月5万円（1年、2年次以降は学業成績優秀者は継続可）",
+"timing": "入試時（新入生）",
+"cond": "入学試験の成績と調査書等を総合的に審査（若干名）",
+"url": "https://passnavi.obunsha.co.jp/univ/3655/scholarship/"
+},
+{
+"name": "愛知みずほ大学奨学B制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "月2万円（1年）",
+"timing": "入学時・在学中",
+"cond": "新入生はA制度に次ぐ者、2年次以降は人物・学業成績が優れた者（若干名）",
+"url": "https://passnavi.obunsha.co.jp/univ/3655/scholarship/"
+}
+],
+"note": "パスナビ（2026年4月入学者向け）による（大学公式で未確認）。大学公式の2025年度学費資料には奨学A〜C制度・同窓生兄弟姉妹奨学制度の記載があるが、年度が古く内容の対応が読み取りにくいため載せていない。"
+}
 },
 "愛知医療学院大学": {
 "faculties": [
@@ -281597,7 +281942,8 @@ null
 "research": "2026-11-23",
 "students": "2026-11-23",
 "founded": "2026-11-23",
-"licenses": "2026-11-23"
+"licenses": "2026-11-23",
+"scholar": "2026-12-09"
 },
 "departments": [
 {
@@ -281749,7 +282095,58 @@ null
 "licenses": [
 "看護師",
 "保健師"
-]
+],
+"scholar": {
+"year": "2026年度（Kei-Net）",
+"rows": [
+{
+"name": "医学部在学生成績優秀者学納金減免制度",
+"kind": "減免",
+"target": "医学部",
+"amount": "年間授業料の一部（100万円、1年・毎年選考）",
+"timing": "在学中（2〜6年次、年度末に学内選考）",
+"cond": "前年度の成績等の総合評価（各学年2名）",
+"url": "https://search.keinet.ne.jp/2438/outline/scholarship"
+},
+{
+"name": "医学部奨学制度",
+"kind": "貸与",
+"target": "医学部",
+"amount": "年300万円",
+"timing": "在学中（5年次以上）",
+"cond": "卒業後に本学に勤務（臨床研修医・大学院生を含む）すること。若干名（2025年度実績4名）",
+"url": "https://search.keinet.ne.jp/2438/outline/scholarship"
+},
+{
+"name": "看護学部入学時成績優秀者学納金減免制度",
+"kind": "減免",
+"target": "看護学部",
+"amount": "初年度の教育充実費（20万円）と実験実習費（17万円）の全額（入学時1回）",
+"timing": "入試時",
+"cond": "一般選抜（学校推薦型等合格者の奨学試験受験者を含む）の成績上位100名のうち入学した者",
+"url": "https://search.keinet.ne.jp/2438/outline/scholarship"
+},
+{
+"name": "看護学部在学生成績優秀者学納金減免制度",
+"kind": "減免",
+"target": "看護学部",
+"amount": "教育充実費・実験実習費の全額（年52万円）または一部（26万円）（半期または1年・毎年選考）",
+"timing": "在学中（2〜4年次、年度末に学内選考）",
+"cond": "前年度の成績等の総合評価（各学年10名以内）",
+"url": "https://search.keinet.ne.jp/2438/outline/scholarship"
+},
+{
+"name": "愛知医科大学病院看護学生奨学金制度",
+"kind": "貸与",
+"target": "記載なし（病院の看護学生向け）",
+"amount": "月5万円（最長2年。貸与年数と同年数の勤務で返還免除）",
+"timing": "在学中（3年次以上）",
+"cond": "卒業後に愛知医科大学病院への就職を希望する者（計100名程度）",
+"url": "https://search.keinet.ne.jp/2438/outline/scholarship"
+}
+],
+"note": "Kei-Net（旺文社調べ）による（大学公式で未確認）。"
+}
 },
 "名古屋産業大学": {
 "faculties": [
