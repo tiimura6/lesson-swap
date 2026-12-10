@@ -65399,7 +65399,11 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3236/nyushi/hou/",
 "https://manabi.benesse.ne.jp/daigaku/school/3236/nyushi/hoshiki/kyotsu-test/",
 "https://www.univ.gakushuin.ac.jp/admissions/docs/AdmissionProcedureGuidelines_20260730.pdf",
-"https://www.univ.gakushuin.ac.jp/life/docs/bf3bda291d1d1b64f09326d3601d60ee94d11f22.pdf"
+"https://www.univ.gakushuin.ac.jp/life/docs/bf3bda291d1d1b64f09326d3601d60ee94d11f22.pdf",
+"https://www.univ.gakushuin.ac.jp/admissions/docs/ao_lit_guide.pdf",
+"https://www.univ.gakushuin.ac.jp/admissions/docs/ao_iss_guide.pdf",
+"https://www.univ.gakushuin.ac.jp/admissions/docs/ao_icr_guide.pdf",
+"https://www.univ.gakushuin.ac.jp/admissions/docs/R9_ao_20260518.pdf"
 ],
 "kyotsu": {
 "kamoku": "3教科3科目（多くの学科）〜5教科6科目（経済学部6科目型など）",
@@ -65448,14 +65452,15 @@
 {
 "kubun": "総合型",
 "name": "AO入試",
-"content": "書類・面接に加え学科により総合問題・教科試験・小論文",
-"req": "国際社会科学は英検準1級（CSE2304以上）等、英語コミュニケーション学科も英語資格が必要",
+"content": "哲学科：書類・筆記（専門知識・英文読解）・面接／国際社会科学科：1次書類、最終は英語の筆記と口頭試問（英語・日本語）／英語コミュニケーション学科：小論文（英語・日本語）・口頭試問",
+"req": "国際社会科学科は外部英語資格が出願資格（英検準1級かつCSE2304以上、GTEC1220以上、IELTS5.5以上など）。英語コミュニケーション学科も外部英語資格が出願資格（TOEFL iBT・IELTS4.5以上・TOEIC L&R600以上。英検は対象外）。哲学科は英語資格・評定の条件なし",
 "kyotsu": "課さない",
-"note": "文学部哲学科・国際社会科学科・英語コミュニケーション学科のみ（Kei-Net掲載。今回大学公式では未確認）"
+"note": "文学部哲学科（約6名）・国際社会科学科（20名）・英語コミュニケーション学科（若干名）のみ。2027年度は2026年10月出願で終了。各学科の要項：哲学科 ao_lit_guide.pdf、国際社会科学 ao_iss_guide.pdf、英語コミュニケーション ao_icr_guide.pdf",
+"url": "https://www.univ.gakushuin.ac.jp/admissions/docs/ao_iss_guide.pdf"
 }
 ],
 "summary": "一般は独自試験のコア試験が基本で、学部によりプラス試験（外部英語資格の活用や2科目判定あり）・共テ利用もある。総合型は3学科のみで英語資格が要る学科あり。",
-"note": "一般選抜（コア・プラス・共テ利用）は大学公式の2027年度一般選抜募集要項で確認。総合型・学校推薦型は今回公式で未確認（指定校推薦は非公開）。"
+"note": "一般選抜（コア・プラス・共テ利用）は大学公式の2027年度一般選抜募集要項で、AO入試は大学公式の令和9（2027）年度AO入試要項（3学科）で確認。学校推薦型は公式で未確認（指定校推薦は非公開）。"
 },
 "departments": [
 {
@@ -65742,7 +65747,7 @@
 "careers": "2026-11-14",
 "research": "2026-11-15",
 "scholar": "2026-12-10",
-"methods": "2026-11-25",
+"methods": "2026-12-10",
 "oc": "2026-12-08",
 "subjects": "2026-11-28"
 },
@@ -67129,7 +67134,11 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3318/nyushi/sougousuuri/index.html",
 "https://www.meiji.ac.jp/exam/event/opencampus/index.html",
 "https://www.meiji.ac.jp/campus/pdf2/6t5h7p00003a6bjh-att/Ssshougakukinitiran.pdf",
-"https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
+"https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf",
+"https://www.meiji.ac.jp/exam/reference/6t5h7p00000burkr-att/tp4_youkou_27.pdf",
+"https://www.meiji.ac.jp/exam/reference/6t5h7p00000burkr-att/tp6_youkou_27.pdf",
+"https://www.meiji.ac.jp/exam/reference/6t5h7p00000burkr-att/tp9_youkou_27.pdf",
+"https://www.meiji.ac.jp/exam/reference/6t5h7p00000burkr-att/tp26_youkou_27.pdf"
 ],
 "kyotsu": {
 "kamoku": "1教科1科目（国際日本学部併用）〜6教科7科目（政経7科目型）",
@@ -67193,12 +67202,21 @@
 "url": "https://www.meiji.ac.jp/exam/information/guidelines/2027-meiji_guidelines.pdf"
 },
 {
+"kubun": "推薦",
+"name": "学校推薦型選抜（指定校・付属高校）",
+"content": "学部が指定する高等学校等からの推薦入学試験（海外指定校を含む）、付属高等学校からの推薦入学試験",
+"kyotsu": "課さない",
+"note": "指定校の内容は非公開",
+"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+},
+{
 "kubun": "総合型",
 "name": "自己推薦特別入試",
-"content": "書類・面接・小論文（理工・総合数理はプレゼン・教科試験・口頭試問など、農は講義）",
-"req": "文・農は現役・専願・評定3.5以上（農芸化学は4.0）、国際日本は専願・評定4.0＋英検準1級等、理工は英数理の評定3.8〜4.0等",
+"content": "1次書類選考、2次は学部により 小論文・口頭試問（文・国際日本）、特別講義＋筆記・個別面接（農）、数学の学力考査・口頭試問またはプログラムのプレゼン・口頭試問（総合数理）",
+"req": "農は専願、評定4.0以上（農芸化学4.3、学業以外の活動歴があれば3.5〜4.0）。文は第一志望（併願可）・評定3.5以上（専攻により科目の条件）。国際日本は評定4.0＋英検準1級等の英語資格（併願可）。総合数理（現象数理統計）は数学4.0・理科3.8以上",
 "kyotsu": "課さない",
-"note": "文・国際日本・理工・総合数理・農の一部学科"
+"note": "大学公式の2027年度要項で文・国際日本・総合数理（現象数理統計・先端メディアサイエンス）・農を確認。出願は2026年9〜11月で終了",
+"url": "https://www.meiji.ac.jp/exam/reference/6t5h7p00000burkr-att/tp4_youkou_27.pdf"
 },
 {
 "kubun": "総合型",
@@ -67217,16 +67235,16 @@
 "note": "商学部"
 },
 {
-"kubun": "推薦",
-"name": "学校推薦型選抜（指定校・付属高校）",
-"content": "学部が指定する高等学校等からの推薦入学試験（海外指定校を含む）、付属高等学校からの推薦入学試験",
+"kubun": "総合型",
+"name": "自己推薦特別入試（理工学部）",
+"content": "プレゼン・教科試験・口頭試問など",
+"req": "英数理の評定3.8〜4.0等",
 "kyotsu": "課さない",
-"note": "指定校の内容は非公開",
-"url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_11admission.pdf"
+"note": "Kei-Net掲載。大学公式では未確認"
 }
 ],
 "summary": "一般は学部別（2/7〜2/17）と全学部統一（2/5、8会場）でいずれも共テ不要、共テ利用は前期（全学部）と後期（商・理工・総合数理）。総合型は学部ごとの自己推薦特別などが中心。",
-"note": "2027年度一般選抜要項・入試ガイド（大学公式）で、学部別・全学部統一・共テ利用（前期は全学部、後期は商・理工〔機械工学科を除く〕・総合数理）と推薦の区分を確認（2026-11-26）。総合型の各方式の学部・基準は入試ガイドの表が崩れて公式で未照合（Kei-Net の値）。入試ガイドでは総合型として他に海外就学者・社会人・地域農業振興・イングリッシュ・トラック・スポーツ特別入試なども掲載"
+"note": "一般選抜・共テ利用は大学公式の2027年度入試要項、自己推薦特別入試（文・国際日本・総合数理・農）は各学部の2027年度要項で確認。理工の自己推薦、政治経済のグローバル型、商の公募制（留学部門）は公式で未確認。"
 },
 "departments": [
 {
@@ -67807,7 +67825,7 @@
 "research": "2026-11-15",
 "scholar": "2026-12-10",
 "oc": "2026-12-08",
-"methods": "2026-11-26",
+"methods": "2026-12-10",
 "subjects": "2026-11-28"
 },
 "fdiff": {
@@ -294510,7 +294528,8 @@ null
 "schedule": "2026-11-11",
 "founded": "2026-11-23",
 "students": "2026-11-23",
-"methods": "2026-12-10"
+"methods": "2026-12-10",
+"scholar": "2026-12-10"
 },
 "departments": [
 {
@@ -294570,7 +294589,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3102/nyushi/gokaku-happyo/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3102/nyushi/hoshiki/ippan/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3102/gakuhi/",
-"https://search.keinet.ne.jp/2098/outline/department"
+"https://search.keinet.ne.jp/2098/outline/department",
+"https://shingakunet.com/gakko/SC003652/scholarship/"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -294675,6 +294695,44 @@ null
 ],
 "summary": "一般はA日程（国・英＋面接）とB日程（小論文・英語＋面接）。推薦は国語基礎・小論文・集団面接。総合型は単願で小論文・面接。共テ利用の掲載なし。",
 "note": "ベネッセ マナビジョン（2027年度入試情報。科目の一部は2026年度入学者対象の記載）による。大学公式で未確認"
+},
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "夢・チャレンジ奨学生",
+"kind": "減免",
+"target": "全学部（リクルート進学ネットは福祉学部と記載）",
+"amount": "一般選抜A・B日程：授業料全額免除、授業料半額免除または入学金免除／総合型選抜A〜D日程：入学金免除（授業料減免は標準修業年限、毎年継続審査）",
+"timing": "入試時（提出書類と入学選抜試験の成績で選抜）",
+"cond": "学業成績・人物ともに優れた学生。一般B日程以降・総合型B日程以降は枠がある場合のみ選考。人数はリクルート進学ネットで授業料全額2名・半額10名・入学金免除10名（一般）、入学金免除5名（総合型）"
+},
+{
+"name": "FGU授業料減免制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料の2割（年額16万円）を4年間減免",
+"timing": "入学時（提出書類で学内審査）",
+"cond": "経済的理由で修学継続が困難な合格者。所定の家計基準（リクルート進学ネット：給与所得者は年収803万円以下）と高校の全体の学習成績の状況3.5以上"
+},
+{
+"name": "入学金減免（福島東稜高校からの入学者）",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金のうち5万円免除",
+"timing": "入試時（指定校推薦・学校推薦・総合型・一般選抜の合格で決定）",
+"cond": "姉妹法人の東稜学園福島東稜高等学校からの入学者"
+},
+{
+"name": "入学金減免（家族が本学に在籍・卒業）",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金のうち5万円免除（3人目以上は10万円）",
+"timing": "入試時（合格で決定）",
+"cond": "父母・兄弟姉妹などが福島学院大学・同短期大学部の卒業者または在籍者（ベネッセの記載）"
+}
+],
+"note": "ベネッセ マナビジョンとリクルート進学ネットの記載（年度の明記なし。学費は2026年度入学者の掲載）。大学公式ページは今回開けず未確認。国・県・市の制度は除いた"
 }
 },
 "秋田看護福祉大学": {
@@ -294693,7 +294751,8 @@ null
 "founded": "2026-11-23",
 "students": "2026-11-23",
 "research": "2026-11-23",
-"licenses": "2026-11-23"
+"licenses": "2026-11-23",
+"methods": "2026-12-10"
 },
 "departments": [
 {
@@ -294743,7 +294802,10 @@ null
 "https://www.well.ac.jp/exam/payment_scholarship",
 "https://manabi.benesse.ne.jp/daigaku/school/3082/nyushi/gokaku-happyo/",
 "https://search.keinet.ne.jp/2075sp",
-"https://manabi.benesse.ne.jp/daigaku/school/3082/gakubu/gakubudt/64.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3082/gakubu/gakubudt/64.html",
+"https://manabi.benesse.ne.jp/daigaku/school/3082/nyushi/",
+"https://manabi.benesse.ne.jp/daigaku/school/3082/nyushi/hoshiki/sougou/",
+"https://manabi.benesse.ne.jp/daigaku/school/3082/nyushi/hoshiki/gakkou-suisen/"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -294837,7 +294899,54 @@ null
 "児童指導員（任用）",
 "初級パラスポーツ指導員",
 "福祉住環境コーディネーター"
-]
+],
+"methods": {
+"year": "2027年度入試",
+"list": [
+{
+"kubun": "一般",
+"name": "一般選抜（前期）",
+"kyotsu": "課さない",
+"niji": "国語（近代以降の文章）・英語の必須2科目＋選択1科目（数学I・A／生物基礎・化学基礎／生物。医療福祉学科は公共も可）",
+"haiten": "個別試験のみ（配点の記載なし）",
+"note": "看護・医療福祉の両学科。試験2/7、会場は大館市・秋田市・仙台市"
+},
+{
+"kubun": "一般",
+"name": "一般選抜（後期）",
+"kyotsu": "課さない",
+"niji": "必須2科目のみ（国語・英語）",
+"haiten": "個別試験のみ",
+"note": "試験3/16、会場は大館市"
+},
+{
+"kubun": "共テ利用",
+"name": "共通テスト利用選抜（前期・後期）",
+"kyotsu": "3教科（国語〈近代以降の文章〉・英語〈リーディングのみ〉＋選択1科目）",
+"niji": "なし",
+"haiten": "共テのみ（配点の記載なし）",
+"note": "選択は看護学科が数学・理科・情報など、医療福祉学科は地歴公民も可"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（一般公募）",
+"content": "小論文・面接（看護はグループ、医療福祉は個別）・エントリーシート",
+"req": "単願。全体の学習成績の状況：看護3.6以上、医療福祉3.5以上（資格取得・課外活動の条件を満たせば3.2）。既卒可",
+"kyotsu": "課さない",
+"note": "試験11/21。指定校制は掲載なし"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（I期・II期）",
+"content": "看護：プレゼンテーション・面接、医療福祉：面接（エントリーシートに基づく口頭試問を含む）",
+"req": "単願。エントリーシート提出。既卒可",
+"kyotsu": "課さない",
+"note": "I期10/24・II期12/12。募集は看護若干名・医療福祉10名"
+}
+],
+"summary": "推薦（公募）は評定3.5〜3.6以上の単願で小論文・面接。総合型は面接中心。一般・共テ利用は国語・英語＋選択1科目で前期・後期あり。",
+"note": "ベネッセ マナビジョン（2027年度入試）による。大学公式の要項では未確認。試験会場の表記（大館市／秋田）にページ間で差があるため要項で確認"
+}
 },
 "育英館大学": {
 "faculties": [
@@ -294852,7 +294961,8 @@ null
 "careers": "2026-11-07",
 "_via": "2026-11-07",
 "schedule": "2026-11-11",
-"founded": "2026-11-23"
+"founded": "2026-11-23",
+"methods": "2026-12-10"
 },
 "departments": [
 {
@@ -294890,7 +295000,11 @@ null
 "https://passnavi.obunsha.co.jp/univ/1655/difficulty/",
 "https://www.ikueikan.ac.jp/introduction/history/",
 "https://manabi.benesse.ne.jp/daigaku/school/3023/nyushi/gokaku-happyo/",
-"https://search.keinet.ne.jp/2023"
+"https://search.keinet.ne.jp/2023",
+"https://manabi.benesse.ne.jp/daigaku/school/3023/nyushi/",
+"https://manabi.benesse.ne.jp/daigaku/school/3023/nyushi/hoshiki/sougou/",
+"https://manabi.benesse.ne.jp/daigaku/school/3023/nyushi/hoshiki/gakkou-suisen/",
+"https://manabi.benesse.ne.jp/daigaku/school/3023/nyushi/jouhoumede/"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -295060,7 +295174,54 @@ null
 ],
 "note": "マナビジョン（2027年度、情報メディア学部情報メディア学科）。検定料は未確認"
 },
-"founded": "2000年 稚内北星学園大学として開学（情報メディア学部。前身は1987年開学の稚内北星学園短期大学）、2022年に育英館大学へ改称"
+"founded": "2000年 稚内北星学園大学として開学（情報メディア学部。前身は1987年開学の稚内北星学園短期大学）、2022年に育英館大学へ改称",
+"methods": {
+"year": "2027年度入試",
+"list": [
+{
+"kubun": "一般",
+"name": "一般選抜（I期・II期）",
+"kyotsu": "課さない",
+"niji": "数学（数学I・A）100・英語100（GTEC・英検準2級などのスコアで得点換算あり）・情報I 100・面接50・調査書50",
+"haiten": "個別試験のみ",
+"note": "I期1/31・II期2/26"
+},
+{
+"kubun": "共テ利用",
+"name": "一般選抜 共通テスト利用（I〜V期）",
+"kyotsu": "2教科2科目（国語・数学I・A・英語・地歴公民・情報Iから選択）",
+"niji": "なし（調査書50）",
+"haiten": "共テ200点＋調査書50",
+"note": "I期・II期は出願1月、III〜V期は2〜3月"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（公募制I・II）",
+"content": "小論文100・面接100・調査書50・活動報告書50",
+"req": "単願。全体の学習成績の状況3.2以上。活動報告書の提出。既卒可",
+"kyotsu": "課さない",
+"note": "I 11/15・II 12/20"
+},
+{
+"kubun": "総合型",
+"name": "AO入試（I〜IV期）",
+"content": "1次：面接・課題レポート、2次：調査書・活動報告書",
+"req": "単願。エントリーシート・活動報告書。AO講座の受講が必須。既卒可",
+"kyotsu": "課さない",
+"note": "試験会場は北海道・京都"
+},
+{
+"kubun": "総合型",
+"name": "自己推薦（I〜V）",
+"content": "面接100・活動報告書など100",
+"req": "単願・現役のみ。自己PR・活動報告書",
+"kyotsu": "課さない",
+"note": "11月〜3月に5回"
+}
+],
+"summary": "総合型（AO・自己推薦）と公募推薦（評定3.2以上・単願）の回数が多い。一般は数学・英語・情報＋面接、共テ利用は2教科で5回。",
+"note": "ベネッセ マナビジョン（2027年度入試）による。大学公式の要項では未確認"
+}
 },
 "藤女子大学": {
 "faculties": [
@@ -295077,7 +295238,9 @@ null
 "_via": "2026-11-07",
 "schedule": "2026-11-11",
 "founded": "2026-11-23",
-"licenses": "2026-11-23"
+"licenses": "2026-11-23",
+"methods": "2026-12-10",
+"scholar": "2026-12-10"
 },
 "departments": [
 {
@@ -295137,7 +295300,13 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3007/nyushi/index.html",
 "https://passnavi.obunsha.co.jp/univ/1570/expense/",
 "https://search.keinet.ne.jp/2006sp",
-"https://search.keinet.ne.jp/2006sp/outline/licential_sp"
+"https://search.keinet.ne.jp/2006sp/outline/licential_sp",
+"https://manabi.benesse.ne.jp/daigaku/school/3007/nyushi/hoshiki/gakkou-suisen/",
+"https://manabi.benesse.ne.jp/daigaku/school/3007/nyushi/hoshiki/sougou/",
+"https://manabi.benesse.ne.jp/daigaku/school/3007/nyushi/hoshiki/ippan/index.html",
+"https://manabi.benesse.ne.jp/daigaku/school/3007/nyushi/hoshiki/kyotsu-test/index.html",
+"https://search.keinet.ne.jp/2006/outline/scholarship",
+"https://manabi.benesse.ne.jp/daigaku/school/3007/gakuhi/"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -295207,7 +295376,84 @@ null
 "保育士（資格）、幼稚園教諭一種、小学校教諭一種、特別支援学校教諭一種、社会福祉主事（資格）（ウェルビーイング学部 子ども教育学科）",
 "学校図書館司書教諭一種（資格）（各学科）",
 "司書（資格）（各学科）"
-]
+],
+"methods": {
+"year": "2027年度入試",
+"list": [
+{
+"kubun": "一般",
+"name": "一般選抜A日程",
+"kyotsu": "課さない",
+"niji": "2〜3教科（例 日本語・日本文学：国語200＋英語/地歴/公共から100、文化総合：国語・英語・地歴公共から3教科各100、英語文化：英語300〈リスニング含む〉＋国語100）",
+"haiten": "個別試験のみ",
+"note": "試験2/13。子ども教育学科は2教科200点"
+},
+{
+"kubun": "共テ利用",
+"name": "共通テスト利用（A日程・B日程）",
+"kyotsu": "1〜3教科（学科・日程による）",
+"niji": "なし",
+"haiten": "共テのみ（例 英語文化B日程は英語200点のみ）",
+"note": "A日程は出願1/7〜1/25、B日程は2/25〜3/8"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（公募）",
+"content": "面接（英語文化は口頭試問で英語基礎学力も確認、子ども教育は小論文＋面接）",
+"req": "単願。全体の学習成績の状況3.3〜3.5（学科により教科の評定3.8や大学指定の英語資格でも可）",
+"kyotsu": "課さない",
+"note": "試験11/21。指定校制は掲載なし（非公開）"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（I期）",
+"content": "面接（事前課題の質疑応答など）、学科により課題レポート・プレゼンテーション",
+"req": "単願。理由書（学科により課題レポート）。既卒可",
+"kyotsu": "課さない",
+"note": "試験10/24。文学部3学科・子ども教育学科"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（II期）",
+"content": "小論文（800字程度）・面接",
+"req": "単願。理由書",
+"kyotsu": "課さない",
+"note": "子ども教育学科のみ。試験3/15"
+}
+],
+"summary": "女子大。推薦（公募）は評定3.3〜3.5か英語資格で出願でき面接中心。総合型は面接＋課題。一般A日程と共テ利用A・B日程あり。",
+"note": "ベネッセ マナビジョン（2027年度入試）による。大学公式の要項では未確認。一般選抜の教科ごとの配点は要項で確認"
+},
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "キノルド司教記念・藤の実奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "年額20万円（4年間で最大80万円、継続審査あり）",
+"timing": "入学後（申込7月予定）",
+"cond": "経済的理由で修学環境に障壁がある学生。約10名。修学支援新制度の利用者は対象外（ベネッセ）"
+},
+{
+"name": "クサベラ奨学金",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料その他納付金の全額または一部（前期・後期単位、4年限度）",
+"timing": "在学中（毎年申請可。入学予定者も対象）",
+"cond": "学業成績優秀で、保護者の急変により学費納付が困難な学生"
+},
+{
+"name": "学費貸与奨学金",
+"kind": "貸与",
+"target": "全学部",
+"amount": "学費の全額または一部相当額（半期単位、4年限度）",
+"timing": "在学中（毎年申請可）",
+"cond": "保護者の急変で修学が困難で学習態度良好な学生。卒業後8年以内に返還"
+}
+],
+"note": "河合塾Kei-Net（2026年度実施情報）とベネッセ マナビジョンで一致。大学公式では未確認"
+}
 },
 "郡山女子大学": {
 "faculties": [
