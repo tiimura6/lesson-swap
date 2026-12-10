@@ -25346,6 +25346,48 @@
 "scholar"
 ],
 "date": "2026-12-10"
+},
+{
+"name": "中京学院大学",
+"need": [
+"scholar"
+],
+"date": "2026-12-10"
+},
+{
+"name": "中部大学",
+"need": [
+"scholar"
+],
+"date": "2026-12-10"
+},
+{
+"name": "中部学院大学",
+"need": [
+"scholar"
+],
+"date": "2026-12-10"
+},
+{
+"name": "人間環境大学",
+"need": [
+"scholar"
+],
+"date": "2026-12-10"
+},
+{
+"name": "仁愛大学",
+"need": [
+"scholar"
+],
+"date": "2026-12-10"
+},
+{
+"name": "佐久大学",
+"need": [
+"scholar"
+],
+"date": "2026-12-10"
 }
 ],
 "failed": [],
@@ -25704,7 +25746,7 @@
 "びわこリハビリテーション専門職大学": 2,
 "奈良県立大学": 2,
 "福知山公立大学": 2,
-"尾道市立大学": 1,
+"尾道市立大学": 2,
 "叡啓大学": 1
 },
 "enrich": [
@@ -32792,21 +32834,9 @@
 ]
 },
 {
-"name": "中京学院大学",
-"need": [
-"scholar"
-]
-},
-{
 "name": "中部大学",
 "need": [
 "methods"
-]
-},
-{
-"name": "中部大学",
-"need": [
-"scholar"
 ]
 },
 {
@@ -32816,21 +32846,9 @@
 ]
 },
 {
-"name": "中部学院大学",
-"need": [
-"scholar"
-]
-},
-{
 "name": "人間環境大学",
 "need": [
 "methods"
-]
-},
-{
-"name": "人間環境大学",
-"need": [
-"scholar"
 ]
 },
 {
@@ -32840,21 +32858,9 @@
 ]
 },
 {
-"name": "仁愛大学",
-"need": [
-"scholar"
-]
-},
-{
 "name": "佐久大学",
 "need": [
 "methods"
-]
-},
-{
-"name": "佐久大学",
-"need": [
-"scholar"
 ]
 },
 {
@@ -35833,16 +35839,6 @@
 "note": "2026-12-05 公式で見つかった奨学金の資料は2023年度版のみ（古いため不採用）。Kei-Net 2717/outline/scholarship は取得の許可が得られず"
 },
 {
-"name": "尾道市立大学",
-"keinet": "1653",
-"need": [
-"partners"
-],
-"note": "2026-12-10 extra（難易度・日程・学費）は登録済みのため need を partners のみにした／2026-12-10 大学ポートレート英語版に協定校数の欄はあるが値が取れず、公式の協定校ページ（english_page/Student_Support/international.html）は今回の環境で開けず",
-"fails": 1,
-"last_fail": "2026-12-10"
-},
-{
 "name": "叡啓大学",
 "keinet": "1660",
 "need": [
@@ -38579,6 +38575,17 @@
 "partners"
 ],
 "note": "2026-12-10 extra（難易度・日程・学費）は登録済みのため need を partners のみにした／2026-12-10 大学公式サイト（国際交流ページ）を今回の環境で開けず、WebSearch でも協定校一覧が見つからず／2026-12-10 2026-12-10 WebSearch（協定校）で公式の協定校一覧が見つからず。大学公式サイトは今回の環境で開けず",
+"fails": 2,
+"last_fail": "2026-12-10",
+"deferred": true
+},
+{
+"name": "尾道市立大学",
+"keinet": "1653",
+"need": [
+"partners"
+],
+"note": "2026-12-10 extra（難易度・日程・学費）は登録済みのため need を partners のみにした／2026-12-10 大学ポートレート英語版に協定校数の欄はあるが値が取れず、公式の協定校ページ（english_page/Student_Support/international.html）は今回の環境で開けず／2026-12-10 大学ポートレート（jpcup.niad.ac.jp/cn/institute/1283/・英語版）は協定校数の欄が空。公式の協定校ページは今回未取得",
 "fails": 2,
 "last_fail": "2026-12-10",
 "deferred": true
