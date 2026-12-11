@@ -1285,17 +1285,22 @@
    "name": "南山大学",
    "pages": {
     "admission": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/shuyo.html",
-    "yoko": "https://www.nanzan-u.ac.jp/admission/ippansenbatsu/",
+    "yoko": "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf",
     "result": ""
+   },
+   "wait": {
+    "ratios": "入試結果ページは公式サイトで見つからず（成績開示は2027/4/1〜5/7）"
    }
   },
   {
    "name": "西南学院大学",
    "pages": {
     "admission": "https://www.seinan-gu.ac.jp/admissions/entrance_system/examination/",
-    "yoko": "",
+    "yoko": "https://www.seinan-gu.ac.jp/admissions/fo0flp0000001bsh-att/2027_ippan.pdf",
     "result": ""
-   }
+   },
+   "fails": 1,
+   "note": "2026-12-12 公式サイト（入試制度ページ・2027一般選抜要項PDF）が robots.txt を読めず取得できず"
   },
   {
    "name": "成蹊大学",
