@@ -80329,7 +80329,9 @@
 "https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/18.pdf",
 "https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/62-79.pdf",
 "https://search.keinet.ne.jp/2504/general/exam_result",
-"https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/08-11.pdf"
+"https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/08-11.pdf",
+"https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/14.pdf",
+"https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/04-05.pdf"
 ],
 "kyotsu": {
 "kamoku": "2教科2科目（併用3教科型）〜6教科7科目（7科目型）",
@@ -81151,7 +81153,7 @@
 "money": "2026-11-07",
 "departments": "2026-11-06",
 "ratios": "2026-11-28",
-"eng": "2026-11-07",
+"eng": "2026-12-11",
 "_via": "2026-11-07",
 "licenses": "2026-11-15",
 "careers": "2026-11-15",
@@ -81879,17 +81881,18 @@
 "note": "大学公式『2027 入試ガイド』掲載の2024〜2026年度一般選抜入試結果。全学計・学部計とも一般選抜の全方式（共通テスト方式・後期分割方式等を含む）の合計"
 },
 "eng": {
-"year": "2026年度入試（パスナビ掲載）",
+"year": "2027年度入試（共テ方式の特例は大学公式で確認。他の行はパスナビ2026年度掲載）",
 "rows": [
 {
 "kubun": "共テ利用",
-"name": "共通テスト利用方式（2月選考・3月選考）",
+"name": "共通テスト方式（2月選考・3月選考後期型）の英語資格試験特例",
 "use": "みなし満点",
-"level": "英検準1級／TEAP 334（RLWS）／IELTS 5.5",
+"level": "英検準1級以上（CBT・S-CBT可、受験時期不問）／TEAP（4技能）334以上／IELTS Overall 5.5以上／TOEFL iBT 4.0以上（1-6スケール、2026/1/21以降）または72以上（2025/4/1〜2026/1/20）／GTEC 1260以上（英検以外は2025/4/1以降に受験したもの）",
 "grade": "準1級",
-"tests": "英検・TEAP・IELTS",
+"tests": "英検・TEAP・IELTS・TOEFL iBT・GTEC",
 "faculties": "全17学部（デザイン・アート、経営 国際経営、薬学部は2月選考のみ）",
-"note": "共テ英語の得点に換算（パスナビ表記「換算 満点」）。共テ英語の受験も必要"
+"note": "共テ「外国語『英語』」を満点に換算して判定（大学公式の入試ガイド2027）。共テ英語の受験も必要。共通テスト併用方式と「経営学部で学ぶ感性＋共通テスト」方式は対象外。対象学部・2月/3月選考の別はパスナビ2026年度掲載で、公式では未確認",
+"url": "https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/14.pdf"
 },
 {
 "kubun": "一般",
@@ -82107,6 +82110,13 @@
 "https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/08-11.pdf"
 ],
 "d": "2026-11-29"
+},
+"eng": {
+"u": [
+"https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/14.pdf",
+"https://admission.ritsumei.ac.jp/assets/file/2027/application/guide/04-05.pdf"
+],
+"d": "2026-12-11"
 }
 },
 "subjects": {
@@ -354590,7 +354600,8 @@ null
 "careers": "2026-11-09",
 "schedule": "2026-11-12",
 "kyotsu": "2026-11-25",
-"difficulty": "2026-11-25"
+"difficulty": "2026-11-25",
+"partners": "2026-12-11"
 },
 "departments": [
 {
@@ -354824,6 +354835,15 @@ null
 "hensachi": "BF〜37.5",
 "kyotei": "47%〜61%",
 "year": "2027年度入試用"
+},
+"partners": {
+"asof": "2026年2月",
+"total": 277,
+"ncountries": 34,
+"kind": "海外協定校（大学公式の記載）",
+"countries": [],
+"exchange": "交換留学（4か月〜1年、留学先の授業料免除）、休学せずに4年で卒業できる私費留学制度JEAP、サマー・ウィンターセミナー（約2〜3週間）などがある。",
+"note": "国別の校数は非公表。留学案内に載る主な留学先：アメリカ（カリフォルニア大学リバーサイド校など）、カナダ、韓国（梨花女子大学校など）、台湾、中国、ハンガリー、チェコ、フランス、ノルウェーなど"
 }
 },
 "国際武道大学": {
@@ -354843,7 +354863,8 @@ null
 "schedule": "2026-11-12",
 "founded": "2026-11-25",
 "kyotsu": "2026-11-25",
-"difficulty": "2026-11-25"
+"difficulty": "2026-11-25",
+"partners": "2026-12-11"
 },
 "departments": [
 {
@@ -354961,6 +354982,58 @@ null
 "hensachi": "35.0〜37.5",
 "kyotei": "48%〜60%",
 "year": "2027年度入試用"
+},
+"partners": {
+"asof": "2025年度調査",
+"total": 7,
+"kind": "スポーツ・学術交流協定に基づく交換留学先（ベネッセ マナビジョン掲載）",
+"countries": [
+{
+"c": "ロシア",
+"n": 2,
+"u": [
+"モスクワ国立大学",
+"極東連邦大学"
+]
+},
+{
+"c": "韓国",
+"n": 1,
+"u": [
+"龍仁大學校"
+]
+},
+{
+"c": "中国",
+"n": 1,
+"u": [
+"天津体育学院"
+]
+},
+{
+"c": "台湾",
+"n": 1,
+"u": [
+"国立体育大学"
+]
+},
+{
+"c": "アメリカ",
+"n": 1,
+"u": [
+"ハワイ東海インターナショナルカレッジ"
+]
+},
+{
+"c": "ハンガリー",
+"n": 1,
+"u": [
+"ハンガリースポーツ科学大学"
+]
+}
+],
+"exchange": "協定に基づく交換留学（6か月以上1年未満、若干名、単位認定あり）。",
+"note": "大学公式の協定校一覧は未確認。協定校の総数ではなく、マナビジョンに載る交換留学先の数"
 }
 },
 "城西大学": {
