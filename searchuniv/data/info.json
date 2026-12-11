@@ -71350,7 +71350,10 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3322/nyushi/hoshiki/kyotsu-test/",
 "https://www.rikkyo.ac.jp/admissions/undergraduate/mknpps00000072lq-att/58-60.pdf",
 "https://www.rikkyo.ac.jp/campuslife/support/scholarship/qo9edr0000005x4u-att/af_yoko_general.pdf",
-"https://www.rikkyo.ac.jp/admissions/undergraduate/qo9edr000000jgxc-att/mknpps000003eyob.pdf"
+"https://www.rikkyo.ac.jp/admissions/undergraduate/qo9edr000000jgxc-att/mknpps000003eyob.pdf",
+"https://www.rikkyo.ac.jp/admissions/undergraduate/",
+"https://www.rikkyo.ac.jp/admissions/undergraduate/generalguideline/index.html",
+"https://www.rikkyo.ac.jp/admissions/undergraduate/guidelines/index.html"
 ],
 "kyotsu": {
 "kamoku": "3教科3科目（3科目型）〜4教科6科目（6科目型）",
@@ -71396,6 +71399,15 @@
 "url": "https://www.rikkyo.ac.jp/admissions/faq/admissions01.html"
 },
 {
+"kubun": "推薦",
+"name": "指定校推薦入学",
+"content": "非公開",
+"req": "非公開",
+"kyotsu": "課さない",
+"note": "大学公式の特別入試要項ページに区分として掲載（対象・条件は非公開）",
+"url": "https://www.rikkyo.ac.jp/admissions/undergraduate/guidelines/index.html"
+},
+{
 "kubun": "総合型",
 "name": "自由選抜入試",
 "content": "書類→面接（学科により小論文・プレゼン・講義）",
@@ -71410,10 +71422,19 @@
 "req": "現役、評定3.5以上、ブロック大会4位以上等の競技実績、英検等の資格",
 "kyotsu": "課さない",
 "note": ""
+},
+{
+"kubun": "総合型",
+"name": "国際コース選抜入試",
+"content": "書類ほか（詳細は特別入試要項）",
+"req": "国際的な人材育成コース等での学修を希望する者",
+"kyotsu": "課さない",
+"note": "異文化コミュニケーション学部・法学部・GLAP",
+"url": "https://www.rikkyo.ac.jp/admissions/undergraduate/guidelines/index.html"
 }
 ],
 "summary": "一般入試は英語を独自試験でなく英語資格か共テ英語で評価するのが特徴。共テ利用もある。総合型は併願可の自由選抜で、英語資格が要る学科が多い。",
-"note": "Kei-Netの一般選抜ページは文・異文化コミュニケーション・社会・現代心理などの部分しか取れず、経済・経営・法・理は未確認。学校推薦型（指定校など）はKei-Netに掲載がなく未確認。 2026-11-26 大学公式（一般入試・共通テスト利用入試Q&A）で一般入試・共テ利用を確認し、共テ利用に4科目型があることを追加。総合型の2行は今回未確認（従来値）。"
+"note": "Kei-Netの一般選抜ページは文・異文化コミュニケーション・社会・現代心理などの部分しか取れず、経済・経営・法・理は未確認。 2026-11-26 大学公式（一般入試・共通テスト利用入試Q&A）で一般入試・共テ利用を確認し、共テ利用に4科目型があることを追加。 2026-12-11 大学公式「2027年度 学部入試の情報」「特別入試 入試要項」で入試区分（一般・共テ利用・自由選抜・国際コース選抜・アスリート選抜・帰国生・外国人留学生・社会人・指定校推薦・関係校推薦）を確認。自由選抜・アスリート選抜は全学部が対象。各区分の日程は外部の要項サイトにあり今回未確認。"
 },
 "departments": [
 {
@@ -71902,7 +71923,7 @@
 "careers": "2026-11-14",
 "research": "2026-11-15",
 "scholar": "2026-12-10",
-"methods": "2026-11-26",
+"methods": "2026-12-11",
 "oc": "2026-11-26",
 "subjects": "2026-11-28"
 },
@@ -72656,9 +72677,12 @@
 "_src": {
 "methods": {
 "u": [
+"https://www.rikkyo.ac.jp/admissions/undergraduate/",
+"https://www.rikkyo.ac.jp/admissions/undergraduate/generalguideline/index.html",
+"https://www.rikkyo.ac.jp/admissions/undergraduate/guidelines/index.html",
 "https://www.rikkyo.ac.jp/admissions/faq/admissions01.html"
 ],
-"d": "2026-11-26"
+"d": "2026-12-11"
 },
 "oc": {
 "u": [
@@ -134958,7 +134982,8 @@
 "https://search.keinet.ne.jp/2114",
 "https://manabi.benesse.ne.jp/daigaku/school/3348/nyushi/hoshiki/ippan/",
 "https://passnavi.obunsha.co.jp/univ/9205/department/",
-"https://manabi.benesse.ne.jp/daigaku/school/3348/syusyoku/"
+"https://manabi.benesse.ne.jp/daigaku/school/3348/syusyoku/",
+"https://www.tpu.ac.jp/open_campus/"
 ],
 "kyotsu": {
 "kamoku": "2教科2科目（国語必須）",
@@ -135052,7 +135077,8 @@
 "qtrend": "2026-11-07",
 "research": "2026-11-15",
 "licenses": "2026-11-20",
-"careers": "2026-11-20"
+"careers": "2026-11-20",
+"oc": "2026-12-11"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -135178,7 +135204,28 @@
 "作業療法士国家試験受験資格（作業療法学科）",
 "社会福祉主事任用資格"
 ],
-"careers": "2024年度の就職先は赤羽リハビリテーション病院、順天堂大学医学部附属順天堂病院、虎の門病院、東京慈恵会医科大学附属病院、LITALICOなど都内のほか、千葉・神奈川・埼玉・茨城の病院・リハビリテーション病院など（マナビジョン）。"
+"careers": "2024年度の就職先は赤羽リハビリテーション病院、順天堂大学医学部附属順天堂病院、虎の門病院、東京慈恵会医科大学附属病院、LITALICOなど都内のほか、千葉・神奈川・埼玉・茨城の病院・リハビリテーション病院など（マナビジョン）。",
+"oc": {
+"year": "2027年度",
+"events": [
+{
+"date": "2026/12/13",
+"type": "来場型",
+"title": "冬のオープンキャンパス（体験授業）",
+"note": "10:00〜12:30、要予約"
+}
+],
+"url": "https://www.tpu.ac.jp/open_campus/",
+"note": "説明会・相談会の一覧は https://www.tpu.ac.jp/event/ 。形式（来場・オンライン）の明記なし"
+},
+"_src": {
+"oc": {
+"u": [
+"https://www.tpu.ac.jp/open_campus/"
+],
+"d": "2026-12-11"
+}
+}
 },
 "名古屋国際工科専門職大学": {
 "difficulty": {
@@ -307618,7 +307665,8 @@ null
 "eng": "2026-11-27",
 "scholar": "2026-11-27",
 "oc": "2026-11-27",
-"fdiff": "2026-12-10"
+"fdiff": "2026-12-10",
+"partners": "2026-12-11"
 },
 "faculties": [
 "経営情報学部"
@@ -308087,6 +308135,38 @@ null
 }
 ],
 "note": "ベネッセ マナビジョン偏差値のみ（2026年度第3回ベネッセ・駿台共通テスト模試・11月のB判定値）。共テ得点率の掲載なし。河合塾の学部別ボーダーは今回未取得"
+},
+"partners": {
+"asof": "",
+"total": 5,
+"kind": "大学間協定・大学主催の研修先（公式に名前の載る学校）",
+"countries": [
+{
+"c": "アメリカ",
+"n": 3,
+"u": [
+"ノースウッド大学",
+"ハワイパシフィック大学",
+"カリフォルニア大学デービス校"
+]
+},
+{
+"c": "中国",
+"n": 1,
+"u": [
+"厦門大学嘉庚学院"
+]
+},
+{
+"c": "韓国",
+"n": 1,
+"u": [
+"誠信女子大学校"
+]
+}
+],
+"exchange": "大学間協定や大学主催の研修で留学し、留学先の単位を認定（4年で卒業可能）。誠信女子大学校へ1年間の長期留学、厦門大学嘉庚学院・ノースウッド大学（予定）へ短期研修。ほかにISECE経由でアメリカ・イギリス・カナダ・オーストラリアの13大学への長期留学、カリフォルニアの3大学への短期留学あり。",
+"note": "総数の記載なし。ISECE経由の16大学は名前の記載がないため数に含めない"
 }
 },
 "SBC東京医療大学": {
@@ -308333,7 +308413,8 @@ null
 "founded": "2026-11-23",
 "students": "2026-11-23",
 "licenses": "2026-11-23",
-"kyotsu": "2026-11-23"
+"kyotsu": "2026-11-23",
+"scholar": "2026-12-11"
 },
 "departments": [
 {
@@ -308549,7 +308630,8 @@ null
 "https://passnavi.obunsha.co.jp/univ/1650/expense/",
 "https://search.keinet.ne.jp/2014/outline/department",
 "https://search.keinet.ne.jp/2014/outline/licential",
-"https://search.keinet.ne.jp/2014/general/exam_subject"
+"https://search.keinet.ne.jp/2014/general/exam_subject",
+"https://www.rakuno.ac.jp/life/support/scholarship.html"
 ],
 "founded": "1960年 酪農学園大学開設（前身は1933年開設の北海道酪農義塾）",
 "students": {
@@ -308583,6 +308665,44 @@ null
 "rl_text": "獣医学類の共テ方式はR:L=1:1（他の学類はKei-Netに記載なし）",
 "note": "農食環境学群・獣医保健看護学類の共テ方式は2教科2科目。獣医学類は併用型（2教科3科目）・3教科5科目・5教科5科目",
 "year": "2027年度入試"
+},
+"scholar": {
+"year": "",
+"rows": [
+{
+"name": "特待生制度",
+"kind": "給付",
+"target": "全学部",
+"amount": "特別奨学金24万円",
+"timing": "在学中（毎年6月に表彰）",
+"cond": "1年以上在籍し、学業成績・人物とも優れた者、または課外活動で優秀な成績を収め学業と両立した者"
+},
+{
+"name": "授業料免除制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料の半額（1年間）",
+"timing": "在学中",
+"cond": "家計急変（学資負担者の死亡・失職・病気・災害など）で納付が困難で、学業成績が優秀な学生"
+},
+{
+"name": "兄弟姉妹等同時修学授業料減免制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "後期授業料の1/2相当",
+"timing": "在学中（毎年申請）",
+"cond": "同一生計の兄弟姉妹・夫婦・親子が同時に在学する場合の2人目以降（下級年次）。大学と大学院の同時修学は対象外"
+}
+],
+"note": ""
+},
+"_src": {
+"scholar": {
+"u": [
+"https://www.rakuno.ac.jp/life/support/scholarship.html"
+],
+"d": "2026-12-11"
+}
 }
 },
 "青森中央学院大学": {
@@ -308603,7 +308723,8 @@ null
 "_via": "2026-11-08",
 "founded": "2026-11-23",
 "students": "2026-11-23",
-"licenses": "2026-11-23"
+"licenses": "2026-11-23",
+"scholar": "2026-12-11"
 },
 "departments": [
 {
@@ -308753,7 +308874,9 @@ null
 "https://www.aomoricgu.ac.jp/admissions/exam_nursing/nursing_schedule",
 "https://search.keinet.ne.jp/2031/general/schedule",
 "https://search.keinet.ne.jp/2031/outline/department",
-"https://search.keinet.ne.jp/2031/outline/licential"
+"https://search.keinet.ne.jp/2031/outline/licential",
+"https://www.aomoricgu.ac.jp/admissions/procedure/scholarship",
+"https://www.aomoricgu.ac.jp/admissions/procedure/leniency"
 ],
 "founded": "1998年 開学（前身は1956年開学の青森中央女子短期大学）",
 "students": {
@@ -308769,7 +308892,78 @@ null
 "看護師国家試験受験資格（看護学科）",
 "保健師国家試験受験資格（看護学科）",
 "養護教諭二種（看護学科）"
-]
+],
+"scholar": {
+"year": "",
+"rows": [
+{
+"name": "経営法学部特待生制度（新入生）",
+"kind": "減免",
+"target": "経営法学部",
+"amount": "授業料の全額・半額・3割免除",
+"timing": "入試時",
+"cond": "試験あり"
+},
+{
+"name": "経営法学部特待生制度（在学生）",
+"kind": "減免",
+"target": "経営法学部",
+"amount": "授業料の全額・半額・3割免除",
+"timing": "在学中（進級時に審査）",
+"cond": ""
+},
+{
+"name": "経営法学部取得資格特待生制度（簿記・英語）",
+"kind": "減免",
+"target": "経営法学部",
+"amount": "授業料全額免除",
+"timing": "",
+"cond": "申請条件あり（簿記・英語の資格）"
+},
+{
+"name": "看護学部特待生制度",
+"kind": "減免",
+"target": "看護学部",
+"amount": "授業料の全額・半額・3割免除",
+"timing": "入試時",
+"cond": "試験あり"
+},
+{
+"name": "社会人向け経済サポート制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料の半額",
+"timing": "入試時",
+"cond": "特別選抜（社会人）入学試験の受験者"
+},
+{
+"name": "青森田中学園絆（きずな）減免制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金の半額",
+"timing": "入学後（手続き後に申請・返還）",
+"cond": "2親等以内の親族が学園の設置校を卒業・在籍"
+},
+{
+"name": "附属幼稚園・連携保育園卒園者減免制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金の半額",
+"timing": "入学後（申請承認後に返還）",
+"cond": "青森中央短期大学附属幼稚園または連携保育園の卒園者（絆制度との併用不可）"
+}
+],
+"note": "ほかに教育ローン利子補給奨学金、私費外国人留学生学費減免制度あり"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://www.aomoricgu.ac.jp/admissions/procedure/scholarship",
+"https://www.aomoricgu.ac.jp/admissions/procedure/leniency"
+],
+"d": "2026-12-11"
+}
+}
 },
 "青森大学": {
 "faculties": [
@@ -308791,7 +308985,8 @@ null
 "money": "2026-11-12",
 "founded": "2026-11-23",
 "students": "2026-11-23",
-"licenses": "2026-11-23"
+"licenses": "2026-11-23",
+"scholar": "2026-12-11"
 },
 "departments": [
 {
@@ -308997,7 +309192,101 @@ null
 "高等学校教諭一種（数学・情報）（ソフトウェア情報学科）",
 "薬剤師国家試験受験資格（薬学科）",
 "食品衛生監視員（薬学科）"
-]
+],
+"scholar": {
+"year": "2027年度",
+"rows": [
+{
+"name": "薬学部特別学業特待生制度",
+"kind": "",
+"target": "薬学部",
+"amount": "",
+"timing": "",
+"cond": ""
+},
+{
+"name": "学力入試学業特待生制度",
+"kind": "",
+"target": "",
+"amount": "",
+"timing": "",
+"cond": ""
+},
+{
+"name": "資格特待生制度",
+"kind": "",
+"target": "",
+"amount": "",
+"timing": "",
+"cond": ""
+},
+{
+"name": "探究評価特待制度",
+"kind": "",
+"target": "",
+"amount": "",
+"timing": "",
+"cond": ""
+},
+{
+"name": "スポーツ・文芸特待生制度",
+"kind": "",
+"target": "",
+"amount": "",
+"timing": "",
+"cond": ""
+},
+{
+"name": "むつ下北地域特別優遇制度",
+"kind": "",
+"target": "",
+"amount": "",
+"timing": "",
+"cond": ""
+},
+{
+"name": "青森大学卒業生子女学費免除制度",
+"kind": "",
+"target": "",
+"amount": "",
+"timing": "",
+"cond": ""
+},
+{
+"name": "青森県在住者特別優遇制度",
+"kind": "",
+"target": "",
+"amount": "",
+"timing": "",
+"cond": ""
+},
+{
+"name": "遠隔地特待生制度",
+"kind": "",
+"target": "",
+"amount": "",
+"timing": "",
+"cond": ""
+},
+{
+"name": "みらいチャレンジ応援制度",
+"kind": "",
+"target": "",
+"amount": "",
+"timing": "",
+"cond": ""
+},
+{
+"name": "文理融合チャレンジ特待制度",
+"kind": "",
+"target": "",
+"amount": "",
+"timing": "",
+"cond": ""
+}
+],
+"note": "大学の受験生サイトに2027年度入学者向けの特待生制度として11制度が載っている（金額・条件は各制度のPDFで確認）。高等教育の修学支援新制度の対象者は特待生制度と併給できない"
+}
 },
 "かなざわ食マネジメント専門職大学": {
 "faculties": [
@@ -309014,7 +309303,8 @@ null
 "ic": "2026-11-08",
 "careers": "2026-11-08",
 "_via": "2026-11-08",
-"founded": "2026-11-23"
+"founded": "2026-11-23",
+"scholar": "2026-12-11"
 },
 "departments": [
 {
@@ -309216,9 +309506,56 @@ null
 "https://passnavi.obunsha.co.jp/univ/9206/expense/",
 "https://passnavi.obunsha.co.jp/univ/9206/schedule/",
 "https://kanazawa-pu.ac.jp/application/entrance_examination/",
-"https://manabi.benesse.ne.jp/daigaku/school/3433/nyushi/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3433/nyushi/index.html",
+"https://kanazawa-pu.ac.jp/application/scholarship"
 ],
-"founded": "2021年 開学"
+"founded": "2021年 開学",
+"scholar": {
+"year": "",
+"rows": [
+{
+"name": "成績優秀者特別奨学金制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料の半額（年40万円）、最大4年",
+"timing": "入試時（書類審査）",
+"cond": "評定平均4.2以上。最大3名。2年次以降は1年ごとに継続審査"
+},
+{
+"name": "調理師免許取得者奨学金制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金全額（20万円）免除",
+"timing": "入学前",
+"cond": "調理師資格の取得者・取得見込み者"
+},
+{
+"name": "後継者育成奨学金制度",
+"kind": "減免",
+"target": "全学部",
+"amount": "入学金全額（20万円）免除",
+"timing": "",
+"cond": "食関連企業・関連団体からの推薦、または家業が食関連ビジネス"
+},
+{
+"name": "学校法人国際ビジネス学院修学支援新制度（入学金・授業料減免）",
+"kind": "減免",
+"target": "全学部",
+"amount": "収入区分により入学金20万円・授業料年70万円の3/3〜1/3を減免",
+"timing": "入学前（2年次以降は継続判定）",
+"cond": "評点平均3.0以上・欠席おおむね15日以内。世帯収入の基準あり"
+}
+],
+"note": ""
+},
+"_src": {
+"scholar": {
+"u": [
+"https://kanazawa-pu.ac.jp/application/scholarship"
+],
+"d": "2026-12-11"
+}
+}
 },
 "こども教育宝仙大学": {
 "difficulty": {
@@ -309238,7 +309575,9 @@ null
 "careers": "2026-11-08",
 "money": "2026-11-08",
 "schedule": "2026-11-11",
-"research": "2026-11-23"
+"research": "2026-11-23",
+"fdiff": "2026-12-11",
+"scholar": "2026-12-11"
 },
 "faculties": [
 "こども教育学部"
@@ -309301,7 +309640,9 @@ null
 "https://search.keinet.ne.jp/2303/general/exam_subject",
 "https://www.hosen.ac.jp/contents/wp-content/uploads/2026/03/GUIDEBOOK_low.pdf",
 "https://manabi.benesse.ne.jp/daigaku/school/3338/nyushi/index.html",
-"https://passnavi.obunsha.co.jp/univ/2425/department/"
+"https://passnavi.obunsha.co.jp/univ/2425/department/",
+"https://www.hosen.ac.jp/admission/scholarship/",
+"https://www.hosen.ac.jp/admission/fees/"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -309378,7 +309719,51 @@ null
 "保育留学コース：オーストラリアで11か月間の保育留学を行う",
 "こども心理コース：心理学の視点を備えた保育者をめざす",
 "1年次春から隣接する幼稚園で体験学習、3年次は表現実践ユニット（音楽・造形・身体・メディア・演劇）、4年次はフィールドワーク。少人数クラス担任制"
-]
+],
+"fdiff": {
+"year": "2027年度入試用",
+"rows": [
+{
+"f": "こども教育学部",
+"d": "幼児教育学科",
+"m": "共テ利用 Ⅱ類型",
+"hen": "",
+"kt": "43%",
+"bn": ""
+},
+{
+"f": "こども教育学部",
+"d": "幼児教育学科",
+"m": "一般 Ⅱ類型",
+"hen": "BF",
+"kt": "",
+"bn": ""
+}
+],
+"note": "河合塾Kei-Net（2027年度入試）"
+},
+"scholar": {
+"year": "",
+"rows": [
+{
+"name": "こども教育宝仙大学奨学生（給付型）",
+"kind": "給付",
+"target": "全学部",
+"amount": "原則年間授業料の全額（80万円）・1/2相当（40万円）・1/4相当（20万円）・1/8相当（10万円）ほか",
+"timing": "在学中（申込7月・支給11月）",
+"cond": "学業成績優秀で教職・保育職を志望する学生、大学の活動に積極的で他の模範となる学生、経済的支援を必要とする学生のいずれか"
+}
+],
+"note": "大学独自の特待生・入試時の減免制度は公式ページに記載なし。東京都保育士修学資金貸付（5年勤務で返還免除）なども案内あり"
+},
+"_src": {
+"scholar": {
+"u": [
+"https://www.hosen.ac.jp/admission/scholarship/"
+],
+"d": "2026-12-11"
+}
+}
 },
 "ものつくり大学": {
 "difficulty": {
@@ -309396,9 +309781,12 @@ null
 "tuition": "2026-11-08",
 "licenses": "2026-11-08",
 "careers": "2026-11-08",
-"money": "2026-11-08",
+"money": "2026-12-11",
 "schedule": "2026-11-11",
-"research": "2026-11-23"
+"research": "2026-11-23",
+"fdiff": "2026-12-11",
+"scholar": "2026-12-11",
+"partners": "2026-12-11"
 },
 "faculties": [
 "技能工芸学部"
@@ -309435,7 +309823,9 @@ null
 "year": "2026年度",
 "admission": 200000,
 "annual": 1400000,
-"note": "annualは授業料880,000円＋施設/教育充実費260,000円＋実習費260,000円。初年度1,600,000円。保険料別途。授業料等はクォータごとの4回納入",
+"note": "annualは授業料880,000円＋施設整備費260,000円＋実験実習費260,000円（入学年度）。初年度1,600,000円、2年次以降は年1,500,000円（実験実習費・施設整備費が各310,000円）。合格時に必要な納付金550,000円。保険料別途。大学公式の学費ページで確認",
+"total4": 6100000,
+"total4_note": "初年度1,600,000円＋2〜4年次1,500,000円×3（公式の表からの計算値）",
 "rows": [
 {
 "f": "技能工芸学部（情報メカトロニクス学科・建設学科）",
@@ -309445,8 +309835,18 @@ null
 "practical": 260000,
 "other": null,
 "first_year": 1600000,
-"four_year": null,
-"note": "諸会費の記載なし（Kei-Net）"
+"four_year": 6100000,
+"note": "2年次以降は施設整備費・実験実習費が各310,000円。4年合計は計算値。諸会費の記載なし"
+}
+],
+"scholarships": [
+{
+"name": "特待生制度",
+"what": "スカラシップ・ものづくり・学力・数学特待生入試の合格者から30名、年間授業料の全額6名・半額12名・1/4を12名免除"
+},
+{
+"name": "ものつくり大学奨学金",
+"what": "学部2年生に1人30万円を給付（学業優秀でものづくりに秀でた学生）"
 }
 ]
 },
@@ -309462,7 +309862,9 @@ null
 "https://www.univpress.co.jp/wp-content/themes/cnn3.0/pubdata/2026/kimidono/0984.pdf",
 "https://manabi.benesse.ne.jp/daigaku/school/3167/nyushi/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3167/nyushi/hoshiki/sougou/index.html",
-"https://manabi.benesse.ne.jp/daigaku/school/3167/gakubu/gakubudt/83.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3167/gakubu/gakubudt/83.html",
+"https://www.iot.ac.jp/entrance/fee/",
+"https://www.iot.ac.jp/exchange/international/"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -309584,7 +309986,121 @@ null
 "情報メカトロニクス学科：AI・ロボット・DXを担うエンジニアを育成。3DCADによる機械デザイン、機械加工、電気電子工学、プログラミングなど",
 "建設学科：建築士・施工管理技士などの国家資格をめざし、構造・材料、測量、木造軸組工法、木造住宅設計などを学ぶ（授業の約6割が実習・演習・設計）",
 "両学科とも2年次・4年次に長期インターンシップ、原寸大の実物を制作する実習"
+],
+"fdiff": {
+"year": "2027年度入試用",
+"rows": [
+{
+"f": "技能工芸学部",
+"d": "情報メカトロニクス学科",
+"m": "教科選択Ⅰ・Ⅱ期",
+"hen": "37.5",
+"kt": "",
+"bn": ""
+},
+{
+"f": "技能工芸学部",
+"d": "建設学科",
+"m": "教科選択Ⅰ・Ⅱ期",
+"hen": "37.5",
+"kt": "",
+"bn": ""
+}
+],
+"note": "河合塾Kei-Net（2027年度入試）"
+},
+"scholar": {
+"year": "",
+"rows": [
+{
+"name": "特待生制度",
+"kind": "減免",
+"target": "技能工芸学部",
+"amount": "年間授業料の全額（88万円）6名・半額（44万円）12名・1/4（22万円）12名",
+"timing": "入試時",
+"cond": "スカラシップ特待生・ものづくり特待生・学力特待生・数学特待生入試の合格者（採用30名）。2年次以降は継続条件あり"
+},
+{
+"name": "ものつくり大学奨学金",
+"kind": "給付",
+"target": "技能工芸学部（2年生）",
+"amount": "1人30万円",
+"timing": "在学中",
+"cond": "学業優秀で、ものづくりに秀で、熱意のある学生"
+},
+{
+"name": "ものつくり大学さくら奨学金",
+"kind": "給付",
+"target": "技能工芸学部（3・4年生 各1名）",
+"amount": "1人12万円",
+"timing": "在学中",
+"cond": "学業またはものづくりに秀で、家計に窮している学生"
+},
+{
+"name": "ものつくり大学同窓会奨学金",
+"kind": "給付",
+"target": "技能工芸学部（2〜4年生）",
+"amount": "1人12万円",
+"timing": "在学中",
+"cond": ""
+},
+{
+"name": "総合資格学院奨学金",
+"kind": "給付",
+"target": "技能工芸学部 建設学科（3・4年生 各2名）",
+"amount": "1人12万円",
+"timing": "在学中",
+"cond": ""
+}
+],
+"note": ""
+},
+"partners": {
+"asof": "",
+"total": 5,
+"kind": "交流協定（大学・研究機関）",
+"countries": [
+{
+"c": "タイ",
+"n": 3,
+"u": [
+"キングモンクット工科大学",
+"泰日工業大学",
+"タイ国立科学技術開発庁（NSTDA）"
 ]
+},
+{
+"c": "韓国",
+"n": 1,
+"u": [
+"韓国技術教育大学"
+]
+},
+{
+"c": "モンゴル",
+"n": 1,
+"u": [
+"モンゴル科学技術大学"
+]
+}
+],
+"exchange": "泰日工業大学（TNI）とは2009年度から交換留学を実施。",
+"note": "NSTDAは研究機関（学術交流のみ）"
+},
+"_src": {
+"money": {
+"u": [
+"https://www.iot.ac.jp/entrance/fee/"
+],
+"d": "2026-12-11"
+},
+"scholar": {
+"u": [
+"https://www.iot.ac.jp/entrance/fee/"
+],
+"d": "2026-12-11"
+}
+}
 },
 "航空大学校": {
 "schedule": {
