@@ -71893,7 +71893,7 @@
 "fdiff": "2026-11-06",
 "schedule": "2026-11-16",
 "money": "2026-12-10",
-"eng": "2026-12-10",
+"eng": "2026-12-11",
 "departments": "2026-11-06",
 "ratios": "2026-12-10",
 "qtrend": "2026-11-07",
@@ -72280,9 +72280,10 @@
 "name": "一般入試",
 "use": "得点換算",
 "level": "最低スコアの設定なし（4技能のスコアがあれば出願可能）",
-"tests": "英語資格・検定試験（4技能）",
+"tests": "ケンブリッジ英語検定・英検（従来型・S-CBT・S-Interview）・GTEC（オフィシャルスコア）・IELTS（Academic）・TEAP・TOEFL iBT（いずれも4技能のスコア）",
 "faculties": "英語科目を課す学部（文学部は大学独自の英語試験の受験日もあり）",
-"note": "「英語」科目の代わりに利用。スコアを統計処理して得点化。複数スコアは最も高く換算されるものを採用。2025年1月以降受験のスコアが有効"
+"note": "「英語」科目の代わりに、英語資格・検定試験のスコアまたは共通テスト「英語」の得点を大学独自の統計処理で得点化（換算点は出願締切後に決定）。スコアが無くても共テ英語で出願可。英検・ケンブリッジは級の合否を問わない。複数スコアは最も高く換算されるものを採用。2025年1月以降受験のスコアが有効。2/11の文学部日程は独自の英語試験を実施（その日程のみならスコア・共テ不要）",
+"url": "https://www.rikkyo.ac.jp/admissions/faq/admissions01.html"
 },
 {
 "kubun": "共テ利用",
@@ -72291,7 +72292,8 @@
 "level": "スコアを得点換算（基準の記載なし）",
 "tests": "英語資格・検定試験",
 "faculties": "全学部・学科・専修",
-"note": "換算点と共通テスト「外国語」の高い方を採用"
+"note": "英語資格・検定試験のスコアか共テ「外国語」のどちらかで出願可。両方あれば高い方を採用。換算表は入試要項に掲載",
+"url": "https://www.rikkyo.ac.jp/admissions/faq/admissions01.html"
 },
 {
 "kubun": "一般",
@@ -72300,7 +72302,8 @@
 "level": "スコア基準あり（具体的基準は出典に記載なし）",
 "tests": "英語資格・検定試験",
 "faculties": "法学部 国際ビジネス法学科 グローバルコース",
-"note": ""
+"note": "スコア基準は入試要項に掲載（Q&Aページには数値なし）",
+"url": "https://www.rikkyo.ac.jp/admissions/faq/admissions01.html"
 },
 {
 "kubun": "総合型",
@@ -72681,6 +72684,13 @@
 "https://www.rikkyo.ac.jp/admissions/fees/qo9edr00000066v7-att/academic_fees_2027undergraduate.pdf"
 ],
 "d": "2026-12-10"
+},
+"eng": {
+"u": [
+"https://www.rikkyo.ac.jp/admissions/faq/admissions01.html",
+"https://www.rikkyo.ac.jp/admissions/undergraduate/qo9edr000000jgxc-att/mknpps000003eyob.pdf"
+],
+"d": "2026-12-11"
 }
 },
 "oc": {
@@ -196575,7 +196585,7 @@
 "_checked": {
 "faculties": "2026-11-07",
 "departments": "2026-11-07",
-"oc": "2026-11-07",
+"oc": "2026-12-11",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
 "careers": "2026-11-07",
@@ -196603,9 +196613,29 @@
 }
 ],
 "oc": {
-"year": 2026,
-"events": [],
-"url": "https://www.daiichi-koudai.ac.jp/opencampus/"
+"year": "2026年度",
+"events": [
+{
+"date": "2027/1/23",
+"type": "来場型",
+"title": "オープンキャンパス（鹿児島中央キャンパス）",
+"note": "13:00〜15:00。大学説明・学科体験授業・個別相談。申込フォームあり・当日参加も可"
+},
+{
+"date": "2027/2/20",
+"type": "オンライン",
+"title": "オンラインオープンキャンパス（Zoom）",
+"note": "10:00〜12:00。大学説明・学科説明・個別相談（希望者）。要申込"
+},
+{
+"date": "2027/3/27",
+"type": "来場型",
+"title": "オープンキャンパス（霧島本部・鹿児島中央キャンパス）",
+"note": "時間・内容は未掲載"
+}
+],
+"url": "https://kagoshima.daiichi-koudai.ac.jp/exam/opencampus/",
+"note": "参加者に受験料15,000円免除チケット（公式）"
 },
 "access": "鹿児島キャンパス：JR日豊本線「国分駅」徒歩約5分／上野キャンパス：JR「上野駅」入谷口徒歩約1分",
 "licenses": [
@@ -196630,7 +196660,8 @@
 "https://search.keinet.ne.jp/2790/general/border_rate",
 "https://search.keinet.ne.jp/2790/general/exam_subject",
 "https://manabi.benesse.ne.jp/daigaku/school/3969/",
-"https://search.keinet.ne.jp/2790/outline/scholarship"
+"https://search.keinet.ne.jp/2790/outline/scholarship",
+"https://kagoshima.daiichi-koudai.ac.jp/exam/opencampus/"
 ],
 "students": {
 "count": 1238,
@@ -196913,6 +196944,12 @@
 "https://kagoshima.daiichi-koudai.ac.jp/wp-content/uploads/2026/06/2027_nyushiyoko.pdf"
 ],
 "d": "2026-12-04"
+},
+"oc": {
+"u": [
+"https://kagoshima.daiichi-koudai.ac.jp/exam/opencampus/"
+],
+"d": "2026-12-11"
 }
 }
 },
@@ -196931,12 +196968,12 @@
 "_via": "2026-11-07",
 "students": "2026-11-09",
 "founded": "2026-11-09",
-"schedule": "2026-11-19",
+"schedule": "2026-12-11",
 "money": "2026-11-09",
 "difficulty": "2026-11-20",
 "kyotsu": "2026-11-20",
 "research": "2026-11-20",
-"methods": "2026-12-04",
+"methods": "2026-12-11",
 "scholar": "2026-12-04"
 },
 "departments": [
@@ -196982,7 +197019,9 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3881/nyushi/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3881/nyushi/hoshiki/sougou/",
 "https://manabi.benesse.ne.jp/daigaku/school/3881/nyushi/hoshiki/gakkou-suisen/",
-"https://www.daiichi-cps.ac.jp/assets/uploads/2026/08/d1ed91269fe2f3da58636f375733c4e7.pdf"
+"https://www.daiichi-cps.ac.jp/assets/uploads/2026/08/d1ed91269fe2f3da58636f375733c4e7.pdf",
+"https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/",
+"https://www.daiichi-cps.ac.jp/juken/admission/nurse/"
 ],
 "students": {
 "count": 1021,
@@ -197017,7 +197056,9 @@
 "exam": "1/29〜1/30",
 "result": "2/13",
 "proc": "2/26",
-"note": ""
+"note": "",
+"fee": 30000,
+"url": "https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/"
 },
 {
 "kubun": "共テ利用",
@@ -197026,7 +197067,9 @@
 "exam": "共通テスト",
 "result": "2/13",
 "proc": "2/26",
-"note": ""
+"note": "一般選抜と同時出願なら6,000円",
+"fee": 12000,
+"url": "https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/"
 },
 {
 "kubun": "一般",
@@ -197035,7 +197078,9 @@
 "exam": "2/26",
 "result": "3/5",
 "proc": "3/19",
-"note": ""
+"note": "",
+"fee": 30000,
+"url": "https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/"
 },
 {
 "kubun": "共テ利用",
@@ -197044,7 +197089,9 @@
 "exam": "共通テスト",
 "result": "3/5",
 "proc": "3/19",
-"note": ""
+"note": "一般選抜と同時出願なら6,000円",
+"fee": 12000,
+"url": "https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/"
 },
 {
 "kubun": "一般",
@@ -197053,7 +197100,9 @@
 "exam": "3/15",
 "result": "3/20",
 "proc": "3/27",
-"note": ""
+"note": "",
+"fee": 30000,
+"url": "https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/"
 },
 {
 "kubun": "共テ利用",
@@ -197062,10 +197111,13 @@
 "exam": "共通テスト",
 "result": "3/20",
 "proc": "3/27",
-"note": ""
+"note": "一般選抜と同時出願なら6,000円",
+"fee": 12000,
+"url": "https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/"
 }
 ],
-"note": "薬学部・看護学部とも同じ日程。検定料は出典に記載なし（マナビジョン 2027年度入試・予定）"
+"note": "一般選抜・共テ利用の日程と検定料は大学公式の入試案内（薬学部・看護学部、2027年度）と2027年度学生募集要項で確認・一致（Web出願手数料1,100円が別途）。総合型・推薦はマナビジョン（2027年度入試・予定）",
+"sources": []
 },
 "money": {
 "year": "2026年度",
@@ -197140,25 +197192,28 @@
 "kubun": "一般",
 "name": "一般選抜 Ⅰ〜Ⅲ期（薬学部）",
 "kyotsu": "課さない",
-"niji": "薬学科・日本漢方薬学科：数学（数I必須＋数II・A・B・Cから選択）・英語・理科（物理・化学・生物から2科目）＋調査書・薬学適性評価。薬科学科：国・数・理・英から2科目＋調査書・適性評価",
+"niji": "薬学科・日本漢方薬学科（6年制）：化学（基礎・化学）・生物（基礎・生物）・物理（基礎・物理）・数学（I・A・II・B・C）・英語（コミュ英I・II）の5科目から出願時に2科目選択＋薬学適性評価（マークシート）。薬科学科：国・数・理・英から2科目＋調査書・適性評価（マナビジョン）",
 "haiten": "",
-"note": "試験 Ⅰ期1/29〜30（福岡・東京・大阪ほか九州各地・沖縄）、Ⅱ期2/26、Ⅲ期3/15。配点の掲載なし"
+"note": "試験 Ⅰ期1/29〜30、Ⅱ期2/26、Ⅲ期3/15。配点の掲載なし。6年制の科目は大学公式で確認",
+"url": "https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/"
 },
 {
 "kubun": "一般",
 "name": "一般選抜 Ⅰ〜Ⅲ期（看護学部）",
 "kyotsu": "課さない",
-"niji": "国語・数学（I・A）・英語・生物基礎・生物から2教科＋面接",
+"niji": "英語（コミュ英I・II）必須＋生物（基礎・生物）・数学（I・A）・国語（現代の国語・言語文化、古文・漢文除く）から1科目の計2科目",
 "haiten": "",
-"note": "募集38名（看護学科）。日程は薬学部と同じ"
+"note": "募集38名（看護学科）。日程は薬学部と同じ。配点の掲載なし。面接の有無は今回の公式確認では未確認",
+"url": "https://www.daiichi-cps.ac.jp/juken/admission/nurse/"
 },
 {
 "kubun": "共テ利用",
 "name": "共通テスト利用選抜（前期・中期・後期）",
 "kyotsu": "課す",
 "niji": "課さない",
-"haiten": "",
-"note": "科目・配点は未確認。発表 2/13・3/5・3/20"
+"haiten": "薬学部：高得点2科目200点満点",
+"note": "薬学部：英語（R80・L20に換算）・数学I・A・数学II・B・C・化学・生物・物理の6科目から高得点2科目（数学のみの2科目は不可）。看護学部：英語必須＋国語（近代以降、110→100点換算）・数学I・A・数学II・B・C・化学・生物から高得点2科目の計3科目（数学のみの2科目は不可）。発表 2/13・3/5・3/20",
+"url": "https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/"
 },
 {
 "kubun": "推薦",
@@ -197202,7 +197257,7 @@
 }
 ],
 "summary": "総合型（学力型・AI学習型・面接型、年6回・単願）と公募推薦の枠が大きい。一般は年3回で科目選択型。",
-"note": "ベネッセ マナビジョンによる（大学公式の募集要項は未確認）。特待生選抜もあるが内容は未確認。配点の掲載なし。"
+"note": "一般選抜（6年制・看護）と共テ利用の科目は大学公式（入試案内・2027年度学生募集要項）で確認。推薦・総合型・薬科学科の一般はベネッセ マナビジョンによる。特待生選抜もあるが内容は未確認。配点の掲載なし。"
 },
 "scholar": {
 "year": "2027年度",
@@ -197240,6 +197295,22 @@
 "https://www.daiichi-cps.ac.jp/assets/uploads/2026/08/d1ed91269fe2f3da58636f375733c4e7.pdf"
 ],
 "d": "2026-12-04"
+},
+"schedule": {
+"u": [
+"https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/",
+"https://www.daiichi-cps.ac.jp/juken/admission/nurse/",
+"https://www.daiichi-cps.ac.jp/assets/uploads/2026/08/d1ed91269fe2f3da58636f375733c4e7.pdf"
+],
+"d": "2026-12-11"
+},
+"methods": {
+"u": [
+"https://www.daiichi-cps.ac.jp/juken/admission/pharmacy/",
+"https://www.daiichi-cps.ac.jp/juken/admission/nurse/",
+"https://www.daiichi-cps.ac.jp/assets/uploads/2026/08/d1ed91269fe2f3da58636f375733c4e7.pdf"
+],
+"d": "2026-12-11"
 }
 }
 },
@@ -304739,7 +304810,8 @@ null
 "schedule": "2026-11-17",
 "money": "2026-11-17",
 "_via": "2026-11-17",
-"research": "2026-11-23"
+"research": "2026-11-23",
+"partners": "2026-12-11"
 },
 "faculties": [
 "医学部",
@@ -304823,7 +304895,8 @@ null
 "https://aoaoi.jp/preparation/sapporo_medical/",
 "https://onikanri.singeki.com/sapporo-ika-daigaku-senmonjuku-guide/",
 "https://aoskillpass.com/nyushi/sapporo-medical-sogogata-interview-2027/",
-"https://search.keinet.ne.jp/1505/general/exam_subject"
+"https://search.keinet.ne.jp/1505/general/exam_subject",
+"https://web.sapmed.ac.jp/jp/public/exchange/03bqho00000007fs.html"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -305091,7 +305164,73 @@ null
 "看護学科：看護学概論・母性看護学概論・認知症ケアなど",
 "理学療法学科：身体適応学・義肢装具学・物理療法学など",
 "作業療法学科：日常生活適応学・作業療法治療学総論など"
+],
+"partners": {
+"asof": "",
+"total": 13,
+"kind": "大学の国際交流協定（公式「国際交流の概要」の一覧）",
+"countries": [
+{
+"c": "フィンランド",
+"n": 5,
+"u": [
+"ヘルシンキ大学",
+"トゥルク大学",
+"オウル大学",
+"タンペレ大学",
+"東フィンランド大学"
 ]
+},
+{
+"c": "中国",
+"n": 2,
+"u": [
+"中国医科大学",
+"佳木斯大学"
+]
+},
+{
+"c": "アメリカ",
+"n": 2,
+"u": [
+"マサチューセッツ州立大学",
+"カリフォルニア大学サンフランシスコ校"
+]
+},
+{
+"c": "韓国",
+"n": 2,
+"u": [
+"韓国カトリック大学",
+"高麗大学"
+]
+},
+{
+"c": "カナダ",
+"n": 1,
+"u": [
+"アルバータ大学"
+]
+},
+{
+"c": "台湾",
+"n": 1,
+"u": [
+"中国医薬大学"
+]
+}
+],
+"exchange": "アルバータ大学で語学研修（医学部・保健医療学部、毎年8月・約3週間）。中国医科大学・韓国カトリック大学・カリフォルニア大学サンフランシスコ校・台湾の中国医薬大学と臨床実習の相互派遣。",
+"note": "フィンランドはパウロ財団との協定（5大学）。総数はページの一覧から数えた値（ページに総数・基準日の記載なし）"
+},
+"_src": {
+"partners": {
+"u": [
+"https://web.sapmed.ac.jp/jp/public/exchange/03bqho00000007fs.html"
+],
+"d": "2026-12-11"
+}
+}
 },
 "東北公益文科大学": {
 "faculties": [
