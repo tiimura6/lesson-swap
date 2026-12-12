@@ -26354,6 +26354,48 @@
 "need": [
 "partners"
 ]
+},
+{
+"name": "文教大学",
+"keinet": "2158",
+"need": [
+"extra"
+]
+},
+{
+"name": "日本体育大学",
+"keinet": "2275",
+"need": [
+"extra"
+]
+},
+{
+"name": "日本保健医療大学",
+"keinet": "2129",
+"need": [
+"extra"
+]
+},
+{
+"name": "日本医療科学大学",
+"keinet": "2143",
+"need": [
+"extra"
+]
+},
+{
+"name": "日本女子体育大学",
+"keinet": "2273",
+"need": [
+"extra"
+]
+},
+{
+"name": "日本工業大学",
+"keinet": "2157",
+"need": [
+"extra"
+]
 }
 ],
 "failed": [],
@@ -26755,7 +26797,9 @@
 "拓殖大学": 2,
 "愛国学園大学": 2,
 "敬愛大学": 2,
-"文化学園大学": 1
+"文化学園大学": 1,
+"文星芸術大学": 1,
+"日本文化大学": 1
 },
 "enrich": [
 {
@@ -34700,17 +34744,9 @@
 ]
 },
 {
-"name": "文教大学",
-"keinet": "2158",
-"need": [
-"extra"
-]
-},
-{
 "name": "文星芸術大学",
 "keinet": "2127",
 "need": [
-"extra",
 "partners"
 ]
 },
@@ -34718,7 +34754,6 @@
 "name": "日本体育大学",
 "keinet": "2275",
 "need": [
-"extra",
 "partners"
 ]
 },
@@ -34726,7 +34761,6 @@
 "name": "日本保健医療大学",
 "keinet": "2129",
 "need": [
-"extra",
 "partners"
 ]
 },
@@ -34734,7 +34768,6 @@
 "name": "日本医療科学大学",
 "keinet": "2143",
 "need": [
-"extra",
 "partners"
 ]
 },
@@ -34742,7 +34775,6 @@
 "name": "日本女子体育大学",
 "keinet": "2273",
 "need": [
-"extra",
 "partners"
 ]
 },
@@ -34750,7 +34782,6 @@
 "name": "日本工業大学",
 "keinet": "2157",
 "need": [
-"extra",
 "partners"
 ]
 },
@@ -34758,7 +34789,6 @@
 "name": "日本文化大学",
 "keinet": "2277",
 "need": [
-"extra",
 "partners"
 ]
 },
@@ -35822,6 +35852,26 @@
 ],
 "note": "マナビジョンにも就職先の記載なし（2026-11-15）",
 "fails": 1
+},
+{
+"name": "文星芸術大学",
+"keinet": "2127",
+"need": [
+"extra"
+],
+"fails": 1,
+"last_fail": "2026-12-12",
+"note": "2026-12-12 Kei-Net のボーダーページ（border_rate）が検索で見つからず（exam_subject・exam_result のみ）。学部別難易度は未取得"
+},
+{
+"name": "日本文化大学",
+"keinet": "2277",
+"need": [
+"extra"
+],
+"fails": 1,
+"last_fail": "2026-12-12",
+"note": "2026-12-12 Kei-Net のボーダーページ（border_rate）が検索で見つからず（exam_subject のみ）。学部別難易度は未取得"
 },
 {
 "name": "島根大学",
