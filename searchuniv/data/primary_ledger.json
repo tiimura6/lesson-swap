@@ -1287,12 +1287,13 @@
     "admission": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/shuyo.html",
     "yoko": "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf",
     "result": "",
-    "sougou": "https://www.nanzan-u.ac.jp/admission/sougougata/shikaku.html"
+    "sougou": "https://www.nanzan-u.ac.jp/admission/sougougata/shikaku.html",
+    "kyotsu": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/2027/kyotsu_5.pdf"
    },
    "wait": {
     "ratios": "入試結果ページは公式サイトで見つからず（成績開示は2027/4/1〜5/7）"
    },
-   "fails": 1
+   "fails": 2
   },
   {
    "name": "西南学院大学",
@@ -1322,7 +1323,8 @@
     "admission": "https://admission.seijo.ac.jp/",
     "yoko": "https://admission.seijo.ac.jp/application/files/2217/9392/4062/2027_ippan_boshuyoko.pdf",
     "result": ""
-   }
+   },
+   "fails": 1
   },
   {
    "name": "明治学院大学",
