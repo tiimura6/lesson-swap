@@ -1,0 +1,201 @@
+[
+ {
+  "name": "南山大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "一般入試（文系3教科型・2教科型／理工学部）",
+      "fee": 35000,
+      "apply": "1/7〜1/21",
+      "exam": "文系：2/9〜2/12自由選択・理工：2/10のみ",
+      "result": "2/20",
+      "proc": "甲・乙1次 2/22〜3/1、乙2次 3/12〜3/18",
+      "url": "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf",
+      "note": "検定料は試験日ごとに35,000円（別に手数料1,100円）"
+     },
+     {
+      "kubun": "一般",
+      "name": "全学統一入試（個別学力試験型／共通テスト併用型）",
+      "fee": 25000,
+      "apply": "1/7〜1/21",
+      "exam": "2/6［名古屋］・2/7［全国14都市］",
+      "result": "2/20",
+      "proc": "甲・乙1次 2/22〜3/1、乙2次 3/12〜3/18",
+      "note": "検定料：同一試験日の2出願目以降1出願15,000円（別に手数料1,100円）",
+      "url": "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト利用入試（前期3教科型・前期5教科型・6教科型）",
+      "fee": 20000,
+      "apply": "1/7〜1/28",
+      "exam": "1/16・17日（共テ）",
+      "result": "2/20",
+      "proc": "甲・乙1次 2/22〜3/1、乙2次 3/12〜3/18",
+      "note": "検定料：2出願目以降1出願10,000円",
+      "url": "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト利用入試（後期）",
+      "fee": 20000,
+      "apply": "2/22〜3/1",
+      "exam": "1/16・17日（共テ）",
+      "result": "3/11",
+      "proc": "3/12〜3/18",
+      "url": "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（長期留学経験者対象）",
+      "fee": 35000,
+      "apply": "2026/10/1〜11/6（Web登録。書類は11/2〜11/6消印有効）",
+      "exam": "11/28",
+      "result": "12/4",
+      "proc": "12/7〜12/14（消印有効）",
+      "note": "高校在学中に1学年（10か月程度）以上留学した者が対象。専願",
+      "url": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027gakkou_suisen.pdf"
+     }
+    ],
+    "note": "2026-12-12 大学公式の2027年度入学試験要項で出願期間・試験日・合格発表日・入学手続期間・検定料を確認（入学手続は甲方式＝一括、乙方式＝分割）"
+   },
+   "methods_add": {
+    "list": [
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（長期留学経験者対象）",
+      "content": "書類・小論文・面接（経営学科は小論文なし。面接は学科により個人またはグループ）",
+      "req": "2027年3月卒業見込みで、高校在学中に継続して1学年（10か月程度）以上留学した者。学科ごとに成績基準（例：経営 全体の評定4.2以上、心理人間 上位20％以内、キリスト教・日本文化 上位25％以内、人類文化・英米・法律・国際教養などは基準なし）と英語資格・検定試験の基準スコアあり。専願・高校1校あたりの推薦人数に上限",
+      "kyotsu": "課さない",
+      "note": "出願 2026/10/1〜11/6・審査 11/28・発表 12/4・検定料35,000円",
+      "url": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027gakkou_suisen.pdf"
+     }
+    ],
+    "note": "学校推薦型（長期留学経験者対象）は大学公式の2027年度選抜要項で確認（2026-12-12）。公募・指定校の推薦は未確認。全学統一入試（共通テスト併用型）は文系選択・理系選択があり、英語資格・検定試験の基準スコアを満たすと個別・共テの外国語を満点とみなす（公式PDFで確認。配点は未照合）。"
+   },
+   "_src": {
+    "schedule": [
+     "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf",
+     "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027gakkou_suisen.pdf"
+    ],
+    "methods": [
+     "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027gakkou_suisen.pdf",
+     "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/2027/zengaku_kyotsu.pdf"
+    ]
+   }
+  },
+  "sources": [
+   "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027gakkou_suisen.pdf",
+   "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/2027/zengaku_kyotsu.pdf"
+  ]
+ },
+ {
+  "name": "文星芸術大学",
+  "info": {
+   "fdiff": {
+    "year": "2027年度入試用（ベネッセ：2026年度第3回ベネッセ・駿台共通テスト模試・11月）",
+    "rows": [
+     {
+      "f": "美術学部",
+      "d": "美術学科",
+      "m": "1期",
+      "hen": "",
+      "kt": "",
+      "bn": "42"
+     },
+     {
+      "f": "美術学部",
+      "d": "美術学科",
+      "m": "共テ利用（前期）",
+      "hen": "",
+      "kt": "",
+      "bn": "46"
+     }
+    ],
+    "note": "河合塾の学部別ボーダーは Kei-Net で確認できず、ベネッセ マナビジョンの偏差値（B判定値）のみ。ベネッセの共テ得点率は共・前期57%。"
+   },
+   "sources": [
+    "https://manabi.benesse.ne.jp/daigaku/school/3126/hensachi/"
+   ]
+  }
+ },
+ {
+  "name": "水産大学校",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（A・B・C各区分）",
+      "apply": "2026/10/16〜10/27（必着）",
+      "exam": "11/14",
+      "result": "12/4",
+      "proc": "12/17（必着）",
+      "fee": "30,000円",
+      "note": "5学科共通。下関試験場。帰国子女特別入試も同日程",
+      "url": "https://www.fish-u.ac.jp/nyugaku/nyuushi/files/R9_bosyuuyoukou_honbun.pdf"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般選抜",
+      "apply": "2027/1/8〜1/22（消印有効）",
+      "exam": "2/11",
+      "result": "2/26",
+      "proc": "3/2〜3/23（消印有効）",
+      "fee": "30,000円",
+      "note": "5学科共通",
+      "url": "https://www.fish-u.ac.jp/nyugaku/nyuushi/files/R9_bosyuuyoukou_honbun.pdf"
+     }
+    ],
+    "note": "2026-11-17 大学校公式の令和9年度学生募集要項で確認（検定料・手続期間を追加）。 2026-12-12 マナビジョン（2027年度入試情報）で一般選抜（出願1/8〜1/22・試験2/11・発表2/26・手続締切3/23）と推薦（出願10/16〜10/27・試験11/14・発表12/4）に変更がないことを確認。"
+   },
+   "methods_replace": {
+    "year": "2027年度入試",
+    "list": [
+     {
+      "kubun": "一般",
+      "name": "一般選抜",
+      "kyotsu": "課さない（独自試験のみ）",
+      "niji": "英語・数学＋理科1（生物生産・水産流通経営は国語または理科）",
+      "haiten": "個別のみ（360点）",
+      "note": "試験は山口・東京・大阪・福岡（2/11）"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型（B区分：学力型）",
+      "content": "数学・英語・面接・書類（学科により小論文）",
+      "req": "",
+      "kyotsu": "課さない（記載なし）",
+      "note": "全学科"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型（A区分：専門学科型）",
+      "content": "小論文・面接・書類（学科により小テスト）",
+      "req": "水産系学科は評定4.3、工業系・商業系学科は3.8",
+      "kyotsu": "課さない（記載なし）",
+      "note": "海洋機械工・海洋生産管理・食品科学・水産流通経営"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型（C区分）",
+      "content": "小論文・面接・書類",
+      "req": "評定3.0以上",
+      "kyotsu": "課さない（記載なし）",
+      "note": "食品科学・生物生産・水産流通経営"
+     }
+    ],
+    "summary": "共通テストは使わず一般は英・数・理（国）の独自試験。推薦は学力型と専門学科型など複数区分。",
+    "note": "総合型選抜は確認できず（パスナビの推薦ページ本文に記載なし）。学校推薦型は全区分専願、出願10/16〜10/27・選考11/14・発表12/4。文部科学省方針（面接必須）により実施内容の変更可能性ありとパスナビに記載（2026-12-08 パスナビで推薦の区分・評定基準を再確認） 2026-12-12 パスナビ推薦ページ・マナビジョンで推薦の区分（A-Ⅰ・A-Ⅱ・B-Ⅰ・B-Ⅱ・C）・評定基準・一般選抜の科目（個別360点）を再確認（変更なし）。"
+   },
+   "sources": [
+    "https://manabi.benesse.ne.jp/daigaku/school/4816/nyushi/00/",
+    "https://passnavi.obunsha.co.jp/univ/5360/suisen/"
+   ]
+  }
+ }
+]

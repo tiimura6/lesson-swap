@@ -87094,7 +87094,9 @@
 "https://search.keinet.ne.jp/2460/general/exam_result",
 "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf",
 "https://office.nanzan-u.ac.jp/student-services/item/2027Freinademetz_youkou.pdf",
-"https://office.nanzan-u.ac.jp/student-services/fees-and-scholarships/item/kyufu_entry2026.pdf"
+"https://office.nanzan-u.ac.jp/student-services/fees-and-scholarships/item/kyufu_entry2026.pdf",
+"https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027gakkou_suisen.pdf",
+"https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/2027/zengaku_kyotsu.pdf"
 ],
 "licenses": [
 "教員免許（中・高 英語・独仏中西語・国語・社会・宗教ほか）",
@@ -87158,6 +87160,15 @@
 "note": "後期は3教科型と同配点"
 },
 {
+"kubun": "推薦",
+"name": "学校推薦型選抜（長期留学経験者対象）",
+"content": "書類・小論文・面接（経営学科は小論文なし。面接は学科により個人またはグループ）",
+"req": "2027年3月卒業見込みで、高校在学中に継続して1学年（10か月程度）以上留学した者。学科ごとに成績基準（例：経営 全体の評定4.2以上、心理人間 上位20％以内、キリスト教・日本文化 上位25％以内、人類文化・英米・法律・国際教養などは基準なし）と英語資格・検定試験の基準スコアあり。専願・高校1校あたりの推薦人数に上限",
+"kyotsu": "課さない",
+"note": "出願 2026/10/1〜11/6・審査 11/28・発表 12/4・検定料35,000円",
+"url": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027gakkou_suisen.pdf"
+},
+{
 "kubun": "総合型",
 "name": "資格・検定試験活用型",
 "content": "書類・小論文・面接",
@@ -87175,7 +87186,7 @@
 }
 ],
 "summary": "一般は共テ不要の3教科型・全学統一個別型と、全学統一の共テ併用型、共テ利用（前期・後期）。総合型は英語資格型とプレゼン・講義型。",
-"note": "学校推薦型（公募・指定校）はKei-Netに掲載がなく未確認。"
+"note": "学校推薦型（長期留学経験者対象）は大学公式の2027年度選抜要項で確認（2026-12-12）。公募・指定校の推薦は未確認。全学統一入試（共通テスト併用型）は文系選択・理系選択があり、英語資格・検定試験の基準スコアを満たすと個別・共テの外国語を満点とみなす（公式PDFで確認。配点は未照合）。"
 },
 "departments": [
 {
@@ -87247,7 +87258,7 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-12-11",
+"schedule": "2026-12-12",
 "money": "2026-12-11",
 "departments": "2026-11-06",
 "ratios": "2026-12-10",
@@ -87257,7 +87268,7 @@
 "eng": "2026-12-11",
 "scholar": "2026-12-11",
 "oc": "2026-11-27",
-"methods": "2026-11-28",
+"methods": "2026-12-12",
 "subjects": "2026-11-29"
 },
 "fdiff": {
@@ -87437,6 +87448,17 @@
 "result": "3/11",
 "proc": "3/12〜3/18",
 "url": "https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（長期留学経験者対象）",
+"fee": 35000,
+"apply": "2026/10/1〜11/6（Web登録。書類は11/2〜11/6消印有効）",
+"exam": "11/28",
+"result": "12/4",
+"proc": "12/7〜12/14（消印有効）",
+"note": "高校在学中に1学年（10か月程度）以上留学した者が対象。専願",
+"url": "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027gakkou_suisen.pdf"
 }
 ],
 "note": "2026-12-12 大学公式の2027年度入学試験要項で出願期間・試験日・合格発表日・入学手続期間・検定料を確認（入学手続は甲方式＝一括、乙方式＝分割）"
@@ -87846,9 +87868,11 @@
 },
 "methods": {
 "u": [
+"https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027gakkou_suisen.pdf",
+"https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/2027/zengaku_kyotsu.pdf",
 "https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/2027/zengaku_kobetsu.pdf"
 ],
-"d": "2026-11-28"
+"d": "2026-12-12"
 },
 "subjects": {
 "u": [
@@ -87858,12 +87882,6 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3546/nyushi/hoshiki/kyotsu-test/"
 ],
 "d": "2026-11-29"
-},
-"schedule": {
-"u": [
-"https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf"
-],
-"d": "2026-12-11"
 },
 "money": {
 "u": [
@@ -87883,6 +87901,13 @@
 "https://office.nanzan-u.ac.jp/student-services/item/2027Freinademetz_youkou.pdf"
 ],
 "d": "2026-12-11"
+},
+"schedule": {
+"u": [
+"https://www.nanzan-u.ac.jp/admission/shiryo/pdf/2027_nyushi-yoko.pdf",
+"https://www.nanzan-u.ac.jp/admission/nyushi/shubetsu/pdf/download_2027/2027gakkou_suisen.pdf"
+],
+"d": "2026-12-12"
 }
 },
 "subjects": {
@@ -131097,7 +131122,8 @@
 "https://www.fish-u.ac.jp/nyugaku/nyuushi/files/R9_boshuyoukou_digest.pdf",
 "https://www.fish-u.ac.jp/nyugaku/open_campus/open.html",
 "https://search.keinet.ne.jp/5030/general/border_rate",
-"https://www.fish-u.ac.jp/new/news00187.html"
+"https://www.fish-u.ac.jp/new/news00187.html",
+"https://manabi.benesse.ne.jp/daigaku/school/4816/nyushi/00/"
 ],
 "methods": {
 "year": "2027年度入試",
@@ -131136,7 +131162,7 @@
 }
 ],
 "summary": "共通テストは使わず一般は英・数・理（国）の独自試験。推薦は学力型と専門学科型など複数区分。",
-"note": "総合型選抜は確認できず（パスナビの推薦ページ本文に記載なし）。学校推薦型は全区分専願、出願10/16〜10/27・選考11/14・発表12/4。文部科学省方針（面接必須）により実施内容の変更可能性ありとパスナビに記載（2026-12-08 パスナビで推薦の区分・評定基準を再確認）"
+"note": "総合型選抜は確認できず（パスナビの推薦ページ本文に記載なし）。学校推薦型は全区分専願、出願10/16〜10/27・選考11/14・発表12/4。文部科学省方針（面接必須）により実施内容の変更可能性ありとパスナビに記載（2026-12-08 パスナビで推薦の区分・評定基準を再確認） 2026-12-12 パスナビ推薦ページ・マナビジョンで推薦の区分（A-Ⅰ・A-Ⅱ・B-Ⅰ・B-Ⅱ・C）・評定基準・一般選抜の科目（個別360点）を再確認（変更なし）。"
 },
 "departments": [
 {
@@ -131152,7 +131178,7 @@
 ],
 "_checked": {
 "departments": "2026-11-06",
-"schedule": "2026-11-17",
+"schedule": "2026-12-12",
 "money": "2026-11-08",
 "licenses": "2026-11-15",
 "careers": "2026-11-15",
@@ -131161,7 +131187,7 @@
 "oc": "2026-11-25",
 "_via": "2026-11-25",
 "scholar": "2026-11-28",
-"methods": "2026-12-08"
+"methods": "2026-12-12"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -131189,7 +131215,7 @@
 "url": "https://www.fish-u.ac.jp/nyugaku/nyuushi/files/R9_bosyuuyoukou_honbun.pdf"
 }
 ],
-"note": "2026-11-17 大学校公式の令和9年度学生募集要項で確認（検定料・手続期間を追加）。"
+"note": "2026-11-17 大学校公式の令和9年度学生募集要項で確認（検定料・手続期間を追加）。 2026-12-12 マナビジョン（2027年度入試情報）で一般選抜（出願1/8〜1/22・試験2/11・発表2/26・手続締切3/23）と推薦（出願10/16〜10/27・試験11/14・発表12/4）に変更がないことを確認。"
 },
 "money": {
 "year": "2025年度（令和7年度入学者、最新の掲載）",
@@ -370014,7 +370040,8 @@ null
 "careers": "2026-11-25",
 "kyotsu": "2026-11-25",
 "methods": "2026-11-26",
-"_via": "2026-11-26"
+"_via": "2026-11-26",
+"fdiff": "2026-12-12"
 },
 "faculties": [
 "美術学部"
@@ -370075,7 +370102,8 @@ null
 "https://geidai.bunsei.ac.jp/exam/exam-general/",
 "https://geidai.bunsei.ac.jp/exam/quota-schedule/",
 "https://geidai.bunsei.ac.jp/exam/tuition/",
-"https://passnavi.obunsha.co.jp/univ/1935/difficulty/"
+"https://passnavi.obunsha.co.jp/univ/1935/difficulty/",
+"https://manabi.benesse.ne.jp/daigaku/school/3126/hensachi/"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -370221,7 +370249,29 @@ null
 }
 ]
 },
-"_via": "external-ai"
+"_via": "external-ai",
+"fdiff": {
+"year": "2027年度入試用（ベネッセ：2026年度第3回ベネッセ・駿台共通テスト模試・11月）",
+"rows": [
+{
+"f": "美術学部",
+"d": "美術学科",
+"m": "1期",
+"hen": "",
+"kt": "",
+"bn": "42"
+},
+{
+"f": "美術学部",
+"d": "美術学科",
+"m": "共テ利用（前期）",
+"hen": "",
+"kt": "",
+"bn": "46"
+}
+],
+"note": "河合塾の学部別ボーダーは Kei-Net で確認できず、ベネッセ マナビジョンの偏差値（B判定値）のみ。ベネッセの共テ得点率は共・前期57%。"
+}
 },
 "日本体育大学": {
 "difficulty": {
