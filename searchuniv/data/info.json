@@ -91318,7 +91318,9 @@
 "https://admission.seijo.ac.jp/admission/ippan/type_s",
 "https://admission.seijo.ac.jp/admission/ippan/2027topics",
 "https://admission.seijo.ac.jp/application/files/2217/9392/4062/2027_ippan_boshuyoko.pdf",
-"https://admission.seijo.ac.jp/admission/fee"
+"https://admission.seijo.ac.jp/admission/fee",
+"https://www.seijo.ac.jp/about/outline/data/tuition/",
+"https://admission.seijo.ac.jp/aboutus/academic_fee/scholarship"
 ],
 "licenses": [
 "教員免許（中・高 国語・英語・社会・独仏語）",
@@ -91524,7 +91526,7 @@
 "_checked": {
 "fdiff": "2026-11-06",
 "schedule": "2026-12-12",
-"money": "2026-11-07",
+"money": "2026-12-12",
 "departments": "2026-11-06",
 "ratios": "2026-11-30",
 "qtrend": "2026-11-07",
@@ -91599,56 +91601,56 @@
 "note": "2026-11-17 Kei-Netの大学からのお知らせ（2027年度一般選抜）とマナビジョンで合格発表2/15・手続締切2/24（N方式3/11）が一致したため、合格発表・手続の日付を修正。 2026-11-30 Kei-Netの大学からのお知らせで出願・試験・発表・手続の日付を再確認（変更なし）。 2026-12-12 大学公式（2027年度一般選抜学生募集要項・検定料ページ）で検定料 S方式30,000円・A方式35,000円・B方式15,000円、B方式後期の出願2/15〜2/25、B方式の共テ1/16・17を確認（変更なし）。併願割引あり。"
 },
 "money": {
-"year": "2025年度",
-"total4": 3400000,
-"total4_note": "全学部共通：入学金＋初年度授業料×4（施設/教育充実費・実習費・諸会費含まず）",
+"year": "2026年度",
+"total4": 3600000,
+"total4_note": "全学部共通：入学金＋授業料×4（施設費・教育充実費・学習図書整備費・諸会費含まず）",
 "admission": 200000,
-"annual": 800000,
-"note": "全学部授業料800,000円、施設/教育充実費320,000円。初年度合計：文芸1,342,500円、社会イノベーション1,343,500円、法1,344,500円、経済1,345,500円（諸会費含む）。2025年度入学者の額。 学部別内訳：Kei-Net 2025年度入学者用（2026年度以降の額は未掲載）。",
+"annual": 850000,
+"note": "2026年度入学生の額（大学公式「入学検定料・学費」・成城ブリッジ「学費・特待生制度・奨学金」。2027年度の額は決まり次第掲載と公式に記載）。全学部 授業料850,000円・施設費280,000円・教育充実費70,000円・学習図書整備費10,000円（初年度校納金1,410,000円）。初年度納付金総額：経済1,425,500円、文芸1,422,500円、法1,424,500円、社会イノベーション1,423,500円（諸会費含む）。入学金は第1次、その他は第2次の入学手続で納入。",
 "rows": [
+{
+"f": "経済学部",
+"admission": 200000,
+"tuition": 850000,
+"facility": 350000,
+"practical": null,
+"other": 25500,
+"first_year": 1425500,
+"four_year": null,
+"note": "施設費280,000円＋教育充実費70,000円。その他は学習図書整備費10,000円＋諸会費（学会費3,000円・父母の会費5,500円・学友会入会金2,000円・学友会費5,000円）。別に同窓会費40,000円"
+},
 {
 "f": "文芸学部",
 "admission": 200000,
-"tuition": 800000,
-"facility": 320000,
+"tuition": 850000,
+"facility": 350000,
 "practical": null,
 "other": 22500,
-"first_year": 1342500,
+"first_year": 1422500,
 "four_year": null,
-"note": "その他は諸会費12,500円＋学習図書整備費10,000円"
+"note": "施設費280,000円＋教育充実費70,000円。その他は学習図書整備費10,000円＋諸会費（父母の会費5,500円・学友会入会金2,000円・学友会費5,000円）。別に同窓会費40,000円"
+},
+{
+"f": "法学部",
+"admission": 200000,
+"tuition": 850000,
+"facility": 350000,
+"practical": null,
+"other": 24500,
+"first_year": 1424500,
+"four_year": null,
+"note": "施設費280,000円＋教育充実費70,000円。その他は学習図書整備費10,000円＋諸会費（学会費2,000円・父母の会費5,500円・学友会入会金2,000円・学友会費5,000円）。別に同窓会費40,000円"
 },
 {
 "f": "社会イノベーション学部",
 "admission": 200000,
-"tuition": 800000,
-"facility": 320000,
+"tuition": 850000,
+"facility": 350000,
 "practical": null,
 "other": 23500,
-"first_year": 1343500,
+"first_year": 1423500,
 "four_year": null,
-"note": "その他は諸会費13,500円＋学習図書整備費10,000円"
-},
-{
-"f": "法学部（法律学科）",
-"admission": 200000,
-"tuition": 800000,
-"facility": 320000,
-"practical": null,
-"other": 24500,
-"first_year": 1344500,
-"four_year": null,
-"note": "その他は諸会費14,500円＋学習図書整備費10,000円"
-},
-{
-"f": "経済学部",
-"admission": 200000,
-"tuition": 800000,
-"facility": 320000,
-"practical": null,
-"other": 25500,
-"first_year": 1345500,
-"four_year": null,
-"note": "その他は諸会費15,500円＋学習図書整備費10,000円"
+"note": "施設費280,000円＋教育充実費70,000円。その他は学習図書整備費10,000円＋諸会費（学会費1,000円・父母の会費5,500円・学友会入会金2,000円・学友会費5,000円）。別に同窓会費40,000円"
 }
 ]
 },
@@ -91988,6 +91990,13 @@
 "u": [
 "https://admission.seijo.ac.jp/application/files/2217/9392/4062/2027_ippan_boshuyoko.pdf",
 "https://admission.seijo.ac.jp/admission/fee"
+],
+"d": "2026-12-12"
+},
+"money": {
+"u": [
+"https://www.seijo.ac.jp/about/outline/data/tuition/",
+"https://admission.seijo.ac.jp/aboutus/academic_fee/scholarship"
 ],
 "d": "2026-12-12"
 }
@@ -92475,7 +92484,8 @@
 "https://www.meijigakuin.ac.jp/admission/event/one-day-campus/",
 "https://manabi.benesse.ne.jp/daigaku/school/3319/nyushi/bairitsu/",
 "https://www.meijigakuin.ac.jp/admission/information/general/",
-"https://www.meijigakuin.ac.jp/admission/information/center/"
+"https://www.meijigakuin.ac.jp/admission/information/center/",
+"https://www.meijigakuin.ac.jp/accounting/"
 ],
 "licenses": [
 "教員免許（幼・小・中・高・特別支援）",
@@ -92728,7 +92738,7 @@
 "_checked": {
 "fdiff": "2026-11-06",
 "schedule": "2026-12-12",
-"money": "2026-11-07",
+"money": "2026-12-12",
 "departments": "2026-11-06",
 "ratios": "2026-12-10",
 "qtrend": "2026-11-07",
@@ -92801,7 +92811,7 @@
 "total4_note": "法（法律）・経済・社会学部等：入学金＋初年度授業料×4（施設設備費・実習費・諸会費含まず）",
 "admission": 200000,
 "annual": 866000,
-"note": "施設設備費238,500円（主な文系学科）。初年度合計：法（法律）1,346,590円、経済（経済・経営）1,357,410円、社会1,335,090円、心理（心理）1,405,590円、情報数理1,667,590円（授業料1,020,000円）。",
+"note": "施設設備費238,500円（主な文系学科）。初年度合計：法（法律）1,346,590円、経済（経済・経営）1,357,410円、社会1,335,090円、心理（心理）1,405,590円、情報数理1,667,590円（授業料1,020,000円）。 授業料・施設設備費・実験実習料・年間合計額は大学公式「2027年度入学試験要項」p.59（学納金等（2027年度予定））で確認（2026-12-12）。行の「その他」は合計からの差で、内訳は公式の一覧PDFで未照合。4年次に学友会費（終身会費）40,000円を代理徴収。",
 "rows": [
 {
 "f": "文学部（英文学科）",
@@ -93232,6 +93242,13 @@
 "https://www.meijigakuin.ac.jp/admission/information/general_a/",
 "https://www.meijigakuin.ac.jp/admission/information/general_b/",
 "https://www.meijigakuin.ac.jp/admission/information/center/"
+],
+"d": "2026-12-12"
+},
+"money": {
+"u": [
+"https://www.meijigakuin.ac.jp/admission/guidelines/guide_ippan/pageindices/index59.html",
+"https://www.meijigakuin.ac.jp/accounting/"
 ],
 "d": "2026-12-12"
 }
@@ -387836,7 +387853,8 @@ null
 "licenses": "2026-11-25",
 "methods": "2026-11-25",
 "oc": "2026-11-25",
-"_via": "2026-11-25"
+"_via": "2026-11-25",
+"fdiff": "2026-12-12"
 },
 "departments": [
 {
@@ -387913,7 +387931,8 @@ null
 "https://www.tuts.ac.jp/wordpress/wp-content/uploads/2024/05/学校案内2024.pdf",
 "https://www.tuts.ac.jp/news/news-20260527-3/",
 "https://www.tuts.ac.jp/admission/events/opencampus/",
-"https://passnavi.obunsha.co.jp/univ/2830/difficulty/"
+"https://passnavi.obunsha.co.jp/univ/2830/difficulty/",
+"https://manabi.benesse.ne.jp/daigaku/school/3289/hensachi/"
 ],
 "licenses": [
 "中学校教諭一種免許状（宗教）",
@@ -387962,7 +387981,29 @@ null
 ],
 "url": "https://www.tuts.ac.jp/admission/events/opencampus/"
 },
-"_via": "external-ai"
+"_via": "external-ai",
+"fdiff": {
+"year": "2026年度入試用",
+"rows": [
+{
+"f": "神学部",
+"d": "神学科",
+"m": "2月",
+"hen": "",
+"kt": "",
+"bn": "40"
+},
+{
+"f": "神学部",
+"d": "神学科",
+"m": "3月",
+"hen": "",
+"kt": "",
+"bn": "41"
+}
+],
+"note": "ベネッセ マナビジョン（進研模試のB判定値＝合格可能性60%以上80%未満）。河合塾のボーダーは掲載なし。共テ得点率の掲載なし"
+}
 },
 "東京福祉大学": {
 "difficulty": {

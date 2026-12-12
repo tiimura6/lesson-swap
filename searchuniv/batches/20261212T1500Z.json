@@ -1,0 +1,268 @@
+[
+ {
+  "name": "成城大学",
+  "info": {
+   "money_replace": {
+    "year": "2026年度",
+    "total4": 3600000,
+    "total4_note": "全学部共通：入学金＋授業料×4（施設費・教育充実費・学習図書整備費・諸会費含まず）",
+    "admission": 200000,
+    "annual": 850000,
+    "note": "2026年度入学生の額（大学公式「入学検定料・学費」・成城ブリッジ「学費・特待生制度・奨学金」。2027年度の額は決まり次第掲載と公式に記載）。全学部 授業料850,000円・施設費280,000円・教育充実費70,000円・学習図書整備費10,000円（初年度校納金1,410,000円）。初年度納付金総額：経済1,425,500円、文芸1,422,500円、法1,424,500円、社会イノベーション1,423,500円（諸会費含む）。入学金は第1次、その他は第2次の入学手続で納入。",
+    "rows": [
+     {
+      "f": "経済学部",
+      "admission": 200000,
+      "tuition": 850000,
+      "facility": 350000,
+      "practical": null,
+      "other": 25500,
+      "first_year": 1425500,
+      "four_year": null,
+      "note": "施設費280,000円＋教育充実費70,000円。その他は学習図書整備費10,000円＋諸会費（学会費3,000円・父母の会費5,500円・学友会入会金2,000円・学友会費5,000円）。別に同窓会費40,000円"
+     },
+     {
+      "f": "文芸学部",
+      "admission": 200000,
+      "tuition": 850000,
+      "facility": 350000,
+      "practical": null,
+      "other": 22500,
+      "first_year": 1422500,
+      "four_year": null,
+      "note": "施設費280,000円＋教育充実費70,000円。その他は学習図書整備費10,000円＋諸会費（父母の会費5,500円・学友会入会金2,000円・学友会費5,000円）。別に同窓会費40,000円"
+     },
+     {
+      "f": "法学部",
+      "admission": 200000,
+      "tuition": 850000,
+      "facility": 350000,
+      "practical": null,
+      "other": 24500,
+      "first_year": 1424500,
+      "four_year": null,
+      "note": "施設費280,000円＋教育充実費70,000円。その他は学習図書整備費10,000円＋諸会費（学会費2,000円・父母の会費5,500円・学友会入会金2,000円・学友会費5,000円）。別に同窓会費40,000円"
+     },
+     {
+      "f": "社会イノベーション学部",
+      "admission": 200000,
+      "tuition": 850000,
+      "facility": 350000,
+      "practical": null,
+      "other": 23500,
+      "first_year": 1423500,
+      "four_year": null,
+      "note": "施設費280,000円＋教育充実費70,000円。その他は学習図書整備費10,000円＋諸会費（学会費1,000円・父母の会費5,500円・学友会入会金2,000円・学友会費5,000円）。別に同窓会費40,000円"
+     }
+    ]
+   },
+   "_src": {
+    "money": [
+     "https://www.seijo.ac.jp/about/outline/data/tuition/",
+     "https://admission.seijo.ac.jp/aboutus/academic_fee/scholarship"
+    ]
+   },
+   "sources": [
+    "https://www.seijo.ac.jp/about/outline/data/tuition/",
+    "https://admission.seijo.ac.jp/aboutus/academic_fee/scholarship"
+   ]
+  }
+ },
+ {
+  "name": "明治学院大学",
+  "info": {
+   "money_replace": {
+    "year": "2027年度（予定）",
+    "total4": 3664000,
+    "total4_note": "法（法律）・経済・社会学部等：入学金＋初年度授業料×4（施設設備費・実習費・諸会費含まず）",
+    "admission": 200000,
+    "annual": 866000,
+    "note": "施設設備費238,500円（主な文系学科）。初年度合計：法（法律）1,346,590円、経済（経済・経営）1,357,410円、社会1,335,090円、心理（心理）1,405,590円、情報数理1,667,590円（授業料1,020,000円）。 授業料・施設設備費・実験実習料・年間合計額は大学公式「2027年度入学試験要項」p.59（学納金等（2027年度予定））で確認（2026-12-12）。行の「その他」は合計からの差で、内訳は公式の一覧PDFで未照合。4年次に学友会費（終身会費）40,000円を代理徴収。",
+    "rows": [
+     {
+      "f": "文学部（英文学科）",
+      "admission": 200000,
+      "tuition": 866000,
+      "facility": 195000,
+      "practical": 0,
+      "other": 80890,
+      "first_year": 1341890,
+      "four_year": null,
+      "note": "施設費175,000円＋設備費20,000円"
+     },
+     {
+      "f": "文学部（フランス文学科）",
+      "admission": 200000,
+      "tuition": 866000,
+      "facility": 195000,
+      "practical": 0,
+      "other": 72790,
+      "first_year": 1333790,
+      "four_year": null
+     },
+     {
+      "f": "文学部（芸術学科）",
+      "admission": 200000,
+      "tuition": 932000,
+      "facility": 195000,
+      "practical": 0,
+      "other": 92590,
+      "first_year": 1419590,
+      "four_year": null
+     },
+     {
+      "f": "経済学部（経済学科・経営学科）",
+      "admission": 200000,
+      "tuition": 866000,
+      "facility": 195000,
+      "practical": 30000,
+      "other": 66410,
+      "first_year": 1357410,
+      "four_year": null
+     },
+     {
+      "f": "経済学部（国際経営学科）",
+      "admission": 200000,
+      "tuition": 866000,
+      "facility": 195000,
+      "practical": 250000,
+      "other": 66410,
+      "first_year": 1577410,
+      "four_year": null,
+      "note": "実験実習料に1年次カリキュラム留学費用積立金200,000円を含む"
+     },
+     {
+      "f": "社会学部（社会学科・社会福祉学科）",
+      "admission": 200000,
+      "tuition": 866000,
+      "facility": 195000,
+      "practical": 0,
+      "other": 74090,
+      "first_year": 1335090,
+      "four_year": null
+     },
+     {
+      "f": "法学部（法律学科・消費情報環境法学科）",
+      "admission": 200000,
+      "tuition": 866000,
+      "facility": 195000,
+      "practical": 0,
+      "other": 85590,
+      "first_year": 1346590,
+      "four_year": null
+     },
+     {
+      "f": "法学部（政治学科）",
+      "admission": 200000,
+      "tuition": 866000,
+      "facility": 195000,
+      "practical": 0,
+      "other": 76590,
+      "first_year": 1337590,
+      "four_year": null
+     },
+     {
+      "f": "法学部（グローバル法学科）",
+      "admission": 200000,
+      "tuition": 866000,
+      "facility": 195000,
+      "practical": 233000,
+      "other": 71400,
+      "first_year": 1565400,
+      "four_year": null,
+      "note": "実験実習料に1年次カリキュラム留学費用積立金200,000円を含む"
+     },
+     {
+      "f": "国際学部（国際学科）",
+      "admission": 200000,
+      "tuition": 916000,
+      "facility": 195000,
+      "practical": 0,
+      "other": 69400,
+      "first_year": 1380400,
+      "four_year": null
+     },
+     {
+      "f": "国際学部（国際キャリア学科）",
+      "admission": 200000,
+      "tuition": 1036000,
+      "facility": 195000,
+      "practical": 0,
+      "other": 114400,
+      "first_year": 1545400,
+      "four_year": null
+     },
+     {
+      "f": "心理学部（心理学科）",
+      "admission": 200000,
+      "tuition": 896000,
+      "facility": 225000,
+      "practical": 0,
+      "other": 84590,
+      "first_year": 1405590,
+      "four_year": null
+     },
+     {
+      "f": "心理学部（教育発達学科）",
+      "admission": 200000,
+      "tuition": 896000,
+      "facility": 225000,
+      "practical": 0,
+      "other": 164590,
+      "first_year": 1485590,
+      "four_year": null
+     },
+     {
+      "f": "情報数理学部（情報数理学科）",
+      "admission": 200000,
+      "tuition": 1020000,
+      "facility": 275000,
+      "practical": 60000,
+      "other": 112590,
+      "first_year": 1667590,
+      "four_year": null
+     }
+    ]
+   },
+   "_src": {
+    "money": [
+     "https://www.meijigakuin.ac.jp/admission/guidelines/guide_ippan/pageindices/index59.html",
+     "https://www.meijigakuin.ac.jp/accounting/"
+    ]
+   },
+   "sources": [
+    "https://www.meijigakuin.ac.jp/admission/guidelines/guide_ippan/pageindices/index59.html"
+   ]
+  }
+ },
+ {
+  "name": "東京神学大学",
+  "info": {
+   "fdiff": {
+    "year": "2026年度入試用",
+    "rows": [
+     {
+      "f": "神学部",
+      "d": "神学科",
+      "m": "2月",
+      "hen": "",
+      "kt": "",
+      "bn": "40"
+     },
+     {
+      "f": "神学部",
+      "d": "神学科",
+      "m": "3月",
+      "hen": "",
+      "kt": "",
+      "bn": "41"
+     }
+    ],
+    "note": "ベネッセ マナビジョン（進研模試のB判定値＝合格可能性60%以上80%未満）。河合塾のボーダーは掲載なし。共テ得点率の掲載なし"
+   },
+   "sources": [
+    "https://manabi.benesse.ne.jp/daigaku/school/3289/hensachi/"
+   ]
+  }
+ }
+]
