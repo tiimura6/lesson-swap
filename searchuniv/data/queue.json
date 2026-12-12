@@ -26426,6 +26426,69 @@
 "fails": 1,
 "last_fail": "2026-12-12",
 "note": "2026-12-12 公式サイト（トップ）が取得許可を得られず、検索でも公式の協定校一覧ページが見つからず"
+},
+{
+"name": "日本映画大学",
+"keinet": "2328",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "日本歯科大学",
+"keinet": "2269",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "日本獣医生命科学大学",
+"keinet": "2271",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "日本社会事業大学",
+"keinet": "2270",
+"need": [
+"extra"
+]
+},
+{
+"name": "日本薬科大学",
+"keinet": "2168",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "日本赤十字看護大学",
+"keinet": "2274",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "明星大学",
+"keinet": "2289",
+"need": [
+"extra",
+"partners"
+]
+},
+{
+"name": "明治薬科大学",
+"keinet": "2288",
+"need": [
+"extra",
+"partners"
+]
 }
 ],
 "failed": [],
@@ -26834,7 +26897,8 @@
 "日本保健医療大学": 2,
 "日本医療科学大学": 1,
 "日本女子体育大学": 2,
-"日本工業大学": 1
+"日本工業大学": 1,
+"日本社会事業大学": 1
 },
 "enrich": [
 {
@@ -34779,70 +34843,6 @@
 ]
 },
 {
-"name": "日本映画大学",
-"keinet": "2328",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "日本歯科大学",
-"keinet": "2269",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "日本獣医生命科学大学",
-"keinet": "2271",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "日本社会事業大学",
-"keinet": "2270",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "日本薬科大学",
-"keinet": "2168",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "日本赤十字看護大学",
-"keinet": "2274",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "明星大学",
-"keinet": "2289",
-"need": [
-"extra",
-"partners"
-]
-},
-{
-"name": "明治薬科大学",
-"keinet": "2288",
-"need": [
-"extra",
-"partners"
-]
-},
-{
 "name": "明海大学",
 "keinet": "2151",
 "need": [
@@ -35838,6 +35838,16 @@
 ],
 "note": "マナビジョンにも就職先の記載なし（2026-11-15）",
 "fails": 1
+},
+{
+"name": "日本社会事業大学",
+"keinet": "2270",
+"need": [
+"partners"
+],
+"fails": 1,
+"last_fail": "2026-12-12",
+"note": "2026-12-12 公式サイト内の検索で協定校一覧ページが見つからず（国際交流は海外スタディツアー・マギル大学との研究交流会のお知らせのみ）"
 },
 {
 "name": "島根大学",
