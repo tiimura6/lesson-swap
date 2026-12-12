@@ -1,0 +1,76 @@
+[
+ {
+  "name": "明治学院大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "一般入学試験（全学部日程）",
+      "apply": "1/6〜1/20",
+      "exam": "2/1",
+      "result": "2/16",
+      "proc": "2/25",
+      "note": "全学部・全学科",
+      "url": "https://www.meijigakuin.ac.jp/admission/information/general/"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般入学試験（A日程）",
+      "apply": "1/6〜1/20",
+      "exam": "2/3・4・6・7",
+      "result": "2/17・2/18（試験日により異なる）",
+      "proc": "2/25",
+      "note": "学科により異なる（2/3・2/4試験→2/17発表、2/6・2/7試験→2/18発表）",
+      "url": "https://www.meijigakuin.ac.jp/admission/information/general_a/"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般入学試験（B日程）",
+      "apply": "2/8〜2/18",
+      "exam": "3/2",
+      "result": "3/13",
+      "proc": "3/16",
+      "url": "https://www.meijigakuin.ac.jp/admission/information/general_b/"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "大学入学共通テスト利用入学試験（前期）",
+      "apply": "1/6〜1/15",
+      "exam": "1/16・17（共テ）",
+      "result": "2/16",
+      "proc": "2/25",
+      "note": "法学部グローバル法学科を除く全学部",
+      "url": "https://www.meijigakuin.ac.jp/admission/information/center/"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "大学入学共通テスト利用入学試験（後期）",
+      "apply": "2/8〜2/26",
+      "exam": "1/16・17（共テ）",
+      "result": "3/13",
+      "proc": "3/16",
+      "note": "対象：文（英文）、経済（経済・国際経営）、社会（社会）",
+      "url": "https://www.meijigakuin.ac.jp/admission/information/center/"
+     }
+    ],
+    "note": "2026-12-12 大学公式の各入試ページ（全学部日程・A日程・B日程・共通テスト利用）で出願期間・試験日・合格発表・手続締切を確認（既存と一致。A日程の学科別の試験日・発表日は画像のため未照合）。検定料は公式ページに記載なし"
+   },
+   "_src": {
+    "schedule": [
+     "https://www.meijigakuin.ac.jp/admission/information/general/",
+     "https://www.meijigakuin.ac.jp/admission/information/general_a/",
+     "https://www.meijigakuin.ac.jp/admission/information/general_b/",
+     "https://www.meijigakuin.ac.jp/admission/information/center/"
+    ]
+   }
+  },
+  "sources": [
+   "https://www.meijigakuin.ac.jp/admission/information/general/",
+   "https://www.meijigakuin.ac.jp/admission/information/general_a/",
+   "https://www.meijigakuin.ac.jp/admission/information/general_b/",
+   "https://www.meijigakuin.ac.jp/admission/information/center/"
+  ]
+ }
+]
