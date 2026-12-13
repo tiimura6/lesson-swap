@@ -1,0 +1,447 @@
+[
+ {
+  "name": "九州女子大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "一般選抜 Ⅰ期",
+      "apply": "1/6〜2/1",
+      "exam": "2/4",
+      "result": "2/16",
+      "proc": "2/26",
+      "fee": null,
+      "note": "Kei-Net は出願締切を1/28（必着）と掲載"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般選抜 Ⅱ期",
+      "apply": "2/16〜2/24",
+      "exam": "3/3",
+      "result": "3/9",
+      "proc": "3/26",
+      "fee": null
+     },
+     {
+      "kubun": "一般",
+      "name": "一般選抜 Ⅲ期",
+      "apply": "3/1〜3/8",
+      "exam": "3/12",
+      "result": "3/19",
+      "proc": "3/26",
+      "fee": null
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト利用選抜 Ⅰ期",
+      "apply": "〜2/1（必着）",
+      "exam": "1/16・1/17（共テ）",
+      "result": "2/16",
+      "proc": "2/26",
+      "fee": null
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト利用選抜 Ⅱ期",
+      "apply": "〜2/26（必着）",
+      "exam": "1/16・1/17（共テ）",
+      "result": "3/9",
+      "proc": "3/26",
+      "fee": null
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト利用選抜 Ⅲ期",
+      "apply": "〜3/8（必着）",
+      "exam": "1/16・1/17（共テ）",
+      "result": "3/13",
+      "proc": "3/26",
+      "fee": null
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト利用選抜 Ⅳ期",
+      "apply": "〜3/15（必着）",
+      "exam": "1/16・1/17（共テ）",
+      "result": "3/19",
+      "proc": "3/26",
+      "fee": null
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト併用選抜",
+      "apply": "〜3/8（必着）",
+      "exam": "3/12",
+      "result": "3/19",
+      "proc": "3/26",
+      "fee": null,
+      "note": "共通テストと個別試験を併用（Kei-Net）"
+     }
+    ],
+    "note": "（2026-12-13 Kei-Net 2027年度入試の日程で再確認、変更なし）"
+   },
+   "sources": [
+    "https://search.keinet.ne.jp/2702/general/schedule"
+   ]
+  }
+ },
+ {
+  "name": "福山大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "一般選抜 前期A日程（特別奨学生A選抜含む）",
+      "apply": "1/5〜1/25",
+      "exam": "1/31・2/1",
+      "result": "2/9",
+      "proc": "2/19",
+      "fee": null,
+      "note": "Kei-Net は試験日を1/31〜2/3と掲載。検定料は2026年度入試で30,000円（Kei-Net）"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般選抜 前期B日程",
+      "apply": "〜2/15（消印有効）",
+      "exam": "2/20",
+      "result": "2/25",
+      "proc": "3/9",
+      "fee": null
+     },
+     {
+      "kubun": "一般",
+      "name": "一般選抜 後期日程",
+      "apply": "〜3/2（消印有効）",
+      "exam": "3/7",
+      "result": "3/10",
+      "proc": "3/25",
+      "fee": null
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト利用選抜 前期",
+      "apply": "〜1/25（消印有効）",
+      "exam": "1/16・1/17（共テ）",
+      "result": "2/9",
+      "proc": "2/19",
+      "fee": null
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト利用選抜 後期",
+      "apply": "〜3/2（消印有効）",
+      "exam": "1/16・1/17（共テ）",
+      "result": "3/10",
+      "proc": "3/25",
+      "fee": null
+     }
+    ],
+    "note": "（2026-12-13 Kei-Net 2027年度入試の日程で再確認、変更なし）"
+   },
+   "sources": [
+    "https://search.keinet.ne.jp/2639/general/schedule"
+   ]
+  }
+ },
+ {
+  "name": "千葉大学",
+  "info": {
+   "ratios_replace": {
+    "kind": "実質倍率（受験者÷合格者）",
+    "rows": [
+     {
+      "kubun": "一般",
+      "unit": "全学部計（前期・後期）",
+      "y": {
+       "2025": 3.8,
+       "2026": 3.6
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "全学部計（前期）",
+      "y": {
+       "2025": 3.5,
+       "2026": 3.5
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "全学部計（後期）",
+      "y": {
+       "2025": 5.3,
+       "2026": 4.2
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "文学部 行動科学 前期",
+      "y": {
+       "2024": 3.6,
+       "2025": 2.8,
+       "2026": 3.6
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "国際教養学部 前期",
+      "y": {
+       "2024": 3.1,
+       "2025": 2.6,
+       "2026": 3.2
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "法政経学部 前期",
+      "y": {
+       "2024": 2.6,
+       "2025": 3.0,
+       "2026": 3.0
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "教育学部 小学校 前期",
+      "y": {
+       "2024": 2.3,
+       "2025": 2.1,
+       "2026": 2.7
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "理学部 数学・情報数理 前期",
+      "y": {
+       "2024": 5.2,
+       "2025": 7.0,
+       "2026": 6.0
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "理学部 物理 前期",
+      "y": {
+       "2024": 5.8,
+       "2025": 5.8,
+       "2026": 6.2
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "工学部 建築学 前期",
+      "y": {
+       "2024": 5.2,
+       "2025": 5.1,
+       "2026": 6.2
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "工学部 機械工学 前期",
+      "y": {
+       "2024": 4.1,
+       "2025": 5.8,
+       "2026": 4.7
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "医学部 医（一般枠） 前期",
+      "y": {
+       "2024": 2.6,
+       "2025": 2.6,
+       "2026": 2.7
+      }
+     }
+    ],
+    "note": "河合塾Kei-Netの一般選抜入試結果より（倍率＝受験者／合格者）。学部計の掲載が無いため学科単位 2024年度の学部別はベネッセ マナビジョン（受験者÷合格者、大学公式で未確認）。大学全体の2024年度以前は未取得"
+   },
+   "sources": [
+    "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/bairitsu/index.html"
+   ]
+  }
+ },
+ {
+  "name": "横浜国立大学",
+  "info": {
+   "ratios_replace": {
+    "kind": "実質倍率（受験者÷合格者）",
+    "rows": [
+     {
+      "kubun": "一般",
+      "unit": "全学部計（前期・後期）",
+      "y": {
+       "2023": 3.6,
+       "2024": 3.2,
+       "2025": 3.6,
+       "2026": 3.1
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "全学部計（前期）",
+      "y": {
+       "2025": 3.3,
+       "2026": 2.9
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "全学部計（後期）",
+      "y": {
+       "2025": 4.1,
+       "2026": 3.6
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "経済学部 経済一般 前期",
+      "y": {
+       "2025": 3.5,
+       "2026": 3.6
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "経営学部 経営一般 前期",
+      "y": {
+       "2023": 3.7,
+       "2024": 3.4,
+       "2025": 3.2,
+       "2026": 3.0
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "教育学部 言語・文化・社会系教育 前期",
+      "y": {
+       "2025": 2.5,
+       "2026": 1.6
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "都市科学部 都市社会共生 前期",
+      "y": {
+       "2025": 5.0,
+       "2026": 2.5
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "都市科学部 建築 前期",
+      "y": {
+       "2025": 4.6,
+       "2026": 3.6
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "都市科学部 都市基盤 前期",
+      "y": {
+       "2025": 4.0,
+       "2026": 3.1
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "理工学部 機械工学 前期",
+      "y": {
+       "2025": 3.1,
+       "2026": 2.4
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "理工学部 化学・生命系 前期",
+      "y": {
+       "2025": 3.1,
+       "2026": 2.6
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "理工学部 情報工学 前期",
+      "y": {
+       "2025": 3.7,
+       "2026": 3.8
+      },
+      "url": "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf"
+     }
+    ],
+    "note": "すべての行を大学公式の入学者選抜実施状況（令和8年度・令和7年度 一般選抜、倍率＝受験者÷合格者）で確認（2026-12-01）。2026年度：大学計 受験5,220・合格1,668、前期 3,033・1,056、後期 2,187・612、経済 経済（一般）前期 524・147、経営 経営（一般）前期 639・211、教育 言語・文化・社会系 69・42、都市社会共生 前期 96・39、建築 前期 159・44、都市基盤 前期 68・22、機械工学EP 前期 156・64、化学・生命系 前期 246・96、情報工学EP 前期 181・48。2025年度：大学計 6,067・1,697、前期 3,524・1,084、後期 2,543・613、経済 612・175、経営 657・206、教育 言語・文化・社会系 102・41、都市社会共生 181・36、建築 197・43、都市基盤 101・25、機械 198・63、化学・生命系 287・94、情報工学 179・48。公式PDFは行の名前が表の数字と離れて読み取れたため、募集人員と並び順（学部内の小計）で行を対応させた（河合塾Kei-Netの値とすべて一致）。 2023・2024年度は大学公式の一般選抜実施状況（R5・R6）から大学計と経営学部一般のみ（他の募集単位はPDFの文字が読み取れず未取得）"
+   },
+   "_src": {
+    "ratios": [
+     "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R8_01-2.pdf",
+     "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R6_01-2.pdf",
+     "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R5_01-2.pdf"
+    ]
+   },
+   "sources": [
+    "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R6_01-2.pdf",
+    "https://www.ynu.ac.jp/exam/faculty/enforce/pdf/R5_01-2.pdf"
+   ]
+  }
+ },
+ {
+  "name": "埼玉大学",
+  "info": {
+   "oc_replace": {
+    "year": "2026年度",
+    "events": [
+     {
+      "date": "2026/8/5",
+      "type": "来場型",
+      "title": "オープンキャンパス2026（経済学部・教養学部）",
+      "note": "学部紹介・模擬講義（日本語・英語）・学生トークライブ・個別相談など。プログラムごとに事前予約（終了）"
+     },
+     {
+      "date": "2026/8/6",
+      "type": "来場型",
+      "title": "オープンキャンパス2026（理学部・工学部）",
+      "note": "学科説明・研究室見学・模擬講義・施設見学など。工学部は学科によりA/Bグループで予約（終了）"
+     },
+     {
+      "date": "2026/8/7",
+      "type": "来場型",
+      "title": "オープンキャンパス2026（教育学部）",
+      "note": "専修ごとの説明、学部全体説明（ライブ・オンデマンド配信あり）、「埼玉県で先生になろう！」（終了）"
+     }
+    ],
+    "url": "https://www.saitama-u.ac.jp/entrance/event/open/pdf/program.pdf",
+    "note": "2026年度は8月5〜7日に学部別に開催（終了）。各プログラムは専用サイトで事前予約、同伴者は1名まで。2027年度の日程は未発表。大学公式のオープンキャンパス案内PDFによる",
+    "sources": [
+     "https://www.saitama-u.ac.jp/entrance/event/open/pdf/guidance.pdf",
+     "https://www.saitama-u.ac.jp/entrance/event/open/pdf/program.pdf"
+    ]
+   },
+   "_src": {
+    "oc": [
+     "https://www.saitama-u.ac.jp/entrance/event/open/pdf/guidance.pdf",
+     "https://www.saitama-u.ac.jp/entrance/event/open/pdf/program.pdf"
+    ]
+   },
+   "sources": [
+    "https://www.saitama-u.ac.jp/entrance/event/open/pdf/guidance.pdf",
+    "https://www.saitama-u.ac.jp/entrance/event/open/pdf/program.pdf"
+   ]
+  }
+ }
+]
