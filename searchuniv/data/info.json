@@ -94295,11 +94295,11 @@
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
 "schedule": "2026-12-12",
-"money": "2026-11-07",
+"money": "2026-12-13",
 "departments": "2026-11-06",
-"ratios": "2026-12-10",
+"ratios": "2026-12-13",
 "research": "2026-11-15",
-"eng": "2026-11-15",
+"eng": "2026-12-13",
 "scholar": "2026-11-19",
 "oc": "2026-11-27",
 "subjects": "2026-11-29",
@@ -94470,12 +94470,12 @@
 "note": "大学公式「2027年度 受験の手引き」（2026年5月現在）で確認（2026-12-13）。出願登録は締切日の17:00まで、書類は締切日消印有効。一般選抜の入学試験要項（11月上旬公開）で最終確認のこと"
 },
 "money": {
-"year": "2026年度",
+"year": "2027年度",
 "total4": 3550000,
 "total4_note": "全学部共通：入学金＋初年度授業料×4（施設/教育充実費・諸会費含まず）",
 "admission": 190000,
 "annual": 840000,
-"note": "全学部同額。施設/教育充実費280,000円。初年度合計1,352,800円（諸会費42,800円含む）。 学部別内訳：Kei-Net 2026年度入学者用。その他は諸会費。",
+"note": "全学部同額（大学公式「2027年度 受験の手引き」：入学金190,000円・授業料年840,000円・教育充実費年280,000円、諸会費等42,800円（学友会20,000・同窓会入会金10,000・父母の会12,000・学研災保険800）、初年度合計1,352,800円）。",
 "rows": [
 {
 "f": "外国語学部",
@@ -94485,7 +94485,8 @@
 "practical": null,
 "other": 42800,
 "first_year": 1352800,
-"four_year": null
+"four_year": null,
+"note": "2027年度入学者（大学公式）"
 },
 {
 "f": "国際教養学部（言語文化学科）",
@@ -94495,7 +94496,8 @@
 "practical": null,
 "other": 42800,
 "first_year": 1352800,
-"four_year": null
+"four_year": null,
+"note": "2027年度入学者（大学公式）"
 },
 {
 "f": "法学部",
@@ -94505,7 +94507,8 @@
 "practical": null,
 "other": 42800,
 "first_year": 1352800,
-"four_year": null
+"four_year": null,
+"note": "2027年度入学者（大学公式）"
 },
 {
 "f": "経済学部",
@@ -94515,7 +94518,8 @@
 "practical": null,
 "other": 42800,
 "first_year": 1352800,
-"four_year": null
+"four_year": null,
+"note": "2027年度入学者（大学公式）"
 }
 ]
 },
@@ -94553,9 +94557,72 @@
 "2025": 3.3,
 "2026": 3.1
 }
+},
+{
+"kubun": "一般",
+"unit": "外国語学部 英語学科 全学科統一前期",
+"y": {
+"2026": 4.4
+}
+},
+{
+"kubun": "一般",
+"unit": "外国語学部 ドイツ語学科 全学科統一前期",
+"y": {
+"2026": 2.9
+}
+},
+{
+"kubun": "一般",
+"unit": "外国語学部 フランス語学科 全学科統一前期",
+"y": {
+"2026": 4.1
+}
+},
+{
+"kubun": "一般",
+"unit": "外国語学部 交流文化学科 全学科統一前期",
+"y": {
+"2026": 4.8
+}
+},
+{
+"kubun": "一般",
+"unit": "経済学部 経済学科 全学科統一前期",
+"y": {
+"2026": 5.9
+}
+},
+{
+"kubun": "一般",
+"unit": "経済学部 経営学科 全学科統一前期",
+"y": {
+"2026": 5.9
+}
+},
+{
+"kubun": "一般",
+"unit": "経済学部 国際環境経済学科 全学科統一前期",
+"y": {
+"2026": 5.3
+}
+},
+{
+"kubun": "一般",
+"unit": "法学部 法律学科 全学科統一前期",
+"y": {
+"2026": 3.9
+}
+},
+{
+"kubun": "一般",
+"unit": "法学部 総合政策学科 全学科統一前期",
+"y": {
+"2026": 5.9
+}
 }
 ],
-"note": "大学計・方式計は河合塾Kei-Net掲載値（2025・2026年度入試）。2026年度の大学計（志願者23,642・受験者23,193・合格者6,227、3.7倍）は大学公式「2027年度 受験の手引き」の一般選抜結果と一致。国際教養学部はパスナビ掲載値。他学部は未収録"
+"note": "大学計・方式計は河合塾Kei-Net掲載値（2025・2026年度入試）。2026年度の大学計（志願者23,642・受験者23,193・合格者6,227、3.7倍）は大学公式「2027年度 受験の手引き」の一般選抜結果と一致。国際教養学部はパスナビ掲載値。学科別（全学科統一前期）の2026年度は大学公式「2027年度 受験の手引き」の入試結果（受験者÷合格者）"
 },
 "research": [
 "外国語学部：ドイツ語・英語・フランス語・交流文化（ツーリズム・トランスナショナル文化・グローバル社会）の4学科。もう1言語を選択必修",
@@ -94564,17 +94631,17 @@
 "法学部：法律学科（行政法務・企業法務・法曹）、国際関係法学科、総合政策学科（まちづくり・地方政治・環境・福祉・人権）"
 ],
 "eng": {
-"year": "2027年度入試（一般選抜は2026年度情報）",
+"year": "2027年度入試",
 "rows": [
 {
 "kubun": "一般",
-"name": "外検＋（プラス）・共テ利用（英語資格）（2026年度情報）",
+"name": "外検＋（プラス）・共テ利用（英語資格）",
 "use": "出願資格",
-"level": "英検CSE 1980〜2100／TEAP 205〜255／IELTS 4.0〜4.5（学科で異なる。英語・交流文化学科はCSE 2100・TEAP 255・IELTS 4.5、言語文化学科はCSE 2060・TEAP 250・IELTS 4.5）",
+"level": "英検CSE 1980〜2100／TEAP 205〜255／TEAP CBT 300〜470／TOEFL iBT 2.5（42点）〜3.0（57点）／GTEC 870〜1000／TOEIC L&R+S&W 720〜900／IELTS 4.0〜4.5／ケンブリッジ 140〜147（学科で異なる。英語・交流文化学科はCSE 2100・TEAP 255・IELTS 4.5）",
 "cse": 1980,
-"tests": "英検・TEAP・IELTS",
+"tests": "英検・TEAP・TEAP CBT・TOEFL iBT・GTEC・TOEIC・IELTS・ケンブリッジ",
 "faculties": "外国語・国際教養・経済・法学部の全学科",
-"note": "パスナビは出願基準の数値のみ掲載（利用方法の詳しい説明はなし）。2方式とも同じ基準"
+"note": "大学公式「2027年度 受験の手引き」の別表1（外検＋）・別表2（英語資格）で確認。2024年4月1日以降に取得したスコアが有効。外検＋は「学科別」に出願した学科に限り併願（検定料0円）"
 },
 {
 "kubun": "推薦",
@@ -94617,8 +94684,8 @@
 "note": ""
 }
 ],
-"summary": "一般選抜の外検＋（プラス）と共テ利用（英語資格）で、英検CSE 1980〜2100などの基準を出願に使う（2026年度情報）。推薦（課外活動）・総合型（自己推薦・Q入試）も学科ごとに英検CSEなどの基準がある。",
-"note": "パスナビ掲載。一般選抜は昨年度（2026年度）の情報"
+"summary": "一般選抜の外検＋（プラス）と共テ利用（英語資格）で、英検CSE 1980〜2100などの基準を出願資格に使う（2027年度、大学公式で確認）。推薦（課外活動）・総合型（自己推薦・Q入試）も学科ごとに英検CSEなどの基準がある。",
+"note": "一般選抜の行は大学公式（2027年度 受験の手引き）。推薦・総合型の行はパスナビ掲載"
 },
 "scholar": {
 "year": "2026年度",
@@ -94739,6 +94806,26 @@
 "https://nyushi.dokkyo.ac.jp/wp-content/uploads/2026/05/f5ee2df2224a3b97e4cfcf453bf5a678.pdf"
 ],
 "d": "2026-12-12"
+},
+"money": {
+"u": [
+"https://nyushi.dokkyo.ac.jp/wp-content/uploads/2026/05/f5ee2df2224a3b97e4cfcf453bf5a678.pdf",
+"https://nyushi.dokkyo.ac.jp/wp-content/uploads/2026/06/35b296dd49d7ce5ebb466a52c3df57c6.pdf"
+],
+"d": "2026-12-13"
+},
+"ratios": {
+"u": [
+"https://nyushi.dokkyo.ac.jp/wp-content/uploads/2026/05/f5ee2df2224a3b97e4cfcf453bf5a678.pdf"
+],
+"d": "2026-12-13"
+},
+"eng": {
+"u": [
+"https://nyushi.dokkyo.ac.jp/wp-content/uploads/2026/05/f5ee2df2224a3b97e4cfcf453bf5a678.pdf",
+"https://nyushi.dokkyo.ac.jp/wp-content/uploads/2026/06/35b296dd49d7ce5ebb466a52c3df57c6.pdf"
+],
+"d": "2026-12-13"
 }
 },
 "subjects": {
@@ -213987,7 +214074,7 @@
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
-"schedule": "2026-11-10",
+"schedule": "2026-12-13",
 "money": "2026-11-10",
 "access": "2026-11-07",
 "careers": "2026-11-07",
@@ -214073,7 +214160,7 @@
 "result": "2/10",
 "proc": "2/26",
 "fee": null,
-"note": "A方式2/1、B2科目2/2、C1科目2/3。全学部同日程（Kei-Net）"
+"note": "A方式2/1、B2科目2/2、C1科目2/3。全学部同日程（Kei-Net）（2026-12-13 マナビジョンで変更なしを確認）"
 },
 {
 "kubun": "一般",
@@ -214083,7 +214170,7 @@
 "result": "2/22",
 "proc": "3/12",
 "fee": null,
-"note": "Kei-Net"
+"note": "Kei-Net（2026-12-13 マナビジョンで変更なしを確認）"
 },
 {
 "kubun": "一般",
@@ -214093,7 +214180,7 @@
 "result": "3/23",
 "proc": "3/26",
 "fee": null,
-"note": "Kei-Net"
+"note": "Kei-Net（2026-12-13 マナビジョンで変更なしを確認）"
 },
 {
 "kubun": "共テ利用",
@@ -214102,27 +214189,48 @@
 "exam": "1/16・1/17（共テ）",
 "result": "2/10",
 "proc": "2/26",
-"fee": null
+"fee": null,
+"note": "（2026-12-13 マナビジョンで変更なしを確認）"
 },
 {
 "kubun": "共テ利用",
 "name": "共通テスト利用選抜 中期",
-"apply": "〜2/14",
+"apply": "2/4〜2/14",
 "exam": "1/16・1/17（共テ）",
 "result": "2/22",
 "proc": "3/12",
 "fee": null,
-"note": "出願締切は登録締切（Kei-Net）"
+"note": "（2026-12-13 マナビジョンで変更なしを確認）"
 },
 {
 "kubun": "共テ利用",
 "name": "共通テスト利用選抜 後期",
-"apply": "〜3/9",
+"apply": "2/22〜3/9",
 "exam": "1/16・1/17（共テ）",
 "result": "3/13",
 "proc": "3/26",
 "fee": null,
-"note": "出願締切は登録締切（Kei-Net）"
+"note": "（2026-12-13 マナビジョンで変更なしを確認）"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜 第1回（薬学科の例）",
+"apply": "11/1〜11/8",
+"exam": "11/14",
+"result": "12/1",
+"proc": "12/16",
+"fee": null,
+"note": "マナビジョン（薬学科）。学部により異なる場合あり"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜 第2回（薬学科の例）",
+"apply": "11/20〜12/6",
+"exam": "12/12",
+"result": "12/21",
+"proc": "1/20",
+"fee": null,
+"note": "マナビジョン（薬学科）。学部により異なる場合あり"
 }
 ]
 },
@@ -214200,7 +214308,8 @@
 "https://search.keinet.ne.jp/2779/outline/licential",
 "https://www.phoenix.ac.jp/entrance/system/scholarship-st",
 "https://www.phoenix.ac.jp/entrance/system/scholarship",
-"https://www.phoenix.ac.jp/entrance/system"
+"https://www.phoenix.ac.jp/entrance/system",
+"https://manabi.benesse.ne.jp/daigaku/school/3959/nyushi/index.html"
 ],
 "students": {
 "count": 899,
@@ -214280,6 +214389,12 @@
 "https://www.phoenix.ac.jp/entrance/system/scholarship"
 ],
 "d": "2026-12-05"
+},
+"schedule": {
+"u": [
+"https://manabi.benesse.ne.jp/daigaku/school/3959/nyushi/index.html"
+],
+"d": "2026-12-13"
 }
 },
 "oc": {
@@ -395481,7 +395596,8 @@ null
 "methods": "2026-11-14",
 "scholar": "2026-11-25",
 "oc": "2026-11-25",
-"_via": "2026-11-25"
+"_via": "2026-11-25",
+"fdiff": "2026-12-13"
 },
 "faculties": [
 "音楽学部"
@@ -395545,7 +395661,8 @@ null
 "https://fukuoka.takagigakuen.ac.jp/exam/general-early/",
 "https://fukuoka.takagigakuen.ac.jp/assets/pdf/2027_fium_admission_req.pdf",
 "https://fukuoka.takagigakuen.ac.jp/assets/pdf/2027_fium_exam_guide.pdf",
-"https://fukuoka.takagigakuen.ac.jp/opencampus-2/opencampus/"
+"https://fukuoka.takagigakuen.ac.jp/opencampus-2/opencampus/",
+"https://manabi.benesse.ne.jp/daigaku/school/3904/hensachi/index.html"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -395677,7 +395794,45 @@ null
 "events": [],
 "url": "https://fukuoka.takagigakuen.ac.jp/opencampus-2/opencampus/"
 },
-"_via": "external-ai"
+"_via": "external-ai",
+"fdiff": {
+"year": "2027年度入試用",
+"rows": [
+{
+"f": "音楽学部",
+"d": "音楽学科 音楽表現専攻",
+"m": "一般 前期",
+"hen": "",
+"kt": "",
+"bn": "42"
+},
+{
+"f": "音楽学部",
+"d": "音楽学科 音楽表現専攻",
+"m": "共テ利用",
+"hen": "",
+"kt": "",
+"bn": "44"
+},
+{
+"f": "音楽学部",
+"d": "音楽学科 音楽ビジネス専攻",
+"m": "一般 前期",
+"hen": "",
+"kt": "",
+"bn": "42"
+},
+{
+"f": "音楽学部",
+"d": "音楽学科 音楽ビジネス専攻",
+"m": "共テ利用",
+"hen": "",
+"kt": "",
+"bn": "44"
+}
+],
+"note": "ベネッセ マナビジョン（2026年度第1回ベネッセ・駿台大学入学共通テスト模試・9月のB判定値）。共テ利用の得点率はベネッセ基準で48%。河合塾のボーダーは未掲載"
+}
 },
 "コー・イノベーション大学": {
 "difficulty": {
@@ -396650,7 +396805,8 @@ null
 "money": "2026-11-11",
 "schedule": "2026-11-11",
 "methods": "2026-11-11",
-"research": "2026-11-26"
+"research": "2026-11-26",
+"fdiff": "2026-12-13"
 },
 "departments": [
 {
@@ -396754,13 +396910,28 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3389/gakuhi/index.html",
 "https://www.ccmt.ac.jp/",
 "https://www.kanaloco.jp/news/life/article-1092933.html",
-"https://manabi.benesse.ne.jp/daigaku/school/3389/gakubu/gakubudt/64.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3389/gakubu/gakubudt/64.html",
+"https://manabi.benesse.ne.jp/daigaku/school/3389/"
 ],
 "research": [
 "診療放射線技師の養成（医療科学部 診療放射線学科、定員100人、2027年4月開学）",
 "病院と同じ画像診断装置を使った少人数の実習",
 "在学中から近隣の病院・医療センターで臨床実習",
 "医用画像・放射線物理・放射化学・医学物理・画像診断・核医学・放射線治療などを学ぶ"
-]
+],
+"fdiff": {
+"year": "2027年度入試用",
+"rows": [
+{
+"f": "医療科学部",
+"d": "診療放射線学科",
+"m": "",
+"hen": "",
+"kt": "",
+"bn": "46"
+}
+],
+"note": "ベネッセ マナビジョン（学部の偏差値46。方式別の掲載なし）。2027年4月開学予定"
+}
 }
 }
