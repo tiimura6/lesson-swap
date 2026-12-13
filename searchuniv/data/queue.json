@@ -26895,6 +26895,35 @@
 "fails": 1,
 "last_fail": "2026-11-20",
 "note": "2026-11-20 マナビジョン2070は埼玉県立大学、パスナビ1980は埼玉工業大学で、埼玉大学のOCページを特定できず"
+},
+{
+"name": "東京外国語大学",
+"keinet": "1130",
+"need": [
+"methods_gap"
+]
+},
+{
+"name": "東京外国語大学",
+"need": [
+"ratios"
+],
+"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
+"fails": 1
+},
+{
+"name": "東京外国語大学",
+"keinet": "1130",
+"need": [
+"method_urls"
+]
+},
+{
+"name": "お茶の水女子大学",
+"keinet": "1110",
+"need": [
+"method_urls"
+]
 }
 ],
 "failed": [],
@@ -29884,13 +29913,6 @@
 ]
 },
 {
-"name": "東京外国語大学",
-"keinet": "1130",
-"need": [
-"methods_gap"
-]
-},
-{
 "name": "東京学芸大学",
 "keinet": "1135",
 "need": [
@@ -30505,14 +30527,6 @@
 "need": [
 "extra"
 ]
-},
-{
-"name": "東京外国語大学",
-"need": [
-"ratios"
-],
-"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
-"fails": 1
 },
 {
 "name": "東京学芸大学",
@@ -31458,20 +31472,6 @@
 {
 "name": "横浜国立大学",
 "keinet": "1170",
-"need": [
-"method_urls"
-]
-},
-{
-"name": "東京外国語大学",
-"keinet": "1130",
-"need": [
-"method_urls"
-]
-},
-{
-"name": "お茶の水女子大学",
-"keinet": "1110",
 "need": [
 "method_urls"
 ]
