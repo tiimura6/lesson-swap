@@ -26931,6 +26931,33 @@
 "need": [
 "method_urls"
 ]
+},
+{
+"name": "東京学芸大学",
+"keinet": "1135",
+"need": [
+"methods_gap"
+],
+"done": "2026-12-14",
+"result": "全方式に公式要項の記載あり・未確認の行なし（充足）"
+},
+{
+"name": "東京学芸大学",
+"need": [
+"ratios"
+],
+"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
+"done": "2026-12-14",
+"result": "公式の令和7年度入試結果で2024年度を足し、計の行は3年分"
+},
+{
+"name": "東京学芸大学",
+"keinet": "1135",
+"need": [
+"method_urls"
+],
+"done": "2026-12-14",
+"result": "methods・schedule・subjectsの全行に公式URLあり（充足）"
 }
 ],
 "failed": [],
@@ -29914,13 +29941,6 @@
 ]
 },
 {
-"name": "東京学芸大学",
-"keinet": "1135",
-"need": [
-"methods_gap"
-]
-},
-{
 "name": "群馬大学",
 "keinet": "1095",
 "need": [
@@ -30528,13 +30548,6 @@
 "need": [
 "extra"
 ]
-},
-{
-"name": "東京学芸大学",
-"need": [
-"ratios"
-],
-"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
 },
 {
 "name": "東京農工大学",
@@ -31468,13 +31481,6 @@
 "keinet": "1508",
 "need": [
 "scholar"
-]
-},
-{
-"name": "東京学芸大学",
-"keinet": "1135",
-"need": [
-"method_urls"
 ]
 },
 {

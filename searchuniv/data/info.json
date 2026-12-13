@@ -26261,7 +26261,8 @@
 "https://www.u-gakugei.ac.jp/nyushi/gakubu/",
 "https://www.u-gakugei.ac.jp/nyushi/upload/2027_tgu_kikokushihi_appguide.pdf",
 "https://www.u-gakugei.ac.jp/scholarship/",
-"https://www.u-gakugei.ac.jp/scholarship/upload/ee811a0431c2697cf4c0b2566513c4c5dc76d585.pdf"
+"https://www.u-gakugei.ac.jp/scholarship/upload/ee811a0431c2697cf4c0b2566513c4c5dc76d585.pdf",
+"https://www.u-gakugei.ac.jp/nyushi/upload/2025_tgu_examination_result.pdf"
 ],
 "licenses": [
 "教員免許（幼・小・中・高 各教科、特別支援）",
@@ -26728,7 +26729,7 @@
 "schedule": "2026-12-01",
 "eng": "2026-12-01",
 "departments": "2026-11-06",
-"ratios": "2026-12-01",
+"ratios": "2026-12-13",
 "research": "2026-11-14",
 "scholar": "2026-12-01",
 "methods": "2026-11-20",
@@ -26831,7 +26832,8 @@
 "unit": "全学部計（前期・後期）",
 "y": {
 "2025": 1.9,
-"2026": 1.8
+"2026": 1.8,
+"2024": 2.0
 }
 },
 {
@@ -26839,7 +26841,8 @@
 "unit": "全学部計（前期）",
 "y": {
 "2025": 1.8,
-"2026": 1.7
+"2026": 1.7,
+"2024": 1.9
 }
 },
 {
@@ -26847,21 +26850,24 @@
 "unit": "全学部計（後期）",
 "y": {
 "2025": 2.8,
-"2026": 2.2
+"2026": 2.2,
+"2024": 2.7
 }
 },
 {
 "kubun": "推薦",
 "unit": "学校推薦型選抜 全体",
 "y": {
-"2026": 2.9
+"2026": 2.9,
+"2025": 3.1
 }
 },
 {
 "kubun": "総合型",
 "unit": "総合型選抜 全体",
 "y": {
-"2026": 3.3
+"2026": 3.3,
+"2025": 3.2
 }
 },
 {
@@ -26921,7 +26927,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Netの一般選抜入試結果より（倍率＝受験者／合格者）。前期は取得できた初等教育教員養成課程の主な選修のみ。2026年の一般選抜の数字は大学公式「令和8年度入学者選抜実施状況」の受験者÷合格者と一致（公式の「倍率」欄は志願者÷募集人員で別定義）。推薦・総合型の2026年は公式の受験者÷合格者からの計算値（推薦 398÷136、総合型 157÷47）"
+"note": "河合塾Kei-Netの一般選抜入試結果より（倍率＝受験者／合格者）。前期は取得できた初等教育教員養成課程の主な選修のみ。2026年の一般選抜の数字は大学公式「令和8年度入学者選抜実施状況」の受験者÷合格者と一致（公式の「倍率」欄は志願者÷募集人員で別定義）。推薦・総合型の2026年は公式の受験者÷合格者からの計算値（推薦 398÷136、総合型 157÷47）／2024・2025年度は大学公式の令和7年度入試結果（前年度併記）から受験者÷合格者で計算（2026-12-14）。選修別の2025年度値も同PDFで一致を確認"
 },
 "research": [
 "小学校教員養成（初等教育専攻：各教科・現代教育実践・ものづくり技術・幼児教育）",
@@ -27795,12 +27801,6 @@
 ],
 "d": "2026-11-26"
 },
-"ratios": {
-"u": [
-"https://www.u-gakugei.ac.jp/nyushi/upload/2026_tgu_examination_result.pdf"
-],
-"d": "2026-12-01"
-},
 "schedule": {
 "u": [
 "https://www.u-gakugei.ac.jp/nyushi/upload/2027_tgu_nyusen_colored.pdf",
@@ -27828,6 +27828,13 @@
 "https://www.u-gakugei.ac.jp/scholarship/upload/ee811a0431c2697cf4c0b2566513c4c5dc76d585.pdf"
 ],
 "d": "2026-12-01"
+},
+"ratios": {
+"u": [
+"https://www.u-gakugei.ac.jp/nyushi/upload/2026_tgu_examination_result.pdf",
+"https://www.u-gakugei.ac.jp/nyushi/upload/2025_tgu_examination_result.pdf"
+],
+"d": "2026-12-13"
 }
 }
 },
@@ -221080,7 +221087,8 @@
 "founded": "2026-11-09",
 "licenses": "2026-11-21",
 "kyotsu": "2026-11-21",
-"scholar": "2026-12-06"
+"scholar": "2026-12-06",
+"oc": "2026-12-13"
 },
 "departments": [
 {
@@ -221219,7 +221227,8 @@
 "https://search.keinet.ne.jp/2633",
 "https://search.keinet.ne.jp/2633/outline/licential",
 "https://search.keinet.ne.jp/2633/general/exam_subject",
-"https://search.keinet.ne.jp/2633/outline/scholarship"
+"https://search.keinet.ne.jp/2633/outline/scholarship",
+"https://passnavi.obunsha.co.jp/univ/4730/opencampus/"
 ],
 "students": {
 "count": 2993,
@@ -221300,6 +221309,12 @@
 ],
 "d": "2026-12-06"
 }
+},
+"oc": {
+"year": "2027年度",
+"events": [],
+"url": "https://passnavi.obunsha.co.jp/univ/4730/opencampus/",
+"note": "2026年度のオープンキャンパス（6/14・7/25・7/26・8/23、10/25の経大祭ミニOC）は終了。2027年度の日程は未掲載（パスナビ、2026-12-14確認。大学公式は未確認）"
 }
 },
 "広島都市学園大学": {
@@ -221322,7 +221337,8 @@
 "founded": "2026-11-09",
 "research": "2026-11-21",
 "licenses": "2026-11-21",
-"scholar": "2026-12-06"
+"scholar": "2026-12-06",
+"oc": "2026-12-13"
 },
 "departments": [
 {
@@ -221495,7 +221511,8 @@ null
 "https://passnavi.obunsha.co.jp/univ/4775/expense/",
 "https://search.keinet.ne.jp/2647/outline/department",
 "https://search.keinet.ne.jp/2647/outline/licential",
-"https://search.keinet.ne.jp/2647/outline/scholarship"
+"https://search.keinet.ne.jp/2647/outline/scholarship",
+"https://manabi.benesse.ne.jp/daigaku/school/3811/opencampus/"
 ],
 "students": {
 "count": 816,
@@ -221575,6 +221592,12 @@ null
 ],
 "d": "2026-12-06"
 }
+},
+"oc": {
+"year": "2027年度",
+"events": [],
+"url": "https://manabi.benesse.ne.jp/daigaku/school/3811/opencampus/",
+"note": "直近は2026/3/20（西風新都キャンパス・リハビリテーション学科）と2026/3/22（宇品キャンパス・看護・子ども教育学科）に来場型を実施（終了）。今後の日程は未掲載（マナビジョン、2026-12-14確認。大学公式は未確認）"
 }
 },
 "徳島文理大学": {
