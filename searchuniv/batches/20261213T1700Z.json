@@ -1,0 +1,151 @@
+[
+ {
+  "name": "浜松医科大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "前期日程",
+      "apply": "1/25〜2/3",
+      "exam": "2/25・2/26",
+      "result": "3/10",
+      "proc": "3/15",
+      "note": "医学科（一般枠・地域枠）は2日間とも受験。看護学科は個別試験2/25のみ。検定料は掲載なし。入学手続締切・検定料は選抜要項に記載なし（学生募集要項で公表）",
+      "url": "https://www.hama-med.ac.jp/admission/R9nyugakusyasenbatsuyoukou.pdf"
+     },
+     {
+      "kubun": "一般",
+      "name": "後期日程",
+      "apply": "1/25〜2/3",
+      "exam": "3/12",
+      "result": "3/23",
+      "proc": "3/27",
+      "note": "医学科一般枠のみ。後期の出願期間・手続締切は選抜要項の表から読み取れず従来の値",
+      "url": "https://www.hama-med.ac.jp/admission/R9nyugakusyasenbatsuyoukou.pdf"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（医学科）",
+      "apply": "2026/11/9〜11/18",
+      "exam": "1/30・1/31",
+      "result": "2/9",
+      "note": "共テ6教科8科目必須。小論文・適性検査・面接。評定概評A段階、1校5名以内。一般枠17・地域枠7",
+      "url": "https://www.hama-med.ac.jp/admission/R9nyugakusyasenbatsuyoukou.pdf"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（看護学科）",
+      "apply": "2026/11/9〜11/18",
+      "exam": "1/30",
+      "result": "2/9",
+      "note": "共テ必須。小論文・面接。評定平均3.8以上、1校3名以内",
+      "url": "https://www.hama-med.ac.jp/admission/R9nyugakusyasenbatsuyoukou.pdf"
+     }
+    ]
+   },
+   "methods_add": {
+    "list": [
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（医学科）",
+      "kyotsu": "6教科8科目（950点）",
+      "content": "小論文100・適性検査300・面接150＋推薦書・志願理由書・調査書（計1,500点）",
+      "req": "評定概評A段階（4.3以上）、学校長推薦1校5名以内",
+      "note": "24名（一般枠17・地域枠7）。出願11/9〜11/18、選抜1/30・31、発表2/9",
+      "url": "https://www.hama-med.ac.jp/admission/R9nyugakusyasenbatsuyoukou.pdf"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（看護学科）",
+      "kyotsu": "共テ375点",
+      "content": "小論文200・面接150＋推薦書・志願理由書・調査書（計725点）",
+      "req": "評定平均3.8以上、学校長推薦1校3名以内",
+      "note": "20名。出願11/9〜11/18、選抜1/30、発表2/9",
+      "url": "https://www.hama-med.ac.jp/admission/R9nyugakusyasenbatsuyoukou.pdf"
+     }
+    ],
+    "summary": "医学科前期は二次重視、後期は共テ重視＋小論文・面接。看護は前期のみで共テ重視。学校推薦型は医・看護とも共テ必須。",
+    "note": "推薦は令和9年度選抜要項（大学公式）で確認。総合型選抜は要項本文に区分の記載がなく付表も読み取れず未確認。ほかに海外教育プログラム特別入試・社会人入試（看護）あり"
+   },
+   "_src": {
+    "schedule": [
+     "https://www.hama-med.ac.jp/admission/R9nyugakusyasenbatsuyoukou.pdf"
+    ],
+    "methods": [
+     "https://www.hama-med.ac.jp/admission/R9nyugakusyasenbatsuyoukou.pdf"
+    ]
+   }
+  }
+ },
+ {
+  "name": "福井大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "前期日程",
+      "apply": "1/25〜2/3",
+      "exam": "2/25",
+      "result": "3/6",
+      "proc": "3/15",
+      "note": "医学科は2/25〜2/26"
+     },
+     {
+      "kubun": "一般",
+      "name": "後期日程",
+      "apply": "1/25〜2/3",
+      "exam": "3/12",
+      "result": "3/20",
+      "proc": "3/27",
+      "note": ""
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型Ⅰ（工学部）",
+      "apply": "11/2〜11/6",
+      "exam": "11/13",
+      "result": "12/2",
+      "proc": "12/9",
+      "note": "学部により異なる（教育学部は試験11/14・発表12/1・手続12/10）"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型Ⅱ（共テ併用・教育学部）",
+      "apply": "12/14〜12/18",
+      "exam": "1/30",
+      "result": "2/10",
+      "proc": "2/17",
+      "note": "医学科推薦Ⅱは共テのみで発表2/10"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型Ⅰ（国際地域学部）",
+      "apply": "10/13〜10/19",
+      "exam": "11/21",
+      "result": "12/1",
+      "proc": "12/10",
+      "note": "学部により異なる"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型Ⅱ（共テ・工学部）",
+      "apply": "11/10〜11/16",
+      "exam": "12/12",
+      "result": "2/10",
+      "proc": "2/17",
+      "note": ""
+     }
+    ]
+   },
+   "_src": {
+    "schedule": [
+     "https://manabi.benesse.ne.jp/daigaku/school/1225/nyushi/index.html"
+    ]
+   }
+  }
+ }
+]
