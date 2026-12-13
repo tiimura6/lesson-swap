@@ -1,0 +1,54 @@
+[
+ {"name": "東京都市大学", "info": {
+  "money_replace": {"year": "2027年度", "total4": 6608000, "total4_note": "理工学部：入学金＋初年度授業料×4（後援会費・校友会費含まず）", "admission": 200000, "annual": 1602000,
+   "note": "大学公式「学費（諸経費）2027年度入学生（予定）」。施設設備費の欄なし。その他は後援会費50,000円＋校友会終身会費分納金10,000円。授業料は1年分か半期分を入学手続時に選んで納入。初年度合計：理工・建築都市デザイン・情報工・創発デザイン工学環1,862,000円、環境・メディア情報・デザイン・データ科学1,664,000円、都市生活1,562,000円、人間科学1,544,000円。教科書代・学科指定のパソコン代などは別途。",
+   "rows": [
+    {"f": "理工学部", "admission": 200000, "tuition": 1602000, "facility": null, "practical": null, "other": 60000, "first_year": 1862000, "four_year": null},
+    {"f": "建築都市デザイン学部", "admission": 200000, "tuition": 1602000, "facility": null, "practical": null, "other": 60000, "first_year": 1862000, "four_year": null},
+    {"f": "情報工学部", "admission": 200000, "tuition": 1602000, "facility": null, "practical": null, "other": 60000, "first_year": 1862000, "four_year": null},
+    {"f": "創発デザイン工学環", "admission": 200000, "tuition": 1602000, "facility": null, "practical": null, "other": 60000, "first_year": 1862000, "four_year": null, "note": "2027年4月開設の学部等連係課程"},
+    {"f": "環境学部", "admission": 200000, "tuition": 1404000, "facility": null, "practical": null, "other": 60000, "first_year": 1664000, "four_year": null},
+    {"f": "メディア情報学部", "admission": 200000, "tuition": 1404000, "facility": null, "practical": null, "other": 60000, "first_year": 1664000, "four_year": null},
+    {"f": "デザイン・データ科学部", "admission": 200000, "tuition": 1404000, "facility": null, "practical": null, "other": 60000, "first_year": 1664000, "four_year": null},
+    {"f": "都市生活学部", "admission": 200000, "tuition": 1302000, "facility": null, "practical": null, "other": 60000, "first_year": 1562000, "four_year": null},
+    {"f": "人間科学部", "admission": 200000, "tuition": 1284000, "facility": null, "practical": null, "other": 60000, "first_year": 1544000, "four_year": null}
+   ], "url": "https://www.comm.tcu.ac.jp/nyushi/exam/expenses/"},
+  "scholar_replace": {"year": "2027年度（大学公式の奨学金ページ。人数は2026年度入試の実績）", "rows": [
+    {"name": "特待生制度（一般選抜・前期）", "kind": "減免", "target": "全学部・学環", "amount": "授業料全額免除（1年次から原則4年間。入学金・後援会費・校友会費は除く）", "timing": "入試時（合格通知と共に特待生候補の通知）", "cond": "一般選抜・前期（2/1〜2/3）の各学部・学環の成績上位者。2026年度入試は計54名", "url": "https://www.comm.tcu.ac.jp/nyushi/scholarship/"},
+    {"name": "五島育英基金奨学金", "kind": "給付", "target": "全学部", "amount": "10万円（1年間）", "timing": "在学中（公募なし）", "cond": "学業・人物ともに優秀で模範的な2年生以上", "url": "https://www.comm.tcu.ac.jp/nyushi/scholarship/"},
+    {"name": "東京都市大学後援会緊急奨学金", "kind": "貸与", "target": "全学部", "amount": "半期授業料全額（半年間）", "timing": "在学中（前学期分5月頃・後学期分11月頃）", "cond": "家計が急変し修学が困難な学生。募集説明会への出席が必要", "url": "https://www.comm.tcu.ac.jp/nyushi/scholarship/"},
+    {"name": "桐華奨学基金", "kind": "給付", "target": "都市生活学部・人間科学部", "amount": "授業料半額（上限、1年間）", "timing": "在学中（9月募集）", "cond": "経済的事由により修学が困難な学生", "url": "https://www.comm.tcu.ac.jp/nyushi/scholarship/"},
+    {"name": "3年次編入学（高専推薦制）授業料減免", "kind": "減免", "target": "全学部（編入学者）", "amount": "授業料75％減免", "timing": "入学時", "cond": "指定の国公立高等専門学校からの3年次編入学者", "url": "https://www.comm.tcu.ac.jp/nyushi/scholarship/"}
+   ], "note": "外国人留学生向けの特待生・授業料30％減免もある。国の修学支援新制度・JASSOは省略"},
+  "oc_replace": {"year": "2027年度", "events": [], "url": "https://www.comm.tcu.ac.jp/nyushi/oc/", "note": "大学公式で確認：2026年度のオンライン入試説明会（6/7）、夏のオープンキャンパス（8/2・8/3）、進学相談コーナー（横浜祭・世田谷祭）はすべて終了。2027年度の日程は未掲載。進学相談会の案内は https://www.tcu.ac.jp/entrance/event/consultation/"},
+  "_src": {"money": ["https://www.comm.tcu.ac.jp/nyushi/exam/expenses/"], "scholar": ["https://www.comm.tcu.ac.jp/nyushi/scholarship/"], "oc": ["https://www.comm.tcu.ac.jp/nyushi/oc/"]},
+  "sources": ["https://www.comm.tcu.ac.jp/nyushi/exam/expenses/", "https://www.comm.tcu.ac.jp/nyushi/scholarship/", "https://www.comm.tcu.ac.jp/nyushi/oc/"]
+ }},
+ {"name": "中村学園大学", "info": {
+  "schedule_replace": {"year": "2027年度入試", "rows": [
+   {"kubun": "一般", "name": "一般選抜 前期日程（A方式）", "apply": "1/6〜1/21", "exam": "2/1・2/2", "result": "2/19", "proc": "3/1", "fee": null, "note": "試験日は学科で異なる（栄養科学・児童幼児教育・フード・マネジメント理系型は2/2、流通科学・フード・マネジメント文系型は2/1）。マナビジョン2027年度入試情報（12/14確認）。8月時点のパスナビは出願開始12/16としていた（募集要項で確認）"},
+   {"kubun": "一般", "name": "一般選抜 前期日程（B方式・グローバル人材育成）", "apply": "1/6〜1/21", "exam": "2/9", "result": "2/19", "proc": "3/1", "fee": null, "note": "マナビジョン2027年度入試情報（12/14確認）"},
+   {"kubun": "一般", "name": "一般選抜 後期日程", "apply": "2/16〜2/26", "exam": "3/4", "result": "3/13", "proc": "3/23", "fee": null, "note": "マナビジョン2027年度入試情報（12/14確認）。8月時点のパスナビは出願開始1/27としていた"},
+   {"kubun": "共テ利用", "name": "共通テスト利用選抜 前期日程（3科目型・5科目型）", "apply": "1/6〜1/26", "exam": "1/16・1/17（共テ）", "result": "2/19", "proc": "3/1", "fee": null, "note": "マナビジョン2027年度入試情報（12/14確認）"},
+   {"kubun": "共テ利用", "name": "共通テスト利用選抜 後期日程（3科目型）", "apply": "2/16〜3/2", "exam": "1/16・1/17（共テ）", "result": "3/13", "proc": "3/23", "fee": null, "note": "マナビジョン2027年度入試情報（12/14確認）"}
+  ]},
+  "oc_replace": {"year": "2027年度", "events": [
+   {"date": "2027/3/6", "type": "来場型", "title": "オープンキャンパス（本学キャンパス）", "note": "要事前予約。入試説明・模擬授業・サークル紹介・在学生フリートークなど。時間未定"},
+   {"date": "随時", "type": "来場型", "title": "キャンパス見学", "note": "オープンキャンパス以外の日も見学可"}
+  ], "url": "https://www.nakamura-u.ac.jp/admission/event/opencampus.html", "note": "マナビジョンで確認（大学公式未確認）。2026年度の入試説明会（12/5）までは終了"},
+  "sources": ["https://manabi.benesse.ne.jp/daigaku/school/3884/nyushi/", "https://manabi.benesse.ne.jp/daigaku/school/3884/opencampus/"]
+ }},
+ {"name": "鳥取看護大学", "info": {
+  "schedule_replace": {"year": "2027年度入試", "rows": [
+   {"kubun": "一般", "name": "一般選抜 前期日程（学業特待Ⅰ期）", "apply": "1/13〜1/29", "exam": "2/7", "result": "2/14", "proc": "3/1", "fee": null},
+   {"kubun": "一般", "name": "一般選抜 中期日程（学業特待Ⅱ期）", "apply": "2/1〜2/12", "exam": "2/21", "result": "2/28", "proc": "3/15", "fee": null},
+   {"kubun": "一般", "name": "一般選抜 後期日程", "apply": "2/22〜3/1", "exam": "3/7", "result": "3/13", "proc": "3/19", "fee": null},
+   {"kubun": "共テ利用", "name": "共通テスト利用選抜 Ⅰ期", "apply": "2/1〜2/12", "exam": "1/16・1/17（共テ）", "result": "2/28", "proc": "3/15", "fee": null},
+   {"kubun": "共テ利用", "name": "共通テスト利用選抜 Ⅱ期", "apply": "2/22〜3/1", "exam": "1/16・1/17（共テ）", "result": "3/13", "proc": "3/19", "fee": null}
+  ]},
+  "oc_replace": {"year": "2027年度", "events": [
+   {"date": "随時", "type": "オンライン", "title": "WEBオープンキャンパス", "note": "常時視聴可能"}
+  ], "url": "https://www.tcn.ac.jp/weboc/", "note": "マナビジョンで確認（大学公式未確認）。来場型は2026/3/22に実施済み。次の来場型の日程はマナビジョンに未掲載"},
+  "sources": ["https://manabi.benesse.ne.jp/daigaku/school/3757/nyushi/", "https://manabi.benesse.ne.jp/daigaku/school/3757/opencampus/"]
+ }}
+]
