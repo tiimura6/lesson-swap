@@ -1,0 +1,111 @@
+[
+ {
+  "name": "東洋大学",
+  "info": {
+   "eng_replace": {
+    "year": "2027年度入試（一般・共テ利用・多面的評価・総合型は大学公式の2027年度要項、学校推薦はパスナビ）",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "一般入試 前期",
+      "use": "得点換算",
+      "level": "換算100：英検CSE 2304／GTEC 1180／TEAP 309／IELTS 6.0、90：2150／1050／253／5.5、80：1980／960／225／5.0",
+      "cse": 1980,
+      "tests": "英検・GTEC・TEAP・IELTS",
+      "faculties": "文・経済・経営・社会・総合情報・国際観光・福祉社会デザイン・健康スポーツ科学・法・国際・情報連携・理工・生命科学・食環境科学学部",
+      "note": "優遇対象は一般入試の「英語」科目の得点。英検は1級・準1級・2級（2025年4月以降の受験）、GTECはCBT・検定版Advanced、TEAPは4技能、IELTSはAcademic（2025年4月以降）。初回出願時に申請し、後から変更不可。当日の英語も受験でき高い方を採用。後期は対象外",
+      "url": "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/requirements-general/general_entry-exam_2027.pdf"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト利用入試 前期",
+      "use": "得点換算",
+      "level": "換算200：英検CSE 2304／GTEC 1180／TEAP 309／IELTS 6.0、180：2150／1050／253／5.5、160：1980／960／225／5.0",
+      "cse": 1980,
+      "tests": "英検・GTEC・TEAP・IELTS",
+      "faculties": "文・経済・経営・社会・総合情報・国際観光・福祉社会デザイン・健康スポーツ科学・法・国際・情報連携・理工・生命科学・食環境科学学部",
+      "note": "優遇対象は共通テストの英語（リーディング＋リスニング）の得点。後期は対象外",
+      "url": "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/requirements-general/general_entry-exam_2027.pdf"
+     },
+     {
+      "kubun": "一般",
+      "name": "多面的評価入試",
+      "use": "得点換算",
+      "level": "本学基準で換算100〜30（100：CSE 2304以上／GTEC 1180以上／TEAP 309以上／IELTS 6.0以上 … 30：CSE 1699以下／GTEC 679以下／TEAP 134以下／IELTS 3.5以下）",
+      "tests": "英検・GTEC・TEAP・IELTS",
+      "faculties": "文学部（哲・東洋思想文化・教育学科）、福祉社会デザイン学部（社会福祉・子ども支援学科）、健康スポーツ科学部栄養科学科、生命科学部（生命科学・生物資源学科）、食環境科学部（食環境科学・フードデータサイエンス学科）",
+      "note": "優遇対象は個別試験の英語",
+      "url": "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/requirements-general/general_entry-exam_2027.pdf"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型（基礎学力テスト型）",
+      "use": "得点換算",
+      "level": "換算100：CSE 2304／GTEC 1180／TEAP 309／IELTS 6.0、90：2150／1050／253／5.5、80：1980／960／225／5.0（スコアは下限）",
+      "cse": 1980,
+      "tests": "英検・GTEC・TEAP・IELTS",
+      "faculties": "文・経済・経営・社会・総合情報・国際観光・福祉社会デザイン・健康スポーツ科学・法・国際・情報連携・理工・生命科学・食環境科学・環境イノベーション学部",
+      "note": "優遇対象は個別試験の英語。英検は1級・準1級・2級（2024年12月以降の受験、従来型を含む全方式）、GTECはAdvanced・CBT、TEAPはCBTを除く、IELTSはAcademic（Retake・Skill Oneは不可）。初回出願時に登録し後から変更不可。当日の英語も受験でき高い方を採用",
+      "url": "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/achievement-test/achievement-test_entry-exam_2027.pdf"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦（総合評価型）",
+      "use": "出願資格",
+      "level": "経済学部国際経済学科・経営学部：CSE 1980／TEAP 225／IELTS 4.5、経済学部総合政策学科：CSE 1800／TEAP 195／IELTS 4.0、文学部英米文学科：スコア指定なし、社会学部国際社会学科：CSE 1800／TEAP 195／IELTS 4.5、国際観光学部：英検2級（級合格またはCSE 2150）／TEAP 253／IELTS 5.0",
+      "cse": 1800,
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "文・経済・経営・社会・国際観光学部",
+      "note": "英検は2級以上を受験"
+     },
+     {
+      "kubun": "総合型",
+      "name": "AO型推薦・自己推薦",
+      "use": "出願資格",
+      "level": "国際文化コミュニケーション学科・国際観光学科：CSE 1800／GTEC 840／TEAP 195／IELTS 4.5、総合政策学科：CSE 1800／GTEC 840／TEAP 195／IELTS 4.0",
+      "cse": 1800,
+      "tests": "英検・GTEC・TEAP・IELTS",
+      "faculties": "文学部国際文化コミュニケーション学科・経済学部（総合政策・経済学科）・国際観光学部",
+      "note": "英検は1級・準1級・2級（2024年10月以降の受験）。GTEC・TEAP・IELTSは2024年10月以降かつ過去2年以内。IELTSはAcademicのみ",
+      "url": "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/requirements-special/public-recruitment_entry-exam_2027.pdf"
+     },
+     {
+      "kubun": "総合型",
+      "name": "AO型推薦（10月・12月）（国際学部グローバル・イノベーション学科）",
+      "use": "得点換算",
+      "level": "出願換算100：CSE 2304／GTEC 1180／TEAP 309／IELTS 6.0、90：2150／1050／253／5.5、80：1980／960／225／5.0、60：1800／840／195／4.5〜4.0、30：1799以下／839以下／194以下／3.5以下",
+      "cse": 1800,
+      "tests": "英検・GTEC・TEAP・IELTS",
+      "faculties": "国際学部グローバル・イノベーション学科（第1部）",
+      "note": "対象は英語。出願には英語力の証明が必要（最低スコアの指定なし）。複数ある場合は最も高い換算点を使う",
+      "url": "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/requirements-special/public-recruitment_entry-exam_2027.pdf"
+     },
+     {
+      "kubun": "総合型",
+      "name": "AO型推薦（ジャンル・セレクト＜国際コミュニケーション型＞）",
+      "use": "出願資格",
+      "level": "CSE 1980／GTEC 960／TEAP 225／IELTS 5.0",
+      "cse": 1980,
+      "tests": "英検・GTEC・TEAP・IELTS",
+      "faculties": "国際学部国際地域学科国際地域専攻（第1部）",
+      "note": "英語の学習成績の状況の条件もあり（要項で確認）。同学科の他のジャンル・体験授業型（Web）は級・スコアの指定なし（体験授業型は英語資格の提出が任意）",
+      "url": "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/requirements-special/public-recruitment_entry-exam_2027.pdf"
+     }
+    ],
+    "summary": "一般入試前期・共テ利用入試前期では英検・GTEC・TEAP・IELTSのスコアを英語の得点に換算（個別試験は100〜80、共テは200〜160、英検CSE 1980以上から）。後期は対象外。多面的評価入試は本学基準で100〜30に換算。学校推薦（総合評価型）やAO型推薦はCSE 1800〜2150などを出願資格にする。",
+    "note": "一般・共テ利用・多面的評価の行は大学公式『2027年度 入学試験要項』pp.18〜21で確認（2026-12-13）。推薦・総合型の行はパスナビの英語外部試験ページから作成（GTECの扱いは未確認）。"
+   },
+   "_src": {
+    "eng": [
+     "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/achievement-test/achievement-test_entry-exam_2027.pdf",
+     "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/requirements-general/general_entry-exam_2027.pdf",
+     "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/requirements-special/public-recruitment_entry-exam_2027.pdf"
+    ]
+   }
+  },
+  "sources": [
+   "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/requirements-special/public-recruitment_entry-exam_2027.pdf",
+   "https://www.toyo.ac.jp/nyushi/content/dam/toyowebstyle/admission/admission-data/achievement-test/achievement-test_entry-exam_2027.pdf"
+  ]
+ }
+]
