@@ -1,0 +1,642 @@
+[
+ {
+  "name": "芝浦工業大学",
+  "info": {
+   "eng_replace": {
+    "year": "2027年度入試（大学公式 2027年度入試ガイドブック）",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "前期日程A方式・全学統一日程A方式・後期日程",
+      "use": "得点換算",
+      "level": "英検CSE：（スコア−1450）÷10、共通テスト英語：得点÷2 で100点満点に換算し、高い方を採用（100超は100、0未満は0）",
+      "tests": "英検（CSE）・共通テスト英語",
+      "faculties": "工学部・システム理工学部・デザイン工学部・建築学部（全学統一日程は建築学部APコースを除く）",
+      "note": "英語100点（3教科300点）として扱う。換算点はさらに偏差値換算する旨の記載あり。GTEC・TEAP・IELTSなどは換算の対象外",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "kubun": "一般",
+      "name": "前期日程B方式・全学統一日程B方式",
+      "use": "出願資格",
+      "level": "英検CSE 1980／GTEC 930／TEAP 225（R/L+W+S）／IELTS 4.0／TOEFL iBT 42／TOEIC L&R+S&W 790／TOEIC Bridge L&R+S&W 170／ケンブリッジ英検 140",
+      "cse": 1980,
+      "tests": "英検・GTEC・TEAP・IELTS・TOEFL iBT・TOEIC・TOEIC Bridge・ケンブリッジ英検",
+      "faculties": "工学部・システム理工学部・デザイン工学部・建築学部",
+      "note": "英語は得点化せず、試験は数学200・理科100の2教科300点",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型選抜（工学部・システム理工学部・建築プロジェクトなど）",
+      "use": "出願資格",
+      "level": "基準1：英検CSE 1728／GTEC 810／TEAP 186／IELTS 3.5／TOEFL iBT 38／TOEIC L&R+S&W 575／TOEIC Bridge 148／ケンブリッジ英検 130",
+      "cse": 1728,
+      "tests": "英検・GTEC・TEAP・IELTS・TOEFL iBT・TOEIC・ケンブリッジ英検",
+      "faculties": "工学部・システム理工学部・建築学部（建築プロジェクト）",
+      "note": "選抜・コースにより基準3（英検CSE 1980など一般B方式と同じ値）を求める場合あり。理工系女子特別入学者選抜はコースにより異なる。詳細は各選抜の要項で確認",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共通テスト利用方式",
+      "use": "利用なし",
+      "level": "共通テストの英語のみ",
+      "tests": "",
+      "faculties": "全学部",
+      "note": "英語外部試験の利用の記載なし",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     }
+    ],
+    "summary": "一般の前期A・全学統一A・後期は英検CSEまたは共テ英語を100点に換算し高い方を採用。前期B・全学統一Bは英検CSE 1980などが出願資格で、英語を得点にしない（大学公式2027年度ガイドブック）。",
+    "note": "2026-12-14 大学公式の2027年度入試ガイドブックで確認。二次資料（パスナビ2026年度情報）では一般A方式の換算を「段階的なみなし得点」としていたが、公式は英検CSEからの計算式（GTEC・TEAP等は対象外）"
+   },
+   "subjects_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "f": "工学部 機械工学課程・物質化学課程",
+      "kubun": "一般",
+      "name": "前期日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "機械工学課程 基幹機械コースの例（物質化学課程も同じ構成）",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "工学部 機械工学課程・物質化学課程",
+      "kubun": "一般",
+      "name": "前期日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "機械工学課程 基幹機械コースの例（物質化学課程も同じ構成）",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "工学部 機械工学課程・物質化学課程",
+      "kubun": "一般",
+      "name": "全学統一日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "機械工学課程 基幹機械コースの例（物質化学課程も同じ構成）",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "工学部 機械工学課程・物質化学課程",
+      "kubun": "一般",
+      "name": "全学統一日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "機械工学課程 基幹機械コースの例（物質化学課程も同じ構成）",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "工学部 機械工学課程・物質化学課程",
+      "kubun": "一般",
+      "name": "後期日程",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "機械工学課程 基幹機械コースの例（物質化学課程も同じ構成）",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "工学部 機械工学課程・物質化学課程",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 3教科型",
+      "n": 3,
+      "subj": "数学200（数学1・数学2）・英語200（リーディング・リスニング）・理科100（物化生地から1、第1解答科目）（計500）",
+      "kt": "3教科4科目",
+      "eng": "なし（共テ英語）",
+      "note": "共テ英語の内訳はマナビジョンの表記が学部ページで食い違う（R200・L100の表記あり）ため、計は配点合計に合わせた",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "工学部 機械工学課程・物質化学課程",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 6教科型",
+      "n": 6,
+      "subj": "国語110・数学200・英語200・地歴公民100・理科200（2科目）・情報Ⅰ100（計910）",
+      "kt": "6教科8科目",
+      "eng": "なし（共テ英語）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 機械電気課程",
+      "kubun": "一般",
+      "name": "前期日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 機械電気課程",
+      "kubun": "一般",
+      "name": "前期日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 機械電気課程",
+      "kubun": "一般",
+      "name": "全学統一日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 機械電気課程",
+      "kubun": "一般",
+      "name": "全学統一日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 機械電気課程",
+      "kubun": "一般",
+      "name": "後期日程",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 機械電気課程",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 3教科型",
+      "n": 3,
+      "subj": "数学200（数学1・数学2）・英語200（リーディング・リスニング）・理科100（物化生地から1、第1解答科目）（計500）",
+      "kt": "3教科4科目",
+      "eng": "なし（共テ英語）",
+      "note": "共テ英語の内訳はマナビジョンの表記が学部ページで食い違う（R200・L100の表記あり）ため、計は配点合計に合わせた",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 機械電気課程",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 6教科型",
+      "n": 6,
+      "subj": "国語110・数学200・英語200・地歴公民100・理科200（2科目）・情報Ⅰ100（計910）",
+      "kt": "6教科8科目",
+      "eng": "なし（共テ英語）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 生命科学課程（生命科学コース・医工学コース）",
+      "kubun": "一般",
+      "name": "前期日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化・生基生から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 生命科学課程（生命科学コース・医工学コース）",
+      "kubun": "一般",
+      "name": "前期日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化・生基生から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 生命科学課程（生命科学コース・医工学コース）",
+      "kubun": "一般",
+      "name": "全学統一日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化・生基生から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 生命科学課程（生命科学コース・医工学コース）",
+      "kubun": "一般",
+      "name": "全学統一日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化・生基生から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 生命科学課程（生命科学コース・医工学コース）",
+      "kubun": "一般",
+      "name": "後期日程",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化・生基生から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 生命科学課程（生命科学コース・医工学コース）",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 3教科型",
+      "n": 3,
+      "subj": "数学200（数学1・数学2）・英語200（リーディング・リスニング）・理科100（物化生地から1、第1解答科目）（計500）",
+      "kt": "3教科4科目",
+      "eng": "なし（共テ英語）",
+      "note": "共テ英語の内訳はマナビジョンの表記が学部ページで食い違う（R200・L100の表記あり）ため、計は配点合計に合わせた",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 生命科学課程（生命科学コース・医工学コース）",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 6教科型",
+      "n": 6,
+      "subj": "国語110・数学200・英語200・地歴公民100・理科200（2科目）・情報Ⅰ100（計910）",
+      "kt": "6教科8科目",
+      "eng": "なし（共テ英語）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 数理科学課程",
+      "kubun": "一般",
+      "name": "前期日程A方式",
+      "n": 3,
+      "subj": "数学200（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計400）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "A方式は数学200で計400",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 数理科学課程",
+      "kubun": "一般",
+      "name": "前期日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "A方式は数学200で計400",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 数理科学課程",
+      "kubun": "一般",
+      "name": "全学統一日程A方式",
+      "n": 3,
+      "subj": "数学200（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計400）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "A方式は数学200で計400",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 数理科学課程",
+      "kubun": "一般",
+      "name": "全学統一日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "A方式は数学200で計400",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 数理科学課程",
+      "kubun": "一般",
+      "name": "後期日程",
+      "n": 3,
+      "subj": "数学200（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計400）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "A方式は数学200で計400",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 数理科学課程",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 3教科型",
+      "n": 3,
+      "subj": "数学200（数学1・数学2）・英語200（リーディング・リスニング）・理科100（物化生地から1、第1解答科目）（計500）",
+      "kt": "3教科4科目",
+      "eng": "なし（共テ英語）",
+      "note": "共テ英語の内訳はマナビジョンの表記が学部ページで食い違う（R200・L100の表記あり）ため、計は配点合計に合わせた",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "システム理工学部 数理科学課程",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 6教科型",
+      "n": 6,
+      "subj": "国語110・数学200・英語200・地歴公民100・理科200（2科目）・情報Ⅰ100（計910）",
+      "kt": "6教科8科目",
+      "eng": "なし（共テ英語）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 先進的プロジェクトデザインコース",
+      "kubun": "一般",
+      "name": "前期日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "全学統一日程の掲載なし",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 先進的プロジェクトデザインコース",
+      "kubun": "一般",
+      "name": "前期日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "全学統一日程の掲載なし",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 先進的プロジェクトデザインコース",
+      "kubun": "一般",
+      "name": "後期日程",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "全学統一日程の掲載なし",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 先進的プロジェクトデザインコース",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 3教科型",
+      "n": 3,
+      "subj": "数学200（数学1・数学2）・英語200（リーディング・リスニング）・理科100（物化生地から1、第1解答科目）（計500）",
+      "kt": "3教科4科目",
+      "eng": "なし（共テ英語）",
+      "note": "共テ英語の内訳はマナビジョンの表記が学部ページで食い違う（R200・L100の表記あり）ため、計は配点合計に合わせた",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 先進的プロジェクトデザインコース",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 6教科型",
+      "n": 6,
+      "subj": "国語110・数学200・英語200・地歴公民100・理科200（2科目）・情報Ⅰ100（計910）",
+      "kt": "6教科8科目",
+      "eng": "なし（共テ英語）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 空間・建築デザインコース・都市・建築デザインコース",
+      "kubun": "一般",
+      "name": "前期日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 空間・建築デザインコース・都市・建築デザインコース",
+      "kubun": "一般",
+      "name": "前期日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 空間・建築デザインコース・都市・建築デザインコース",
+      "kubun": "一般",
+      "name": "全学統一日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 空間・建築デザインコース・都市・建築デザインコース",
+      "kubun": "一般",
+      "name": "全学統一日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 空間・建築デザインコース・都市・建築デザインコース",
+      "kubun": "一般",
+      "name": "後期日程",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 空間・建築デザインコース・都市・建築デザインコース",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 3教科型",
+      "n": 3,
+      "subj": "数学200（数学1・数学2）・英語200（リーディング・リスニング）・理科100（物化生地から1、第1解答科目）（計500）",
+      "kt": "3教科4科目",
+      "eng": "なし（共テ英語）",
+      "note": "共テ英語の内訳はマナビジョンの表記が学部ページで食い違う（R200・L100の表記あり）ため、計は配点合計に合わせた",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "建築学部 建築学科 空間・建築デザインコース・都市・建築デザインコース",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 6教科型",
+      "n": 6,
+      "subj": "国語110・数学200・英語200・地歴公民100・理科200（2科目）・情報Ⅰ100（計910）",
+      "kt": "6教科8科目",
+      "eng": "なし（共テ英語）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "デザイン工学部 デザイン工学科（システムデザイン・UXデザイン・プロダクトデザイン）",
+      "kubun": "一般",
+      "name": "前期日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "デザイン工学部 デザイン工学科（システムデザイン・UXデザイン・プロダクトデザイン）",
+      "kubun": "一般",
+      "name": "前期日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "デザイン工学部 デザイン工学科（システムデザイン・UXデザイン・プロダクトデザイン）",
+      "kubun": "一般",
+      "name": "全学統一日程A方式",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "デザイン工学部 デザイン工学科（システムデザイン・UXデザイン・プロダクトデザイン）",
+      "kubun": "一般",
+      "name": "全学統一日程B方式",
+      "n": 2,
+      "subj": "数学200・理科100（物基物・化基化から1）（計300）。英語は資格で出願",
+      "kt": "",
+      "eng": "出願資格（英検CSE1980・GTEC930・TEAP225・IELTS4.0など）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "デザイン工学部 デザイン工学科（システムデザイン・UXデザイン・プロダクトデザイン）",
+      "kubun": "一般",
+      "name": "後期日程",
+      "n": 3,
+      "subj": "数学100（数ⅠⅡⅢABC）・英語100・理科100（物基物・化基化から1）（計300）",
+      "kt": "",
+      "eng": "得点換算（英検CSEまたは共テ英語を100点に換算し高い方を採用）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "デザイン工学部 デザイン工学科（システムデザイン・UXデザイン・プロダクトデザイン）",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 3教科型",
+      "n": 3,
+      "subj": "数学200（数学1・数学2）・英語200（リーディング・リスニング）・理科100（物化生地から1、第1解答科目）（計500）",
+      "kt": "3教科4科目",
+      "eng": "なし（共テ英語）",
+      "note": "共テ英語の内訳はマナビジョンの表記が学部ページで食い違う（R200・L100の表記あり）ため、計は配点合計に合わせた",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "f": "デザイン工学部 デザイン工学科（システムデザイン・UXデザイン・プロダクトデザイン）",
+      "kubun": "共テ利用",
+      "name": "前期日程・後期日程 6教科型",
+      "n": 6,
+      "subj": "国語110・数学200・英語200・地歴公民100・理科200（2科目）・情報Ⅰ100（計910）",
+      "kt": "6教科8科目",
+      "eng": "なし（共テ英語）",
+      "note": "",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     }
+    ],
+    "note": "出典はベネッセ マナビジョン（二次資料・大学公式で未確認）。大学公式の要項ページ・ガイドブックPDFは今回取得できなかった。工学部の電気電子工学課程・情報通信工学課程・土木工学課程、システム理工学部の建築・環境課程・情報課程・生命科学課程スポーツ工学コースはページが長く未読（同じ構成の可能性はあるが未確認）。総合型・推薦は省略。／2026-12-14 大学公式2027年度入試ガイドブックで方式ごとの教科・配点（A方式・後期：数100・理100・英100、B方式：数200・理100、共テ3教科型500点・6教科型910点）と英語外部試験の扱いを確認"
+   },
+   "scholar_replace": {
+    "year": "2027年度（新入生向けは大学公式2027年度入試ガイドブック）",
+    "rows": [
+     {
+      "name": "朝日に輝く奨学金",
+      "kind": "給付",
+      "target": "全学部",
+      "amount": "年間110万円（最長4年間、継続要件あり）",
+      "timing": "合格時に対象者に通知",
+      "cond": "関東地方（1都6県）以外に住む者で、一般の前期日程A・B方式または共通テスト利用前期日程で所定の成績基準を満たした入学者（成績優秀な合格者約300人）",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "name": "理工系女子支援奨学金",
+      "kind": "給付",
+      "target": "全学部",
+      "amount": "入学金相当額（28万円）",
+      "timing": "合格時に対象者に通知",
+      "cond": "理工系女子特別入学者選抜の入学者、および一般入学者選抜で成績上位の入学者",
+      "url": "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+     },
+     {
+      "name": "芝浦工業大学育英奨学金",
+      "kind": "給付",
+      "target": "全学科・コース",
+      "amount": "学科・コース・学年により異なる（1年）",
+      "timing": "在学中（2月に学科から推薦）",
+      "cond": "学業・人物ともに優秀な2〜4年生。各学科・学年3名程度"
+     },
+     {
+      "name": "創立80周年記念・松縄孝奨学金",
+      "kind": "給付",
+      "target": "全学科・コース",
+      "amount": "10万円（1回）",
+      "timing": "入試時（一般選抜前期日程A方式）",
+      "cond": "新入生のうち各学科・コースで最上位の成績の者。原則各1名"
+     },
+     {
+      "name": "エスアイテック育英奨学金",
+      "kind": "給付",
+      "target": "全学部",
+      "amount": "年12万円（1年）",
+      "timing": "在学中（学内推薦）",
+      "cond": "文化会・体育会に所属し人物・学業が優秀な2〜4年生。48名（2025年度実績）"
+     }
+    ],
+    "note": "朝日に輝く奨学金・理工系女子支援奨学金は大学公式の2027年度入試ガイドブックで確認。その他はパスナビ（原則2026年4月入学者対象）。海外留学奨学金（月4〜12万円、留学プログラム参加者）・芝浦ファミリー入学金減免は名称のみ"
+   },
+   "_src": {
+    "eng": [
+     "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+    ],
+    "subjects": [
+     "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+    ],
+    "scholar": [
+     "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf",
+     "https://www.shibaura-it.ac.jp/assets/sit_2027.pdf"
+    ]
+   },
+   "sources": [
+    "https://www.shibaura-it.ac.jp/assets/admissions_guideboook_2027_v2.pdf"
+   ]
+  }
+ }
+]
