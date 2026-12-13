@@ -1,0 +1,773 @@
+[
+ {
+  "name": "筑波大学",
+  "info": {
+   "ratios_replace": {
+    "kind": "実質倍率（受験者÷合格者）",
+    "rows": [
+     {
+      "kubun": "一般",
+      "unit": "全学部計（前期・後期）",
+      "y": {
+       "2024": 3.1,
+       "2025": 3.2,
+       "2026": 3.0
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "全学部計（前期）",
+      "y": {
+       "2024": 3.1,
+       "2025": 3.1,
+       "2026": 2.9
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "全学部計（後期）",
+      "y": {
+       "2024": 3.4,
+       "2025": 3.6,
+       "2026": 3.6
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "総合選抜 文系 前期",
+      "y": {
+       "2025": 2.4,
+       "2026": 2.4
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "総合選抜 理系Ⅰ 前期",
+      "y": {
+       "2025": 3.6,
+       "2026": 2.9
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "総合選抜 理系Ⅱ 前期",
+      "y": {
+       "2025": 3.7,
+       "2026": 3.9
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "総合選抜 理系Ⅲ 前期",
+      "y": {
+       "2025": 3.0,
+       "2026": 2.4
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "社会・国際学群 社会 前期",
+      "y": {
+       "2025": 3.9,
+       "2026": 4.4
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "理工学群 社会工 前期",
+      "y": {
+       "2025": 3.0,
+       "2026": 3.6
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "医学群 医（一般枠） 前期",
+      "y": {
+       "2025": 2.5,
+       "2026": 2.5
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf",
+      "note": "医学類の数値は地域枠併願者を含む（大学公式の注記）"
+     },
+     {
+      "kubun": "一般",
+      "unit": "体育専門学群 前期",
+      "y": {
+       "2025": 3.1,
+       "2026": 2.9
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "人間学群 心理 前期",
+      "y": {
+       "2025": 3.3,
+       "2026": 3.4
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "情報学群 情報科学 前期",
+      "y": {
+       "2025": 2.6,
+       "2026": 3.5
+      },
+      "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf",
+      "note": "2026年は大学公式（受験160÷合格46）、2025年は河合塾Kei-Net"
+     }
+    ],
+    "note": "2026年（令和8年度）は大学公式「入試結果」（受験者÷合格者）で確認。2025年は河合塾Kei-Netの一般選抜入試結果より／2026-12-13 全学部計の2024・2025年を大学公式「令和6年度・令和7年度入学試験実施結果」の受験者÷合格者に置き換え（2024 前期4,079/1,324・後期567/165、2025 前期4,143/1,331・後期567/157。前期＋後期は計算値）。2025年後期はKei-Net 3.1→公式3.6"
+   },
+   "_src": {
+    "ratios": [
+     "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2025/06/R6_nyusikekka.pdf",
+     "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2025/11/R7_nyusikekka_20251120.pdf",
+     "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+    ]
+   },
+   "sources": [
+    "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2025/06/R6_nyusikekka.pdf",
+    "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2025/11/R7_nyusikekka_20251120.pdf",
+    "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R8_nyusikekka.pdf"
+   ]
+  }
+ },
+ {
+  "name": "北海道大学",
+  "info": {
+   "ratios_replace": {
+    "kind": "実質倍率（受験者÷合格者）",
+    "rows": [
+     {
+      "kubun": "一般",
+      "unit": "全学部計（前期・後期）",
+      "y": {
+       "2022": 2.7,
+       "2023": 2.8,
+       "2024": 2.6,
+       "2025": 2.6,
+       "2026": 2.7
+      },
+      "url": "https://www.hokudai.ac.jp/admission/R7shigansha_goukakusha.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "全学部計（前期）",
+      "y": {
+       "2022": 2.6,
+       "2023": 2.6,
+       "2024": 2.5,
+       "2025": 2.5,
+       "2026": 2.6
+      },
+      "url": "https://www.hokudai.ac.jp/admission/R7shigansha_goukakusha.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "全学部計（後期）",
+      "y": {
+       "2023": 3.7,
+       "2024": 3.3,
+       "2025": 3.1,
+       "2026": 3.0
+      },
+      "url": "https://www.hokudai.ac.jp/admission/R7shigansha_goukakusha.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "総合入試文系 前期",
+      "y": {
+       "2025": 3.1,
+       "2026": 3.6
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "総合入試理系 数学重点 前期",
+      "y": {
+       "2025": 3.6,
+       "2026": 3.9
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "総合入試理系 物理重点 前期",
+      "y": {
+       "2025": 2.5,
+       "2026": 2.6
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "総合入試理系 化学重点 前期",
+      "y": {
+       "2025": 2.3,
+       "2026": 2.5
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "総合入試理系 生物重点 前期",
+      "y": {
+       "2025": 2.3,
+       "2026": 2.3
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "文学部 前期",
+      "y": {
+       "2025": 3.0,
+       "2026": 2.5
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "法学部 前期",
+      "y": {
+       "2025": 2.1,
+       "2026": 3.0
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "経済学部 前期",
+      "y": {
+       "2025": 2.3,
+       "2026": 2.3
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "医学部 医 前期",
+      "y": {
+       "2025": 3.1,
+       "2026": 2.5
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "獣医学部 前期",
+      "y": {
+       "2025": 4.0,
+       "2026": 4.5
+      }
+     }
+    ],
+    "note": "2025・2026年は河合塾Kei-Netの一般選抜入試結果（学部別の値はパスナビでも一致を確認）。2022年は大学公式「入学試験実施状況表」の受験者÷合格者から計算（計算値）。2023・2024年は公式PDFの表が読み取れず未収録／2026-12-13 全学部計の2023〜2025年を大学公式「入学試験実施状況表（一般選抜）」（令和5〜7年度）の受験者÷当初合格者で追加・置き換え（追加合格者は含まない）。2025年後期はKei-Net 3.0→公式3.1"
+   },
+   "_src": {
+    "ratios": [
+     "https://www.hokudai.ac.jp/admission/R05shigansha_goukakusha.pdf",
+     "https://www.hokudai.ac.jp/admission/R06shigansha_goukakusha.pdf",
+     "https://www.hokudai.ac.jp/admission/R7shigansha_goukakusha.pdf"
+    ]
+   },
+   "sources": [
+    "https://www.hokudai.ac.jp/admission/R05shigansha_goukakusha.pdf",
+    "https://www.hokudai.ac.jp/admission/R06shigansha_goukakusha.pdf",
+    "https://www.hokudai.ac.jp/admission/R7shigansha_goukakusha.pdf"
+   ]
+  }
+ },
+ {
+  "name": "神戸大学",
+  "info": {
+   "ratios_replace": {
+    "kind": "実質倍率（受験者÷合格者）",
+    "rows": [
+     {
+      "kubun": "一般",
+      "unit": "全学部計（前期・後期）",
+      "y": {
+       "2022": 3.0,
+       "2023": 2.9,
+       "2024": 3.0,
+       "2025": 3.0,
+       "2026": 2.9
+      },
+      "url": "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8nyushikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "全学部計（前期）",
+      "y": {
+       "2022": 2.8,
+       "2023": 2.7,
+       "2024": 2.9,
+       "2025": 2.9,
+       "2026": 2.8
+      },
+      "url": "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8nyushikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "全学部計（後期）",
+      "y": {
+       "2022": 3.7,
+       "2023": 3.7,
+       "2024": 3.4,
+       "2025": 3.6,
+       "2026": 3.5
+      },
+      "url": "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8nyushikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "文学部 前期",
+      "y": {
+       "2025": 2.4,
+       "2026": 2.4
+      },
+      "url": "https://www.kobe-u.ac.jp/ja/announcement/20260309-67644/"
+     },
+     {
+      "kubun": "一般",
+      "unit": "法学部 前期",
+      "y": {
+       "2025": 3.2,
+       "2026": 2.7
+      },
+      "url": "https://www.kobe-u.ac.jp/ja/announcement/20260309-67644/"
+     },
+     {
+      "kubun": "一般",
+      "unit": "経済学部 総合 前期",
+      "y": {
+       "2025": 3.6,
+       "2026": 2.9
+      },
+      "url": "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8nyushikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "経営学部 前期",
+      "y": {
+       "2025": 3.2,
+       "2026": 3.6
+      },
+      "url": "https://www.kobe-u.ac.jp/ja/announcement/20260309-67644/"
+     },
+     {
+      "kubun": "一般",
+      "unit": "工学部 前期（学部計）",
+      "y": {
+       "2025": 3.4,
+       "2026": 3.2
+      },
+      "url": "https://www.kobe-u.ac.jp/ja/announcement/20260309-67644/"
+     },
+     {
+      "kubun": "一般",
+      "unit": "システム情報学部 前期",
+      "y": {
+       "2025": 3.4,
+       "2026": 3.7
+      },
+      "url": "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8nyushikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "海洋政策科学部 前期（学部計）",
+      "y": {
+       "2025": 2.2,
+       "2026": 2.2
+      },
+      "url": "https://www.kobe-u.ac.jp/ja/announcement/20260309-67644/"
+     },
+     {
+      "kubun": "一般",
+      "unit": "医学部 医 前期",
+      "y": {
+       "2025": 2.8,
+       "2026": 2.5
+      },
+      "url": "https://www.kobe-u.ac.jp/ja/announcement/20260309-67644/"
+     },
+     {
+      "kubun": "一般",
+      "unit": "国際人間科学部 グローバル文化 前期",
+      "y": {
+       "2025": 3.0,
+       "2026": 2.5
+      },
+      "url": "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8nyushikekka.pdf"
+     },
+     {
+      "kubun": "一般",
+      "unit": "理学部 前期（学部計）",
+      "y": {
+       "2025": 3.0,
+       "2026": 3.2
+      },
+      "url": "https://www.kobe-u.ac.jp/ja/announcement/20260309-67644/"
+     }
+    ],
+    "note": "全学部計・経済学部総合選抜・グローバル文化・システム情報は大学公式「入学試験状況」（令和8年度・令和7年度PDF）の受験者÷合格者で確認（2026 前期5658/2053＝2.8・後期1726/493＝3.5ほか前回確認どおり）。文学部・法学部・経営学部・工学部・海洋政策科学部・医学部医学科・理学部の前期は大学公式の合格者発表ページ（令和8年度 2026/3/9、令和7年度 2025/3/10）の学部等別 受験者÷合格者で計算：文 2026 200/85＝2.4・2025 203/84＝2.4、法 317/118＝2.7・376/119＝3.2、経営 828/232＝3.6・735/232＝3.2、工 1056/325＝3.2・1103/324＝3.4、海洋政策 385/174＝2.2・387/178＝2.2、医学科 234/93＝2.5・257/93＝2.8、理 379/120＝3.2・361/121＝3.0。合格者数は発表時点の数（前期計 2026 2052・2025 2043。最終の入学試験状況PDFでは2053・2048で追加合格を含む）。工学部・海洋政策科学部・理学部は学科・型別の数字が公式HTMLに無いため学部計の行に置き換えた（旧：工学部機械工・海洋政策理系・理学部化学はKei-Netの学科別値）。2022〜2024年は未掲載／2026-12-13 全学部計の2022〜2024年を大学公式「神戸大学入学試験状況（全日程）」（令和4〜6年度）の受験者÷合格者で追加（前期＋後期は計算値。合格者は追加合格者を含む）"
+   },
+   "_src": {
+    "ratios": [
+     "https://www.kobe-u.ac.jp/ja/announcement/20260309-67644/",
+     "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2022/04/01_02_r4nyushikekka.pdf",
+     "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2023/04/01_02_r5nyushikekka.pdf",
+     "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2024/04/r6nyushikekka.pdf",
+     "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8nyushikekka.pdf"
+    ]
+   },
+   "sources": [
+    "https://www.kobe-u.ac.jp/ja/announcement/20260309-67644/",
+    "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2022/04/01_02_r4nyushikekka.pdf",
+    "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2023/04/01_02_r5nyushikekka.pdf",
+    "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2024/04/r6nyushikekka.pdf",
+    "https://www.office.kobe-u.ac.jp/stdnt-examinavi/wp-content/uploads/2026/04/R8nyushikekka.pdf"
+   ]
+  }
+ },
+ {
+  "name": "岐阜大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "前期日程",
+      "apply": "1/25〜2/3",
+      "exam": "2/25〜2/26",
+      "result": "3/6",
+      "proc": "3/15",
+      "note": "試験日は学科・講座により異なる"
+     },
+     {
+      "kubun": "一般",
+      "name": "後期日程",
+      "apply": "1/25〜2/3",
+      "exam": "3/12",
+      "result": "3/21",
+      "proc": "3/27",
+      "note": "地域科学部・工学部・応用生物科学部の一部・医学部看護学科など"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜Ⅰ",
+      "apply": "〜11/6（消印有効）",
+      "exam": "11/14",
+      "result": "12/1",
+      "proc": "2/17",
+      "note": "医学部看護学科のみ（共通テストなし）。Kei-Net 2027年度入試で確認",
+      "url": "https://search.keinet.ne.jp/1260/recommend/exam_rec"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜Ⅱ（共テ利用）",
+      "apply": "〜12/18（消印有効。工学部・医学部医学科は〜1/22）",
+      "exam": "1/28〜1/31",
+      "result": "2/8",
+      "proc": "2/17",
+      "note": "試験日は学部により異なる（医学科1/28・1/29、地域科学・工1/30、教育1/31、社会システム経営・応用生物科学1/30・1/31）。Kei-Net 2027年度入試で確認",
+      "url": "https://search.keinet.ne.jp/1260/recommend/exam_rec"
+     }
+    ],
+    "note": "（2026-12-13 推薦の日程をKei-Net 2027年度入試で再確認。一般選抜の日程はKei-Netの新年度掲載（12月下旬予定）前のため前回のまま）"
+   },
+   "methods_add": {
+    "list": [
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜Ⅰ（共テなし）",
+      "content": "面接・小論文・書類審査",
+      "req": "現役・専願・評定4.3",
+      "kyotsu": "課さない",
+      "note": "医学部看護学科（15名）",
+      "url": "https://search.keinet.ne.jp/1260/recommend/exam_rec"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜Ⅱ（共テあり）",
+      "content": "面接＋共通テスト（学部により小論文・実技・作品・書類審査）",
+      "req": "専願。評定3.5（教育・工は卒後1年以内、地域科学・社会システム経営・応用生物科学は現役）。工は外国語・数学・理科のいずれか4.0以上。医学科は評定4.3・共テ基準点あり",
+      "kyotsu": "課す（6教科8科目。応用生物科学の3学科は4教科6科目）",
+      "note": "地域科学・社会システム経営学環・教育・工・応用生物科学・医学部医学科（一般枠・地域枠）。医学科地域枠は指定の奨学金手続きが必要",
+      "url": "https://search.keinet.ne.jp/1260/recommend/exam_rec"
+     }
+    ],
+    "note": "Kei-Net の科目ページが途中で切れ、応用生物科学・医学部の一般選抜の科目は未確認。推薦はKei-Net 2027年度入試で確認（総合型選抜はKei-Netに掲載なし）",
+    "summary": "工学部は前期・後期とも二次の英・数・理が重い。文系・教育は共テと二次がほぼ同程度。推薦は看護（推薦Ⅰ）以外は共テを課す推薦Ⅱ。"
+   },
+   "sources": [
+    "https://search.keinet.ne.jp/1260/recommend/exam_rec"
+   ]
+  }
+ },
+ {
+  "name": "愛知教育大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "前期日程",
+      "apply": "1/25〜2/3",
+      "exam": "2/25",
+      "result": "3/8",
+      "proc": "3/14",
+      "fee": 17000,
+      "note": "義務教育専攻の一部専修・特別支援教育専攻は2/25・2/26。検定料は2026年度入試の額（Kei-Net）"
+     },
+     {
+      "kubun": "一般",
+      "name": "後期日程",
+      "apply": "1/25〜2/3",
+      "exam": "3/12",
+      "result": "3/23",
+      "proc": "3/26",
+      "fee": 17000,
+      "note": "一部の専修のみ。検定料は2026年度入試の額"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型（共テあり）",
+      "apply": "〜11/10",
+      "exam": "12/5",
+      "result": "2/10",
+      "proc": "2/17",
+      "note": "全課程・専攻共通（1次）。出願期間は締切日のみ掲載（Kei-Netの表記は「11/10登」）"
+     }
+    ],
+    "note": "（2026-12-13 一般の日程をマナビジョン2027年度入試、推薦の日程をKei-Net 2027年度入試で再確認・変更なし）"
+   },
+   "methods_add": {
+    "list": [
+     {
+      "kubun": "一般",
+      "name": "前期日程",
+      "kyotsu": "課す（選択型・文型・理型）",
+      "niji": "専修の教科（国語・地歴公民・数学・理科・総合問題など）400点＋小論文100点",
+      "haiten": "共テ:二次＝950:510",
+      "kn": [
+       1.86,
+       1
+      ],
+      "note": "幼児教育は実技、日本語支援は面接。音楽・図画工作美術・保健体育は小論文100＋実技400、ものづくり技術・家庭は小論文100＋面接400、英語は英語400＋小論文100（いずれも調査書10、マナビジョン2027年度入試）"
+     },
+     {
+      "kubun": "一般",
+      "name": "後期日程",
+      "kyotsu": "課す（300点に換算）",
+      "niji": "面接（討論・実技・筆記を含む場合あり）・本人記載書類",
+      "haiten": "共テ300:面接300",
+      "kn": [
+       1,
+       1
+      ],
+      "note": ""
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型（共テあり）",
+      "content": "面接・書類審査＋共通テスト（300点）。学校教育科学はグループディスカッション、生活・総合はプレゼン、音楽・図画工作美術は実技を含む",
+      "req": "現役・専願・評定3.5。保健体育は部活動等の競技歴",
+      "kyotsu": "課す（6教科8科目。音楽・図画工作美術・保健体育は6教科7科目）",
+      "note": "全課程・専攻（26区分）。1次のみ、合格発表は共テ後の2/10",
+      "url": "https://search.keinet.ne.jp/1240/recommend/exam_rec"
+     }
+    ],
+    "note": "推薦はKei-Net 2027年度入試、前期の実技系専修はマナビジョン2027年度入試で確認。教育支援専門職養成課程の個別試験と一部専修の後期は未確認",
+    "summary": "前期は専修の教科・実技・面接＋小論文、後期は面接が中心。推薦は全専攻で共テ（300点）を課し評定3.5・現役・専願。"
+   },
+   "sources": [
+    "https://search.keinet.ne.jp/1240/recommend/exam_rec",
+    "https://manabi.benesse.ne.jp/daigaku/school/1265/nyushi/hoshiki/ippan/"
+   ]
+  }
+ },
+ {
+  "name": "九州大学",
+  "info": {
+   "methods_replace": {
+    "year": "2027年度入試",
+    "list": [
+     {
+      "kubun": "一般",
+      "name": "前期日程",
+      "kyotsu": "課す",
+      "niji": "文系：英・数・国（文は地歴公民も、共創は英・数・小論文）／理系：英・数・理2",
+      "haiten": "共テ:二次＝約1:1.3〜1:1.9（工 520:700、理 475:700、法 350:600、共創 525:1000）",
+      "kn": [
+       1,
+       1.35
+      ],
+      "note": "代表は工学部",
+      "url": "https://www.kyushu-u.ac.jp/f/66624/R9_gaiyomatome.pdf"
+     },
+     {
+      "kubun": "一般",
+      "name": "後期日程",
+      "kyotsu": "課す",
+      "niji": "小論文・面接中心（法は講義理解度確認試験、理化学科は理科）",
+      "haiten": "学部により大きく異なる（例 理物理 425:100、法 450:250、経済 200:300）",
+      "note": "文・法・経済・理・工の一部（取得範囲で確認）",
+      "url": "https://www.kyushu-u.ac.jp/f/66624/R9_gaiyomatome.pdf"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型（共テあり）",
+      "content": "1次書類審査（推薦書・調査書・志望理由書）、2次面接（共創はプレゼン・面接、芸工未来構想は小論文も）＋共通テスト",
+      "req": "専願。現役（共創・文・歯・芸術工）、工は卒後1年以内。共創・文は1校1人、歯・機械（女子枠）は1校2人まで。芸工未来構想は評定およそ4.0以上",
+      "kyotsu": "課す",
+      "note": "共創・文・歯・工（融合基礎工、機械・量子物理は女子枠）・芸術工で実施。共テを課さない推薦は無い（2027年度募集要項で確認）",
+      "url": "https://www.kyushu-u.ac.jp/f/66885/R9_suisen_all.pdf"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型選抜（共テなし）",
+      "content": "小論文・書類・面接・プレゼン（共創は講義・GD）",
+      "req": "専願・卒後5年以内。教育の国際入試は英語資格必要",
+      "kyotsu": "課さない",
+      "note": "総合型選抜Ⅰ：共創（15人）・教育（7人）。教育は国際入試もあり。工・農は次世代研究者発掘入試Ⅰ（別行）",
+      "url": "https://www.kyushu-u.ac.jp/f/66872/R9_sougou1_all.pdf"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型選抜（共テあり）",
+      "content": "1次書類、2次面接・小論文・教科試験・実技など＋共通テスト",
+      "req": "専願（第1志望）。文・理・芸工は卒後5年以内、法・経済・農は卒後1年以内、工は学科による",
+      "kyotsu": "課す",
+      "note": "総合型選抜Ⅱ：文・法・経済・理・工（女子枠あり）・芸術工など。農（24人、2次は小論文・面接＋共テ）、医（保健学科）・歯でも実施（2027年度募集要項で確認）",
+      "url": "https://www.kyushu-u.ac.jp/f/66881/R9_sougou2_all.pdf"
+     },
+     {
+      "kubun": "総合型",
+      "name": "次世代研究者発掘入試Ⅰ（総合型選抜Ⅰ）",
+      "content": "1次書類（活動歴報告書・研究計画書・志望理由書など）、2次プレゼンテーション・口頭試問",
+      "req": "専願（合格したら入学を確約）。卒後1年以内。高校在学中の顕著な活動実績（科学コンテスト等）",
+      "kyotsu": "課さない",
+      "note": "工（材料・化学工・融合基礎工・地球資源システム）・農、各若干名",
+      "url": "https://www.kyushu-u.ac.jp/f/66307/R9_jisedai1_gaiyo.pdf"
+     }
+    ],
+    "summary": "一般は前期中心で後期は小論文・面接型。総合型が多学部にあり、共テ不要型（教育・共創・次世代研究者発掘入試Ⅰ）もある。推薦はすべて共テあり。",
+    "note": "一般選抜の2027年度募集要項は12月中旬公表予定のため、前期・後期の行は前年までの確認内容"
+   },
+   "_src": {
+    "methods": [
+     "https://www.kyushu-u.ac.jp/f/66624/R9_gaiyomatome.pdf"
+    ]
+   },
+   "sources": [
+    "https://www.kyushu-u.ac.jp/f/66624/R9_gaiyomatome.pdf"
+   ]
+  }
+ },
+ {
+  "name": "千葉大学",
+  "info": {
+   "methods_add": {
+    "list": [
+     {
+      "kubun": "一般",
+      "name": "前期日程",
+      "kyotsu": "課す（多くの学部で475点に圧縮表示）",
+      "niji": "理系（工）：数・英・理／文系の科目内訳は未確認",
+      "haiten": "二次重視。共テ:二次＝475:550〜475:1000（工 475:900、法政経 475:900、国際教養 475:900、教育 475:1000、文 475:550〜900）",
+      "kn": [
+       1,
+       1.9
+      ],
+      "note": "代表は法政経学部（工も同比）。園芸（園芸・応用生命化学・緑地環境）475:900＝数300・英300・理300、食料資源経済 475:900＝数450・英450。医学科 475:1000＝数・英・理各300＋面接100（2段階選抜あり、千葉県地域枠も同内容）（マナビジョン2027年度入試）。薬・看護などは未確認"
+     },
+     {
+      "kubun": "一般",
+      "name": "後期日程",
+      "kyotsu": "課す",
+      "niji": "工は数・理（他学部は内訳未確認）",
+      "haiten": "例 工 475:700、法政経 475:400、文 475:400、理数学 475:300",
+      "kn": [
+       1.2,
+       1
+      ],
+      "note": "文・法政経・理の一部で確認。園芸学部は全学科 475:400（理科2科目400）、医学科 475:1000（数・英・理・面接）（マナビジョン2027年度入試）"
+     }
+    ]
+   },
+   "sources": [
+    "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/engei/",
+    "https://manabi.benesse.ne.jp/daigaku/school/1125/nyushi/i/index.html"
+   ]
+  }
+ },
+ {
+  "name": "駒澤大学",
+  "info": {
+   "eng_replace": {
+    "year": "2027年度入試（全学部統一日程は大学公式、S方式・自己推薦は2026年度情報）",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "全学部統一日程選抜",
+      "use": "得点換算",
+      "level": "英検CSE 1950／TEAP 225／GTEC（CBT・検定版Advanced）930以上で英語を75点に換算（当日の英語が75点以上ならその得点）",
+      "cse": 1950,
+      "tests": "英検（従来型・S-CBT・S-Interview）・TEAP・GTEC",
+      "faculties": "全学部（医療健康科学部を除く）",
+      "note": "優遇対象は個別試験の外国語（英語）。2025年1月以降の試験のみ有効。出願時に証明書を提出。大学公式（2027年度選抜）で確認",
+      "url": "https://think.komazawa-u.ac.jp/admission/list/general-all/"
+     },
+     {
+      "kubun": "一般",
+      "name": "S方式（2026年度情報）",
+      "use": "得点換算",
+      "level": "英検CSE 2450／TEAP 342／IELTS 6.0で190点、CSE 2125／TEAP 267／IELTS 4.5で160点に換算",
+      "cse": 2125,
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "グローバル・メディア・スタディーズ学部",
+      "note": "優遇対象は個別試験の外国語（英語）"
+     },
+     {
+      "kubun": "総合型",
+      "name": "自己推薦（特性評価型）",
+      "use": "出願資格",
+      "level": "英検2級（英米文学科はTEAP 220・IELTS 4.5も可、経済学部はTEAP 185も可）",
+      "grade": "2級",
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "仏教学部・文学部英米文学科・経済学部（経済・商学科）",
+      "note": ""
+     },
+     {
+      "kubun": "総合型",
+      "name": "自己推薦（特性評価型A方式）",
+      "use": "出願資格",
+      "level": "英検CSE 1950／TEAP 225／IELTS 4.0",
+      "cse": 1950,
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "グローバル・メディア・スタディーズ学部",
+      "note": ""
+     }
+    ],
+    "summary": "一般選抜の全学部統一日程とS方式（GMS学部）で、英検CSEなどのスコアを英語の得点に換算する（2026年度情報）。総合型の自己推薦（特性評価型）は英検2級などを出願資格にする。",
+    "note": "パスナビ掲載。一般選抜は昨年度（2026年度）の情報。医療健康科学部は情報なし"
+   },
+   "_src": {
+    "eng": [
+     "https://think.komazawa-u.ac.jp/admission/list/general-all/"
+    ]
+   },
+   "sources": [
+    "https://think.komazawa-u.ac.jp/admission/list/general-all/"
+   ]
+  }
+ }
+]
