@@ -1495,20 +1495,21 @@
   {
    "name": "自治医科大学",
    "pages": {
-    "admission": "",
-    "yoko": "",
+    "admission": "https://www.jichi.ac.jp/exam/medicine/exam/",
+    "yoko": "https://www.jichi.ac.jp/assets/pdf/exam/medicine/exam/exam_youkou_R9.pdf",
     "result": ""
    },
    "fails": 1,
-   "note": "2026-12-14 jichi.ac.jp の取得許可が下りず未確認（WebSearchでは公式の募集要項URLは見つからず、県の案内ページのみ）"
+   "note": "2026-12-14 jichi.ac.jp を取得でき、医学部・看護学部の一般選抜の日程・科目を公式で確認。学費（医学部）・修学資金の返還免除条件・推薦/総合型は未確認"
   },
   {
    "name": "国際医療福祉大学",
    "pages": {
-    "admission": "",
-    "yoko": "",
-    "result": ""
-   }
+    "admission": "https://admissions.iuhw.ac.jp/exam/index.html",
+    "yoko": "https://admissions.iuhw.ac.jp/exam/assets/yoko.pdf",
+    "result": "https://admissions.iuhw.ac.jp/exam_data/index.html"
+   },
+   "note": "2026-12-14 一般選抜前期の日程を公式で確認。医学部の入試ページ（narita.iuhw.ac.jp）は取得できず。共テ利用・後期・学費は未確認"
   },
   {
    "name": "順天堂大学",

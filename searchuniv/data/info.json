@@ -24734,7 +24734,9 @@
 "https://www.ao.ocha.ac.jp/application/faculty/body/application_faculty_d/fil/R9sougou.pdf",
 "https://www.ao.ocha.ac.jp/statistics/general/d017433_d/fil/R8ippanjisshi.pdf",
 "https://www.ocha.ac.jp/campuslife/scholarship/d017821.html",
-"https://www.ao.ocha.ac.jp/statistics/general/d017433.html"
+"https://www.ao.ocha.ac.jp/statistics/general/d017433.html",
+"https://www.ocha.ac.jp/ao/menu/002/opencampus.html",
+"https://www.ocha.ac.jp/visit/briefing.html"
 ],
 "licenses": [
 "教員免許（幼・小・中・高 各教科）",
@@ -25061,7 +25063,7 @@
 "research": "2026-11-14",
 "scholar": "2026-12-01",
 "methods": "2026-11-20",
-"oc": "2026-11-20",
+"oc": "2026-12-14",
 "partners": "2026-11-26",
 "subjects": "2026-11-26"
 },
@@ -25373,9 +25375,16 @@
 },
 "oc": {
 "year": "2027年度",
-"events": [],
-"url": "https://passnavi.obunsha.co.jp/univ/0310/opencampus/",
-"note": "2026年度のOCHADAI OPEN CAMPUS 2026（7/18理・7/19生活科学・共創工・7/20文教育、要事前予約）は終了。2027年度は未発表"
+"events": [
+{
+"date": "随時",
+"type": "来場型",
+"title": "受験生向け大学自由見学",
+"note": "予約不要。正門守衛室で身分証を提示して入構、9:00〜17:00。建物は外観のみ（食堂・売店・図書館（30分以内）などを除く）。保護者のみは原則不可。見学不可日あり（12/29〜1/3、1/15〜17、1/22〜24、2/24〜26、3/11〜12、3/23など）"
+}
+],
+"url": "https://www.ocha.ac.jp/ao/menu/002/opencampus.html",
+"note": "大学公式：OCHADAI OPEN CAMPUS 2026は7/18〜20に開催済み。2027年の日程は未掲載（2026-12-14 確認）"
 },
 "partners": {
 "asof": "2026年8月7日",
@@ -26215,6 +26224,13 @@
 "https://www.ao.ocha.ac.jp/application/faculty/body/application_faculty_d/fil/R09senbatsu.pdf"
 ],
 "d": "2026-12-01"
+},
+"oc": {
+"u": [
+"https://www.ocha.ac.jp/ao/menu/002/opencampus.html",
+"https://www.ocha.ac.jp/visit/briefing.html"
+],
+"d": "2026-12-14"
 }
 }
 },
@@ -31791,7 +31807,10 @@
 "https://www.yokohama-cu.ac.jp/admissions/admissions/pdf/2026gakubu-data.pdf",
 "https://www.yokohama-cu.ac.jp/admissions/event/index.html",
 "https://www.yokohama-cu.ac.jp/admissions/event/2026/20261219_winter_oc.html",
-"https://www.yokohama-cu.ac.jp/students/scholarship/index.html"
+"https://www.yokohama-cu.ac.jp/students/scholarship/index.html",
+"https://www.yokohama-cu.ac.jp/admissions/admissions/pdf/2024gakubu-data.pdf",
+"https://www.yokohama-cu.ac.jp/admissions/admissions/pdf/2023gakubu-data.pdf",
+"https://www.yokohama-cu.ac.jp/"
 ],
 "licenses": [
 "医師国家試験受験資格（医学科）",
@@ -32030,10 +32049,10 @@
 "schedule": "2026-12-02",
 "eng": "2026-12-02",
 "departments": "2026-11-06",
-"ratios": "2026-12-02",
+"ratios": "2026-12-14",
 "research": "2026-11-14",
 "scholar": "2026-12-02",
-"oc": "2026-12-02",
+"oc": "2026-12-14",
 "methods": "2026-12-02",
 "partners": "2026-11-26",
 "subjects": "2026-11-27"
@@ -32247,6 +32266,8 @@
 "kubun": "一般",
 "unit": "全学部計（前期・後期）",
 "y": {
+"2023": 2.4,
+"2024": 2.7,
 "2025": 2.8,
 "2026": 2.8
 }
@@ -32255,6 +32276,8 @@
 "kubun": "一般",
 "unit": "全学部計（前期）",
 "y": {
+"2023": 2.4,
+"2024": 2.7,
 "2025": 2.8,
 "2026": 2.8
 }
@@ -32263,6 +32286,8 @@
 "kubun": "一般",
 "unit": "全学部計（後期）",
 "y": {
+"2023": 2.6,
+"2024": 2.8,
 "2025": 2.5,
 "2026": 2.6
 }
@@ -32285,6 +32310,8 @@
 "kubun": "総合型",
 "unit": "総合型選抜 全学計",
 "y": {
+"2023": 1.7,
+"2024": 1.9,
 "2026": 1.8
 }
 },
@@ -32292,6 +32319,9 @@
 "kubun": "一般",
 "unit": "国際教養学部 前期（A・B方式計）",
 "y": {
+"2023": 2.5,
+"2024": 1.7,
+"2025": 2.9,
 "2026": 2.9
 }
 },
@@ -32299,6 +32329,9 @@
 "kubun": "一般",
 "unit": "国際商学部 前期（A・B方式計）",
 "y": {
+"2023": 2.1,
+"2024": 3.1,
+"2025": 2.6,
 "2026": 2.7
 }
 },
@@ -32306,6 +32339,9 @@
 "kubun": "一般",
 "unit": "理学部 前期（A・B方式計）",
 "y": {
+"2023": 2.5,
+"2024": 4.8,
+"2025": 3.5,
 "2026": 3.3
 }
 },
@@ -32313,6 +32349,8 @@
 "kubun": "一般",
 "unit": "データサイエンス学部 前期",
 "y": {
+"2023": 4.5,
+"2024": 2.1,
 "2025": 4.4,
 "2026": 3.9
 }
@@ -32321,6 +32359,8 @@
 "kubun": "一般",
 "unit": "医学部 医学科 前期",
 "y": {
+"2023": 2.5,
+"2024": 2.4,
 "2025": 2.4,
 "2026": 2.5
 }
@@ -32329,11 +32369,14 @@
 "kubun": "一般",
 "unit": "医学部 看護学科 前期（A・B方式計）",
 "y": {
+"2023": 1.3,
+"2024": 2.3,
+"2025": 2.3,
 "2026": 2.1
 }
 }
 ],
-"note": "2026年度は大学公式「2026（令和8）年度 入試結果」の受験者÷合格者で計算（一般選抜計：受験2,022・合格715、前期：受験1,978・合格698、後期：受験44・合格17、公募制推薦：272・57、特別公募制：80・29、総合型：76・42）。Kei-Netの2026年度の値と一致。2025年度の値は河合塾Kei-Netの値（大学公式の2025年度資料は未照合）。指定校制は全学で受験218・合格218"
+"note": "2026年度は大学公式「2026（令和8）年度 入試結果」の受験者÷合格者で計算（一般選抜計：受験2,022・合格715、前期：受験1,978・合格698、後期：受験44・合格17、公募制推薦：272・57、特別公募制：80・29、総合型：76・42）。Kei-Netの2026年度の値と一致。2025年度の値は河合塾Kei-Netの値（大学公式の2025年度資料は未照合）。指定校制は全学で受験218・合格218。2024・2023年度は大学公式「2024（令和6）年度 入試結果」「2023（令和5）年度 入試結果」の受験者÷合格者で計算（一般選抜計 2024：受験1,868・合格703、2023：受験1,646・合格686。後期は理・データサイエンスの計。総合型計 2024：74・40、2023：70・41。2024年度の医学科の合格者は追加合格4名を含む）。学部別の2025年度（国際教養・国際商・理・看護）はマナビジョンの値。公募制推薦の2023・2024年度は資料の表から学部の対応を読み取れず未記入"
 },
 "research": [
 "国際社会・国際文化・人間科学（教養学系）、都市政策とまちづくり（都市学系）（国際教養学部）",
@@ -32433,11 +32476,11 @@
 "date": "随時",
 "type": "来場型",
 "title": "キャンパス見学（金沢八景キャンパス）",
-"note": "個人見学は予約不要・8:30〜17:15。見学不可日あり（12/28〜1/3、1/15〜17、2/24〜26、3/11〜12）。団体はメールで事前申込"
+"note": "個人見学は予約不要（申込書を正門守衛室へ提出を推奨）・8:30〜17:15。見学不可日あり（12/28〜1/3、1/15〜17、2/24〜26、3/11〜12）。団体はメールで事前申込（希望日の1か月前まで）"
 }
 ],
 "url": "https://www.yokohama-cu.ac.jp/admissions/event/index.html",
-"note": "2026年は3月（春のミニOC）、8月（Online Open Campus）、10/31・11/1（浜大祭での説明会）、医学部ミニ説明会（5〜7月）、理学部オープンラボ（6月）などを実施。2027年の日程は未掲載"
+"note": "2026年は3月（春のミニOC）、8月（Online Open Campus）、10/31・11/1（浜大祭での説明会）、医学部ミニ説明会（5〜7月）、理学部オープンラボ（6月）などを実施。2027年の日程は未掲載。2026-12-14 大学公式のイベントページで再確認（12/19の冬のミニOCは掲載どおり、2027年の日程は未掲載）"
 },
 "partners": {
 "asof": "2026年10月",
@@ -32683,22 +32726,9 @@
 ],
 "d": "2026-12-02"
 },
-"ratios": {
-"u": [
-"https://www.yokohama-cu.ac.jp/admissions/admissions/pdf/2026gakubu-data.pdf"
-],
-"d": "2026-12-02"
-},
 "eng": {
 "u": [
 "https://www.yokohama-cu.ac.jp/admissions/admissions/ssac0j000000142l-att/j9njpi0000000n6s.pdf"
-],
-"d": "2026-12-02"
-},
-"oc": {
-"u": [
-"https://www.yokohama-cu.ac.jp/admissions/event/index.html",
-"https://www.yokohama-cu.ac.jp/admissions/event/2026/20261219_winter_oc.html"
 ],
 "d": "2026-12-02"
 },
@@ -32707,6 +32737,20 @@
 "https://www.yokohama-cu.ac.jp/students/scholarship/index.html"
 ],
 "d": "2026-12-02"
+},
+"ratios": {
+"u": [
+"https://www.yokohama-cu.ac.jp/admissions/admissions/pdf/2024gakubu-data.pdf",
+"https://www.yokohama-cu.ac.jp/admissions/admissions/pdf/2023gakubu-data.pdf",
+"https://www.yokohama-cu.ac.jp/"
+],
+"d": "2026-12-14"
+},
+"oc": {
+"u": [
+"https://www.yokohama-cu.ac.jp/admissions/event/index.html"
+],
+"d": "2026-12-14"
 }
 },
 "subjects": {
@@ -113140,7 +113184,9 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3122/nyushi/i/",
 "https://manabi.benesse.ne.jp/daigaku/school/3122/nyushi/kango/",
 "https://search.keinet.ne.jp/2122/general/exam_result",
-"https://search.keinet.ne.jp/2122/general/exam_subject"
+"https://search.keinet.ne.jp/2122/general/exam_subject",
+"https://www.jichi.ac.jp/exam/medicine/exam/general/",
+"https://www.jichi.ac.jp/exam/nurse/recruitment/"
 ],
 "licenses": [
 "医師国家試験受験資格",
@@ -113165,25 +113211,28 @@
 "kubun": "一般",
 "name": "一般選抜（医学部・1次）",
 "kyotsu": "課さない",
-"niji": "英・数・理2科目＋面接",
+"niji": "数学25点・理科2科目（物・化・生から）各25点・英語25点（マーク式）＋面接",
 "haiten": "個別のみ",
-"note": "医学科。1次合格者が2次へ"
+"note": "医学科。1次合格者が2次へ",
+"url": "https://www.jichi.ac.jp/exam/medicine/exam/general/"
 },
 {
 "kubun": "一般",
 "name": "一般選抜（医学部・2次）",
 "kyotsu": "課さない",
-"niji": "面接・記述（英・数）",
+"niji": "記述（数学12.5点・英語12.5点）＋面接（集団・個人）",
 "haiten": "個別のみ",
-"note": ""
+"note": "",
+"url": "https://www.jichi.ac.jp/exam/medicine/exam/general/"
 },
 {
 "kubun": "一般",
 "name": "一般選抜（看護学部）",
 "kyotsu": "課さない",
-"niji": "数（ⅠA）・国（現代文）＋面接",
+"niji": "国語（古文・漢文除く）・数学（Ⅰ・A）各60分マーク式＋個人面接・調査書",
 "haiten": "個別のみ（200点）",
-"note": ""
+"note": "",
+"url": "https://www.jichi.ac.jp/exam/nurse/recruitment/"
 },
 {
 "kubun": "推薦",
@@ -113203,7 +113252,7 @@
 }
 ],
 "summary": "共テを使わない独自試験（医は1次学科・2次面接）。医学科は一部県に推薦・総合型枠（地域条件・修学資金）。",
-"note": "2026-12-02 河合塾Kei-Net（2027年度入試・一般選抜科目）で医学部一般（1次 英・数・理2＋面接、2次 英・数の記述＋面接）と看護学部一般（数ⅠA・国（現）各100＋面接）を再確認（変更なし）。推薦・総合型の行は今回未再確認。大学公式で未確認"
+"note": "2026-12-14 大学公式で医学部一般（1次・2次）・看護学部一般の科目を確認。推薦・総合型の行は大学公式で未確認。医学部の出願地は都道府県ごと（募集123名、うち一般は各都道府県2〜3名）"
 },
 "departments": [
 {
@@ -113284,7 +113333,7 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-12-02",
+"schedule": "2026-12-14",
 "money": "2026-11-07",
 "departments": "2026-11-06",
 "ratios": "2026-12-02",
@@ -113293,7 +113342,7 @@
 "scholar": "2026-11-19",
 "oc": "2026-12-02",
 "subjects": "2026-11-30",
-"methods": "2026-12-02"
+"methods": "2026-12-14"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -113326,7 +113375,8 @@
 "result": "1次1/29、2次2/12",
 "proc": "1回目2/25・2回目3/12",
 "fee": 20000,
-"note": "令和9年度（2027年度）募集（大阪府の案内）。受験料20,000円"
+"note": "令和9年度（2027年度）。大学公式で確認（出願は1/20 17:00必着、郵送は1/19消印有効）。受験料20,000円",
+"url": "https://www.jichi.ac.jp/exam/medicine/exam/general/"
 },
 {
 "kubun": "一般",
@@ -113334,9 +113384,10 @@
 "apply": "12/21〜1/20",
 "exam": "1/30",
 "result": "2/5",
-"proc": "2/16",
+"proc": "2/6〜2/16",
 "fee": 30000,
-"note": "インターネット出願（マナビジョン）。検定料は2026年度入試の額"
+"note": "大学公式で日程を確認（消印有効）。検定料は2026年度入試の額（公式で未確認）",
+"url": "https://www.jichi.ac.jp/exam/nurse/recruitment/"
 },
 {
 "kubun": "総合型",
@@ -113348,7 +113399,7 @@
 "note": "1次は書類審査"
 }
 ],
-"note": "2026-12-02 マナビジョン（2027年度入試情報）で再確認：医学部一般の出願・1次試験・合格発表・手続、総合型の発表は一致。看護学部一般の出願開始日（12/21）を追加"
+"note": "2026-12-14 大学公式（医学部 一般選抜・看護学部 学生募集のページ）で医学部・看護学部の一般選抜の日程を確認（既存の値と一致）。総合型の行は大学公式で未確認"
 },
 "money": {
 "year": "2026年度",
@@ -113464,11 +113515,19 @@
 ],
 "d": "2026-12-02"
 },
+"schedule": {
+"u": [
+"https://www.jichi.ac.jp/exam/medicine/exam/general/",
+"https://www.jichi.ac.jp/exam/nurse/recruitment/"
+],
+"d": "2026-12-14"
+},
 "methods": {
 "u": [
-"https://search.keinet.ne.jp/2122/general/exam_subject"
+"https://www.jichi.ac.jp/exam/medicine/exam/general/",
+"https://www.jichi.ac.jp/exam/nurse/recruitment/"
 ],
-"d": "2026-12-02"
+"d": "2026-12-14"
 }
 },
 "subjects": {
@@ -113550,7 +113609,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3120/nyushi/hoshiki/kyotsu-test/",
 "https://search.keinet.ne.jp/2125/general/exam_result",
 "https://manabi.benesse.ne.jp/daigaku/school/3120/nyushi/hoshiki/sougou/",
-"https://manabi.benesse.ne.jp/daigaku/school/3120/nyushi/hoshiki/gakkou-suisen/"
+"https://manabi.benesse.ne.jp/daigaku/school/3120/nyushi/hoshiki/gakkou-suisen/",
+"https://admissions.iuhw.ac.jp/exam/general_first/index.html"
 ],
 "licenses": [
 "医師・薬剤師 国家試験受験資格",
@@ -113583,7 +113643,8 @@
 "kyotsu": "課さない",
 "niji": "英（必須）＋1科目または小論文（薬：英・化・数/理）＋書類",
 "haiten": "個別のみ（200〜300点）",
-"note": "学科により異なる"
+"note": "学科により異なる",
+"url": "https://admissions.iuhw.ac.jp/exam/general_first/index.html"
 },
 {
 "kubun": "一般",
@@ -113832,7 +113893,7 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-12-02",
+"schedule": "2026-12-14",
 "money": "2026-11-07",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
@@ -113841,7 +113902,7 @@
 "scholar": "2026-11-19",
 "oc": "2026-11-28",
 "subjects": "2026-11-30",
-"methods": "2026-12-03"
+"methods": "2026-12-14"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -114254,11 +114315,12 @@
 "kubun": "一般",
 "name": "一般 前期（医学部以外）",
 "apply": "12/16〜1/14",
-"exam": "1/28〜1/30",
+"exam": "1/28〜1/30（日程A 1/28・B 1/29・C 1/30）",
 "result": "2/13",
 "proc": "2/19",
 "fee": 30000,
-"note": "薬学部系は35,000円。検定料は2026年度入試の額。割引制度あり（医学部除く）"
+"note": "大学公式で日程を確認（出願は消印有効、二段階納入あり）。検定料は2026年度入試の額（公式は割引制度あり）",
+"url": "https://admissions.iuhw.ac.jp/exam/general_first/index.html"
 },
 {
 "kubun": "一般",
@@ -114329,7 +114391,8 @@
 "fee": null,
 "note": "特待奨学生特別の出願締切は12/3（消印有効）"
 }
-]
+],
+"note": "／2026-12-14 一般選抜前期の日程を大学公式（受験生応援Navi）で確認（既存の値と一致）。他の方式は大学公式で未確認"
 },
 "money": {
 "year": "2026年度",
@@ -114692,13 +114755,17 @@
 ],
 "d": "2026-12-02"
 },
+"schedule": {
+"u": [
+"https://admissions.iuhw.ac.jp/exam/general_first/index.html"
+],
+"d": "2026-12-14"
+},
 "methods": {
 "u": [
-"https://manabi.benesse.ne.jp/daigaku/school/3120/nyushi/hoshiki/ippan/",
-"https://manabi.benesse.ne.jp/daigaku/school/3120/nyushi/hoshiki/sougou/",
-"https://manabi.benesse.ne.jp/daigaku/school/3120/nyushi/hoshiki/gakkou-suisen/"
+"https://admissions.iuhw.ac.jp/exam/general_first/index.html"
 ],
-"d": "2026-12-03"
+"d": "2026-12-14"
 }
 },
 "subjects": {
@@ -200516,7 +200583,7 @@
 "_checked": {
 "faculties": "2026-11-07",
 "departments": "2026-11-07",
-"methods": "2026-11-07",
+"methods": "2026-12-14",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
 "careers": "2026-11-07",
@@ -200546,39 +200613,62 @@
 "kubun": "総合型",
 "name": "総合型選抜（前期・後期）",
 "kyotsu": "課さない",
-"niji": null,
-"content": "基礎学力テスト、面接、志願理由書等の総合評価",
-"req": "本学のアドミッション・ポリシーを理解する者",
+"content": "前期：基礎学力テスト（小論文300字程度・計算問題、50点）・個人面接（100点）・志願理由書（50点）。後期：個人面接（100点）・志願理由書（50点）",
+"req": "2027年3月卒業見込みまたは2026年3月卒業の者。合格時の入学確約。評定要件なし",
+"note": "募集：前期15名・後期5名。試験日 前期10/17・後期12/18",
 "url": "https://www.st-mary.ac.jp/wordpress/wp-content/uploads/2026/09/NursingFacultyExaminationGuide_r9-1.pdf"
 },
 {
 "kubun": "推薦",
-"name": "学校推薦型選抜（公募前期・公募後期・指定校・系属校）",
+"name": "学校推薦型選抜（公募前期・公募後期）",
 "kyotsu": "課さない",
-"niji": null,
-"content": "小論文、面接、志願理由書、調査書",
-"req": "出身学校長の推薦を受ける者",
+"content": "前期：小論文（100点）・面接（100点）・調査書（50点）・志願理由書（50点）。後期：面接（100点）・調査書・志願理由書",
+"req": "全体の学習成績の状況3.3以上、学校長の推薦、2027年3月卒業見込みまたは2026年3月卒業。他大学との併願可",
+"note": "募集：公募前期は指定校と合わせて45名、公募後期5名。試験日 前期11/21・後期12/18",
+"url": "https://www.st-mary.ac.jp/wordpress/wp-content/uploads/2026/09/NursingFacultyExaminationGuide_r9-1.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（指定校・系属校）",
+"kyotsu": "課さない",
+"content": "小論文（100点）・面接（100点）・調査書（50点）・志願理由書（50点）",
+"req": "指定校・系属校の各高校に別途案内",
+"note": "指定校はキリスト教学校枠・離島枠を含む。系属校は若干名",
 "url": "https://www.st-mary.ac.jp/wordpress/wp-content/uploads/2026/09/NursingFacultyExaminationGuide_r9-1.pdf"
 },
 {
 "kubun": "一般",
-"name": "一般選抜（Ⅰ期・Ⅱ期・Ⅲ期）",
+"name": "一般選抜 Ⅰ期",
 "kyotsu": "課さない",
-"niji": "学科試験、小論文、面接",
-"content": null,
-"req": "高校卒業または2027年3月卒業見込みの者",
+"niji": "国語（古文・漢文除く）・英語（リスニングなし）・理科（生物基礎／化学基礎から1）各100点＋面接50点＋調査書10点",
+"haiten": "個別のみ（360点）",
+"note": "募集25名。試験日2/9",
+"url": "https://www.st-mary.ac.jp/wordpress/wp-content/uploads/2026/09/NursingFacultyExaminationGuide_r9-1.pdf"
+},
+{
+"kubun": "一般",
+"name": "一般選抜 Ⅱ期・Ⅲ期",
+"kyotsu": "課さない",
+"niji": "小論文100点＋面接50点＋調査書10点",
+"haiten": "個別のみ（160点）",
+"note": "各若干名。試験日 Ⅱ期3/4・Ⅲ期3/19",
 "url": "https://www.st-mary.ac.jp/wordpress/wp-content/uploads/2026/09/NursingFacultyExaminationGuide_r9-1.pdf"
 },
 {
 "kubun": "共テ利用",
 "name": "大学入学共通テスト利用選抜（Ⅰ期・Ⅱ期・Ⅲ期）",
-"kyotsu": null,
-"niji": "面接等",
-"content": null,
-"req": "2027年度共通テスト受験者",
+"kyotsu": "国語（近代以降の文章）・英語（リーディングのみ）・選択1科目（生物／化学／基礎2科目／数学Ⅰ・A）各100点",
+"niji": "なし（志願理由書50点・調査書10点）",
+"kn": [
+1,
+0
+],
+"note": "募集 Ⅰ期5名・Ⅱ期・Ⅲ期若干名。本学の個別試験なし",
 "url": "https://www.st-mary.ac.jp/wordpress/wp-content/uploads/2026/09/NursingFacultyExaminationGuide_r9-1.pdf"
 }
-]
+],
+"summary": "看護学部1学科。総合型・推薦（評定3.3以上）・一般（Ⅰ期は国・英・理基礎＋面接、Ⅱ・Ⅲ期は小論文＋面接）・共テ利用（3科目）",
+"note": "2026-12-14 大学公式「令和9年度 入試ガイド」で全方式を再確認し、配点・要件を追加"
 },
 "access": "福岡県久留米市津福本町：西鉄天神大牟田線「試験場前駅」徒歩約5分",
 "licenses": [
@@ -200774,6 +200864,14 @@
 "events": [],
 "url": "https://manabi.benesse.ne.jp/daigaku/school/3895/opencampus/",
 "note": "マナビジョンの掲載は2026/3/21（土）10:00〜13:00の来場型（大学紹介・体験学習・実習病院見学・個別相談）のみで終了。2027年度の日程は未掲載（2026-12-14確認）。大学公式のOCページは未確認"
+},
+"_src": {
+"methods": {
+"u": [
+"https://www.st-mary.ac.jp/wordpress/wp-content/uploads/2026/09/NursingFacultyExaminationGuide_r9-1.pdf"
+],
+"d": "2026-12-14"
+}
 }
 },
 "西九州大学": {
