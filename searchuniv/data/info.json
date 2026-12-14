@@ -41687,7 +41687,9 @@
 "https://u-aizu.ac.jp/admissions/undergraduate/schedule/",
 "https://u-aizu.ac.jp/admissions/tuition/",
 "https://u-aizu.ac.jp/files/page/admissions/2026result.pdf",
-"https://u-aizu.ac.jp/files/page/admissions/2025result.pdf"
+"https://u-aizu.ac.jp/files/page/admissions/2025result.pdf",
+"https://u-aizu.ac.jp/files/page/admissions/2025senbatsu.pdf",
+"https://u-aizu.ac.jp/files/page/admissions/2024senbatsu.pdf"
 ],
 "kyotsu": {
 "kamoku": "コンピュータ理工Aは1教科1科目（理科か情報）、Bは理型（6教科8科目相当）",
@@ -41911,7 +41913,7 @@
 "money": "2026-12-04",
 "departments": "2026-11-06",
 "eng": "2026-12-04",
-"ratios": "2026-12-04",
+"ratios": "2026-12-14",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
@@ -42012,6 +42014,8 @@
 "kubun": "一般",
 "unit": "全学部計（前期）",
 "y": {
+"2023": 2.8,
+"2024": 3.5,
 "2025": 3.4,
 "2026": 3.0
 }
@@ -42020,6 +42024,8 @@
 "kubun": "推薦",
 "unit": "学校推薦型 計（A・B）",
 "y": {
+"2023": 2.4,
+"2024": 2.0,
 "2025": 2.1,
 "2026": 1.7
 }
@@ -42028,6 +42034,8 @@
 "kubun": "一般",
 "unit": "コンピュータ理工学部 前期 区分A",
 "y": {
+"2023": 3.3,
+"2024": 4.5,
 "2025": 4.4,
 "2026": 3.7
 }
@@ -42036,12 +42044,14 @@
 "kubun": "一般",
 "unit": "コンピュータ理工学部 前期 区分B",
 "y": {
+"2023": 1.3,
+"2024": 1.4,
 "2025": 1.4,
 "2026": 1.1
 }
 }
 ],
-"note": "大学公式「入学者選抜実施結果」（2026年度・2025年度4月28日訂正版）の受験者数・合格者数から計算（計算値）。2026年度：前期A 受験419・合格112、B 50・44、計469・156、推薦計165・96。2025年度：前期A 452・103、B 74・52、計526・155、推薦計206・96"
+"note": "大学公式「入学者選抜実施結果」（2026年度・2025年度4月28日訂正版）の受験者数・合格者数から計算（計算値）。2026年度：前期A 受験419・合格112、B 50・44、計469・156、推薦計165・96。2025年度：前期A 452・103、B 74・52、計526・155、推薦計206・96。2024年度：前期A 受験506・合格113、B 79・55、計585・168、推薦A 99・50、B 98・48（2025年度入学者選抜要項p.12「参考・2024年度選抜結果」）。2023年度：前期A 550・168、B 58・46、計608・214、推薦A 103・48、B 57・18（2024年度入学者選抜要項p.9「参考・2023年度選抜結果」）"
 },
 "research": [
 "コンピュータサイエンス、コンピュータシステム、コンピュータネットワークシステム、応用情報工学、ソフトウェアエンジニアリング（コンピュータ理工学部）",
@@ -42169,19 +42179,20 @@
 ],
 "d": "2026-12-04"
 },
-"ratios": {
-"u": [
-"https://u-aizu.ac.jp/files/page/admissions/2026result.pdf",
-"https://u-aizu.ac.jp/files/page/admissions/2025result.pdf"
-],
-"d": "2026-12-04"
-},
 "eng": {
 "u": [
 "https://u-aizu.ac.jp/files/page/admissions/OutlineAY2027Admission.pdf",
 "https://u-aizu.ac.jp/admissions/undergraduate/schedule/"
 ],
 "d": "2026-12-04"
+},
+"ratios": {
+"u": [
+"https://u-aizu.ac.jp/files/page/admissions/2025senbatsu.pdf",
+"https://u-aizu.ac.jp/files/page/admissions/2024senbatsu.pdf",
+"https://u-aizu.ac.jp/files/page/admissions/2025result.pdf"
+],
+"d": "2026-12-14"
 }
 }
 },
@@ -115667,7 +115678,7 @@
 "fdiff": "2026-11-06",
 "schedule": "2026-12-14",
 "money": "2026-12-14",
-"eng": "2026-11-06",
+"eng": "2026-12-14",
 "departments": "2026-11-06",
 "ratios": "2026-12-03",
 "research": "2026-11-15",
@@ -115973,7 +115984,7 @@
 "result": "1次2/10、2次2/20",
 "proc": "2/26",
 "fee": 60000,
-"note": "地域枠の検定料は40,000円。検定料は2026年度入試の額（Kei-Net）。日程は大学公式の2027年度医学部入学試験要項で確認（検定料は公式で未確認）",
+"note": "地域枠の検定料は40,000円（公式）。日程は大学公式の2027年度医学部入学試験要項で確認・検定料も公式（p.47）で確認、別に支払手数料2,000円",
 "url": "https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf"
 },
 {
@@ -115984,7 +115995,7 @@
 "result": "1次2/20、2次3/6",
 "proc": "3/12",
 "fee": 60000,
-"note": "検定料は2026年度入試の額（Kei-Net）。日程は大学公式の2027年度医学部入学試験要項で確認（検定料は公式で未確認）",
+"note": "日程は大学公式の2027年度医学部入学試験要項で確認・検定料も公式（p.47）で確認、別に支払手数料2,000円",
 "url": "https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf"
 },
 {
@@ -115995,7 +116006,7 @@
 "result": "1次2/10、2次2/20",
 "proc": "2/26",
 "fee": 40000,
-"note": "検定料は2026年度入試の額（Kei-Net）。日程は大学公式の2027年度医学部入学試験要項で確認（検定料は公式で未確認）",
+"note": "日程は大学公式の2027年度医学部入学試験要項で確認・検定料も公式（p.47）で確認、別に支払手数料2,000円",
 "url": "https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf"
 },
 {
@@ -116006,7 +116017,7 @@
 "result": "1次2/20、2次3/6",
 "proc": "3/12",
 "fee": 60000,
-"note": "検定料は2026年度入試の額（Kei-Net）。日程は大学公式の2027年度医学部入学試験要項で確認（検定料は公式で未確認）",
+"note": "日程は大学公式の2027年度医学部入学試験要項で確認・検定料も公式（p.47）で確認、別に支払手数料2,000円",
 "url": "https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf"
 },
 {
@@ -116017,7 +116028,8 @@
 "result": "1次2/20、2次3/6",
 "proc": "3/12",
 "url": "https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf",
-"note": "日程は大学公式の2027年度医学部入学試験要項で確認（検定料は公式で未確認）"
+"note": "日程は大学公式の2027年度医学部入学試験要項で確認・検定料も公式（p.47）で確認、別に支払手数料2,000円",
+"fee": 40000
 },
 {
 "kubun": "一般",
@@ -116126,7 +116138,7 @@
 "note": "共テ利用は出願〜1/15・発表2/12・手続2/19"
 }
 ],
-"note": "2026-11-17 大学公式の「2027年度順天堂大学入学試験日程（予告）」で出願期間を再確認（変更なし）／2026-12-14 医療看護学部・保健看護学部の一般・共テ利用の日程と検定料を大学公式の2027年度学生募集要項で確認（既存の値と一致。出願開始日12/14と2027年度の検定料を追記）。他学部は大学公式で未確認／2026-12-14 医学部（A方式・地域枠・B方式・共テ利用前期/後期・共テ併用）の出願12/14〜1/15必着・1次2/3・発表・2次・手続を大学公式の2027年度医学部入学試験要項で確認（既存の値と一致）。研究医特別選抜（募集2名）は1次2/3小論文・2次2/16・発表2/20"
+"note": "2026-11-17 大学公式の「2027年度順天堂大学入学試験日程（予告）」で出願期間を再確認（変更なし）／2026-12-14 医療看護学部・保健看護学部の一般・共テ利用の日程と検定料を大学公式の2027年度学生募集要項で確認（既存の値と一致。出願開始日12/14と2027年度の検定料を追記）。他学部は大学公式で未確認／2026-12-14 医学部（A方式・地域枠・B方式・共テ利用前期/後期・共テ併用）の出願12/14〜1/15必着・1次2/3・発表・2次・手続を大学公式の2027年度医学部入学試験要項で確認（既存の値と一致）。研究医特別選抜（募集2名）は1次2/3小論文・2次2/16・発表2/20 2026-12-15 医学部の検定料（一般A・B・併用60,000円、共テ前期・後期・地域枠40,000円）を大学公式の2027年度医学部入学試験要項p.47で確認（Kei-Net 2026年度と同額）。"
 },
 "money": {
 "year": "2026年度",
@@ -116240,7 +116252,7 @@
 ]
 },
 "eng": {
-"year": "2027年度入試（一般選抜は2026年度情報）",
+"year": "2027年度入試（医学部は2027年度要項、他学部の一般選抜は2026年度情報）",
 "rows": [
 {
 "kubun": "総合型",
@@ -116248,19 +116260,21 @@
 "use": "加点",
 "level": "英検CSE 2600/2450/2300/2125/1980で加点25/20/15/10/5（TEAP 375/342/309/267/225、IELTS 7.0/6.0/5.5/5.0/4.0）",
 "cse": 1980,
-"tests": "英検・TEAP・IELTS",
+"tests": "英検・TEAP・IELTS・TOEFL iBT・GTEC CBT・ケンブリッジ",
 "faculties": "医学部医学科",
-"note": "優遇対象は共通テストの英語"
+"note": "任意（スコアが無くても出願可）。共通テストの英語に最高25点加点。TOEFL iBT・GTEC CBT・ケンブリッジも可（2027年度医学部入学試験要項p.8・52）",
+"url": "https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf"
 },
 {
 "kubun": "一般",
-"name": "一般B（2026年度情報）",
-"use": "加点",
-"level": "英検CSE 2600/2450/2300/2125/1980で出願時加点25/20/15/10/5（TEAP 375〜225、IELTS 7.0〜4.0）",
+"name": "一般B方式",
+"use": "出願資格・加点",
+"level": "出願資格：英検CSE 1980以上（TEAP 225、IELTS 4.0、TOEFL iBT 42〔新スコア3.0〕、GTEC CBT 930、ケンブリッジ140）。加点は最高25点（英検CSE 2600・IELTS 7.0などで25点）",
 "cse": 1980,
-"tests": "英検・TEAP・IELTS",
+"tests": "英検・TEAP・IELTS・TOEFL iBT・GTEC CBT・ケンブリッジ",
 "faculties": "医学部医学科",
-"note": "優遇対象は個別試験の英語"
+"note": "成績証明書の提出が必須。優遇対象は個別試験の英語（200点＋加点25）。2027年度医学部入学試験要項p.33〜35・52",
+"url": "https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf"
 },
 {
 "kubun": "総合型",
@@ -116322,7 +116336,7 @@
 }
 ],
 "summary": "医学部は研究医特別・一般Bで英検CSE1980以上から段階加点。国際教養学部は推薦・総合型で出願資格（CSE1950/2125）と換算満点（CSE2300）、一般でも換算。看護・薬などは参考扱い。",
-"note": "医療科学部・健康データサイエンス学部はパスナビに情報なし"
+"note": "医療科学部・健康データサイエンス学部はパスナビに情報なし 2026-12-15 医学部の研究医特別・一般B方式を大学公式の2027年度医学部入学試験要項で確認（一般Bは英語資格が出願資格。地域枠・一般A・共テ利用・併用は英語資格の記載なし）。"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者。受験者未判明時は志願者÷合格者）",
@@ -116601,14 +116615,6 @@
 ],
 "d": "2026-12-03"
 },
-"schedule": {
-"u": [
-"https://www.juntendo.ac.jp/assets/uc-nurs-gakuseibosyuyoko2027.pdf",
-"https://www.juntendo.ac.jp/assets/5febe60422ef75c91a4eff16faab0d83.pdf",
-"https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf"
-],
-"d": "2026-12-14"
-},
 "scholar": {
 "u": [
 "https://www.juntendo.ac.jp/admission/scholarship/med/",
@@ -116625,6 +116631,20 @@
 "https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf",
 "https://www.juntendo.ac.jp/assets/2027MS_gakuseibosyuyoko_0708.pdf",
 "https://www.juntendo.ac.jp/assets/db29f76feb006210691623eee46e5440.pdf"
+],
+"d": "2026-12-14"
+},
+"schedule": {
+"u": [
+"https://www.juntendo.ac.jp/assets/uc-nurs-gakuseibosyuyoko2027.pdf",
+"https://www.juntendo.ac.jp/assets/5febe60422ef75c91a4eff16faab0d83.pdf",
+"https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf"
+],
+"d": "2026-12-14"
+},
+"eng": {
+"u": [
+"https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf"
 ],
 "d": "2026-12-14"
 }
@@ -117740,12 +117760,12 @@
 "fdiff": "2026-11-06",
 "schedule": "2026-12-14",
 "money": "2026-12-14",
-"eng": "2026-11-06",
+"eng": "2026-12-14",
 "departments": "2026-11-06",
 "ratios": "2026-12-11",
 "qtrend": "2026-11-07",
 "research": "2026-11-15",
-"scholar": "2026-11-19",
+"scholar": "2026-12-14",
 "oc": "2026-12-02",
 "subjects": "2026-11-30",
 "methods": "2026-12-02"
@@ -117904,23 +117924,34 @@
 "kubun": "総合型",
 "name": "総合型",
 "use": "出願資格",
-"level": "級・スコア指定なし",
-"tests": "英検・TEAP・IELTS",
+"level": "級・スコア指定なし（英検・ケンブリッジ・TEAP・TOEFL iBT・GTEC・IELTSのいずれかの結果証明書を提出できること）",
+"tests": "英検・ケンブリッジ・TEAP・TOEFL iBT・GTEC・IELTS",
 "faculties": "医療健康科学部看護学科",
-"note": "IELTSの検定種別の詳細は募集要項参照"
+"note": "面接で英語民間試験スコアを参考にする（2027年度医療健康科学部入学者選抜実施要項p.4〜5）",
+"url": "https://www.nms.ac.jp/college/mchs/wp-content/uploads/2026/06/ikkb_youkou_2027.pdf"
 },
 {
 "kubun": "推薦",
 "name": "公募制推薦",
-"use": "任意提出（参考）",
+"use": "任意提出（評価に加える）",
 "level": "級・スコア指定なし",
 "tests": "英検・TEAP・IELTS",
 "faculties": "医療健康科学部看護学科",
-"note": ""
+"note": "提出された場合は評価の対象に加え総合的に評価（2027年度要項p.7）",
+"url": "https://www.nms.ac.jp/college/mchs/wp-content/uploads/2026/06/ikkb_youkou_2027.pdf"
+},
+{
+"kubun": "一般",
+"name": "一般選抜・共テ利用A・B方式（看護学科）",
+"use": "利用なし",
+"level": "英語民間試験の記載なし（英語は大学試験・共通テストで受験）",
+"faculties": "医療健康科学部看護学科",
+"note": "2027年度要項",
+"url": "https://www.nms.ac.jp/college/mchs/wp-content/uploads/2026/06/ikkb_youkou_2027.pdf"
 }
 ],
 "summary": "医学科は英検準1級（TEAP280・IELTS5.0）相当が出願基準として掲載（グローバル特別選抜関連とみられるが要項で要確認）。看護学科は推薦・総合型で級・スコア指定なし。",
-"note": ""
+"note": "2026-12-15 看護学科の総合型・推薦・一般の扱いを大学公式2027年度要項で確認。医学部医学科は公式で未確認。"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -118084,9 +118115,36 @@
 "amount": "年間学費相当額が上限（採用翌年次の学費に充当。無利子、卒業後3年目から10年で返還）",
 "timing": "在学中（12月初旬〜1月中旬）",
 "cond": "学業・人物に優れ経済的に修学が困難な2〜6年生。若干名"
+},
+{
+"name": "日本医科大学奨学金（給付型）",
+"kind": "給付",
+"target": "医療健康科学部看護学科",
+"amount": "授業料の全額（各学年1名）または半額（各学年2〜3名）",
+"timing": "入試時（第1学年は一般選抜の成績上位者）・在学中",
+"cond": "成績優秀者",
+"url": "https://www.nms.ac.jp/college/mchs/wp-content/uploads/2026/06/ikkb_youkou_2027.pdf"
+},
+{
+"name": "日本医科大学奨学金（貸与型）",
+"kind": "貸与",
+"target": "医療健康科学部看護学科",
+"amount": "90万円または40万円（無利子、1年ごと）",
+"timing": "在学中",
+"cond": "",
+"url": "https://www.nms.ac.jp/college/mchs/wp-content/uploads/2026/06/ikkb_youkou_2027.pdf"
+},
+{
+"name": "神奈川県・川崎市 看護師等修学資金",
+"kind": "貸与",
+"target": "医療健康科学部看護学科",
+"amount": "神奈川県 月額2万円／川崎市 月額3万2千円",
+"timing": "各自治体の募集時期",
+"cond": "詳細は各自治体のWebサイト",
+"url": "https://www.nms.ac.jp/college/mchs/wp-content/uploads/2026/06/ikkb_youkou_2027.pdf"
 }
 ],
-"note": "パスナビ（原則2026年4月入学者対象）。パスナビに給付型・学費減免の掲載なし"
+"note": "パスナビ（原則2026年4月入学者対象）。パスナビに給付型・学費減免の掲載なし 2026-12-15 医療健康科学部看護学科の給付・貸与・自治体奨学金を大学公式2027年度要項p.42〜43で追加。"
 },
 "oc": {
 "year": "2027年度",
@@ -118222,6 +118280,18 @@
 "d": "2026-12-14"
 },
 "money": {
+"u": [
+"https://www.nms.ac.jp/college/mchs/wp-content/uploads/2026/06/ikkb_youkou_2027.pdf"
+],
+"d": "2026-12-14"
+},
+"eng": {
+"u": [
+"https://www.nms.ac.jp/college/mchs/wp-content/uploads/2026/06/ikkb_youkou_2027.pdf"
+],
+"d": "2026-12-14"
+},
+"scholar": {
 "u": [
 "https://www.nms.ac.jp/college/mchs/wp-content/uploads/2026/06/ikkb_youkou_2027.pdf"
 ],
@@ -132188,7 +132258,7 @@
 ],
 "_checked": {
 "departments": "2026-11-06",
-"schedule": "2026-12-07",
+"schedule": "2026-12-14",
 "money": "2026-11-08",
 "careers": "2026-11-15",
 "research": "2026-11-15",
@@ -132211,7 +132281,7 @@
 "url": "https://www.jinji.go.jp/saiyo/siken/sennmonnsyoku_kousotsu/kaidai/kaidai.html"
 }
 ],
-"note": "2026-12-04 人事院の試験案内ページで受付期間・試験日・1次合格発表（12/4）・2次試験（12/11）・最終発表（2027/1/14、変更の可能性あり）に変更がないことを確認。 2026-12-08 海上保安庁（第六管区玉野）掲載の「2026年度 海上保安大学校学生採用試験」案内で受付期間（2026/8/20〜9/7）・1次試験（10/24・25）・1次合格発表（12/4）・2次試験（12/11）・最終発表（2027/1/14）を再確認。受付期間の年を2026年と確定（旧注記の年表記の食い違いを解消）。"
+"note": "2026-12-04 人事院の試験案内ページで受付期間・試験日・1次合格発表（12/4）・2次試験（12/11）・最終発表（2027/1/14、変更の可能性あり）に変更がないことを確認。 2026-12-08 海上保安庁（第六管区玉野）掲載の「2026年度 海上保安大学校学生採用試験」案内で受付期間（2026/8/20〜9/7）・1次試験（10/24・25）・1次合格発表（12/4）・2次試験（12/11）・最終発表（2027/1/14）を再確認。受付期間の年を2026年と確定（旧注記の年表記の食い違いを解消）。 2026-12-15 人事院の試験案内ページで受付期間・1次・2次・最終発表に変更がないことを再確認（2027年度試験の日程は2月上旬に掲載予定と記載）。"
 },
 "money": {
 "year": "大学公式（時点表示なし）",
@@ -132286,17 +132356,17 @@
 ],
 "d": "2026-12-04"
 },
-"schedule": {
-"u": [
-"https://www.kaiho.mlit.go.jp/06kanku/tamano/pdf/hodai annai 2026.pdf"
-],
-"d": "2026-12-07"
-},
 "methods": {
 "u": [
 "https://www.kaiho.mlit.go.jp/06kanku/tamano/pdf/hodai annai 2026.pdf"
 ],
 "d": "2026-12-07"
+},
+"schedule": {
+"u": [
+"https://www.jinji.go.jp/saiyo/siken/sennmonnsyoku_kousotsu/kaidai/kaidai.html"
+],
+"d": "2026-12-14"
 }
 }
 },
