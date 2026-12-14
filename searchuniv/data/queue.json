@@ -27174,6 +27174,24 @@
    "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
    "done": "2026-12-15",
    "result": "公式 2024・2025年度入学者選抜要項の参考選抜結果で2023・2024年度を追加（4年分）"
+  },
+  {
+   "name": "会津大学",
+   "keinet": "1518",
+   "need": [
+    "method_urls"
+   ],
+   "done": "2026-12-15",
+   "result": "手元データで確認：methods・schedule・subjects の全行に大学公式の募集要項URLあり（会津 OutlineAY2027Admission.pdf／福島県立医科 R9youkou.pdf）"
+  },
+  {
+   "name": "福島県立医科大学",
+   "keinet": "1515",
+   "need": [
+    "method_urls"
+   ],
+   "done": "2026-12-15",
+   "result": "手元データで確認：methods・schedule・subjects の全行に大学公式の募集要項URLあり（会津 OutlineAY2027Admission.pdf／福島県立医科 R9youkou.pdf）"
   }
  ],
  "failed": [],
@@ -31501,20 +31519,6 @@
    "keinet": "1508",
    "need": [
     "scholar"
-   ]
-  },
-  {
-   "name": "会津大学",
-   "keinet": "1518",
-   "need": [
-    "method_urls"
-   ]
-  },
-  {
-   "name": "福島県立医科大学",
-   "keinet": "1515",
-   "need": [
-    "method_urls"
    ]
   },
   {
