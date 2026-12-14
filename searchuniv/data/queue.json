@@ -27260,6 +27260,33 @@
    ],
    "done": "2026-12-15",
    "result": "手元データで methods.list の全行に大学公式の選抜要項URLありを確認"
+  },
+  {
+   "name": "金沢大学",
+   "need": [
+    "ratios"
+   ],
+   "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
+   "done": "2026-12-15",
+   "result": "大学公式 令和5年度入試状況（前期）で2023年を追加（2023・2025・2026の3年分）"
+  },
+  {
+   "name": "信州大学",
+   "need": [
+    "ratios"
+   ],
+   "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
+   "done": "2026-12-15",
+   "result": "大学公式 令和4・5年度入学者選抜の状況で2022・2023年を追加し5年分に"
+  },
+  {
+   "name": "信州大学",
+   "keinet": "1225",
+   "need": [
+    "method_urls"
+   ],
+   "done": "2026-12-15",
+   "result": "手元データで methods・schedule・subjects の全行に大学公式URLありを確認"
   }
  ],
  "failed": [],
@@ -30724,20 +30751,6 @@
    ]
   },
   {
-   "name": "金沢大学",
-   "need": [
-    "ratios"
-   ],
-   "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
-  },
-  {
-   "name": "信州大学",
-   "need": [
-    "ratios"
-   ],
-   "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
-  },
-  {
    "name": "静岡大学",
    "need": [
     "ratios"
@@ -31557,13 +31570,6 @@
   {
    "name": "金沢大学",
    "keinet": "1200",
-   "need": [
-    "method_urls"
-   ]
-  },
-  {
-   "name": "信州大学",
-   "keinet": "1225",
    "need": [
     "method_urls"
    ]
