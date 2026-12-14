@@ -161885,18 +161885,37 @@
 {
 "kubun": "一般",
 "name": "前期日程",
-"kyotsu": "6教科8科目（理型）",
-"niji": "英語・数学＋理科（応用生物は2科目）、デザイン・建築系は英語・数学・総合問題",
-"haiten": "共テ:個別＝425〜475:600〜800（応用化学 475:600、応用生物 425:800）",
+"kyotsu": "国・地歴公民1・数・理（課程により1〜2）・外・情報Ⅰ",
+"niji": "英語・数学＋理科（応用生物は理科400点）、デザイン・建築学は英語・数学・総合問題",
+"haiten": "共テ:個別＝応用生物 425:800、応用化学 475:600、電子システム・情報・機械 475:700、デザイン・建築 425:600",
 "kn": [
 1,
 1.26
 ],
-"note": "各課程に一般枠と地域創生枠（科目・配点は同じ）"
+"note": "一般プログラムの配点。地域創生Tech Programの前期枠は各課程若干名。2段階選抜なし",
+"url": "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_senbatuyoko.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（一般プログラム・地域創生）",
+"content": "共通テストと出願書類で総合判定（個別学力検査なし）",
+"req": "学校長の推薦・合格時入学確約。数学Ⅲ履修（応用生物・デザイン建築を除く）。地域創生は京都府内の高校等の条件",
+"kyotsu": "課す（共テ配点 900〜1000点）",
+"note": "全課程。一般プログラム計129人・地域創生計7人。評定の基準の記載なし",
+"url": "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_suisen_yoko.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（ダビンチ入試）",
+"content": "第1次：書類とスクーリング（講義・レポート等）、最終：課程により面接・口頭試問・プレゼン・グループ討論",
+"req": "合格時入学確約。評定の制限なし（グローバル枠はIBスコア）",
+"kyotsu": "課さない",
+"note": "一般51人・グローバル10人・地域創生15人",
+"url": "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R9_ao_yoko.pdf"
 }
 ],
-"summary": "一般は前期日程のみ掲載で個別試験重視。一般枠と地域創生枠がある。推薦・総合型は未確認。",
-"note": "Kei-Net の科目ページに後期日程の掲載なし。推薦・総合型は未確認"
+"summary": "一般は前期日程のみ（後期なし）で個別試験の比重が大きい。推薦は共テ利用（個別試験なし）、総合型はダビンチ入試（スクーリング）。",
+"note": "2026-12-14 大学公式の令和9年度 入学者選抜要項・推薦要項・ダビンチ入試要項で確認。一般選抜の検定料は今回の資料に記載なし"
 },
 "sources": [
 "https://search.keinet.ne.jp/1290",
@@ -162215,14 +162234,15 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-11-15",
+"schedule": "2026-12-14",
 "money": "2026-11-09",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
 "ratios": "2026-11-06",
 "scholar": "2026-12-01",
 "oc": "2026-12-01",
-"subjects": "2026-12-03"
+"subjects": "2026-12-03",
+"methods": "2026-12-14"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -162338,7 +162358,8 @@
 "exam": "2/25・2/26",
 "result": "3/10",
 "proc": "3/15",
-"note": "後期日程は募集なし"
+"note": "後期日程は募集なし。入学手続は3/11〜3/15。追加合格は3/28から",
+"url": "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_senbatuyoko.pdf"
 },
 {
 "kubun": "推薦",
@@ -162347,7 +162368,9 @@
 "exam": "共通テストのみ",
 "result": "2/10",
 "proc": "2/17",
-"note": ""
+"fee": 17000,
+"note": "1/27消印有効。入学手続は2/11〜2/17（17時必着）",
+"url": "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_suisen_yoko.pdf"
 },
 {
 "kubun": "総合型",
@@ -162356,7 +162379,9 @@
 "exam": "10/3（第1次）・11/7（最終）",
 "result": "11/18",
 "proc": "11/25",
-"note": "第1次の発表は10/21。一般・地域とも同日程"
+"fee": 17000,
+"note": "第1次の発表は10/21。入学手続は11/19〜11/25（17時必着）",
+"url": "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R9_ao_yoko.pdf"
 }
 ]
 },
@@ -162494,6 +162519,22 @@
 "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_senbatuyoko.pdf"
 ],
 "d": "2026-12-03"
+},
+"schedule": {
+"u": [
+"https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_senbatuyoko.pdf",
+"https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_suisen_yoko.pdf",
+"https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R9_ao_yoko.pdf"
+],
+"d": "2026-12-14"
+},
+"methods": {
+"u": [
+"https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_senbatuyoko.pdf",
+"https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_suisen_yoko.pdf",
+"https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R9_ao_yoko.pdf"
+],
+"d": "2026-12-14"
 }
 },
 "subjects": {
@@ -162761,10 +162802,18 @@
 "niji": "面接、または小論文＋面接",
 "haiten": "専攻により 375:300〜1100:300（英語は 950:600）",
 "note": "幼児教育・発達障害教育・社会・英語・数学・理科・美術などで実施。美術後期の二次は未確認"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（非地域・地域A・B）",
+"content": "小論文・面接（各100点）が中心。共通テストは課さない",
+"req": "全体の評定4.0以上（国語・英語の非地域は4.2）、単願・現役のみ、教員志望動機書",
+"kyotsu": "課さない",
+"note": "多くの専攻で非地域と地域A・B（地区制限あり）を実施"
 }
 ],
-"summary": "一般は専攻別募集の前期が中心で、後期は一部専攻のみ。二次の科目は専攻で大きく異なる。推薦・総合型は未確認。",
-"note": "Kei-Net の科目ページが途中で切れ、美術後期の二次と音楽・体育の科目は未確認。推薦・総合型は未確認"
+"summary": "一般は専攻別募集の前期が中心で、後期は一部専攻のみ。二次の科目は専攻で大きく異なる。推薦は共テなしで小論文・面接（評定4.0以上）。",
+"note": "2026-12-14 マナビジョン（2027年度入試）で前期・後期の日程と主な専攻の配点、推薦の要件を再確認（変更なし）。美術後期の二次と音楽・体育の科目、総合型は未確認"
 },
 "sources": [
 "https://search.keinet.ne.jp/1285",
@@ -162778,7 +162827,9 @@
 "https://www.kyokyo-u.ac.jp/kokusai/exchange/school/",
 "https://www.kyokyo-u.ac.jp/weboc/tuition.html",
 "https://www.kyokyo-u.ac.jp/kokusai/to-foreign/scholarship.html",
-"https://manabi.benesse.ne.jp/daigaku/school/1305/nyushi/kyouiku/"
+"https://manabi.benesse.ne.jp/daigaku/school/1305/nyushi/kyouiku/",
+"https://manabi.benesse.ne.jp/daigaku/school/1305/nyushi/hoshiki/ippan/",
+"https://manabi.benesse.ne.jp/daigaku/school/1305/nyushi/hoshiki/gakkou-suisen/"
 ],
 "departments": [
 {
@@ -162971,7 +163022,7 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"schedule": "2026-11-15",
+"schedule": "2026-12-14",
 "money": "2026-11-09",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
@@ -162979,7 +163030,8 @@
 "oc": "2026-12-01",
 "partners": "2026-12-01",
 "scholar": "2026-12-01",
-"subjects": "2026-12-03"
+"subjects": "2026-12-03",
+"methods": "2026-12-14"
 },
 "schedule": {
 "year": "2027年度入試",
