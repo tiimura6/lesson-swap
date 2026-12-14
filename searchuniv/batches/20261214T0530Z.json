@@ -1,0 +1,131 @@
+[
+ {
+  "name": "千葉県立保健医療大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試（大学公式）",
+    "rows": [
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜",
+      "apply": "2026/11/2〜11/6（必着）",
+      "exam": "11/14",
+      "result": "12/1",
+      "proc": "12/2〜12/11",
+      "note": "全学科共通",
+      "fee": "17,000円",
+      "url": "https://www.pref.chiba.lg.jp/hoidai/nyushijoho/documents/r9suisenbosyu.pdf"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般 前期",
+      "apply": "1/25〜2/3（必着）",
+      "exam": "2/25",
+      "result": "3/5",
+      "proc": "3/8〜3/15",
+      "note": "全学科共通。後期日程なし。志願者が募集人員の3倍を超えると2段階選抜（通知2/10）。追加合格は3/28以降に電話連絡",
+      "fee": 17000,
+      "url": "https://www.pref.chiba.lg.jp/hoidai/nyushijoho/documents/r9ippanbosyuyoko.pdf"
+     }
+    ],
+    "note": "2026-11-18 大学公式「令和9年度入学者選抜要項」ページで全行一致を確認（検定料は記載なし）。2026-12-11 推薦の行を公式の学校推薦型選抜募集要項で再確認（検定料17,000円）。2026-12-14 一般前期の行を大学公式「令和9年度 一般選抜学生募集要項」で確認（日付は一致、検定料17,000円を追加）"
+   },
+   "methods_replace": {
+    "year": "2027年度入試",
+    "list": [
+     {
+      "kubun": "一般",
+      "name": "前期日程",
+      "kyotsu": "5教科6科目 550点（国100・地歴公民〈歯科衛生・作業療法は情報も可〉100・数学100・理科基礎2科目100〈理学療法・作業療法は物理/化学/生物1科目も可、栄養は化学基礎必須〉・英語R120+L30=150）",
+      "niji": "小論文150・面接100",
+      "haiten": "共テ:個別＝550:250（全学科同じ）",
+      "kn": [
+       2.2,
+       1
+      ],
+      "note": "募集人員 看護40・栄養13・歯科衛生13・理学療法13・作業療法13（計92）。看護・栄養の数学は数Ⅰ・A50＋数Ⅱ・B・Cか情報Ⅰ50。志願者が募集人員の3倍を超えると2段階選抜",
+      "url": "https://www.pref.chiba.lg.jp/hoidai/nyushijoho/documents/r9ippanbosyuyoko.pdf"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型",
+      "content": "小論文100・面接100＋調査書・推薦書・志願理由書（総合判定）",
+      "req": "千葉県内の全日制高校を2027年3月卒業見込み（県外高校・定時制等は千葉県内の住所が条件）・合格したら入学を確約・県内で保健医療職として就職を強く希望・評定3.8以上・1高校各学科2名まで",
+      "kyotsu": "課さない",
+      "note": "全学科で実施（看護40・栄養12・歯科衛生12・理学療法12・作業療法12以内、社会人若干名を含む）。他の国公立の学校推薦型と併願不可",
+      "url": "https://www.pref.chiba.lg.jp/hoidai/nyushijoho/documents/r9suisenbosyu.pdf"
+     }
+    ],
+    "summary": "一般は前期のみで共テ重視＋小論文・面接。推薦は千葉県内の高校（県外は県内住所が条件）・入学確約・評定3.8以上、小論文・面接で共テなし。",
+    "note": "推薦は大学公式「令和9年度 学校推薦型選抜学生募集要項」（2026-12-11）、一般前期は大学公式「令和9年度 一般選抜学生募集要項」（2026-12-14）で確認。後期日程・総合型選抜はなし"
+   },
+   "money_replace": {
+    "year": "2027年度",
+    "total4": 2425200,
+    "total4_note": "入学金（県内者）＋授業料4年（教科書代・実習経費等含まず）",
+    "admission": 282000,
+    "annual": 535800,
+    "note": "入学金は県外者423,000円（4年計2,566,200円）。2027年度入学者の入学料・授業料は大学公式「令和9年度 一般選抜学生募集要項」で確認（2026-12-14）",
+    "scholarships": [
+     {
+      "name": "授業料の減免",
+      "what": "修学支援新制度の給付型奨学金の支給区分の条件を満たす学生の半期授業料を上限267,900円で区分に応じ免除（2026年度実施情報）"
+     },
+     {
+      "name": "入学金の減免",
+      "what": "修学支援新制度の支給区分の条件を満たす新入生の入学金を県内在住者は全額282,000円を上限に区分に応じ免除"
+     }
+    ],
+    "rows": [
+     {
+      "f": "健康科学部（看護・栄養・歯科衛生・リハビリテーション学科）",
+      "admission": 282000,
+      "tuition": 535800,
+      "facility": null,
+      "practical": null,
+      "other": null,
+      "first_year": 817800,
+      "four_year": null,
+      "note": "入学金は県内者。県外者は423,000円（初年度958,800円）。教科書代・実習経費は別途（大学公式 令和9年度一般選抜要項）"
+     },
+     {
+      "f": "健康科学部（千葉県内在住）",
+      "admission": 282000,
+      "tuition": 535800,
+      "facility": 0,
+      "practical": null,
+      "other": null,
+      "first_year": 817800,
+      "four_year": null
+     },
+     {
+      "f": "健康科学部（千葉県外在住）",
+      "admission": 423000,
+      "tuition": 535800,
+      "facility": 0,
+      "practical": null,
+      "other": null,
+      "first_year": 958800,
+      "four_year": null
+     }
+    ]
+   },
+   "_src": {
+    "schedule": [
+     "https://www.pref.chiba.lg.jp/hoidai/nyushijoho/documents/r9ippanbosyuyoko.pdf",
+     "https://www.pref.chiba.lg.jp/hoidai/nyushijoho/documents/r9suisenbosyu.pdf"
+    ],
+    "methods": [
+     "https://www.pref.chiba.lg.jp/hoidai/nyushijoho/documents/r9ippanbosyuyoko.pdf",
+     "https://www.pref.chiba.lg.jp/hoidai/nyushijoho/documents/r9suisenbosyu.pdf"
+    ],
+    "money": [
+     "https://www.pref.chiba.lg.jp/hoidai/nyushijoho/documents/r9ippanbosyuyoko.pdf"
+    ]
+   },
+   "sources": [
+    "https://www.pref.chiba.lg.jp/hoidai/nyushijoho/documents/r9ippanbosyuyoko.pdf"
+   ]
+  }
+ }
+]
