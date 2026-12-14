@@ -27013,6 +27013,33 @@
 "note": "2026-12-14 2026-12-14 WebSearchで2027年度の大学OC日程は見つからず（公式は附属幼稚園の説明会資料のみ）",
 "done": "2026-12-14",
 "result": "大学公式：OC2026は7/18〜20開催済み・2027年未掲載、自由見学（随時）を登録"
+},
+{
+"name": "宇都宮大学",
+"need": [
+"ratios"
+],
+"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
+"done": "2026-12-14",
+"result": "2024年度の学部別（前期）をマナビジョンで足し3年分に（大学公式は未確認）"
+},
+{
+"name": "横浜市立大学",
+"keinet": "1540",
+"need": [
+"method_urls"
+],
+"done": "2026-12-14",
+"result": "methods・scheduleの全行に公式URLありで完了"
+},
+{
+"name": "宇都宮大学",
+"keinet": "1090",
+"need": [
+"method_urls"
+],
+"done": "2026-12-14",
+"result": "methods・scheduleの全行に公式URLありで完了"
 }
 ],
 "failed": [],
@@ -30586,13 +30613,6 @@
 ]
 },
 {
-"name": "宇都宮大学",
-"need": [
-"ratios"
-],
-"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
-},
-{
 "name": "群馬大学",
 "need": [
 "ratios"
@@ -31488,20 +31508,6 @@
 "keinet": "1508",
 "need": [
 "scholar"
-]
-},
-{
-"name": "横浜市立大学",
-"keinet": "1540",
-"need": [
-"method_urls"
-]
-},
-{
-"name": "宇都宮大学",
-"keinet": "1090",
-"need": [
-"method_urls"
 ]
 },
 {
