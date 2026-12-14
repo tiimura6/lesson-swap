@@ -48238,7 +48238,9 @@
 "https://www.shizuoka.ac.jp/nyushi/information/data/document/r08chousa.pdf",
 "https://www.shizuoka.ac.jp/education/tuition/exemption/document/results1.pdf",
 "https://www.shizuoka.ac.jp/nyushi/opencampus/",
-"https://www.shizuoka.ac.jp/nyushi/"
+"https://www.shizuoka.ac.jp/nyushi/",
+"https://www.shizuoka.ac.jp/nyushi/information/data/document/r07chousa.pdf",
+"https://www.shizuoka.ac.jp/nyushi/information/data/document/r06chousa.pdf"
 ],
 "kyotsu": {
 "kamoku": "人文社会科学部は文型（6教科8科目程度）、教育学部は選択型（6教科7〜8科目）",
@@ -48843,7 +48845,7 @@
 "schedule": "2026-12-05",
 "money": "2026-11-07",
 "departments": "2026-11-06",
-"ratios": "2026-12-06",
+"ratios": "2026-12-14",
 "eng": "2026-12-06",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
@@ -49072,6 +49074,7 @@
 "kubun": "一般",
 "unit": "全学部計（前期・後期）",
 "y": {
+"2024": 2.1,
 "2025": 2.1,
 "2026": 2.1
 }
@@ -49080,6 +49083,7 @@
 "kubun": "一般",
 "unit": "全学部計（前期）",
 "y": {
+"2024": 2.1,
 "2025": 2.0,
 "2026": 2.0
 }
@@ -49088,6 +49092,7 @@
 "kubun": "一般",
 "unit": "全学部計（後期）",
 "y": {
+"2024": 2.1,
 "2025": 2.5,
 "2026": 2.2
 }
@@ -49096,6 +49101,8 @@
 "kubun": "推薦",
 "unit": "学校推薦型 全学部計",
 "y": {
+"2024": 2.0,
+"2025": 2.1,
 "2026": 1.9
 }
 },
@@ -49103,6 +49110,8 @@
 "kubun": "総合型",
 "unit": "総合型 全学部計",
 "y": {
+"2024": 3.1,
+"2025": 2.4,
 "2026": 2.2
 }
 },
@@ -49179,7 +49188,7 @@
 }
 }
 ],
-"note": "2026年度の全学部計（前期 受験2,439÷合格1,207＝2.0、後期 1,254÷577＝2.2、前期・後期計 3,693÷1,784＝2.1、推薦 529÷273＝1.9、総合型 151÷70＝2.2）は大学公式「令和8年度 入学試験に関する調査資料」の総括表から計算（計算値）。2025年度と学科別の行は河合塾Kei-Netの一般選抜入試結果より（公式未照合）"
+"note": "全学部計の行は大学公式「入学試験に関する調査資料」の総括表から計算（計算値）。2026年度（令和8年度）：前期 受験2,439÷合格1,207＝2.0、後期 1,254÷577＝2.2、計 3,693÷1,784＝2.1、推薦 529÷273＝1.9、総合型 151÷70＝2.2。2025年度（令和7年度）：前期 2,279÷1,165、後期 1,545÷614、計 3,824÷1,779、推薦 567÷274、総合型 189÷78。2024年度（令和6年度）：前期 2,347÷1,140、後期 1,389÷648、計 3,736÷1,788、推薦 552÷281、総合型 251÷81。学科別の行は河合塾Kei-Netの一般選抜入試結果より（公式未照合）。2023年度以前の調査資料は今回未確認"
 },
 "eng": {
 "year": "2027年度入試",
@@ -49974,12 +49983,6 @@
 ],
 "d": "2026-12-06"
 },
-"ratios": {
-"u": [
-"https://www.shizuoka.ac.jp/nyushi/information/data/document/r08chousa.pdf"
-],
-"d": "2026-12-06"
-},
 "scholar": {
 "u": [
 "https://www.shizuoka.ac.jp/education/tuition/exemption/document/results1.pdf"
@@ -49992,6 +49995,14 @@
 "https://www.shizuoka.ac.jp/nyushi/"
 ],
 "d": "2026-12-06"
+},
+"ratios": {
+"u": [
+"https://www.shizuoka.ac.jp/nyushi/information/data/document/r08chousa.pdf",
+"https://www.shizuoka.ac.jp/nyushi/information/data/document/r07chousa.pdf",
+"https://www.shizuoka.ac.jp/nyushi/information/data/document/r06chousa.pdf"
+],
+"d": "2026-12-14"
 }
 }
 },
@@ -167142,10 +167153,28 @@
 1
 ],
 "note": "数学（中）以降の専修は未確認"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜 一般型Ⅰ（共テ利用）",
+"kyotsu": "課す（1次合格者を共通テストで2次判定。例：教育学専修は国・英 各200点、数1科目100点、歴公・数・理から1科目100点）",
+"niji": "1次：書類・個別試験（その他 450点）",
+"haiten": "個別450点＋共通テスト",
+"note": "教育学・心理学・幼年教育・特別支援教育・国語教育・社会科教育などで募集（専修ごとに共テの教科数が異なる）。1次試験10/17、合格発表2/8",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/1345/nyushi/hoshiki/sougou/"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜 意欲型",
+"kyotsu": "課さない",
+"niji": "個別試験（その他 450点）・志望理由書・活動報告書",
+"haiten": "個別450点",
+"note": "出願要件：学習成績の状況3.5以上。試験10/17、合格発表11/26。各専修1〜2名",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/1345/nyushi/hoshiki/sougou/"
 }
 ],
-"summary": "一般は前期・後期とも共テ重視で、二次は小論文・教科試験・面接のいずれか1つ。推薦・総合型は未確認。",
-"note": "Kei-Net の科目ページが途中で切れ、数学（中）以降の専修（理科・音楽・美術・保健体育・家庭・技術・英語・書道・文化遺産）と推薦・総合型は未確認"
+"summary": "一般は前期・後期とも共テ重視（前期 共テ1000点、後期 600〜700点）で、二次は小論文・教科試験・面接のいずれか（300点が中心）。総合型は共テを課す一般型Ⅰと、評定3.5以上で共テなしの意欲型など。",
+"note": "2026-12-15 マナビジョン（2027年度入試情報）で前期・後期の教育学〜国語教育の専修と、総合型（一般型Ⅰ共テ・意欲型）を確認。数学（中）以降の専修の配点、音楽・美術、学校推薦型は未確認"
 },
 "sources": [
 "https://search.keinet.ne.jp/1325/outline/department",
@@ -167164,7 +167193,9 @@
 "https://www.nara-edu.ac.jp/campus_life/scholarship/system.html",
 "https://www.nara-edu.ac.jp/assets/r9-sougougata_1.pdf",
 "https://www.nara-edu.ac.jp/assets/r9%20senbatsu-083.pdf",
-"https://manabi.benesse.ne.jp/daigaku/school/1345/nyushi/kyouiku/"
+"https://manabi.benesse.ne.jp/daigaku/school/1345/nyushi/kyouiku/",
+"https://manabi.benesse.ne.jp/daigaku/school/1345/nyushi/hoshiki/ippan/",
+"https://manabi.benesse.ne.jp/daigaku/school/1345/nyushi/hoshiki/sougou/"
 ],
 "departments": [
 {
@@ -167505,7 +167536,7 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"schedule": "2026-11-18",
+"schedule": "2026-12-14",
 "money": "2026-11-09",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
@@ -167517,7 +167548,8 @@
 "oc": "2026-12-01",
 "partners": "2026-12-01",
 "scholar": "2026-12-01",
-"subjects": "2026-12-04"
+"subjects": "2026-12-04",
+"methods": "2026-12-14"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -168460,15 +168492,42 @@
 "list": [
 {
 "kubun": "一般",
-"name": "前期日程",
+"name": "前期日程 医学科（一般枠55名・地域医療枠5名）",
+"kyotsu": "6教科8科目（国200・数2科目・英R80/L20・地歴公民1・理2・情報50、計650点）",
+"niji": "数学（数Ⅰ・Ⅱ・Ⅲ・A・B・C）200・英語200・理科2科目200、面接",
+"haiten": "共テ650:二次600",
+"kn": [
+13,
+12
+],
+"note": "2段階選抜あり。試験2/25・2/26",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/hoshiki/ippan/"
+},
+{
+"kubun": "一般",
+"name": "前期日程 看護学科（一般枠39名・地域医療枠6名）",
+"kyotsu": "6教科6〜7科目（国200・数100・英R160/L40・地歴公民100・理100・情報50、計750点）",
+"niji": "小論文300、面接",
+"haiten": "共テ750:二次300",
+"kn": [
+5,
+2
+],
+"note": "2段階選抜あり。試験2/25",
+"url": "https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/hoshiki/ippan/"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（医学科・看護学科）",
 "kyotsu": "課す",
 "niji": "",
 "haiten": "",
-"note": "医学科・看護学科とも一般枠と地域医療枠あり。科目・配点は未確認"
+"note": "医学科は専願・現役と既卒（令和7年度中卒業者も可）、看護学科は専願・現役のみ。試験12/12、合格発表2/9。募集人員・選抜方法の詳細は未確認",
+"url": "https://telemail.jp/shingaku/university/10003431/examination/recommendation"
 }
 ],
-"summary": "一般前期は医・看護とも一般枠と地域医療枠で募集。科目・配点、推薦・総合型は未確認。",
-"note": "Kei-Net の科目ページを開けず、共テ・二次の科目と配点、後期の有無、推薦・総合型は未確認"
+"summary": "一般は前期のみ（後期なし）で、医学科・看護学科とも一般枠と地域医療枠。医学科は共テ650:二次600（数・英・理2＋面接）、看護学科は共テ750:二次300（小論文＋面接）。学校推薦型は共テを課す。",
+"note": "2026-12-15 マナビジョン（2027年度入試情報）で一般選抜、テレメール（2027年度、2026年4月時点）で推薦を確認。総合型は医学科の第2年次学士編入学のみ掲載で、高校生向けの総合型は掲載なし。推薦の募集人員・選抜方法は未確認"
 },
 "sources": [
 "https://search.keinet.ne.jp/1275/outline/campus",
@@ -168487,7 +168546,10 @@
 "https://www.shiga-med.ac.jp/international",
 "https://www.shiga-med.ac.jp/admission/events/open-campus/",
 "https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/i/",
-"https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/hoshiki/kyotsu-test/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/hoshiki/kyotsu-test/index.html",
+"https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/hoshiki/ippan/",
+"https://telemail.jp/shingaku/university/10003431/examination/recommendation",
+"https://telemail.jp/shingaku/university/10003431/examination/comprehensive"
 ],
 "departments": [
 {
@@ -168534,7 +168596,7 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"schedule": "2026-11-18",
+"schedule": "2026-12-14",
 "money": "2026-11-09",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
@@ -168548,7 +168610,8 @@
 "partners": "2026-12-01",
 "scholar": "2026-12-01",
 "oc": "2026-12-01",
-"subjects": "2026-12-04"
+"subjects": "2026-12-04",
+"methods": "2026-12-14"
 },
 "schedule": {
 "year": "2027年度入試",

@@ -27287,6 +27287,24 @@
    ],
    "done": "2026-12-15",
    "result": "手元データで methods・schedule・subjects の全行に大学公式URLありを確認"
+  },
+  {
+   "name": "静岡大学",
+   "keinet": "1230",
+   "need": [
+    "methods_gap"
+   ],
+   "result": "公式の教科・科目表（kamoku09i_1.pdf）に配点の記載なし。理学部前期の個別配点は確認できず",
+   "done": "2026-12-15"
+  },
+  {
+   "name": "静岡大学",
+   "need": [
+    "ratios"
+   ],
+   "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
+   "result": "倍率を公式の調査資料で2024〜2026年に延長",
+   "done": "2026-12-15"
   }
  ],
  "failed": [],
@@ -30177,13 +30195,6 @@
    ]
   },
   {
-   "name": "静岡大学",
-   "keinet": "1230",
-   "need": [
-    "methods_gap"
-   ]
-  },
-  {
    "name": "広島大学",
    "keinet": "1360",
    "need": [
@@ -30749,13 +30760,6 @@
    "need": [
     "extra"
    ]
-  },
-  {
-   "name": "静岡大学",
-   "need": [
-    "ratios"
-   ],
-   "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
   },
   {
    "name": "広島大学",
