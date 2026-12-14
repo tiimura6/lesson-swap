@@ -107958,7 +107958,8 @@
 "https://www.dendai.ac.jp/prospective-students/",
 "https://search.keinet.ne.jp/2259sp/recommend/exam_ao_sp",
 "https://www.dendai.ac.jp/about/admission/nyushi_data/e5vdec0000006bf8-att/2026ippan.pdf",
-"https://www.dendai.ac.jp/about/admission/undergraduate/ippan/e5vdec0000004aw5-att/2027_ippan_zenki.pdf"
+"https://www.dendai.ac.jp/about/admission/undergraduate/ippan/e5vdec0000004aw5-att/2027_ippan_zenki.pdf",
+"https://www.dendai.ac.jp/about/campuslife/e5vdec0000000bf6-att/syougakukin.pdf"
 ],
 "licenses": [
 "教員免許（中・高 数学・理科・技術、高 工業・情報）",
@@ -108211,7 +108212,7 @@
 "departments": "2026-11-06",
 "ratios": "2026-12-11",
 "eng": "2026-11-15",
-"scholar": "2026-11-19",
+"scholar": "2026-12-14",
 "research": "2026-11-20",
 "oc": "2026-11-25",
 "_via": "2026-11-25",
@@ -108447,55 +108448,70 @@
 "year": "2026年度",
 "rows": [
 {
-"name": "新入生給付奨学金（エンジニアのたまご奨学金）",
+"name": "「エンジニアのたまご」奨学金",
 "kind": "給付",
-"target": "全学部（工学部第二部を除く）",
-"amount": "年35万円（最長4年、継続審査あり）",
-"timing": "入試時（一般選抜前期）",
-"cond": "一般選抜（前期）の3教科合計得点率75％以上。若干名"
+"target": "工学部第二部以外の入学者",
+"amount": "年額350,000円（最長4年間継続可）",
+"timing": "入試時（一般選抜（前期）の出願時に申請）",
+"cond": "一般選抜（前期）の得点率75%以上の成績優秀者。継続は各学年進級時に学科・学系のGPA順位が上位50%以内。2025年度採用11名",
+"url": "https://www.dendai.ac.jp/about/campuslife/e5vdec0000000bf6-att/syougakukin.pdf"
 },
 {
 "name": "特別奨学金",
 "kind": "給付",
-"target": "全学部",
-"amount": "年28万円（1年）",
-"timing": "在学中（原則5月）",
-"cond": "修学意欲があり学費の支弁が困難な2〜4年生。25名"
+"target": "学部2〜4年次生（休学・留年した者を除く）",
+"amount": "280,000円",
+"timing": "在学中（募集5月・決定7月）",
+"cond": "人物・学業成績優秀（目安：成績上位20%以上）で学費支弁が困難な者。家計基準：給与所得者841万円以下、それ以外355万円以下。書類＋面接。2025年度採用25名",
+"url": "https://www.dendai.ac.jp/about/campuslife/e5vdec0000000bf6-att/syougakukin.pdf"
+},
+{
+"name": "学生応急奨学金",
+"kind": "給付",
+"target": "学部在学者",
+"amount": "50万円の範囲内（在学中1回）",
+"timing": "随時（窓口に相談）",
+"cond": "1年以内の家計急変・被災などで学費支弁が困難な者（目安：成績上位25%以上）。書類＋面接",
+"url": "https://www.dendai.ac.jp/about/campuslife/e5vdec0000000bf6-att/syougakukin.pdf"
 },
 {
 "name": "学生サポート給付奨学金",
 "kind": "給付",
-"target": "全学部",
-"amount": "年25万円（1年）",
-"timing": "在学中（原則5月・9月）",
-"cond": "学業優秀で1年以内に家計が急変した者。若干名"
-},
-{
-"name": "東京電機大学校友会奨学金",
-"kind": "貸与",
-"target": "全学部",
-"amount": "半期学費相当額（在籍中1回、卒業翌年から5年で返還）",
-"timing": "在学中（原則4月・9月）",
-"cond": "家計の急変で学業継続が困難な者"
-},
-{
-"name": "学生支援奨学金",
-"kind": "貸与",
-"target": "全学部",
-"amount": "上限30万円（在学中1回）",
-"timing": "随時",
-"cond": "海外英語短期研修への参加など自己資質の向上を目的とする者"
+"target": "学部在学者",
+"amount": "250,000円（同一年度1回まで）",
+"timing": "在学中（募集5月・9月）",
+"cond": "1年以内の家計急変・被災で学費支弁が困難、GPAが学科・学系で上位50%以上、他の給付奨学金を受けていない者。家計基準は特別奨学金と同じ。採用後は学生ボランティアスタッフとして協力",
+"url": "https://www.dendai.ac.jp/about/campuslife/e5vdec0000000bf6-att/syougakukin.pdf"
 },
 {
 "name": "学生救済奨学金",
 "kind": "貸与",
-"target": "全学部",
-"amount": "半期学費相当額（在学中1回）",
-"timing": "在学中（原則4月・9月）",
-"cond": "家計支持者の経済的事由の急変で学費の支弁が困難な者"
+"target": "学部在学者（卒業年次生優先）",
+"amount": "該当学期の学費相当額（在学中1回、無利子・卒業後5年で返済）",
+"timing": "在学中（募集4月・9月）",
+"cond": "主たる家計支持者の経済的事由の急変で学費の支払いが困難な者",
+"url": "https://www.dendai.ac.jp/about/campuslife/e5vdec0000000bf6-att/syougakukin.pdf"
+},
+{
+"name": "学生支援奨学金",
+"kind": "貸与",
+"target": "学部在学者",
+"amount": "30万円の範囲（在学中1回、無利子・卒業後5年で返済）",
+"timing": "随時（窓口に相談）",
+"cond": "本学主催の海外語学研修への参加、教育装置の購入など自己資質向上を目的とする者",
+"url": "https://www.dendai.ac.jp/about/campuslife/e5vdec0000000bf6-att/syougakukin.pdf"
+},
+{
+"name": "校友会奨学金",
+"kind": "貸与",
+"target": "学部在学者（卒業年次生優先）",
+"amount": "1回に納入する学費等の相当額（在学中1回、無利子・卒業後5年で返済）",
+"timing": "在学中（募集4月・9月）",
+"cond": "家計支持者の失職・死亡など家庭の経済的事情の急変で学業継続が困難な者",
+"url": "https://www.dendai.ac.jp/about/campuslife/e5vdec0000000bf6-att/syougakukin.pdf"
 }
 ],
-"note": "パスナビ（原則2026年4月入学者対象）"
+"note": "大学公式「奨学金案内 2026年度版」で確認（採用実績は2025年度）。特別奨学金などの金額は期間の記載なし。パスナビの値（特別奨学金「年28万円」など）から、学生応急奨学金を追加し条件を公式の記載に合わせた"
 },
 "research": [
 "未来科学部：建築・情報メディア・ロボット・メカトロニクスの3学科が連携し、人間を中心に据えたデザイン力を養うことを特色とする。東京千住キャンパスで学ぶ。",
@@ -109171,6 +109187,12 @@
 "money": {
 "u": [
 "https://www.dendai.ac.jp/about/admission/undergraduate/e5vdec0000008i9t-att/R9_koubo_youkou_0723.pdf"
+],
+"d": "2026-12-14"
+},
+"scholar": {
+"u": [
+"https://www.dendai.ac.jp/about/campuslife/e5vdec0000000bf6-att/syougakukin.pdf"
 ],
 "d": "2026-12-14"
 }
@@ -326961,7 +326983,7 @@ null
 "kyotsu": "2026-11-09",
 "methods": "2026-11-09",
 "subjects": "2026-11-09",
-"schedule": "2026-11-12",
+"schedule": "2026-12-14",
 "money": "2026-11-12",
 "scholar": "2026-11-09",
 "oc": "2026-11-09",
@@ -327156,7 +327178,7 @@ null
 "fee": 12000
 }
 ],
-"note": "大学公式「2027年度入学者選抜日程概要」で出願・試験・発表を確認（出願は16:00必着）。手続締切は旺文社パスナビ（2027年度）で一般選抜の2/26を追加。総合型・推薦の手続締切は未確認。検定料は外部AI由来のまま（未確認）"
+"note": "大学公式「2027年度入学者選抜日程概要」で出願・試験・発表を確認（出願は16:00必着）。手続締切は旺文社パスナビ（2027年度）で一般選抜の2/26を追加。総合型・推薦の手続締切は未確認。検定料は外部AI由来のまま（未確認）。2026-12-14 テレメール（2027年度入学）で一般選抜・共テ利用Ⅰ期・Ⅱ期の出願・試験・発表・手続締切が既存と一致することを再確認"
 },
 "money": {
 "year": "2027年度",
