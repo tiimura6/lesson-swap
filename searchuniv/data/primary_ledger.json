@@ -1509,16 +1509,17 @@
     "yoko": "https://admissions.iuhw.ac.jp/exam/assets/yoko.pdf",
     "result": "https://admissions.iuhw.ac.jp/exam_data/index.html"
    },
-   "note": "2026-12-14 一般選抜前期の日程を公式で確認。医学部の入試ページ（narita.iuhw.ac.jp）は取得できず。共テ利用・後期・学費は未確認／2026-12-14（2回目）公式の募集要項・入試結果・入試トップがWebFetchの取得許可を得られず未確認",
-   "fails": 1
+   "note": "2026-12-14 一般選抜前期の日程を公式で確認。医学部の入試ページ（narita.iuhw.ac.jp）は取得できず。共テ利用・後期・学費は未確認／2026-12-14（2回目）公式の募集要項・入試結果・入試トップがWebFetchの取得許可を得られず未確認／2026-12-14（3回目）入試トップ・入試結果・一般前期ページがWebFetchの取得許可を得られず未確認",
+   "fails": 2
   },
   {
    "name": "順天堂大学",
    "pages": {
-    "admission": "",
-    "yoko": "",
+    "admission": "https://www.juntendo.ac.jp/assets/ce71d380dc068995b1ef556e257c8660.pdf",
+    "yoko": "https://www.juntendo.ac.jp/assets/uc-nurs-gakuseibosyuyoko2027.pdf",
     "result": ""
-   }
+   },
+   "note": "2026-12-14 医療看護学部（uc-nurs-gakuseibosyuyoko2027.pdf）・保健看護学部（5febe60422ef75c91a4eff16faab0d83.pdf）の2027年度学生募集要項で一般・共テ利用の日程・検定料・学費を確認。admission は全学部の2027年度入試日程（予告）PDF。他学部・入試結果・奨学金・OC・英語外部試験は未確認"
   },
   {
    "name": "東京慈恵会医科大学",
