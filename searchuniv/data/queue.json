@@ -27323,6 +27323,33 @@
 ],
 "result": "手元データで methods・schedule・subjects の全行に大学公式URLありを確認",
 "done": "2026-12-15"
+},
+{
+"name": "信州大学",
+"keinet": "1225",
+"need": [
+"methods_gap"
+],
+"result": "サステナブル社会協創学環の推薦Ⅰ・総合型Ⅱを学環の令和9年度募集要項（公式）で確認し methods_add。医学科は別冊のため未照合",
+"done": "2026-12-15"
+},
+{
+"name": "広島大学",
+"need": [
+"ratios"
+],
+"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
+"result": "手元データで前期・後期・学部別とも2022〜2026年の5年分あり（延長済み）を確認",
+"done": "2026-12-15"
+},
+{
+"name": "広島大学",
+"keinet": "1360",
+"need": [
+"method_urls"
+],
+"result": "手元データで methods・schedule・subjects の全行に大学公式URLありを確認",
+"done": "2026-12-15"
 }
 ],
 "failed": [],
@@ -30187,13 +30214,6 @@
 ]
 },
 {
-"name": "信州大学",
-"keinet": "1225",
-"need": [
-"methods_gap"
-]
-},
-{
 "name": "広島大学",
 "keinet": "1360",
 "need": [
@@ -30759,13 +30779,6 @@
 "need": [
 "extra"
 ]
-},
-{
-"name": "広島大学",
-"need": [
-"ratios"
-],
-"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
 },
 {
 "name": "岡山大学",
@@ -31568,13 +31581,6 @@
 "keinet": "1508",
 "need": [
 "scholar"
-]
-},
-{
-"name": "広島大学",
-"keinet": "1360",
-"need": [
-"method_urls"
 ]
 },
 {
