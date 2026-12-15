@@ -56816,7 +56816,8 @@
 "https://search.keinet.ne.jp/1175/general/exam_result",
 "https://www.nagaokaut.ac.jp/admissions/tuition/index.html",
 "https://www.nagaokaut.ac.jp/event/20260629_4646.html",
-"https://www.nagaokaut.ac.jp/admissions/actions/specially-treat/index.html"
+"https://www.nagaokaut.ac.jp/admissions/actions/specially-treat/index.html",
+"https://manabi.benesse.ne.jp/daigaku/school/1200/nyushi/bairitsu/kou/"
 ],
 "kyotsu": {
 "kamoku": "6教科8科目（工学部前期）",
@@ -56896,7 +56897,7 @@
 "money": "2026-12-08",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-12-07",
+"ratios": "2026-12-15",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
@@ -56979,12 +56980,61 @@
 "kubun": "一般",
 "unit": "大学計（工学部 前期）",
 "y": {
+"2024": 1.6,
 "2025": 1.1,
 "2026": 2.2
 }
+},
+{
+"kubun": "推薦",
+"unit": "工学課程 推薦（工業等・情報）",
+"y": {
+"2024": 1.5,
+"2025": 1.2
+}
+},
+{
+"kubun": "推薦",
+"unit": "工学課程 推薦（工業等・機械）",
+"y": {
+"2024": 0.8,
+"2025": 1.1
+}
+},
+{
+"kubun": "推薦",
+"unit": "工学課程 推薦（工業等・物質）",
+"y": {
+"2024": 1.3,
+"2025": 1.0
+}
+},
+{
+"kubun": "推薦",
+"unit": "工学課程 推薦（工業等・環境）",
+"y": {
+"2024": 1.3,
+"2025": 1.0
+}
+},
+{
+"kubun": "推薦",
+"unit": "工学課程 推薦（工業等・電気）",
+"y": {
+"2024": 2.5,
+"2025": 1.0
+}
+},
+{
+"kubun": "推薦",
+"unit": "工学課程 推薦（普通科等）",
+"y": {
+"2024": 2.5,
+"2025": 1.0
+}
 }
 ],
-"note": "河合塾Kei-Net掲載値（2025・2026年度入試）。一般選抜は工学部前期のみ"
+"note": "一般（前期）の2025・2026年度は河合塾Kei-Net、2024年度と推薦はベネッセ マナビジョン掲載値（マナビジョンの2025年度の倍率1.1・志願者71・受験者62・合格者54がKei-Netの2025年度と一致することで年度の列を確認）。大学公式の入試結果は未確認"
 },
 "research": [
 "学部から大学院までの一貫教育と実験・実習の重視、4年次に約5か月企業などで実務を経験する「実務訓練」（工学部）",
@@ -59941,7 +59991,9 @@
 "https://www.keio.ac.jp/ja/education/fields-of-study/undergraduate/",
 "https://www.keio.ac.jp/ja/admissions/scholarship/",
 "https://search.keinet.ne.jp/2210/general/exam_result",
-"https://www.keio.ac.jp/ja/admissions/faculty/oc/"
+"https://www.keio.ac.jp/ja/admissions/faculty/oc/",
+"https://www.keio.ac.jp/ja/admissions/faculty/examinations",
+"https://www.keio.ac.jp/fixed-files/2027_fit_youkou.pdf"
 ],
 "kyotsu": {
 "kamoku": "共通テスト利用なし",
@@ -59982,12 +60034,22 @@
 "url": "https://www.keio.ac.jp/fixed-files/2027_ippan_youkou.pdf"
 },
 {
+"kubun": "推薦",
+"name": "学校推薦型選抜（指定校推薦）",
+"content": "非公開（指定校に届く要項で確認）",
+"req": "指定校のみ",
+"kyotsu": "課さない",
+"note": "実施学部：経済・法・商・理工・薬学部薬学科（大学公式の入試制度一覧）",
+"url": "https://www.keio.ac.jp/ja/admissions/faculty/examinations/recommendation-designated/"
+},
+{
 "kubun": "総合型",
 "name": "FIT入試（法）・自主応募制（文）",
-"content": "書類→面接・小論文・講義または総合問題（文は小論文・総合問題）",
-"req": "専願。文 評定4.1、法FIT B 評定4.0（各ブロック約10名）、法FIT A 活動歴",
+"content": "書類→面接・小論文・講義または総合問題（文は小論文・総合問題）。法FIT：1次 書類、2次 A方式＝模擬講義後の論述＋口頭試問、B方式＝総合考査Ⅰ・Ⅱ（各約400字）＋面接",
+"req": "専願。文 評定4.1、法FIT B 評定4.0（外国語・数学・国語・地歴・公民の各教科と全体）、各学科ブロックごと約10名、法FIT A 活動歴",
 "kyotsu": "課さない",
-"note": ""
+"note": "法FIT 2027年度：出願 2026/8/3〜9/3、2次 9/19（A）・9/20（B）、発表 11/2（終了）。募集 法律・政治 各最大80名（A・B合計）。検定料 1方式35,000円",
+"url": "https://www.keio.ac.jp/fixed-files/2027_fit_youkou.pdf"
 },
 {
 "kubun": "総合型",
@@ -60007,7 +60069,7 @@
 }
 ],
 "summary": "一般は全学部が個別試験のみで共テを使わない。英語の比重が大きい。総合型は学部独自の専願型（FIT・AOなど）。",
-"note": "Kei-Netに共通テスト利用方式・学校推薦型の掲載はない（推薦は見出しのみ）。指定校推薦の有無は未確認。 一般選抜の3行は2027年度一般選抜要項（公式）で確認。総合型の行は今回未確認。"
+"note": "大学公式の入試制度一覧で、共通テスト利用方式は無く、学校推薦型は指定校推薦（経済・法・商・理工・薬学部薬学科）のみと確認（2026-12-15）。指定校推薦の内容は非公開。一般選抜の3行は2027年度一般選抜要項（公式）、法FITは2027年度FIT入試要項（公式）で確認。文・SFC・理工・看護の総合型の行は今回未照合"
 },
 "departments": [
 {
@@ -60098,14 +60160,14 @@
 "money": "2026-11-07",
 "eng": "2026-12-09",
 "departments": "2026-11-06",
-"ratios": "2026-11-25",
+"ratios": "2026-12-15",
 "qtrend": "2026-11-07",
 "_via": "2026-11-07",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
 "research": "2026-11-15",
 "scholar": "2026-11-19",
-"methods": "2026-11-25",
+"methods": "2026-12-15",
 "oc": "2026-11-25",
 "subjects": "2026-11-28"
 },
@@ -60535,10 +60597,58 @@
 },
 {
 "kubun": "一般",
-"unit": "総合政策学部",
+"unit": "文学部",
 "y": {
-"2025": 6.1,
-"2026": 7.5
+"2025": 3.3,
+"2026": 3.3
+}
+},
+{
+"kubun": "一般",
+"unit": "経済学部 A方式",
+"y": {
+"2025": 3.8,
+"2026": 3.8
+}
+},
+{
+"kubun": "一般",
+"unit": "経済学部 B方式",
+"y": {
+"2025": 5.1,
+"2026": 5.6
+}
+},
+{
+"kubun": "一般",
+"unit": "法学部 法律学科",
+"y": {
+"2025": 4.0,
+"2026": 3.8
+}
+},
+{
+"kubun": "一般",
+"unit": "法学部 政治学科",
+"y": {
+"2025": 3.2,
+"2026": 4.1
+}
+},
+{
+"kubun": "一般",
+"unit": "商学部 A方式",
+"y": {
+"2025": 2.7,
+"2026": 3.0
+}
+},
+{
+"kubun": "一般",
+"unit": "商学部 B方式",
+"y": {
+"2025": 7.0,
+"2026": 9.0
 }
 },
 {
@@ -60551,14 +60661,22 @@
 },
 {
 "kubun": "一般",
-"unit": "商学部 B方式",
+"unit": "総合政策学部",
 "y": {
-"2025": 7.0,
-"2026": 9.0
+"2025": 6.1,
+"2026": 7.5
+}
+},
+{
+"kubun": "一般",
+"unit": "環境情報学部",
+"y": {
+"2025": 5.8,
+"2026": 7.0
 }
 }
 ],
-"note": "河合塾Kei-Net掲載値（2025・2026年度入試）"
+"note": "河合塾Kei-Net掲載値（2025・2026年度入試）。医学部は2026年度から一般枠＋栃木県地域枠（5.6）、2025年度は一般（7.3）で区分が異なる。薬 3.3→3.1、薬科学 3.2→2.6、看護 3.4→2.7。2024年度以前は未取得"
 },
 "qtrend": {
 "years": "2020〜2026年度",
@@ -60689,9 +60807,11 @@
 },
 "methods": {
 "u": [
+"https://www.keio.ac.jp/ja/admissions/faculty/examinations",
+"https://www.keio.ac.jp/fixed-files/2027_fit_youkou.pdf",
 "https://www.keio.ac.jp/fixed-files/2027_ippan_youkou.pdf"
 ],
-"d": "2026-11-25"
+"d": "2026-12-15"
 },
 "oc": {
 "u": [
@@ -143302,7 +143422,9 @@
 "https://www.fun.ac.jp/admission/open-campus/",
 "https://passnavi.obunsha.co.jp/univ/1015/difficulty/",
 "https://manabi.benesse.ne.jp/daigaku/school/2003/nyushi/hoshiki/ippan/",
-"https://telemail.jp/shingaku/university/10003351/examination/general"
+"https://telemail.jp/shingaku/university/10003351/examination/general",
+"https://search.keinet.ne.jp/1507/general/exam_result",
+"https://passnavi.obunsha.co.jp/univ/1015/bairitsu/"
 ],
 "kyotsu": {
 "kamoku": "5教科6科目",
@@ -143488,7 +143610,7 @@
 "schedule": "2026-12-15",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-15",
 "qtrend": "2026-11-07",
 "scholar": "2026-11-19",
 "founded": "2026-11-20",
@@ -143650,7 +143772,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者（受験者未判明時は志願者÷合格者）。推薦・総合型は旺文社パスナビ掲載の倍率（2026年度は受験者÷合格者と一致を確認）"
+"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者（受験者未判明時は志願者÷合格者）。推薦・総合型は旺文社パスナビ掲載の倍率（2026年度は受験者÷合格者と一致を確認）。2026-12-15 Kei-Net・パスナビで再確認（変更なし。パスナビは2024年度の表も選べるが今回は未取得）"
 },
 "qtrend": {
 "years": "2027年度入試（Kei-Net掲載の選考方法）",
@@ -143788,7 +143910,9 @@
 "https://www.chitose.ac.jp/juken/exam/fees",
 "https://www.chitose.ac.jp/exam/open",
 "https://manabi.benesse.ne.jp/daigaku/school/2007/nyushi/hoshiki/ippan/",
-"https://telemail.jp/shingaku/university/10000120/examination/general"
+"https://telemail.jp/shingaku/university/10000120/examination/general",
+"https://search.keinet.ne.jp/1509/general/exam_result",
+"https://passnavi.obunsha.co.jp/univ/1538/bairitsu/"
 ],
 "methods": {
 "year": "2027年度入試",
@@ -143897,7 +144021,7 @@
 "fdiff": "2026-11-06",
 "money": "2026-11-25",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-15",
 "qtrend": "2026-11-07",
 "schedule": "2026-12-15",
 "kyotsu": "2026-11-15",
@@ -144025,7 +144149,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者（受験者未判明時は志願者÷合格者）。推薦・総合型は旺文社パスナビ掲載の倍率（一般選抜合計の倍率がKei-Netと一致することを確認）"
+"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者（受験者未判明時は志願者÷合格者）。推薦・総合型は旺文社パスナビ掲載の倍率（一般選抜合計の倍率がKei-Netと一致することを確認）。2026-12-15 Kei-Net・パスナビで再確認（変更なし。パスナビは2024年度の表も選べるが今回は未取得）"
 },
 "qtrend": {
 "years": "2027年度入試（Kei-Net掲載の個別試験構成）",
