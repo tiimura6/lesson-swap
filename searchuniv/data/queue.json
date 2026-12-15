@@ -27959,8 +27959,8 @@
 "長岡技術科学大学": 2,
 "上智大学": 2,
 "東京理科大学": 2,
-"国際基督教大学（ICU）": 1,
-"学習院大学": 1,
+"国際基督教大学（ICU）": 2,
+"学習院大学": 2,
 "福島大学": 1
 },
 "enrich": [
@@ -35540,35 +35540,6 @@
 "fails": 1
 },
 {
-"name": "上智大学",
-"keinet": "2221",
-"need": [
-"method_urls"
-],
-"fails": 1,
-"last_fail": "2026-12-16",
-"note": "2026-12-16 Kei-Netの一般選抜の特徴に大学HPの各方式ページ（adm.sophia.ac.jp/jpn/gakubu_ippan_ad/teap_riyohoshiki/・gakubugakkashiken_kyoutsuu_heiyougata/・kyoutsuu_riyouhoshiki/）の案内があるが、無人実行で公式ページの取得許可が得られず内容を未確認"
-},
-{
-"name": "国際基督教大学（ICU）",
-"keinet": "2214",
-"need": [
-"methods_gap"
-],
-"fails": 1,
-"last_fail": "2026-12-16",
-"note": "2026-12-16 無人実行で公式サイト（icu.ac.jp 入試ページ）の取得許可が得られず未取得"
-},
-{
-"name": "国際基督教大学（ICU）",
-"need": [
-"ratios"
-],
-"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）／2026-12-16 無人実行で公式の入試データページ（icu.ac.jp/admissions/undergraduate/data/）の取得許可が得られず未取得",
-"fails": 1,
-"last_fail": "2026-12-16"
-},
-{
 "name": "学習院大学",
 "need": [
 "ratios"
@@ -35583,26 +35554,6 @@
 "ratios"
 ],
 "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）／2026-12-16 2026-12-16 公式の検索結果2件は教職大学院の結果表と入試情報サイトへの案内で、学類別の一般選抜結果は無し。入試情報サイト（nyushi.adb.fukushima-u.ac.jp）の過去の入試統計は未取得",
-"fails": 1,
-"last_fail": "2026-12-16"
-},
-{
-"name": "学習院大学",
-"keinet": "2204",
-"need": [
-"oc"
-],
-"fails": 1,
-"last_fail": "2026-12-16",
-"note": "2026-12-16 2026-12-16 公式イベント一覧（events/cat/）が無人実行で取得許可が得られず未取得"
-},
-{
-"name": "東京理科大学",
-"keinet": "2262",
-"need": [
-"research"
-],
-"note": "パスナビの学部・学科ページは創域理工学部しか表示されず、全学部をそろえられないため後回し（2026-11-15）／2026-12-16 2026-12-16 Kei-Net 学部・学科ページ（2262/outline/department）が無人実行で取得許可が得られず未取得",
 "fails": 1,
 "last_fail": "2026-12-16"
 },
@@ -39804,6 +39755,60 @@
 "fails": 2,
 "last_fail": "2026-12-16",
 "note": "2026-12-15 公式の入試ニュース（12/15時点）に2027年のオープンキャンパス日程なし。「【2027年度入試】オンライン説明会」の告知は日時が一覧に無く、OC一覧ページは自動取得で開けず／2026-12-16 公式の理学部第一部OC告知（10/12）以外に12月以降の行事なし。2027年のOC日程は未掲載",
+"deferred": true
+},
+{
+"name": "東京理科大学",
+"keinet": "2262",
+"need": [
+"research"
+],
+"note": "パスナビの学部・学科ページは創域理工学部しか表示されず、全学部をそろえられないため後回し（2026-11-15）／2026-12-16 2026-12-16 Kei-Net 学部・学科ページ（2262/outline/department）が無人実行で取得許可が得られず未取得／2026-12-16 Kei-Netスマホ版の学部・学科ページ（2262sp/outline/department_sp）は学科一覧と学生数のみで学部の概要・特色の記載なし。PC版は無人実行で取得許可が得られず",
+"fails": 2,
+"last_fail": "2026-12-16",
+"deferred": true
+},
+{
+"name": "上智大学",
+"keinet": "2221",
+"need": [
+"method_urls"
+],
+"fails": 2,
+"last_fail": "2026-12-16",
+"note": "2026-12-16 Kei-Netの一般選抜の特徴に大学HPの各方式ページ（adm.sophia.ac.jp/jpn/gakubu_ippan_ad/teap_riyohoshiki/・gakubugakkashiken_kyoutsuu_heiyougata/・kyoutsuu_riyouhoshiki/）の案内があるが、無人実行で公式ページの取得許可が得られず内容を未確認／2026-12-16 公式の一般選抜各方式ページ（adm.sophia.ac.jp）が無人実行で取得許可が得られず未取得（2回目）",
+"deferred": true
+},
+{
+"name": "国際基督教大学（ICU）",
+"keinet": "2214",
+"need": [
+"methods_gap"
+],
+"fails": 2,
+"last_fail": "2026-12-16",
+"note": "2026-12-16 無人実行で公式サイト（icu.ac.jp 入試ページ）の取得許可が得られず未取得／2026-12-16 公式サイトは無人実行で取得許可が得られず。一般選抜の科目・配点は公式で未確認",
+"deferred": true
+},
+{
+"name": "国際基督教大学（ICU）",
+"need": [
+"ratios"
+],
+"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）／2026-12-16 無人実行で公式の入試データページ（icu.ac.jp/admissions/undergraduate/data/）の取得許可が得られず未取得／2026-12-16 Kei-Net・パスナビとも2025・2026年度の2年分のみ（2026-12-16確認）。公式の入試データページは取得許可が得られず",
+"fails": 2,
+"last_fail": "2026-12-16",
+"deferred": true
+},
+{
+"name": "学習院大学",
+"keinet": "2204",
+"need": [
+"oc"
+],
+"fails": 2,
+"last_fail": "2026-12-16",
+"note": "2026-12-16 2026-12-16 公式イベント一覧（events/cat/）が無人実行で取得許可が得られず未取得／2026-12-16 Kei-Netのイベント情報に2027年度のOC日程なし（2026年度分のみ・進学EXPOのみ）。公式イベント一覧は取得許可が得られず",
 "deferred": true
 }
 ],

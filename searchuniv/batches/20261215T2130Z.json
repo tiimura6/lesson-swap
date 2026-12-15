@@ -1,0 +1,157 @@
+[
+ {
+  "name": "防衛大学校",
+  "info": {
+   "eng_replace": {
+    "year": "2027年度入試",
+    "rows": [],
+    "summary": "英語外部試験は利用しない（2027年度入校。公式の受験要項に英語資格・検定試験の記載なし）。英語は学力試験で課す",
+    "note": "大学公式（防衛大学校 受験要項・令和9年度入校）：一般採用試験の1次は学力試験で、人文・社会科学専攻は英語・国語・選択（数学・日本史・世界史から1）・小論文、理工学専攻は英語・数学・選択（物理・化学から1）・小論文。推薦採用試験・総合選抜採用試験も英語は学力試験で課し、英語資格の基準・換算の記載はない"
+   },
+   "_src": {
+    "eng": [
+     "https://www.mod.go.jp/nda/admissions/info/requirements/",
+     "https://www.mod.go.jp/nda/admissions/info/requirements/general.html",
+     "https://www.mod.go.jp/nda/admissions/info/general-exam/"
+    ]
+   },
+   "sources": [
+    "https://www.mod.go.jp/nda/admissions/info/requirements/",
+    "https://www.mod.go.jp/nda/admissions/info/requirements/general.html",
+    "https://www.mod.go.jp/nda/admissions/info/general-exam/"
+   ]
+  }
+ },
+ {
+  "name": "秋田大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "総合型",
+      "name": "総合型選抜Ⅰ（総合環境理工学部・出願資格A・B）",
+      "apply": "9/1〜9/10",
+      "exam": "10/3",
+      "result": "11/4",
+      "proc": "11/9〜11/12（必着）",
+      "fee": 17000,
+      "note": "出願書類は9/4〜9/10 17時必着。小論文・面接（大学公式 令和9年度 総合型選抜Ⅰ 学生募集要項）"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型Ⅰ（共テなし）",
+      "apply": "〜11/9（必着）",
+      "exam": "11/21",
+      "result": "12/4",
+      "proc": "12/11",
+      "note": "教育文化学部Ⅰ、総合環境理工学部女子枠。出願期間は締切日のみ掲載"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型Ⅱ（共テあり）",
+      "apply": "〜12/15（必着）",
+      "exam": "1/22",
+      "result": "2/10",
+      "proc": "2/17",
+      "note": "教育文化学部・国際資源学部。医学科は試験日1/21（地域枠は1/21・1/22）"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般 前期",
+      "apply": "1/25〜2/3（必着）",
+      "exam": "2/25",
+      "result": "3/7",
+      "proc": "3/14〜3/15（必着）",
+      "note": "教育文化学部・医学部医学科は2/25・2/26（教育文化の2/26は実技検査受験者のみ）。医学科の第1段階選抜発表2/10（大学公式 令和9年度入学者選抜要項）",
+      "url": "https://www.akita-u.ac.jp/honbu/exam/pdf/2027/2027_selection.pdf"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般 後期",
+      "apply": "",
+      "exam": "3/12",
+      "result": "3/21",
+      "proc": "3/26〜3/27（必着）",
+      "note": "出願期間は要項の抜粋で確認できず（大学公式 令和9年度入学者選抜要項）",
+      "url": "https://www.akita-u.ac.jp/honbu/exam/pdf/2027/2027_selection.pdf"
+     }
+    ],
+    "note": "2026-11-18 再確認：総合環境理工学部の総合型選抜Ⅰを追加。一般選抜の日程は変更なし（後期の出願期間は未確認のまま）",
+    "sources": [
+     "https://www.akita-u.ac.jp/honbu/exam/pdf/2027/2027_selection.pdf"
+    ]
+   },
+   "_src": {
+    "schedule": [
+     "https://www.akita-u.ac.jp/honbu/exam/pdf/2027/2027_selection.pdf"
+    ]
+   },
+   "sources": [
+    "https://www.akita-u.ac.jp/honbu/exam/pdf/2027/2027_selection.pdf"
+   ]
+  }
+ },
+ {
+  "name": "富山大学",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型Ⅰ（共テなし）",
+      "apply": "〜11/9（必着）",
+      "exam": "11/25",
+      "result": "12/4",
+      "proc": "2/17",
+      "note": "経済・都市デザイン（材料デザイン工）・工（女子特別推薦）・芸術文化。薬学部は試験日11/18。出願期間は締切日のみ掲載"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型Ⅱ（共テあり）",
+      "apply": "〜11/9（必着）",
+      "exam": "11/25",
+      "result": "2/9",
+      "proc": "2/17",
+      "note": "人文・教育（幼児教育・特別支援教育型）。医学部は11/19締切・12/14試験。工学部Ⅱ-A推薦は1次11/25（発表12/4）→2次共テ（発表2/9）"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般 前期",
+      "apply": "1/25〜2/3",
+      "exam": "2/25",
+      "result": "3/8",
+      "proc": "3/15",
+      "note": "インターネット出願。医学部医学科・都市デザイン学部都市・交通デザイン学科は2/25・2/26。共通テストは1/16・1/17（マナビジョン・パスナビ。大学公式の募集要項で未確認）",
+      "url": "https://manabi.benesse.ne.jp/daigaku/school/1210/nyushi/hoshiki/ippan/"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般 後期",
+      "apply": "1/25〜2/3",
+      "exam": "3/12",
+      "result": "3/21",
+      "proc": "3/27",
+      "note": "インターネット出願。人文・教育・経済・理学部などで実施（マナビジョン・パスナビ。大学公式の募集要項で未確認）",
+      "url": "https://manabi.benesse.ne.jp/daigaku/school/1210/nyushi/hoshiki/ippan/"
+     }
+    ],
+    "sources": [
+     "https://manabi.benesse.ne.jp/daigaku/school/1210/nyushi/hoshiki/ippan/",
+     "https://passnavi.obunsha.co.jp/univ/0380/schedule/?facultyID=050"
+    ]
+   },
+   "_src": {
+    "schedule": [
+     "https://manabi.benesse.ne.jp/daigaku/school/1210/nyushi/hoshiki/ippan/",
+     "https://passnavi.obunsha.co.jp/univ/0380/schedule/?facultyID=050"
+    ]
+   },
+   "sources": [
+    "https://manabi.benesse.ne.jp/daigaku/school/1210/nyushi/hoshiki/ippan/",
+    "https://passnavi.obunsha.co.jp/univ/0380/schedule/?facultyID=050"
+   ]
+  }
+ }
+]
