@@ -1,0 +1,269 @@
+[
+ {
+  "name": "日本女子大学",
+  "info": {
+   "methods_replace": {
+    "year": "2027年度入試",
+    "list": [
+     {
+      "kubun": "一般",
+      "name": "個別選抜型（3科目・2科目）",
+      "kyotsu": "課さない",
+      "niji": "3科目型は全学部、2科目型は経済・理・建築デザイン・家政（児童・被服）・食科学（科目は学科による）",
+      "haiten": "個別のみ（200〜350点）",
+      "note": "学科により英・国の配点を傾斜。試験日は2/1〜2/3から選択（理・建築デザイン・食科学は2/2・2/3）"
+     },
+     {
+      "kubun": "一般",
+      "name": "英語外部試験利用型",
+      "kyotsu": "課さない",
+      "niji": "英語の試験は受けず、英語以外の2科目（学科による）。英語資格は出願資格（英検CSE1950以上など）で、基準Ⅰ・Ⅱを満たすと加点（10/20点、英文・教育・国際文化は20/40点）",
+      "haiten": "個別のみ（200点。日本語日本文学科は250点）＋加点",
+      "note": "全学部16学科で実施（募集1〜10人）。試験日は個別選抜型と同じ2/1〜2/3から選択（理・建築デザイン・食科学は2/2・2/3）",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共テ利用前期（3科目型・4科目型・5科目型）・後期",
+      "kyotsu": "3〜5科目（4科目型は数物情報科学科・食科学部）",
+      "niji": "なし",
+      "haiten": "共テのみ（400〜800点）",
+      "kn": [
+       1,
+       0
+      ],
+      "note": "5科目型・後期は全学部、3科目型は数物情報科学科・食科学部以外"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（公募制）",
+      "content": "書類（調査書・推薦書・自己アピール・志望理由書、被服・教育は学科別課題）・小論文・口述試験（1日で実施）",
+      "req": "第一志望で入学を確約（専願）、高校長の推薦。評定は学科別（例：日本語日本文＝国語4.0、英文＝全体3.4、経済・社会福祉・児童＝全体3.8、教育・食科・栄養＝全体4.0など）。英文・教育・食科・栄養は英語資格（英検CSE1950など）が必要",
+      "kyotsu": "課さない",
+      "note": "13学科で実施（募集計41名、各1〜5名）。国際文化学部と人間社会学部の現代社会・心理学科は実施なし。指定校は公開ページに掲載なし",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000cw0d-att/00_2027koboyoukou.pdf"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型選抜",
+      "content": "1次：書類（自己アピール・志望理由書、日本語日本文・歴史文化・経済・児童は学科別課題）。2次：小論文・適性検査（基礎学力）・口述試験／面接・プレゼン（国際文化・経済）・空間表現（建築デザイン）など学科による",
+      "req": "併願可（他大学併願者は前期学費等の延納可）。評定基準の記載なし。英文・経済・心理・建築デザイン・食科・栄養は英語資格（英検CSE1950など）、現代社会・教育・国際文化は英語・他言語資格または海外教育歴のいずれか",
+      "kyotsu": "課さない",
+      "note": "全学部・全16学科で実施（募集計183名）",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000jo81-att/00_2027sougouyoukou.pdf"
+     }
+    ],
+    "summary": "一般は個別型（3科目・2科目）・英語外部型と共テ前期/後期。推薦は専願・評定基準高めで一部学科、総合型は全学科実施。",
+    "note": "女子大学（トランスジェンダー女性可）。2027年4月に経済学部経済学科を新設し、家政学部家政経済学科は募集停止（大学公式の2027年度一般選抜要項）。英語外部試験利用型・公募制推薦・総合型は2026-12-15に大学公式の各要項で確認。共テ利用は前回確認のまま。"
+   },
+   "eng_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "一般（英語外部試験利用型）",
+      "use": "出願資格",
+      "level": "英検CSE 1950以上（2級・準1級・1級を受験）、TEAP 225、GTEC 930、ケンブリッジ英検 140、IELTS（アカデミック）4.0、TOEFL iBT 42（2026/1/21以降の試験は3.0）",
+      "cse": 1950,
+      "grade": "2級",
+      "tests": "英検・TEAP・GTEC・ケンブリッジ英検・IELTS・TOEFL iBT",
+      "faculties": "全学部（16学科）",
+      "note": "英語の試験は受けず、英語以外の2科目で判定。出願締切から遡って2年以内（2025/1/15以降）の受験が対象。英検IBA・GTECアセスメント版・リンガスキル・IELTS Onlineは対象外",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般（英語外部試験利用型）加点",
+      "use": "加点",
+      "level": "基準Ⅰ：英検CSE 2100・TEAP 260・GTEC 1050・ケンブリッジ150・IELTS 4.5・TOEFL iBT 56（3.5）／基準Ⅱ：CSE 2300・TEAP 309・GTEC 1180・ケンブリッジ160・IELTS 5.5・TOEFL iBT 72（4.0）",
+      "cse": 2100,
+      "tests": "英検・TEAP・GTEC・ケンブリッジ英検・IELTS・TOEFL iBT",
+      "faculties": "基準Ⅰ／Ⅱで10点／20点：日本語日本文・経済・現代社会・社会福祉・心理・理・建築デザイン・家政・食科学。20点／40点：英文・教育・国際文化",
+      "note": "英語以外の2科目の合計点に加点。歴史文化学科の加点は要項の表から読み取れず（要確認）",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
+     },
+     {
+      "kubun": "推薦",
+      "name": "公募制推薦",
+      "use": "出願資格",
+      "level": "英検CSE 1950以上（2級以上を受験）、TEAP 225、GTEC 930、ケンブリッジ英検 140、IELTS（アカデミック）4.0、TOEFL iBT 42（2026/1/21以降の試験は3.0）",
+      "cse": 1950,
+      "tests": "英検・TEAP・GTEC・ケンブリッジ英検・IELTS・TOEFL iBT",
+      "faculties": "文学部英文、人間社会学部教育、食科学部（食科学・栄養）",
+      "note": "出願締切から遡って2年以内（2024/11/19以降）の受験。英検IBA・GTECアセスメント版・リンガスキルは対象外",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000cw0d-att/00_2027koboyoukou.pdf"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型",
+      "use": "出願資格",
+      "level": "英検CSE 1950以上（2級以上を受験）、TEAP 225（TEAP CBT 420）、GTEC 930、ケンブリッジ英検 140、IELTS（アカデミック）4.0、TOEFL iBT 42（2026/1/21以降の試験は3.0）",
+      "cse": 1950,
+      "tests": "英検・TEAP・TEAP CBT・GTEC・ケンブリッジ英検・IELTS・TOEFL iBT",
+      "faculties": "英文・経済・心理・建築デザイン・食科・栄養は必須。現代社会・教育・国際文化は英語資格・他言語資格・海外教育歴のいずれか",
+      "note": "他言語（仏検・独検・中検・HSK・TOPIK・ハングル検定など）も一部学科で可",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000jo81-att/00_2027sougouyoukou.pdf"
+     }
+    ],
+    "summary": "一般の英語外部試験利用型は英語の試験を受けず、英検CSE1950などのスコアが出願資格。基準Ⅰ・Ⅱ（CSE2100・2300など）を満たすと2科目の合計に10/20点（英文・教育・国際文化は20/40点）を加点。推薦・総合型もCSE1950が出願資格の学科あり。",
+    "note": "一般は大学公式の2027年度一般選抜要項（p.1〜5・17〜18）で確認（2026-12-15）。推薦・総合型の行は以前の確認のまま（公式で未照合）。"
+   },
+   "schedule_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "総合型",
+      "name": "総合型選抜",
+      "apply": "9/7〜9/15（消印有効）",
+      "exam": "2次10/25",
+      "result": "11/2",
+      "proc": "11/2〜11/13",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000jo81-att/00_2027sougouyoukou.pdf",
+      "fee": 36200,
+      "note": "1次（書類）発表10/9。他大学併願者は前期学費等を2/4まで延納可。検定料は入学検定料35,000円＋手数料1,200円"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（公募制）",
+      "apply": "11/1〜11/19（消印有効）",
+      "exam": "12/6",
+      "result": "12/11",
+      "proc": "12/11〜12/18",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000cw0d-att/00_2027koboyoukou.pdf",
+      "fee": 36200,
+      "note": "検定料は入学検定料35,000円＋手数料1,200円"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般 個別選抜型・英語外部試験利用型（文・国際文化・経済・家政・人間社会）",
+      "apply": "1/5〜1/15",
+      "exam": "2/1〜2/3から選択",
+      "result": "2/15",
+      "proc": "2/15〜2/25",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般 個別選抜型・英語外部試験利用型（理・食科学・建築デザイン）",
+      "apply": "1/5〜1/15",
+      "exam": "2/2・2/3から選択",
+      "result": "2/15",
+      "proc": "2/15〜2/25",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共テ利用型 前期（3・4科目型／5科目型）",
+      "apply": "1/5〜1/22",
+      "exam": "",
+      "result": "2/15",
+      "proc": "2/25",
+      "note": "個別試験なし",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "共テ利用型 後期",
+      "apply": "2/13〜2/25",
+      "exam": "",
+      "result": "3/6",
+      "proc": "3/11",
+      "note": "個別試験なし",
+      "url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
+     }
+    ],
+    "note": "2026-12-15 大学公式の2027年度一般選抜要項（p.6〜7）・公募制推薦要項・総合型選抜要項で出願・試験・発表・手続を確認（変更なし）。一般の書類提出は出願締切日の消印有効。"
+   },
+   "_src": {
+    "methods": [
+     "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf",
+     "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000cw0d-att/00_2027koboyoukou.pdf",
+     "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000jo81-att/00_2027sougouyoukou.pdf"
+    ],
+    "eng": [
+     "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf",
+     "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000cw0d-att/00_2027koboyoukou.pdf",
+     "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000jo81-att/00_2027sougouyoukou.pdf"
+    ],
+    "schedule": [
+     "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf",
+     "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000cw0d-att/00_2027koboyoukou.pdf",
+     "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e000000jo81-att/00_2027sougouyoukou.pdf"
+    ]
+   }
+  }
+ },
+ {
+  "name": "職業能力開発総合大学校",
+  "info": {
+   "schedule_replace": {
+    "year": "2027年度入試（Kei-Net・ベネッセ マナビジョン）",
+    "rows": [
+     {
+      "kubun": "総合型",
+      "name": "総合型選抜",
+      "apply": "2026/10/1〜10/9",
+      "exam": "10/17",
+      "result": "11/13",
+      "proc": "12/11",
+      "note": "マナビジョン掲載"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜",
+      "apply": "2026/10/1〜10/14",
+      "exam": "10/24",
+      "result": "11/20",
+      "proc": "12/11",
+      "note": "マナビジョン掲載"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般選抜（機械・電気・電子情報・建築工学）",
+      "apply": "1/4〜1/25（ネット出願）",
+      "exam": "2/12",
+      "result": "2/26",
+      "proc": "3/10",
+      "fee": 22500,
+      "note": "2026-12-15 マナビジョン（2027年度入試）で出願1/4〜1/25・試験2/12・発表2/26・手続3/10を再確認。検定料はKei-Netの2026年度入試の額",
+      "url": "https://manabi.benesse.ne.jp/daigaku/school/4362/nyushi/hoshiki/ippan/"
+     }
+    ]
+   },
+   "methods_replace": {
+    "year": "2027年度入試",
+    "list": [
+     {
+      "kubun": "一般",
+      "name": "一般入試",
+      "kyotsu": "記載なし（独自試験）",
+      "niji": "数学（数学Ⅰ・Ⅱ・Ⅲ・A・B・C）・英語・理科（物理基礎・物理／化学基礎・化学から1）",
+      "haiten": "",
+      "note": "総合課程（機械・電気・電子情報・建築、各約20名）。試験2/12・発表2/26・手続3/10、出願1/4〜1/25（2026-12-15 マナビジョンで再確認）"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦",
+      "content": "小論文・学力試験（数学）・面接・書類審査",
+      "req": "数学Ⅰ・Ⅱ等および物理基礎・物理の履修",
+      "kyotsu": "記載なし",
+      "note": "機械・電気・電子情報・建築の4専攻、各約10名。評定平均の基準なし。出願10/1〜10/14・試験10/24・発表11/20"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型",
+      "content": "面接・プレゼンテーション（エントリーレポート提出）",
+      "req": "数学・物理系科目の履修、評定（機械・電気は外国語・数・理各3.5、電子情報は数学3.8）など",
+      "kyotsu": "記載なし",
+      "note": "機械・電気・電子情報のみ（建築は実施なし）、若干名。出願10/1〜10/9・試験10/17（東京）・発表11/13"
+     }
+    ],
+    "summary": "一般は数・英・理の独自試験。推薦は数学Ⅰ＋小論文・面接、総合型は面接・プレゼン（建築以外）。",
+    "note": "出典はベネッセ マナビジョン（2027年度入学者対象、2026-12-08 再確認）。公式要項での確認推奨"
+   },
+   "sources": [
+    "https://manabi.benesse.ne.jp/daigaku/school/4362/nyushi/hoshiki/ippan/"
+   ]
+  }
+ }
+]
