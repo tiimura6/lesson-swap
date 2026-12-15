@@ -57558,7 +57558,8 @@
 "kyotsu": "課さない",
 "niji": "英・国・地歴（文・文化構想は英75国75地歴50の200点、法は英60国50地歴公民等40の150点）",
 "haiten": "個別試験のみ",
-"note": "文・文化構想・法など。学部により方式が異なる"
+"note": "文・文化構想・法など。学部により方式が異なる",
+"url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/05/2027_ippan.pdf"
 },
 {
 "kubun": "一般",
@@ -57566,7 +57567,8 @@
 "kyotsu": "課さない",
 "niji": "国・地歴（英語は資格・検定試験で代替）",
 "haiten": "個別試験125点",
-"note": "文・文化構想"
+"note": "文・文化構想",
+"url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/05/2027_ippan.pdf"
 },
 {
 "kubun": "一般",
@@ -57578,23 +57580,53 @@
 1,
 1
 ],
-"note": "政経・国際教養・社会科学・文・文化構想など"
+"note": "政経・国際教養・社会科学・文・文化構想など",
+"url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/05/2027_ippan.pdf"
 },
 {
 "kubun": "一般",
-"name": "一般選抜（教育・理工系 A〜D方式）",
-"kyotsu": "C・D方式で課す",
-"niji": "学部・方式により異なる",
-"haiten": "",
-"note": "教育学部・理工系3学部など。詳細は学部ごとに確認"
+"name": "一般選抜（教育学部 A〜D方式）",
+"kyotsu": "C・D方式で課す（C：6教科8科目90点、D：3教科5科目90点）",
+"niji": "A方式：外国語・地歴・国語（各50点）、B方式：外国語・理科（物理/化学）・数学（各50点）、C・D方式：個別試験150点",
+"haiten": "A・B方式 個別150点、C・D方式 共テ90:個別150",
+"note": "各方式の併願不可。B方式は数学科・理学科地球科学専修・複合文化学科、D方式は理学科生物学専修。試験日2/19、合格発表3/2",
+"url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/05/2027_ippan.pdf"
+},
+{
+"kubun": "一般",
+"name": "一般選抜（基幹理工・創造理工・先進理工学部）",
+"kyotsu": "課さない",
+"niji": "数学（理系）120点・理科2科目120点（各60点。先進理工は学科により傾斜）・英語120点",
+"haiten": "個別360点（創造理工 建築学科は空間表現40点を加え400点）",
+"note": "3学部は同日・同問題で併願不可。試験日2/16、合格発表2/27",
+"url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/05/2027_ippan.pdf"
+},
+{
+"kubun": "一般",
+"name": "一般選抜（商学部 地歴・公民型／数学型）",
+"kyotsu": "課さない",
+"niji": "地歴・公民型：外国語80・国語60・地歴公民60（200点）、数学型：外国語60・国語60・数学60（180点）",
+"haiten": "個別のみ",
+"note": "募集 地歴・公民型390名、数学型150名。英語4技能テスト利用型は無い。地歴・公民型の試験日2/21、合格発表3/1",
+"url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/05/2027_ippan.pdf"
+},
+{
+"kubun": "一般",
+"name": "一般選抜（政治経済学部 共テ併用）",
+"kyotsu": "4教科（国語・数学Ⅰ・A・外国語・選択1科目、各25点）",
+"niji": "総合問題（日英両言語の長文読解・記述式、120分）",
+"haiten": "共テ100:個別100",
+"note": "個別試験2/20",
+"url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/05/2027_ippan.pdf"
 },
 {
 "kubun": "共テ利用",
 "name": "共通テストのみ方式",
-"kyotsu": "5〜6教科",
+"kyotsu": "2教科3科目〜5教科6科目（学部による）",
 "niji": "なし",
-"haiten": "共テのみ（例 法800点、社会科学625点）",
-"note": "法・政経（政治学科）・社会科学"
+"haiten": "共テのみ（政治経済800・法800・社会科学625・人間科学500・国際教養400点）",
+"note": "募集：政治経済50・法100・社会科学30・国際教養10・人間科学15・スポーツ科学20名。書類選考は加えない（スポーツ科学の共テ＋競技歴方式を除く）。国際教養は国語・数学の2教科3科目で、英語はCEFR C1以上が出願要件",
+"url": "https://admission.waseda.jp/youkou/waseda-2027.pdf"
 },
 {
 "kubun": "推薦",
@@ -57620,7 +57652,8 @@
 "content": "書類→総合問題→共通テスト（3教科、基準点240）",
 "req": "併願可",
 "kyotsu": "課す",
-"note": "文・文化構想・教育・法・人間科学・スポーツ科学"
+"note": "文・文化構想・教育・法・人間科学・スポーツ科学",
+"url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/05/0_tankyu2027_youkou.pdf"
 },
 {
 "kubun": "総合型",
@@ -57632,7 +57665,7 @@
 }
 ],
 "summary": "一般は個別試験のみの一般方式と共テ併用方式が中心で、学部ごとに方式が大きく違う。共テのみ方式は一部学部。総合型は共テを課す地域探究型と学部独自型。",
-"note": "学校推薦型は大学公式の学校推薦型選抜ページで確認（指定校推薦は11学部、社会科学・スポーツ科学は実施なし。北九州地域連携型推薦は基幹理工）。共通テスト利用入試は公式で「共テの成績のみ、または本学独自の書類選考を加えて判定」と確認したが、実施学部・教科数・配点は公式の概要PDF（2027_kyoute.pdf）・入試要項で未確認。一般選抜の各方式の科目・配点はKei-Net掲載値で、政治経済・商・理工系の個別試験の中身は未確認（公式の一般選抜概要PDFは取得できなかった）。"
+"note": "学校推薦型は大学公式の学校推薦型選抜ページで確認（指定校推薦は11学部、社会科学・スポーツ科学は実施なし。北九州地域連携型推薦は基幹理工）。共通テストのみ方式の実施学部・教科数・配点、政治経済・商・理工系・教育の個別試験の科目・配点は2026-12-15に大学公式の2027年度一般選抜概要・入学試験要項で確認。人間科学・スポーツ科学の共テのみ方式の科目別配点は未照合。文・文化構想・法などの一般方式の配点はKei-Net掲載値"
 },
 "departments": [
 {
@@ -58418,7 +58451,7 @@
 "scholar": "2026-11-19",
 "research": "2026-11-20",
 "oc": "2026-12-07",
-"methods": "2026-11-25",
+"methods": "2026-12-15",
 "subjects": "2026-11-28"
 },
 "fdiff": {
@@ -59424,14 +59457,6 @@
 ]
 },
 "_src": {
-"methods": {
-"u": [
-"https://www.waseda.jp/inst/admission/undergraduate/system/designated/",
-"https://www.waseda.jp/inst/admission/undergraduate/system/",
-"https://www.waseda.jp/inst/admission/undergraduate/system/center/"
-],
-"d": "2026-11-25"
-},
 "schedule": {
 "u": [
 "https://search.keinet.ne.jp/2293/topics/12"
@@ -59443,6 +59468,13 @@
 "https://www.waseda.jp/inst/admission/visiting/opencampus/"
 ],
 "d": "2026-12-07"
+},
+"methods": {
+"u": [
+"https://www.waseda.jp/inst/admission/assets/uploads/2026/05/2027_ippan.pdf",
+"https://admission.waseda.jp/youkou/waseda-2027.pdf"
+],
+"d": "2026-12-15"
 }
 },
 "subjects": {
@@ -119267,7 +119299,10 @@
 "https://www.tsuda.ac.jp/admissions/ug-others/hfqhg300000013yi-att/Sogo2027_co_guideline.pdf",
 "https://www.tsuda.ac.jp/admissions/ug-others/hfqhg300000013yi-att/Sogo2027_po_guideline.pdf",
 "https://www.tsuda.ac.jp/admissions/ug-others/hfqhg300000013yi-att/Sogo2027_mi_guideline.pdf",
-"https://www.tsuda.ac.jp/admissions/ug-others/hfqhg3000000149t-att/koubo2027_co_guideline.pdf"
+"https://www.tsuda.ac.jp/admissions/ug-others/hfqhg3000000149t-att/koubo2027_co_guideline.pdf",
+"https://www.tsuda.ac.jp/admissions/ug-data/2026.html",
+"https://www.tsuda.ac.jp/admissions/ug-data/2025.html",
+"https://www.tsuda.ac.jp/admissions/ug-data/2024.html"
 ],
 "licenses": [
 "教員免許（中・高 英語・数学・社会、高 情報）"
@@ -119532,7 +119567,7 @@
 "money": "2026-12-15",
 "eng": "2026-12-15",
 "departments": "2026-11-06",
-"ratios": "2026-12-11",
+"ratios": "2026-12-15",
 "qtrend": "2026-11-07",
 "research": "2026-11-15",
 "scholar": "2026-12-15",
@@ -119953,32 +119988,45 @@
 "rows": [
 {
 "kubun": "一般",
-"unit": "大学計（一般方式＋共テ利用）",
+"unit": "一般選抜計（A方式・A方式英語外部試験利用型・B方式、全学部）",
 "y": {
-"2025": 1.6,
-"2026": 2.1
-}
-},
-{
-"kubun": "一般",
-"unit": "一般方式計",
-"y": {
+"2024": 1.6,
 "2025": 1.8,
-"2026": 2.1
+"2026": 2.2
 }
 },
 {
 "kubun": "共テ利用",
-"unit": "共通テスト利用方式計",
+"unit": "C方式（共通テスト利用）計（前期・後期、全学部）",
 "y": {
+"2024": 1.4,
 "2025": 1.6,
-"2026": 2.1
+"2026": 2.0
+}
+},
+{
+"kubun": "推薦",
+"unit": "学芸学部 学校推薦型（公募制）計",
+"y": {
+"2024": 1.1,
+"2025": 1.2,
+"2026": 1.1
+}
+},
+{
+"kubun": "総合型",
+"unit": "総合型選抜計（全学部）",
+"y": {
+"2024": 1.1,
+"2025": 1.3,
+"2026": 1.5
 }
 },
 {
 "kubun": "一般",
 "unit": "学芸学部 英語英文学科 A方式",
 "y": {
+"2024": 1.4,
 "2025": 1.2,
 "2026": 1.8
 }
@@ -119987,6 +120035,7 @@
 "kubun": "一般",
 "unit": "学芸学部 国際関係学科 A方式",
 "y": {
+"2024": 1.5,
 "2025": 1.9,
 "2026": 2.5
 }
@@ -119995,6 +120044,7 @@
 "kubun": "一般",
 "unit": "学芸学部 多文化・国際協力学科 A方式",
 "y": {
+"2024": 1.5,
 "2025": 1.7,
 "2026": 1.7
 }
@@ -120003,6 +120053,7 @@
 "kubun": "一般",
 "unit": "学芸学部 数学科 A方式",
 "y": {
+"2024": 1.8,
 "2025": 1.3,
 "2026": 1.1
 }
@@ -120011,20 +120062,22 @@
 "kubun": "一般",
 "unit": "学芸学部 情報科学科 A方式",
 "y": {
+"2024": 1.9,
 "2025": 1.1,
 "2026": 1.4
 }
 },
 {
 "kubun": "一般",
-"unit": "総合政策学部 A方式",
+"unit": "総合政策学部 総合政策学科 A方式",
 "y": {
+"2024": 2.2,
 "2025": 3.6,
 "2026": 3.7
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査、2026-12-11再確認・変更なし）。倍率は受験者÷合格者"
+"note": "大学公式の入試結果データ（2024〜2026年度）の受験者・合格者から計算（計算値）。A方式英語外部試験利用型は2025年度から。指定校推薦は全員合格のため載せない。2023年度以前は公式に掲載なし"
 },
 "qtrend": {
 "years": "2026年度",
@@ -120650,6 +120703,14 @@
 "https://www.tsuda.ac.jp/admissions/ug-others/hfqhg300000013yi-att/Sogo2027_co_guideline.pdf",
 "https://www.tsuda.ac.jp/admissions/ug-others/hfqhg300000013yi-att/Sogo2027_po_guideline.pdf",
 "https://www.tsuda.ac.jp/admissions/ug-others/hfqhg3000000149t-att/koubo2027_co_guideline.pdf"
+],
+"d": "2026-12-15"
+},
+"ratios": {
+"u": [
+"https://www.tsuda.ac.jp/admissions/ug-data/2026.html",
+"https://www.tsuda.ac.jp/admissions/ug-data/2025.html",
+"https://www.tsuda.ac.jp/admissions/ug-data/2024.html"
 ],
 "d": "2026-12-15"
 }
@@ -144207,7 +144268,9 @@
 "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E6%95%99%E5%93%A1%E9%A4%8A%E6%88%90%E7%89%B9%E5%88%A5%E5%85%A5%E8%A9%A6%EF%BC%89.pdf",
 "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E3%80%8C%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%BF%E3%82%89%E3%81%84%E3%81%AE%E6%95%99%E5%93%A1%E3%80%8D%E9%A4%8A%E6%88%90%E6%9E%A0%EF%BC%89.pdf",
 "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%20%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C%EF%BC%88%E8%87%AA%E5%B7%B1%E6%8E%A8%E8%96%A6%E5%85%A5%E8%A9%A6%EF%BC%89%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
-"https://passnavi.obunsha.co.jp/univ/0020/scholarship/"
+"https://passnavi.obunsha.co.jp/univ/0020/scholarship/",
+"https://www.hokkyodai.ac.jp/files/00000200/00000264/20250825135121.pdf",
+"https://www.hokkyodai.ac.jp/exam/faculties/exam/data/research.html"
 ],
 "departments": [
 {
@@ -144386,7 +144449,7 @@
 "schedule": "2026-11-14",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-15",
 "qtrend": "2026-11-07",
 "difficulty": "2026-11-20",
 "oc": "2026-11-29",
@@ -144834,8 +144897,22 @@
 "kubun": "一般",
 "unit": "後期計",
 "y": {
-"2025": 1.9,
+"2025": 2.0,
 "2026": 1.8
+}
+},
+{
+"kubun": "推薦",
+"unit": "学校推薦型選抜（一般）合計（志願者÷合格者）",
+"y": {
+"2025": 2.2
+}
+},
+{
+"kubun": "総合型",
+"unit": "総合型選抜合計（志願者÷合格者）",
+"y": {
+"2025": 3.0
 }
 },
 {
@@ -144910,7 +144987,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者（受験者未判明時は志願者÷合格者）。合格者に追加合格者を含むため1.0未満の年がある（旭川校国語2025）"
+"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者。2025年度の前期・後期・大学計・推薦・総合型は大学公式の「令和7年度 入学試験に関する調査」で確認（後期は公式で受験者537人・合格者274人の2.0倍、Kei-Net掲載の1.9から修正。公式の合格者は追加合格者を含まない）。推薦・総合型は志願者÷合格者。合格者に追加合格者を含むため1.0未満の年がある（旭川校国語2025、Kei-Net）"
 },
 "qtrend": {
 "years": "2027年度入試（Kei-Net掲載の個別試験構成）",
@@ -145125,6 +145202,13 @@
 "https://www.hokkyodai.ac.jp/files/00000200/00000285/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%E5%BA%A6%20%E7%B7%8F%E5%90%88%E5%9E%8B%E9%81%B8%E6%8A%9C%EF%BC%88%E8%87%AA%E5%B7%B1%E6%8E%A8%E8%96%A6%E5%85%A5%E8%A9%A6%EF%BC%89%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf"
 ],
 "d": "2026-11-29"
+},
+"ratios": {
+"u": [
+"https://www.hokkyodai.ac.jp/files/00000200/00000264/20250825135121.pdf",
+"https://www.hokkyodai.ac.jp/exam/faculties/exam/data/research.html"
+],
+"d": "2026-12-15"
 }
 },
 "scholar": {
@@ -145504,7 +145588,10 @@
 "https://digitalpr.jp/r/136490",
 "https://search.keinet.ne.jp/1020/outline/scholarship",
 "https://jpcup.niad.ac.jp/institute/0120.html",
-"https://ic.er.kitami-it.ac.jp/"
+"https://ic.er.kitami-it.ac.jp/",
+"https://koho5.office.kitami-it.ac.jp/admission/wp-content/uploads/2026/04/R8toukei-ippan.pdf",
+"https://koho5.office.kitami-it.ac.jp/admission/wp-content/uploads/2026/04/R8toukei-suisen.pdf",
+"https://koho5.office.kitami-it.ac.jp/admission/wp-content/uploads/2026/04/R8toukei-sougou.pdf"
 ],
 "methods": {
 "year": "2027年度入試",
@@ -145599,7 +145686,7 @@
 "schedule": "2026-11-18",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-15",
 "qtrend": "2026-11-07",
 "difficulty": "2026-11-20",
 "oc": "2026-11-29",
@@ -145698,6 +145785,7 @@
 "kubun": "一般",
 "unit": "大学計（前期・後期）",
 "y": {
+"2024": 1.6,
 "2025": 1.3,
 "2026": 1.7
 }
@@ -145706,6 +145794,7 @@
 "kubun": "一般",
 "unit": "前期計",
 "y": {
+"2024": 1.7,
 "2025": 1.2,
 "2026": 1.5
 }
@@ -145714,22 +145803,25 @@
 "kubun": "一般",
 "unit": "後期計",
 "y": {
+"2024": 1.6,
 "2025": 1.4,
 "2026": 2.0
 }
 },
 {
 "kubun": "推薦",
-"unit": "学校推薦型選抜合計",
+"unit": "学校推薦型選抜合計（志願者÷合格者）",
 "y": {
+"2024": 1.1,
 "2025": 1.0,
 "2026": 1.1
 }
 },
 {
 "kubun": "総合型",
-"unit": "総合型選抜合計",
+"unit": "総合型選抜合計（志願者÷合格者）",
 "y": {
+"2024": 1.4,
 "2025": 1.6,
 "2026": 1.5
 }
@@ -145738,6 +145830,7 @@
 "kubun": "一般",
 "unit": "工学部 地球環境工学科 前期",
 "y": {
+"2024": 1.5,
 "2025": 1.1
 }
 },
@@ -145745,6 +145838,7 @@
 "kubun": "一般",
 "unit": "工学部 地域未来デザイン工学科 前期",
 "y": {
+"2024": 2.0,
 "2025": 1.3
 }
 },
@@ -145756,7 +145850,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者（受験者未判明時は志願者÷合格者）。2026年度から先進工学科の一括募集に変更（2025は2学科別募集）。推薦・総合型は旺文社パスナビ掲載の倍率（2026年度は受験者÷合格者と一致）"
+"note": "大学公式の入試統計（令和6〜8年度、R8toukei-ippan/suisen/sougou.pdf）の志願者・受験者・合格者から計算（計算値）。合格者に追加合格者（2025年度後期5人）を含まない。推薦・総合型は受験者数の掲載が無いため志願者÷合格者。2026年度から先進工学科の一括募集。2022・2023年度の統計は公式に掲載なし"
 },
 "qtrend": {
 "years": "2026年度（パンフレット記載の実施形式）",
@@ -145852,6 +145946,14 @@
 "https://koho5.office.kitami-it.ac.jp/admission/wp-content/uploads/2026/06/R09senbatsuyoukou.pdf"
 ],
 "d": "2026-12-12"
+},
+"ratios": {
+"u": [
+"https://koho5.office.kitami-it.ac.jp/admission/wp-content/uploads/2026/04/R8toukei-ippan.pdf",
+"https://koho5.office.kitami-it.ac.jp/admission/wp-content/uploads/2026/04/R8toukei-suisen.pdf",
+"https://koho5.office.kitami-it.ac.jp/admission/wp-content/uploads/2026/04/R8toukei-sougou.pdf"
+],
+"d": "2026-12-15"
 }
 },
 "partners": {

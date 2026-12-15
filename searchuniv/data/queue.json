@@ -27416,6 +27416,27 @@
 "method_urls"
 ],
 "done": "2026-12-15"
+},
+{
+"name": "早稲田大学",
+"keinet": "2293",
+"need": [
+"methods_gap"
+]
+},
+{
+"name": "北見工業大学",
+"need": [
+"ratios"
+],
+"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
+},
+{
+"name": "早稲田大学",
+"keinet": "2293",
+"need": [
+"method_urls"
+]
 }
 ],
 "failed": [],
@@ -30234,13 +30255,6 @@
 ]
 },
 {
-"name": "早稲田大学",
-"keinet": "2293",
-"need": [
-"methods_gap"
-]
-},
-{
 "name": "慶應義塾大学",
 "keinet": "2210",
 "need": [
@@ -31202,13 +31216,6 @@
 "fails": 1
 },
 {
-"name": "北見工業大学",
-"need": [
-"ratios"
-],
-"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
-},
-{
 "name": "宮城教育大学",
 "need": [
 "ratios"
@@ -31550,13 +31557,6 @@
 "keinet": "1508",
 "need": [
 "scholar"
-]
-},
-{
-"name": "早稲田大学",
-"keinet": "2293",
-"need": [
-"method_urls"
 ]
 },
 {
