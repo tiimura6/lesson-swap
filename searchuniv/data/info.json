@@ -55719,7 +55719,8 @@
 "https://www.nara-wu.ac.jp/nyusi/gakubunittei.html",
 "https://www.nara-wu.ac.jp/nyusi/news/newest_gakubu.html",
 "https://www.nara-wu.ac.jp/nwu/campuslife/campusLife/pdf/2025/C.pdf",
-"https://www.nara-wu.ac.jp/life/jyuken_shogaku.html"
+"https://www.nara-wu.ac.jp/life/jyuken_shogaku.html",
+"https://search.keinet.ne.jp/1330/general/exam_result"
 ],
 "kyotsu": {
 "kamoku": "6教科8科目（前期）〜5教科7科目（文学部後期）",
@@ -55995,7 +55996,7 @@
 "money": "2026-12-07",
 "eng": "2026-12-08",
 "departments": "2026-11-06",
-"ratios": "2026-11-24",
+"ratios": "2026-12-15",
 "research": "2026-11-14",
 "licenses": "2026-11-14",
 "careers": "2026-11-14",
@@ -56309,7 +56310,7 @@
 "note": "一般選抜は令和9年度一般選抜学生募集要項、学校推薦型は2027年度学校推薦型選抜学生募集要項で確認。総合型の扱いは令和8年4月時点の予告版募集要項による（今回は再確認していない）"
 },
 "ratios": {
-"kind": "実質倍率（受験者÷合格者。受験者未判明時は志願者÷合格者）",
+"kind": "実質倍率（受験者÷合格者）",
 "rows": [
 {
 "kubun": "一般",
@@ -56345,6 +56346,14 @@
 },
 {
 "kubun": "一般",
+"unit": "文学部 後期",
+"y": {
+"2025": 3.6,
+"2026": 3.6
+}
+},
+{
+"kubun": "一般",
 "unit": "理学部 数物科学科 前期",
 "y": {
 "2025": 2.3,
@@ -56353,9 +56362,57 @@
 },
 {
 "kubun": "一般",
+"unit": "理学部 数物科学科 後期",
+"y": {
+"2025": 2.4,
+"2026": 1.4
+}
+},
+{
+"kubun": "一般",
+"unit": "理学部 化学生物環境学科 化学コース 前期",
+"y": {
+"2025": 1.8,
+"2026": 1.5
+}
+},
+{
+"kubun": "一般",
 "unit": "理学部 化学生物環境学科 生物科学コース 前期",
 "y": {
 "2025": 3.0,
+"2026": 2.0
+}
+},
+{
+"kubun": "一般",
+"unit": "理学部 化学生物環境学科 環境科学コース 前期",
+"y": {
+"2025": 1.6,
+"2026": 1.4
+}
+},
+{
+"kubun": "一般",
+"unit": "理学部 化学生物環境学科 化学コース 後期",
+"y": {
+"2025": 4.0,
+"2026": 2.2
+}
+},
+{
+"kubun": "一般",
+"unit": "理学部 化学生物環境学科 生物科学コース 後期",
+"y": {
+"2025": 7.0,
+"2026": 3.7
+}
+},
+{
+"kubun": "一般",
+"unit": "理学部 化学生物環境学科 環境科学コース 後期",
+"y": {
+"2025": 9.0,
 "2026": 2.0
 }
 },
@@ -56369,10 +56426,26 @@
 },
 {
 "kubun": "一般",
+"unit": "工学部 後期",
+"y": {
+"2025": 2.2,
+"2026": 2.2
+}
+},
+{
+"kubun": "一般",
 "unit": "生活環境学部 食物栄養学科 前期",
 "y": {
 "2025": 3.4,
 "2026": 3.3
+}
+},
+{
+"kubun": "一般",
+"unit": "生活環境学部 食物栄養学科 後期",
+"y": {
+"2025": 3.7,
+"2026": 3.7
 }
 },
 {
@@ -56385,6 +56458,14 @@
 },
 {
 "kubun": "一般",
+"unit": "生活環境学部 心身健康学科 後期",
+"y": {
+"2025": 5.3,
+"2026": 3.0
+}
+},
+{
+"kubun": "一般",
 "unit": "生活環境学部 住環境学科 前期",
 "y": {
 "2025": 3.4,
@@ -56393,13 +56474,46 @@
 },
 {
 "kubun": "一般",
-"unit": "文学部 後期",
+"unit": "生活環境学部 住環境学科 後期",
 "y": {
-"2026": 3.6
+"2025": 4.8,
+"2026": 4.0
+}
+},
+{
+"kubun": "一般",
+"unit": "生活環境学部 文化情報学科 生活文化学コース 前期",
+"y": {
+"2025": 2.0,
+"2026": 1.9
+}
+},
+{
+"kubun": "一般",
+"unit": "生活環境学部 文化情報学科 生活文化学コース 後期",
+"y": {
+"2025": 3.1,
+"2026": 1.7
+}
+},
+{
+"kubun": "一般",
+"unit": "生活環境学部 文化情報学科 生活情報通信科学コース 前期",
+"y": {
+"2025": 1.9,
+"2026": 2.8
+}
+},
+{
+"kubun": "一般",
+"unit": "生活環境学部 文化情報学科 生活情報通信科学コース 後期",
+"y": {
+"2025": 1.3,
+"2026": 1.4
 }
 }
 ],
-"note": "2025年度は河合塾Kei-Net掲載値。2026年度は大学公式「令和8年度 入学者選抜状況」の倍率（受験者÷合格者）で確認（2026-11-24）"
+"note": "2026年度は大学公式「令和8年度入試に係る統計調査」の倍率3（受験者÷合格者）、2025年度は河合塾Kei-Net掲載値（受験者÷合格者）。2026-12-15に後期と文化情報学科まで行を広げた。2024年度以前は公式・Kei-Net・パスナビとも未掲載"
 },
 "research": [
 "歴史学・地理学・社会学（人文社会学科）、日本アジア／ヨーロッパ・アメリカ言語文化学（言語文化学科）、教育学・人間学・心理学と子ども教育専修プログラム（人間科学科）（文学部）",
@@ -56630,6 +56744,12 @@
 "https://www.nara-wu.ac.jp/nyusi/R9ippanbosyuuyoukou.pdf"
 ],
 "d": "2026-12-08"
+},
+"ratios": {
+"u": [
+"https://www.nara-wu.ac.jp/nyusi/R8toukei.pdf"
+],
+"d": "2026-12-15"
 }
 }
 },
@@ -122053,9 +122173,10 @@
 "kubun": "一般",
 "name": "英語外部試験利用型",
 "kyotsu": "課さない",
-"niji": "英語資格（得点換算）＋国・選択科目など",
-"haiten": "個別のみ（220〜270点）",
-"note": "全学部"
+"niji": "英語の試験は受けず、英語以外の2科目（学科による）。英語資格は出願資格（英検CSE1950以上など）で、基準Ⅰ・Ⅱを満たすと加点（10/20点、英文・教育・国際文化は20/40点）",
+"haiten": "個別のみ（200点。日本語日本文学科は250点）＋加点",
+"note": "全学部16学科で実施（募集1〜10人）。試験日は個別選抜型と同じ2/1〜2/3から選択（理・建築デザイン・食科学は2/2・2/3）",
+"url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
 },
 {
 "kubun": "共テ利用",
@@ -122087,7 +122208,7 @@
 }
 ],
 "summary": "一般は個別型（3科目・2科目）・英語外部型と共テ前期/後期。推薦は専願・評定基準高めで一部学科、総合型は全学科実施。",
-"note": "女子大学（トランスジェンダー女性可）。大学公式の入試ページは今回取得できず未照合"
+"note": "女子大学（トランスジェンダー女性可）。2027年4月に経済学部経済学科を新設し、家政学部家政経済学科は募集停止（大学公式の2027年度一般選抜要項）。英語外部試験利用型は2026-12-15に大学公式の要項で確認。ほかの方式は前回確認のまま。"
 },
 "departments": [
 {
@@ -122305,9 +122426,9 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-12-03",
+"schedule": "2026-12-15",
 "money": "2026-11-08",
-"eng": "2026-11-06",
+"eng": "2026-12-15",
 "departments": "2026-11-06",
 "ratios": "2026-12-11",
 "qtrend": "2026-11-07",
@@ -122315,7 +122436,7 @@
 "scholar": "2026-11-19",
 "oc": "2026-11-28",
 "subjects": "2026-12-01",
-"methods": "2026-12-03"
+"methods": "2026-12-15"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -122716,7 +122837,7 @@
 ]
 },
 "schedule": {
-"year": "2027年度入試（大学公式。検定料は未確認）",
+"year": "2027年度入試",
 "rows": [
 {
 "kubun": "総合型",
@@ -122742,7 +122863,8 @@
 "apply": "1/5〜1/15",
 "exam": "2/1〜2/3から選択",
 "result": "2/15",
-"proc": "2/15〜2/25"
+"proc": "2/15〜2/25",
+"url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
 },
 {
 "kubun": "一般",
@@ -122750,7 +122872,8 @@
 "apply": "1/5〜1/15",
 "exam": "2/2・2/3から選択",
 "result": "2/15",
-"proc": "2/15〜2/25"
+"proc": "2/15〜2/25",
+"url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
 },
 {
 "kubun": "共テ利用",
@@ -122759,7 +122882,8 @@
 "exam": "",
 "result": "2/15",
 "proc": "2/25",
-"note": "個別試験なし"
+"note": "個別試験なし",
+"url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
 },
 {
 "kubun": "共テ利用",
@@ -122768,9 +122892,11 @@
 "exam": "",
 "result": "3/6",
 "proc": "3/11",
-"note": "個別試験なし"
+"note": "個別試験なし",
+"url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
 }
-]
+],
+"note": "2026-12-15 大学公式の2027年度一般選抜要項（p.6〜7）と入試日程ページで出願・試験・発表・手続を確認（変更なし）。一般の書類提出は出願締切日の消印有効。検定料は今回の照合範囲外（要項で要確認）。"
 },
 "money": {
 "year": "2026年度",
@@ -122915,8 +123041,31 @@
 ]
 },
 "eng": {
-"year": "2027年度入試（一般選抜は2026年度情報）",
+"year": "2027年度入試",
 "rows": [
+{
+"kubun": "一般",
+"name": "一般（英語外部試験利用型）",
+"use": "出願資格",
+"level": "英検CSE 1950以上（2級・準1級・1級を受験）、TEAP 225、GTEC 930、ケンブリッジ英検 140、IELTS（アカデミック）4.0、TOEFL iBT 42（2026/1/21以降の試験は3.0）",
+"cse": 1950,
+"grade": "2級",
+"tests": "英検・TEAP・GTEC・ケンブリッジ英検・IELTS・TOEFL iBT",
+"faculties": "全学部（16学科）",
+"note": "英語の試験は受けず、英語以外の2科目で判定。出願締切から遡って2年以内（2025/1/15以降）の受験が対象。英検IBA・GTECアセスメント版・リンガスキル・IELTS Onlineは対象外",
+"url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
+},
+{
+"kubun": "一般",
+"name": "一般（英語外部試験利用型）加点",
+"use": "加点",
+"level": "基準Ⅰ：英検CSE 2100・TEAP 260・GTEC 1050・ケンブリッジ150・IELTS 4.5・TOEFL iBT 56（3.5）／基準Ⅱ：CSE 2300・TEAP 309・GTEC 1180・ケンブリッジ160・IELTS 5.5・TOEFL iBT 72（4.0）",
+"cse": 2100,
+"tests": "英検・TEAP・GTEC・ケンブリッジ英検・IELTS・TOEFL iBT",
+"faculties": "基準Ⅰ／Ⅱで10点／20点：日本語日本文・経済・現代社会・社会福祉・心理・理・建築デザイン・家政・食科学。20点／40点：英文・教育・国際文化",
+"note": "英語以外の2科目の合計点に加点。歴史文化学科の加点は要項の表から読み取れず（要確認）",
+"url": "https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
+},
 {
 "kubun": "推薦",
 "name": "公募制推薦",
@@ -122936,40 +123085,10 @@
 "tests": "英検・TEAP・IELTS",
 "faculties": "文学部英文、経済、人間社会学部（現代社会・教育・心理）、国際文化、建築デザイン、食科学部（食科学・栄養）",
 "note": "英検は2級以上を受験"
-},
-{
-"kubun": "一般",
-"name": "一般（英語外部試験利用型）（2026年度情報）",
-"use": "出願資格",
-"level": "英検CSE 1950（TEAP 225(RLWS)、IELTS 4.0）",
-"cse": 1950,
-"tests": "英検・TEAP・IELTS",
-"faculties": "各学部",
-"note": "英検のCSEスコアに対する受験級は2級以上。IELTSはコンピュータ版も有効"
-},
-{
-"kubun": "一般",
-"name": "一般（英語外部試験利用型）（2026年度情報）",
-"use": "加点",
-"level": "英検CSE 2300で加点20、2100で加点10（TEAP 309/260、IELTS 5.5/4.5）",
-"cse": 2100,
-"tests": "英検・TEAP・IELTS",
-"faculties": "文学部（日本語日本文学・英文）、人間社会学部（現代社会・社会福祉・心理）、理学部、建築デザイン学部、家政学部（児童・家政経済）、食科学部",
-"note": "優遇対象は個別試験の入試結果"
-},
-{
-"kubun": "一般",
-"name": "一般（英語外部試験利用型）（2026年度情報）",
-"use": "加点",
-"level": "英検CSE 2300で加点40、2100で加点20",
-"cse": 2100,
-"tests": "英検・TEAP・IELTS",
-"faculties": "文学部歴史文化、人間社会学部教育、国際文化学部",
-"note": "家政学部被服学科は加点10/5"
 }
 ],
-"summary": "一般の英語外部試験利用型は英検CSE1950以上が出願資格で、CSE2100/2300以上で加点（学科により10〜40点）。推薦・総合型もCSE1950が出願資格の学科あり。",
-"note": ""
+"summary": "一般の英語外部試験利用型は英語の試験を受けず、英検CSE1950などのスコアが出願資格。基準Ⅰ・Ⅱ（CSE2100・2300など）を満たすと2科目の合計に10/20点（英文・教育・国際文化は20/40点）を加点。推薦・総合型もCSE1950が出願資格の学科あり。",
+"note": "一般は大学公式の2027年度一般選抜要項（p.1〜5・17〜18）で確認（2026-12-15）。推薦・総合型の行は以前の確認のまま（公式で未照合）。"
 },
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -123837,16 +123956,24 @@
 },
 "methods": {
 "u": [
+"https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf",
 "https://manabi.benesse.ne.jp/daigaku/school/3304/nyushi/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3304/nyushi/hoshiki/gakkou-suisen/"
 ],
-"d": "2026-12-03"
+"d": "2026-12-15"
 },
 "schedule": {
 "u": [
-"https://manabi.benesse.ne.jp/daigaku/school/3304/nyushi/index.html"
+"https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf",
+"https://www.jwu.ac.jp/unv/admission/exam/about_entaranceexam.html"
 ],
-"d": "2026-12-03"
+"d": "2026-12-15"
+},
+"eng": {
+"u": [
+"https://www.jwu.ac.jp/unv/admission/exam/ct6r0e0000007526-att/2027general.pdf"
+],
+"d": "2026-12-15"
 }
 }
 },
@@ -161812,7 +161939,8 @@
 "https://www.u-fukui.ac.jp/wp/wp-content/uploads/fs_scholarship-r9.pdf",
 "https://search.keinet.ne.jp/1205/outline/opencampus",
 "https://passnavi.obunsha.co.jp/univ/0410/subject/",
-"https://manabi.benesse.ne.jp/daigaku/school/1225/nyushi/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/1225/nyushi/index.html",
+"https://manabi.benesse.ne.jp/daigaku/school/1225/nyushi/hoshiki/ippan/"
 ],
 "departments": [
 {
@@ -162106,7 +162234,7 @@
 "_checked": {
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
-"schedule": "2026-12-13",
+"schedule": "2026-12-15",
 "money": "2026-11-09",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
@@ -162363,7 +162491,8 @@
 "proc": "2/17",
 "note": ""
 }
-]
+],
+"note": "2026-12-15 マナビジョン（2027年度入試情報）で一般前期・後期の出願・試験・発表・手続を再確認（変更なし）"
 },
 "money": {
 "year": "2026年度",
@@ -162551,12 +162680,6 @@
 "https://passnavi.obunsha.co.jp/univ/0410/subject/"
 ],
 "d": "2026-12-03"
-},
-"schedule": {
-"u": [
-"https://manabi.benesse.ne.jp/daigaku/school/1225/nyushi/index.html"
-],
-"d": "2026-12-13"
 }
 },
 "oc": {
@@ -164631,7 +164754,8 @@
 "https://www.hyogo-u.ac.jp/international/dispatch.php",
 "https://www.hyogo-u.ac.jp/admission/education/opencampus.php",
 "https://www.hyogo-u.ac.jp/admission/education/R9_nyushi_outline.pdf",
-"https://manabi.benesse.ne.jp/daigaku/school/1340/nyushi/gakkoukyouiku/"
+"https://manabi.benesse.ne.jp/daigaku/school/1340/nyushi/gakkoukyouiku/",
+"https://manabi.benesse.ne.jp/daigaku/school/1340/nyushi/hoshiki/ippan/"
 ],
 "departments": [
 {
@@ -164657,7 +164781,7 @@
 },
 "_checked": {
 "fdiff": "2026-11-06",
-"schedule": "2026-11-18",
+"schedule": "2026-12-15",
 "money": "2026-11-09",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
@@ -164697,7 +164821,8 @@
 "proc": "3/12〜3/15",
 "note": "後期日程は募集なし。検定料は公式ページに記載なし（大学公式 入試日程ページ 令和9年度）"
 }
-]
+],
+"note": "2026-12-15 マナビジョン（2027年度入試情報）で一般前期・推薦・総合型の日付を再確認（変更なし）"
 },
 "money": {
 "year": "2025年度",
