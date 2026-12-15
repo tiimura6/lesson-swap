@@ -63607,7 +63607,8 @@
 "https://www.tus.ac.jp/admissions/university/guideline/expense/pdf/2027_faculty.pdf",
 "https://www.tus.ac.jp/admissions/university/guideline/expense/index.html",
 "https://www.tus.ac.jp/tuslife/campuslife/scholarship/type1/pdf/loan_2027_ibuki.pdf",
-"https://www.tus.ac.jp/tuslife/campuslife/scholarship/type1/"
+"https://www.tus.ac.jp/tuslife/campuslife/scholarship/type1/",
+"https://www.tus.ac.jp/admissions/uploads/2026/2027_comprehensive.pdf"
 ],
 "kyotsu": {
 "kamoku": "2教科2〜3科目（2教科英）〜4教科5科目（4教科型）",
@@ -63625,6 +63626,24 @@
 "methods": {
 "year": "2027年度入試",
 "list": [
+{
+"kubun": "一般",
+"name": "B方式（本学独自試験）",
+"kyotsu": "課さない",
+"niji": "学科ごとに各100点の独自試験（例 経営学部 2/2は国語または数学・数学・英語）",
+"haiten": "個別試験のみ",
+"note": "全学部で実施。試験日2/2〜2/8（理学部第二部は3/4）。同じ試験日に2学科まで併願可。地方試験場あり（札幌・仙台・名古屋・大阪・広島・福岡）",
+"url": "https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
+},
+{
+"kubun": "一般",
+"name": "S方式（本学独自試験）",
+"kyotsu": "課さない",
+"niji": "数学（数理科学科は300点に換算）・英語100、電気電子情報工学科は物理200も",
+"haiten": "個別試験のみ",
+"note": "創域理工学部 数理科学科（2/6）と電気電子情報工学科（2/3）のみ",
+"url": "https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
+},
 {
 "kubun": "共テ利用",
 "name": "A方式（4教科型）",
@@ -63662,34 +63681,35 @@
 "url": "https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
 },
 {
-"kubun": "一般",
-"name": "B方式（本学独自試験）",
+"kubun": "総合型",
+"name": "総合型選抜（英語資格検定＋特定教科評価）",
+"content": "書類審査・小論文（学科別45〜90分）・面接・口頭試問",
+"req": "第一志望・2027年3月卒業見込み。最終学年1学期までの数学と理科（経営学部は数学と国語）の評定平均各4.0以上、学科指定科目の履修、英語4技能資格（英検CSE1950・TEAP225・GTEC CBT930・IELTS4.0・TOEFL iBT42等以上）",
 "kyotsu": "課さない",
-"niji": "学科ごとに各100点の独自試験（例 経営学部 2/2は国語または数学・数学・英語）",
-"haiten": "個別試験のみ",
-"note": "全学部で実施。試験日2/2〜2/8（理学部第二部は3/4）。同じ試験日に2学科まで併願可。地方試験場あり（札幌・仙台・名古屋・大阪・広島・福岡）",
-"url": "https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
-},
-{
-"kubun": "一般",
-"name": "S方式（本学独自試験）",
-"kyotsu": "課さない",
-"niji": "数学（数理科学科は300点に換算）・英語100、電気電子情報工学科は物理200も",
-"haiten": "個別試験のみ",
-"note": "創域理工学部 数理科学科（2/6）と電気電子情報工学科（2/3）のみ",
-"url": "https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
+"note": "理学部第一部・薬・工・創域理工・創域情報・先進工・経営の各学科（各8〜20名）。Web出願10/22〜10/30、選考11/15、発表12/11、手続12/11〜12/17、検定料35,000円＋事務手数料",
+"url": "https://www.tus.ac.jp/admissions/uploads/2026/2027_comprehensive.pdf"
 },
 {
 "kubun": "総合型",
-"name": "総合型選抜（英語資格検定＋特定教科評価）",
-"content": "書類・小論文・面接（＋英語資格）",
-"req": "現役・専願、数学と理科（経営は数学と国語）の評定4.0以上、英検CSE1950以上等（女子枠は英語資格不要）",
+"name": "総合型選抜（女子）",
+"content": "書類審査・小論文（英語資格検定＋特定教科評価と同じ問題）・面接・口頭試問",
+"req": "第一志望・2027年3月卒業見込みの女子。数学と理科の評定平均各4.0以上、学科指定科目の履修。英語資格は不要",
 "kyotsu": "課さない",
-"note": "ほぼ全学部で実施。工・先進工・創域情報などに女子枠あり（Kei-Net。大学公式で未確認）"
+"note": "工・創域理工・先進工の各学科3名、創域情報学部 情報理工学科C系・D系各9名。日程は他の総合型と同じ",
+"url": "https://www.tus.ac.jp/admissions/uploads/2026/2027_comprehensive.pdf"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（理学部第二部）",
+"content": "書類審査・小論文60分・面接・口頭試問",
+"req": "第一志望。2027年3月卒業見込みまたは2024年3月以降の卒業者。学科指定科目の履修（評定・英語資格の基準は無し）",
+"kyotsu": "課さない",
+"note": "理学部第二部 数学科・物理学科・化学科 各15名。日程は他の総合型と同じ",
+"url": "https://www.tus.ac.jp/admissions/uploads/2026/2027_comprehensive.pdf"
 }
 ],
 "summary": "共テのみのA方式（4教科・3教科・2教科＋英語資格）と、独自試験のB方式が軸。S方式は創域理工の2学科だけ。",
-"note": "2027年度一般選抜要項（大学公式）で確認。2027年度の方式一覧にC方式・グローバル方式は無い（要項の受験票見本の注記に名前が残るのみ）。検定料はA方式19,000円（2教科＋英語資格の2学科38,000円）、B・S方式35,000円（B併願55,000円）。学校推薦型（指定校制）・総合型の詳細は一般選抜要項に記載なし"
+"note": "2027年度一般選抜要項（大学公式）で確認。2027年度の方式一覧にC方式・グローバル方式は無い（要項の受験票見本の注記に名前が残るのみ）。検定料はA方式19,000円（2教科＋英語資格の2学科38,000円）、B・S方式35,000円（B併願55,000円）。学校推薦型（指定校制）・総合型の詳細は一般選抜要項に記載なし。総合型選抜3区分（英語資格検定＋特定教科評価／女子／理学部第二部）は2027年度総合型選抜募集要項（大学公式）で確認。学校推薦型（指定校制）は同要項に詳細の記載なし"
 },
 "departments": [
 {
@@ -64012,7 +64032,7 @@
 "scholar": "2026-12-09",
 "research": "2026-11-20",
 "oc": "2026-11-25",
-"methods": "2026-11-25",
+"methods": "2026-12-15",
 "subjects": "2026-11-28"
 },
 "fdiff": {
@@ -64884,9 +64904,10 @@
 },
 "methods": {
 "u": [
+"https://www.tus.ac.jp/admissions/uploads/2026/2027_comprehensive.pdf",
 "https://www.tus.ac.jp/admissions/uploads/2026/GeneralExamGuidelines_2027.pdf"
 ],
-"d": "2026-11-25"
+"d": "2026-12-15"
 },
 "subjects": {
 "u": [
@@ -147441,7 +147462,8 @@
 "https://www.yamagata-u.ac.jp/jp/files/1417/8589/2784/2027kamokuv4.pdf",
 "https://www.yamagata-u.ac.jp/jp/international/agreement/",
 "https://www.yamagata-u.ac.jp/jp/files/9917/7320/5423/2026.pdf",
-"https://www.yamagata-u.ac.jp/jp/download_file/28950"
+"https://www.yamagata-u.ac.jp/jp/download_file/28950",
+"https://search.keinet.ne.jp/1065/general/exam_result"
 ],
 "departments": [
 {
@@ -147742,7 +147764,7 @@
 "schedule": "2026-11-18",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-15",
 "qtrend": "2026-11-07",
 "careers": "2026-11-15",
 "difficulty": "2026-11-20",
@@ -147954,7 +147976,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者（受験者未判明時は志願者÷合格者）。教育学部は2025年度の掲載なし"
+"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者（受験者未判明時は志願者÷合格者）。教育学部は2025年度の掲載なし。2026-12-15 Kei-Netで2025・2026年度の全行を再確認（変更なし）。大学公式の令和8年度一般選抜志願状況（2/4時点、前期志願者2,257・後期955）もKei-Netの志願者数とほぼ一致"
 },
 "qtrend": {
 "years": "2027年度入試（Kei-Net掲載の個別試験構成）",
@@ -148803,7 +148825,8 @@
 "https://www.iwate-u.ac.jp/upload/a680df1f530a12c8b095ece7a424e7a6.pdf",
 "https://manabi.benesse.ne.jp/daigaku/school/1065/nyushi/hoshiki/ippan/",
 "https://manabi.benesse.ne.jp/daigaku/school/1065/nyushi/jinbunshakai/",
-"https://manabi.benesse.ne.jp/daigaku/school/1065/nyushi/kyouiku/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/1065/nyushi/kyouiku/index.html",
+"https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
 ],
 "departments": [
 {
@@ -148988,7 +149011,7 @@
 "schedule": "2026-11-18",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-15",
 "qtrend": "2026-11-07",
 "careers": "2026-11-15",
 "difficulty": "2026-11-20",
@@ -149423,7 +149446,8 @@
 "2024": 1.7,
 "2025": 1.8,
 "2026": 2.1
-}
+},
+"url": "https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
 },
 {
 "kubun": "一般",
@@ -149432,7 +149456,8 @@
 "2024": 1.6,
 "2025": 1.7,
 "2026": 1.9
-}
+},
+"url": "https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
 },
 {
 "kubun": "一般",
@@ -149441,7 +149466,8 @@
 "2024": 2.2,
 "2025": 2.3,
 "2026": 2.9
-}
+},
+"url": "https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
 },
 {
 "kubun": "一般",
@@ -149450,7 +149476,8 @@
 "2024": 1.6,
 "2025": 1.7,
 "2026": 1.8
-}
+},
+"url": "https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
 },
 {
 "kubun": "一般",
@@ -149459,7 +149486,8 @@
 "2024": 2.1,
 "2025": 1.7,
 "2026": 1.2
-}
+},
+"url": "https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
 },
 {
 "kubun": "一般",
@@ -149468,7 +149496,8 @@
 "2024": 1.7,
 "2025": 1.8,
 "2026": 1.4
-}
+},
+"url": "https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
 },
 {
 "kubun": "一般",
@@ -149508,10 +149537,27 @@
 "y": {
 "2025": 6.0,
 "2026": 4.9
-}
+},
+"url": "https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
+},
+{
+"kubun": "推薦",
+"unit": "学校推薦型選抜 全学部計",
+"y": {
+"2026": 2.1
+},
+"url": "https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
+},
+{
+"kubun": "総合型",
+"unit": "総合型選抜（Ⅰ・Ⅱ）全学部計",
+"y": {
+"2026": 3.6
+},
+"url": "https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者（受験者未判明時は志願者÷合格者）。2024年度は大学公式「令和6年度入学者選抜実施結果」の受験者数÷合格者数（追加合格者含む）による計算値（2025年度の公式人数はKei-Netと一致を確認）"
+"note": "河合塾Kei-Net掲載の一般選抜結果（河合塾調査）。倍率は受験者÷合格者（受験者未判明時は志願者÷合格者）。2024年度は大学公式「令和6年度入学者選抜実施結果」の受験者数÷合格者数（追加合格者含む）による計算値（2025年度の公式人数はKei-Netと一致を確認）。2026-12-15 大学公式「令和8年度 岩手大学入学者選抜実施結果（学部）」で2026年度を照合：大学計（受験1,747・合格818）・前期計（1,286・661）・後期計（461・157）・人間文化・地域政策・小学校教育・共同獣医はKei-Netと一致。推薦（受験519・合格242）・総合型Ⅰ・Ⅱ計（182・50）を公式から追加。理工学部の情報系・機械知能航空と農学部の2行は公式の表の学科区分と対応が取れず未照合（Kei-Net値のまま）"
 },
 "qtrend": {
 "years": "2027年度入試（Kei-Net掲載の個別試験構成）",
@@ -149766,6 +149812,12 @@
 "https://manabi.benesse.ne.jp/daigaku/school/1065/nyushi/kyouiku/index.html"
 ],
 "d": "2026-12-02"
+},
+"ratios": {
+"u": [
+"https://www.iwate-u.ac.jp/upload/R8-1.syousai.pdf"
+],
+"d": "2026-12-15"
 }
 },
 "subjects": {

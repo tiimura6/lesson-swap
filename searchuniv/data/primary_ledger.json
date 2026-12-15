@@ -1614,15 +1614,18 @@
     "yoko": "",
     "result": ""
    },
-   "fails": 1
+   "fails": 2,
+   "note": "2026-12-15 apumate.net は自動取得で開けず"
   },
   {
    "name": "神田外語大学",
    "pages": {
     "admission": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/ippan/",
-    "yoko": "",
+    "yoko": "https://www.kandagaigo.ac.jp/kuis/admissions/guide/img/pdf/guide_2027.pdf",
     "result": ""
-   }
+   },
+   "fails": 1,
+   "note": "2026-12-15 入試ガイド2027・一般選抜ページは自動取得で開けず（検索で出た202704_g_youkou_01.pdf は大学院の要項）"
   },
   {
    "name": "関西外国語大学",
