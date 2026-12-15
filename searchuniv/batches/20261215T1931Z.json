@@ -1,0 +1,123 @@
+[
+ {
+  "name": "防衛医科大学校",
+  "info": {
+   "money_replace": {
+    "year": "2027年度入校（令和9年4月入校）",
+    "admission": 0,
+    "annual": 0,
+    "note": "医学科：入学金・授業料の納入なし。学生手当 月161,000円（令和8年1月1日現在。法改正で変わることがある）、賞与年2回（6月・12月）。看護学科は未確認（2026-12-16 防衛省 陸上自衛隊採用サイトの医学科学生ページで確認）",
+    "rows": [
+     {
+      "f": "医学科",
+      "admission": 0,
+      "tuition": 0,
+      "facility": null,
+      "practical": null,
+      "other": null,
+      "first_year": null,
+      "four_year": null,
+      "note": "入学金・授業料の納入なし。学生手当 月161,000円（令和8年1月1日現在）",
+      "url": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html"
+     }
+    ]
+   },
+   "scholar_replace": {
+    "year": "2026年度（令和8年）",
+    "rows": [
+     {
+      "name": "学生手当（給与）",
+      "kind": "給付",
+      "target": "医学科",
+      "amount": "月161,000円（令和8年1月1日現在）＋賞与 年2回（6月・12月）",
+      "timing": "在学中",
+      "cond": "入学金・授業料の納入なし。卒業後9年間は自衛隊に勤務する義務があり、9年未満で離職する場合は卒業までの経費を償還（勤務期間で計算。令和7年3月卒業生の償還最高額4,421万円）",
+      "url": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html"
+     }
+    ],
+    "note": "大学独自の奨学金の記載なし。看護学科（自衛官候補看護学生）の学生手当は今回の公式ページでは未確認（愛媛地方協力本部のページは令和7年1月1日現在 月151,300円）"
+   },
+   "subjects_replace": {
+    "year": "2027年度入試（令和9年4月入校）",
+    "rows": [
+     {
+      "f": "医学科",
+      "kubun": "一般",
+      "name": "医学科学生 1次試験",
+      "n": 4,
+      "subj": "国語・数学・英語・理科・小論文（配点・範囲の記載なし）",
+      "kt": "",
+      "eng": "記載なし",
+      "note": "1次 令和8年10月24日。2次は口述試験・身体検査（12/16〜18の指定日）。愛媛地方協力本部のページは小論文を2次試験に記載しており食い違いあり",
+      "url": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html"
+     }
+    ]
+   },
+   "_src": {
+    "money": [
+     "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html"
+    ],
+    "scholar": [
+     "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html"
+    ],
+    "subjects": [
+     "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html",
+     "https://www.mod.go.jp/pco/ehime/recruit/05bouidai.html"
+    ]
+   }
+  }
+ },
+ {
+  "name": "防衛大学校",
+  "info": {
+   "subjects_replace": {
+    "year": "2027年度入試（令和9年度入校 第75期）",
+    "rows": [
+     {
+      "f": "本科 人文・社会科学専攻",
+      "kubun": "一般",
+      "name": "一般採用試験",
+      "n": 3,
+      "subj": "英語・国語・選択（数学・日本史・世界史から1）・小論文（配点の記載なし）",
+      "kt": "",
+      "eng": "記載なし",
+      "note": "1次 令和8年10月31日（学力試験）、2次 11/27〜12/2の指定日（口述試験・身体検査）",
+      "url": "https://www.mod.go.jp/nda/admissions/info/requirements/general.html"
+     },
+     {
+      "f": "本科 理工学専攻",
+      "kubun": "一般",
+      "name": "一般採用試験",
+      "n": 3,
+      "subj": "英語・数学・選択（物理・化学から1）・小論文（配点の記載なし）",
+      "kt": "",
+      "eng": "記載なし",
+      "note": "1次 令和8年10月31日（学力試験）、2次 11/27〜12/2の指定日（口述試験・身体検査）",
+      "url": "https://www.mod.go.jp/nda/admissions/info/requirements/general.html"
+     }
+    ]
+   },
+   "_src": {
+    "subjects": [
+     "https://www.mod.go.jp/nda/admissions/info/requirements/general.html"
+    ]
+   }
+  }
+ },
+ {
+  "name": "茨城県立農業大学校",
+  "info": {
+   "oc_replace": {
+    "year": "2026年度",
+    "events": [],
+    "url": "https://www.pref.ibaraki.jp/nourinsuisan/nodai/03nyuushikannrenn/documents/2026opencampus.pdf",
+    "note": "2026年度は終了（学校説明会：長岡キャンパス〈農学科・畜産学科〉6/6、岩井キャンパス〈園芸学科〉6/13、いずれも13:20〜16:00／体験入学会：長岡7/30・岩井7/31、10:00〜14:00、実習体験・学食試食・寮見学など）。例年6月に学校説明会、7月末に体験入学会。対象は学年・既卒不問、保護者・高校教員も参加可。QRコードまたはホームページから申込。2027年度の日程は未掲載（2026-12-16 県公式の2026年度オープンキャンパス案内で確認）"
+   },
+   "_src": {
+    "oc": [
+     "https://www.pref.ibaraki.jp/nourinsuisan/nodai/03nyuushikannrenn/documents/2026opencampus.pdf"
+    ]
+   }
+  }
+ }
+]

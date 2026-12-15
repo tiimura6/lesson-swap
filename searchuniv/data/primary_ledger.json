@@ -1641,16 +1641,22 @@
    "name": "防衛大学校",
    "pages": {
     "admission": "https://www.mod.go.jp/nda/admissions/info/requirements/",
-    "yoko": "https://www.mod.go.jp/nda/admissions/info/requirements/",
-    "result": ""
+    "yoko": "https://www.mod.go.jp/nda/admissions/info/requirements/general.html",
+    "result": "https://www.mod.go.jp/nda/admissions/info/result/"
+   },
+   "wait": {
+    "ratios": "公式の結果ページ（info/result/）は自動取得でエラー（2026-12-16）"
    }
   },
   {
    "name": "防衛医科大学校",
    "pages": {
     "admission": "",
-    "yoko": "https://www.mod.go.jp/gsdf/jieikanbosyu/details/education/boeiiadai.html",
+    "yoko": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html",
     "result": ""
+   },
+   "wait": {
+    "ratios": "公式（mod.go.jp）に応募・合格者数の掲載見当たらず（2026-12-16）"
    }
   },
   {

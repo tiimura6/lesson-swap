@@ -132258,7 +132258,7 @@
 "research": "2026-11-15",
 "scholar": "2026-11-19",
 "kyotsu": "2026-11-20",
-"subjects": "2026-11-25",
+"subjects": "2026-12-15",
 "oc": "2026-12-07",
 "_via": "2026-11-25",
 "methods": "2026-12-13",
@@ -132349,25 +132349,29 @@
 "year": "2027年度入試"
 },
 "subjects": {
-"year": "2027年度入試",
+"year": "2027年度入試（令和9年度入校 第75期）",
 "rows": [
 {
 "f": "本科 人文・社会科学専攻",
 "kubun": "一般",
 "name": "一般採用試験",
 "n": 3,
-"subj": "英語・国語・選択（地歴または数学）",
+"subj": "英語・国語・選択（数学・日本史・世界史から1）・小論文（配点の記載なし）",
 "kt": "",
-"eng": "なし"
+"eng": "記載なし",
+"note": "1次 令和8年10月31日（学力試験）、2次 11/27〜12/2の指定日（口述試験・身体検査）",
+"url": "https://www.mod.go.jp/nda/admissions/info/requirements/general.html"
 },
 {
 "f": "本科 理工学専攻",
 "kubun": "一般",
 "name": "一般採用試験",
 "n": 3,
-"subj": "英語・数学・理科（物理または化学）",
+"subj": "英語・数学・選択（物理・化学から1）・小論文（配点の記載なし）",
 "kt": "",
-"eng": "なし"
+"eng": "記載なし",
+"note": "1次 令和8年10月31日（学力試験）、2次 11/27〜12/2の指定日（口述試験・身体検査）",
+"url": "https://www.mod.go.jp/nda/admissions/info/requirements/general.html"
 }
 ]
 },
@@ -132406,6 +132410,12 @@
 "https://www.mod.go.jp/gsdf/jieikanbosyu/pdf/y/r8_boudaisougousenbatsu.pdf"
 ],
 "d": "2026-12-13"
+},
+"subjects": {
+"u": [
+"https://www.mod.go.jp/nda/admissions/info/requirements/general.html"
+],
+"d": "2026-12-15"
 }
 },
 "ratios": {
@@ -132621,22 +132631,23 @@
 ],
 "_checked": {
 "departments": "2026-11-06",
-"money": "2026-11-08",
+"money": "2026-12-15",
 "schedule": "2026-12-11",
 "licenses": "2026-11-15",
 "careers": "2026-11-15",
 "research": "2026-11-15",
-"scholar": "2026-11-19",
+"scholar": "2026-12-15",
 "kyotsu": "2026-11-20",
 "methods": "2026-12-06",
 "ratios": "2026-12-14",
-"oc": "2026-12-14"
+"oc": "2026-12-14",
+"subjects": "2026-12-15"
 },
 "money": {
-"year": "2027年度入校",
+"year": "2027年度入校（令和9年4月入校）",
 "admission": 0,
 "annual": 0,
-"note": "医学科：入学金・授業料の納入なし。学生手当 月161,000円（2026年1月1日現在）。看護学科は未確認",
+"note": "医学科：入学金・授業料の納入なし。学生手当 月161,000円（令和8年1月1日現在。法改正で変わることがある）、賞与年2回（6月・12月）。看護学科は未確認（2026-12-16 防衛省 陸上自衛隊採用サイトの医学科学生ページで確認）",
 "rows": [
 {
 "f": "医学科",
@@ -132647,7 +132658,8 @@
 "other": null,
 "first_year": null,
 "four_year": null,
-"note": "医学科：入学金・授業料の納入なし。学生手当 月161,000円（2026年1月1日現在）。看護学科は未確認"
+"note": "入学金・授業料の納入なし。学生手当 月161,000円（令和8年1月1日現在）",
+"url": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html"
 }
 ]
 },
@@ -132686,18 +132698,19 @@
 "看護学科：自衛官候補コース（保健師・看護師である幹部自衛官、自衛隊看護官として自衛隊病院や衛生科部隊に勤務）と技官候補コース（防衛医科大学校病院に勤務する技官、先駆的医療と看護・医療連携システムなどを学ぶ）。看護師・保健師国家試験の受験資格"
 ],
 "scholar": {
-"year": "2025年度（令和7年）",
+"year": "2026年度（令和8年）",
 "rows": [
 {
 "name": "学生手当（給与）",
 "kind": "給付",
-"target": "医学科・看護学科（自衛官候補看護学生）",
-"amount": "月151,300円（令和7年1月1日現在）＋期末手当 年2回（6月・12月）",
+"target": "医学科",
+"amount": "月161,000円（令和8年1月1日現在）＋賞与 年2回（6月・12月）",
 "timing": "在学中",
-"cond": "入学金・授業料の納入なし。卒業後、医学科は9年未満、看護学科は6年未満で離職する場合は償還金が必要（医学科の例：令和6年3月卒業生の償還最高額4,380万円）"
+"cond": "入学金・授業料の納入なし。卒業後9年間は自衛隊に勤務する義務があり、9年未満で離職する場合は卒業までの経費を償還（勤務期間で計算。令和7年3月卒業生の償還最高額4,421万円）",
+"url": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html"
 }
 ],
-"note": "大学独自の奨学金の記載なし。学生手当は法律改正により改定されることがある（自衛隊愛媛地方協力本部の募集案内）。"
+"note": "大学独自の奨学金の記載なし。看護学科（自衛官候補看護学生）の学生手当は今回の公式ページでは未確認（愛媛地方協力本部のページは令和7年1月1日現在 月151,300円）"
 },
 "kyotsu": {
 "kamoku": "共通テスト利用なし",
@@ -132727,6 +132740,25 @@
 "https://www.mod.go.jp/pco/fukui/contents/15-oubo/images/20250612boueiikadai-oc.pdf"
 ],
 "d": "2026-12-14"
+},
+"money": {
+"u": [
+"https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html"
+],
+"d": "2026-12-15"
+},
+"scholar": {
+"u": [
+"https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html"
+],
+"d": "2026-12-15"
+},
+"subjects": {
+"u": [
+"https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html",
+"https://www.mod.go.jp/pco/ehime/recruit/05bouidai.html"
+],
+"d": "2026-12-15"
 }
 },
 "ratios": {
@@ -132772,6 +132804,22 @@
 "events": [],
 "url": "https://www.mod.go.jp/pco/fukui/contents/15-oubo/images/20250612boueiikadai-oc.pdf",
 "note": "2025年は6/21（土）に所沢の防衛医科大学校でオープンキャンパスを実施（医学科・看護学科、事前予約制。概要説明・模擬講義・学生舎見学・個別相談など。防衛医科大学校のチラシ）。2026年以降の日程は今回確認できず。参加は各地の自衛隊地方協力本部経由の引率もある"
+},
+"subjects": {
+"year": "2027年度入試（令和9年4月入校）",
+"rows": [
+{
+"f": "医学科",
+"kubun": "一般",
+"name": "医学科学生 1次試験",
+"n": 4,
+"subj": "国語・数学・英語・理科・小論文（配点・範囲の記載なし）",
+"kt": "",
+"eng": "記載なし",
+"note": "1次 令和8年10月24日。2次は口述試験・身体検査（12/16〜18の指定日）。愛媛地方協力本部のページは小論文を2次試験に記載しており食い違いあり",
+"url": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/boeiidai-igaku.html"
+}
+]
 }
 },
 "気象大学校": {
@@ -134413,7 +134461,8 @@
 "https://www.pref.ibaraki.jp/soshiki/nourinsuisan/nodai/documents/r9kennkyuukaannnai_.pdf",
 "https://www.pref.ibaraki.jp/soshiki/nourinsuisan/nodai/documents/reiwa9nenndogakkouannnai.pdf",
 "https://www.pref.ibaraki.jp/nourinsuisan/nodai/03nyuushikannrenn/documents/r9ippannnyuusityuuijikou.pdf",
-"https://www.pref.ibaraki.jp/nourinsuisan/nodai/03nyuushikannrenn/nyuushi/kakomon.html"
+"https://www.pref.ibaraki.jp/nourinsuisan/nodai/03nyuushikannrenn/nyuushi/kakomon.html",
+"https://www.pref.ibaraki.jp/nourinsuisan/nodai/03nyuushikannrenn/documents/2026opencampus.pdf"
 ],
 "methods": {
 "year": "2027年度入試（令和9年度入学）",
@@ -134471,7 +134520,7 @@
 "founded": "2026-11-20",
 "kyotsu": "2026-11-20",
 "faculties": "2026-11-25",
-"oc": "2026-11-25",
+"oc": "2026-12-15",
 "access": "2026-11-25",
 "_via": "2026-11-25",
 "subjects": "2026-11-26"
@@ -134561,9 +134610,10 @@
 "year": "2027年度入試"
 },
 "oc": {
-"year": 2026,
+"year": "2026年度",
 "events": [],
-"url": "https://www.pref.ibaraki.jp/soshiki/nourinsuisan/nodai/"
+"url": "https://www.pref.ibaraki.jp/nourinsuisan/nodai/03nyuushikannrenn/documents/2026opencampus.pdf",
+"note": "2026年度は終了（学校説明会：長岡キャンパス〈農学科・畜産学科〉6/6、岩井キャンパス〈園芸学科〉6/13、いずれも13:20〜16:00／体験入学会：長岡7/30・岩井7/31、10:00〜14:00、実習体験・学食試食・寮見学など）。例年6月に学校説明会、7月末に体験入学会。対象は学年・既卒不問、保護者・高校教員も参加可。QRコードまたはホームページから申込。2027年度の日程は未掲載（2026-12-16 県公式の2026年度オープンキャンパス案内で確認）"
 },
 "_via": "external-ai",
 "_src": {
@@ -134583,6 +134633,12 @@
 "methods": {
 "u": [
 "https://www.pref.ibaraki.jp/nourinsuisan/nodai/03nyuushikannrenn/documents/r9nyuugakuseibosyuuannnai.pdf"
+],
+"d": "2026-12-15"
+},
+"oc": {
+"u": [
+"https://www.pref.ibaraki.jp/nourinsuisan/nodai/03nyuushikannrenn/documents/2026opencampus.pdf"
 ],
 "d": "2026-12-15"
 }
