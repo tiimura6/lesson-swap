@@ -27616,6 +27616,22 @@
 "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
 "fails": 1,
 "done_at": "2026-12-16"
+},
+{
+"name": "中央大学",
+"need": [
+"ratios"
+],
+"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
+"done_at": "2026-12-16"
+},
+{
+"name": "同志社大学",
+"keinet": "2498",
+"need": [
+"oc"
+],
+"done_at": "2026-12-16"
 }
 ],
 "failed": [],
@@ -30190,13 +30206,6 @@
 ]
 },
 {
-"name": "同志社大学",
-"keinet": "2498",
-"need": [
-"oc"
-]
-},
-{
 "name": "東洋大学",
 "keinet": "2265",
 "passnavi": 2910,
@@ -30854,13 +30863,6 @@
 "need": [
 "extra"
 ]
-},
-{
-"name": "中央大学",
-"need": [
-"ratios"
-],
-"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
 },
 {
 "name": "関西学院大学",

@@ -1,0 +1,332 @@
+[
+ {
+  "name": "中央大学",
+  "info": {
+   "ratios_replace": {
+    "kind": "実質倍率（受験者÷合格者）。共テ単独方式の行のみ志願者÷合格者（大学公式の定義）",
+    "rows": [
+     {
+      "kubun": "一般",
+      "unit": "5学部共通選抜 総計",
+      "y": {
+       "2026": 4.6
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "学部別選抜（一般方式）総計",
+      "y": {
+       "2026": 4.3
+      }
+     },
+     {
+      "kubun": "共テ利用",
+      "unit": "学部別選抜（共テ併用方式）総計",
+      "y": {
+       "2026": 4.3
+      }
+     },
+     {
+      "kubun": "共テ利用",
+      "unit": "共テ利用選抜（単独方式）総計（志願者÷合格者）",
+      "y": {
+       "2026": 3.4
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "文学部 国文学専攻 学部別一般（3教科）",
+      "y": {
+       "2025": 4.8,
+       "2026": 3.5
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "法学部 法律学科 学部別一般（3教科）",
+      "y": {
+       "2025": 4.5,
+       "2026": 4.5
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "経済学部 経済学科 学部別一般（3教科）",
+      "y": {
+       "2025": 10.6
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "総合政策学部 政策科学科 学部別一般（2教科）",
+      "y": {
+       "2025": 9.1,
+       "2026": 8.8
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "国際経営学部 学部別一般（2教科）",
+      "y": {
+       "2025": 12.7,
+       "2026": 4.4
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "商学部 フリーメジャー 5学部共通（3教科）",
+      "y": {
+       "2025": 6.4,
+       "2026": 4.6
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "基幹理工学部 数学科 学部別一般（3教科）",
+      "y": {
+       "2026": 4.0
+      }
+     },
+     {
+      "kubun": "一般",
+      "unit": "社会理工学部 都市環境学科 学部別一般（3教科）",
+      "y": {
+       "2026": 5.7
+      }
+     },
+     {
+      "kubun": "その他",
+      "unit": "大学全体（全入試区分合計）（志願者÷合格者・計算値）",
+      "y": {
+       "2022": 3.2,
+       "2023": 3.5,
+       "2024": 3.4,
+       "2025": 4.3
+      }
+     },
+     {
+      "kubun": "その他",
+      "unit": "法学部（全入試区分合計）（志願者÷合格者・計算値）",
+      "y": {
+       "2022": 2.6,
+       "2023": 2.8,
+       "2024": 2.7,
+       "2025": 2.7
+      }
+     },
+     {
+      "kubun": "その他",
+      "unit": "経済学部（全入試区分合計）（志願者÷合格者・計算値）",
+      "y": {
+       "2022": 4.0,
+       "2023": 4.3,
+       "2024": 4.1,
+       "2025": 6.0
+      }
+     },
+     {
+      "kubun": "その他",
+      "unit": "商学部（全入試区分合計）（志願者÷合格者・計算値）",
+      "y": {
+       "2022": 3.1,
+       "2023": 3.5,
+       "2024": 3.4,
+       "2025": 5.6
+      }
+     },
+     {
+      "kubun": "その他",
+      "unit": "理工学部（全入試区分合計・2025年度まで）（志願者÷合格者・計算値）",
+      "y": {
+       "2022": 3.3,
+       "2023": 4.1,
+       "2024": 4.1,
+       "2025": 5.0
+      }
+     },
+     {
+      "kubun": "その他",
+      "unit": "国際情報学部（全入試区分合計）（志願者÷合格者・計算値）",
+      "y": {
+       "2022": 4.7,
+       "2023": 3.6,
+       "2024": 4.0,
+       "2025": 4.9
+      }
+     }
+    ],
+    "note": "2026年度は大学公式「2026年度 一般選抜データ」（ippan_data2026.pdf）で確認（総計4行と各学部行が一致。倍率は受験者÷合格者、共テ単独方式は志願者÷合格者）。2025年度はKei-Net掲載値。経済学部・総合政策学部は志望順位制のため公式は学科別倍率を出しておらず、総合政策の2026年値は受験者713÷合格者81の計算値（公式の総合政策学部合計は受験者1,366÷合格者179＝7.6）。／2022〜2025年度の「全入試区分合計」6行は大学公式の公表情報「学部・学科における志願者・合格者・入学者数の推移」（2026-01-13版）の志願者÷合格者の計算値（一般・推薦・総合型など全区分の合計のため、一般選抜の実質倍率とは比べられない。文・総合政策・国際経営は表の読み取りが不確かなため未掲載）。"
+   },
+   "_src": {
+    "ratios": [
+     "https://www.chuo-u.ac.jp/common_d/connect/admission/2027/overview/ippan_data2026.pdf",
+     "https://www.chuo-u.ac.jp/media/public_info/public_info_ukeire_02_20260113.pdf"
+    ]
+   },
+   "sources": [
+    "https://www.chuo-u.ac.jp/media/public_info/public_info_ukeire_02_20260113.pdf"
+   ]
+  }
+ },
+ {
+  "name": "同志社大学",
+  "info": {
+   "oc_replace": {
+    "year": "2027年度",
+    "events": [
+     {
+      "date": "2027/3/27",
+      "type": "来場型",
+      "title": "春のオープンキャンパス2027",
+      "note": "今出川校地・京田辺校地で開催"
+     }
+    ],
+    "url": "https://www.doshisha.ac.jp/event/detail/001-pbKvu5.html",
+    "note": "夏のオープンキャンパス等の2027年の日程は未確認。例年 夏のOCは京田辺校地が7月下旬（2026年は7/25・7/26）、今出川校地が8月上旬（2026年は8/1・8/2）、いずれも来場型で一部プログラムは要予約（大学公式の2026年OCパンフレット）。"
+   },
+   "_src": {
+    "oc": [
+     "https://www.doshisha.ac.jp/admissions_undergrad/index.html",
+     "https://www.doshisha.ac.jp/event/detail/001-pbKvu5.html",
+     "https://www.doshisha.ac.jp/files/nyugk/page/oc_summer_kyo2026.pdf",
+     "https://www.doshisha.ac.jp/files/nyugk/page/oc_summer_i2026.pdf"
+    ]
+   },
+   "sources": [
+    "https://www.doshisha.ac.jp/files/nyugk/page/oc_summer_kyo2026.pdf",
+    "https://www.doshisha.ac.jp/files/nyugk/page/oc_summer_i2026.pdf"
+   ]
+  }
+ },
+ {
+  "name": "純真学園大学",
+  "info": {
+   "methods_replace": {
+    "year": "2027年度入試",
+    "list": [
+     {
+      "kubun": "一般",
+      "name": "一般選抜 一期・二期",
+      "kyotsu": "課さない",
+      "niji": "3教科300点：国語（古文・漢文を除く）・英語必須＋看護は理科1（物理/化学/生物、基礎含む）、放射線技術科学・検査科学・医療工学は数学（数Ⅰ・A／数Ⅱ・B・Cから選択）と理科1",
+      "content": null,
+      "req": "",
+      "note": "二期は各学科若干名",
+      "url": "https://www.junshin-u.ac.jp/admission/about/"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "大学入学共通テスト利用選抜 Ⅰ期・Ⅱ期",
+      "kyotsu": "3教科（国語・英語リーディング必須、数学（数Ⅰ・A／数Ⅱ・B・C）または理科から1）300点",
+      "niji": null,
+      "content": "個別試験なし",
+      "req": "",
+      "note": "2027年度はⅠ期の掲載を確認（Ⅱ期は2026年度と同じ構成）",
+      "url": "https://www.junshin-u.ac.jp/admission/about/"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（公募）",
+      "kyotsu": "課さない",
+      "content": "小論文60点・面接40点",
+      "req": "学習成績の状況：看護・検査科学・医療工学3.3以上、放射線技術科学3.5以上。志願理由書",
+      "note": "",
+      "url": "https://www.junshin-u.ac.jp/admission/about/"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型選抜",
+      "kyotsu": "課さない",
+      "content": "エントリー（書類選考）→小論文40点・面接60点",
+      "req": "専願・現役のみ。エントリーシート・志願者調書・志願理由書・課題文",
+      "note": "",
+      "url": "https://www.junshin-u.ac.jp/admission/about/"
+     }
+    ],
+    "summary": "保健医療系4学科。一般は3教科300点（看護は国・英・理）、推薦・総合型は小論文と面接。",
+    "note": "ベネッセ マナビジョン（2027年度入試情報）で確認（2026-12-16）。大学公式の入学者選抜要項では未照合。"
+   },
+   "sources": [
+    "https://manabi.benesse.ne.jp/daigaku/school/3898/nyushi/hoshiki/ippan/",
+    "https://manabi.benesse.ne.jp/daigaku/school/3898/nyushi/hoshiki/kyotsu-test/index.html",
+    "https://manabi.benesse.ne.jp/daigaku/school/3898/nyushi/hoshiki/sougou/index.html",
+    "https://manabi.benesse.ne.jp/daigaku/school/3898/nyushi/hoshiki/gakkou-suisen/index.html"
+   ]
+  }
+ },
+ {
+  "name": "西南女学院大学",
+  "info": {
+   "methods_replace": {
+    "year": "2027年度入試",
+    "list": [
+     {
+      "kubun": "一般",
+      "name": "一般選抜 前期",
+      "kyotsu": "課さない",
+      "niji": "2教科200点：国語・英語・数学（数Ⅰ・A）・理科（化学基礎・化学／生物基礎・生物）・公共から学科により選択（観光文化は理科なし）。看護は国・英から1科目以上",
+      "content": null,
+      "req": "",
+      "note": "英語資格の得点換算あり（英検2級＝85点、準2級＝75点など）",
+      "url": "https://www.seinan-jo.ac.jp/nyushi/web/"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般選抜 後期",
+      "kyotsu": "課さない",
+      "niji": "面接（100点）のみ",
+      "content": null,
+      "req": "",
+      "note": "",
+      "url": "https://www.seinan-jo.ac.jp/nyushi/web/"
+     },
+     {
+      "kubun": "共テ利用",
+      "name": "大学入学共通テスト利用選抜（A〜D日程）",
+      "kyotsu": "看護3教科300点（英語必須、国・地歴公民から1、数・理・情報から1）、福祉・子ども家庭2教科200点、英語学科は英語（R100・L100）を含む2教科300点",
+      "niji": null,
+      "content": "個別試験なし",
+      "req": "",
+      "note": "観光文化学科の構成は未確認",
+      "url": "https://www.seinan-jo.ac.jp/nyushi/web/"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（公募Ⅰ期・Ⅱ期）",
+      "kyotsu": "課さない",
+      "content": "小論文・面接（各100点）",
+      "req": "学習成績の状況：看護3.3以上（単願）、福祉・子ども家庭3.2以上など、英語・観光文化3.0以上（英語学科は英語資格でも可）",
+      "note": "",
+      "url": "https://www.seinan-jo.ac.jp/nyushi/web/"
+     },
+     {
+      "kubun": "推薦",
+      "name": "学校推薦型選抜（特別）",
+      "kyotsu": "課さない",
+      "content": "面接（100点）",
+      "req": "関連科目の履修など（学科による）",
+      "note": "看護以外の学科",
+      "url": "https://www.seinan-jo.ac.jp/nyushi/web/"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型選抜（基礎学力／小論文・面接／エントリー／スポーツ文化活動）",
+      "kyotsu": "課さない",
+      "content": "学科・方式により1教科の学力試験、小論文・面接、面接・課題など",
+      "req": "女子のみ。エントリーシート・自己推薦文など",
+      "note": "人文学部の総合型は詳細未確認",
+      "url": "https://www.seinan-jo.ac.jp/nyushi/web/"
+     }
+    ],
+    "summary": "一般前期は2教科200点、後期は面接のみ。共テ利用はA〜Dの4日程。推薦・総合型は小論文・面接中心。",
+    "note": "ベネッセ マナビジョン（2027年度入試情報）で確認（2026-12-16）。大学公式の入試要項では未照合。"
+   },
+   "sources": [
+    "https://manabi.benesse.ne.jp/daigaku/school/3879/nyushi/hoshiki/ippan/index.html",
+    "https://manabi.benesse.ne.jp/daigaku/school/3879/nyushi/hoshiki/kyotsu-test/index.html",
+    "https://manabi.benesse.ne.jp/daigaku/school/3879/nyushi/hoshiki/sougou/index.html",
+    "https://manabi.benesse.ne.jp/daigaku/school/3879/nyushi/hoshiki/gakkou-suisen/index.html"
+   ]
+  }
+ }
+]
