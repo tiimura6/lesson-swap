@@ -66182,7 +66182,8 @@
 "https://www.univ.gakushuin.ac.jp/admissions/docs/kobo_icr_guide.pdf",
 "https://www.univ.gakushuin.ac.jp/admissions/docs/R9_public-recommendation_20260518.pdf",
 "https://search.keinet.ne.jp/recommend/exam_rec_sp/2204",
-"https://www.univ.gakushuin.ac.jp/admissions/examdata_1.pdf"
+"https://www.univ.gakushuin.ac.jp/admissions/examdata_1.pdf",
+"https://www.univ.gakushuin.ac.jp/admissions/docs/kobo_eco_guide.pdf"
 ],
 "kyotsu": {
 "kamoku": "3教科3科目（多くの学科）〜5教科6科目（経済学部6科目型など）",
@@ -66257,11 +66258,20 @@
 },
 {
 "kubun": "推薦",
-"name": "学校推薦型選抜（公募制）：経済学部・国際社会科学部",
-"content": "1次：書類・外部英語資格／2次：面接・小論文（経済学部）、面接・教科試験（国際社会科学部）",
-"req": "評定：経済学科3.8以上かつ数I・II・A平均4.0以上、経営学科4.0以上かつ数I・II・A平均3.8以上（いずれも専願）、国際社会科学科4.2以上。外部英語資格（英検2級以上かつCSE1980以上、TOEFL iBT42以上〈2026/1/21以降の受験は2.5以上〉など）",
+"name": "学校推薦型選抜（公募制）：経済学部",
+"content": "1次：書類（調査書・推薦書・外部英語資格・志望理由書300〜400字・活動報告書600〜800字）／最終：筆記試験・小論文（90分）・面接",
+"req": "第一志望（合格したら入学）、学校長の推薦。経済学科：学習成績の状況3.8以上かつ数I・II・A平均4.0以上、経営学科：4.0以上かつ数I・II・A平均3.8以上。外部英語資格（英検2級以上かつCSE1980以上、GTEC1050以上、TOEFL iBT42以上〈2026/1/21以降の受験は2.5以上〉、IELTS4.5以上、TEAP210以上など。2024年11月以降の取得）",
 "kyotsu": "課さない",
-"note": "各学科 若干名（河合塾Kei-Net、大学公式で未確認）。2027年度は12/5に2次・12/11発表"
+"note": "経済学科・経営学科 各若干名。2027年度はWeb登録10/19〜11/4・出願11/1〜11/5・1次発表11/20・最終12/5・発表12/11・手続1/7で終了。検定料 1次15,000円・最終20,000円",
+"url": "https://www.univ.gakushuin.ac.jp/admissions/docs/kobo_eco_guide.pdf"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（公募制）：国際社会科学部",
+"content": "1次：書類・外部英語資格／2次：面接・教科試験",
+"req": "評定4.2以上（国際社会科学科）、外部英語資格",
+"kyotsu": "課さない",
+"note": "若干名（河合塾Kei-Net、大学公式で未確認）"
 },
 {
 "kubun": "推薦",
@@ -66569,7 +66579,7 @@
 "careers": "2026-11-14",
 "research": "2026-11-15",
 "scholar": "2026-12-10",
-"methods": "2026-12-15",
+"methods": "2026-12-16",
 "oc": "2026-12-08",
 "subjects": "2026-12-10"
 },
@@ -67389,15 +67399,6 @@
 ],
 "d": "2026-11-25"
 },
-"methods": {
-"u": [
-"https://www.univ.gakushuin.ac.jp/admissions/docs/kobo_lit_guide.pdf",
-"https://www.univ.gakushuin.ac.jp/admissions/docs/kobo_icr_guide.pdf",
-"https://www.univ.gakushuin.ac.jp/admissions/docs/R9_public-recommendation_20260518.pdf",
-"https://www.univ.gakushuin.ac.jp/admissions/docs/general_guide.pdf"
-],
-"d": "2026-12-15"
-},
 "oc": {
 "u": [
 "https://www.univ.gakushuin.ac.jp/events/cat/"
@@ -68030,7 +68031,9 @@
 "https://www.meiji.ac.jp/exam/reference/6t5h7p00000burkr-att/tp6_youkou_27.pdf",
 "https://www.meiji.ac.jp/exam/reference/6t5h7p00000burkr-att/tp9_youkou_27.pdf",
 "https://www.meiji.ac.jp/exam/reference/6t5h7p00000burkr-att/tp26_youkou_27.pdf",
-"https://www.meiji.ac.jp/exam/reference/6t5h7p00000burkr-att/01_to5_youkou_27.pdf"
+"https://www.meiji.ac.jp/exam/reference/6t5h7p00000burkr-att/01_to5_youkou_27.pdf",
+"https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2024nyushidata.pdf",
+"https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2025nyushidata.pdf"
 ],
 "kyotsu": {
 "kamoku": "1教科1科目（国際日本学部併用）〜6教科7科目（政経7科目型）",
@@ -68712,7 +68715,7 @@
 "money": "2026-12-10",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-12-10",
+"ratios": "2026-12-16",
 "qtrend": "2026-11-07",
 "_via": "2026-11-07",
 "licenses": "2026-11-14",
@@ -69477,6 +69480,7 @@
 "kubun": "一般",
 "unit": "大学計（一般方式＋共通テスト利用方式）",
 "y": {
+"2024": 3.9,
 "2025": 3.9,
 "2026": 4.1
 },
@@ -69486,6 +69490,7 @@
 "kubun": "一般",
 "unit": "一般方式計（学部別＋全学部統一）",
 "y": {
+"2024": 4.4,
 "2025": 4.4,
 "2026": 4.7
 },
@@ -69495,6 +69500,8 @@
 "kubun": "一般",
 "unit": "学部別入試 計",
 "y": {
+"2024": 4.2,
+"2025": 4.3,
 "2026": 4.6
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69503,6 +69510,8 @@
 "kubun": "一般",
 "unit": "全学部統一入試 計",
 "y": {
+"2024": 5.2,
+"2025": 4.9,
 "2026": 4.8
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69511,6 +69520,7 @@
 "kubun": "共テ利用",
 "unit": "共通テスト利用方式計",
 "y": {
+"2024": 3.0,
 "2025": 3.1,
 "2026": 3.1
 },
@@ -69520,6 +69530,8 @@
 "kubun": "一般",
 "unit": "法学部 法律学科 学部別入試",
 "y": {
+"2024": 4.3,
+"2025": 4.6,
 "2026": 5.4
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69528,6 +69540,8 @@
 "kubun": "一般",
 "unit": "商学部 学部別入試",
 "y": {
+"2024": 5.5,
+"2025": 5.8,
 "2026": 6.1
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69536,6 +69550,8 @@
 "kubun": "一般",
 "unit": "政治経済学部 学部別入試",
 "y": {
+"2024": 3.0,
+"2025": 3.4,
 "2026": 3.8
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69544,6 +69560,8 @@
 "kubun": "一般",
 "unit": "文学部 学部別入試",
 "y": {
+"2024": 5.2,
+"2025": 4.6,
 "2026": 5.0
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69552,6 +69570,8 @@
 "kubun": "一般",
 "unit": "理工学部 学部別入試",
 "y": {
+"2024": 3.4,
+"2025": 3.2,
 "2026": 3.4
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69560,6 +69580,8 @@
 "kubun": "一般",
 "unit": "農学部 学部別入試",
 "y": {
+"2024": 4.4,
+"2025": 4.3,
 "2026": 5.2
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69568,6 +69590,8 @@
 "kubun": "一般",
 "unit": "経営学部 学部別入試",
 "y": {
+"2024": 4.7,
+"2025": 4.9,
 "2026": 4.1
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69576,6 +69600,8 @@
 "kubun": "一般",
 "unit": "情報コミュニケーション学部 学部別入試",
 "y": {
+"2024": 5.0,
+"2025": 4.3,
 "2026": 5.1
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69584,6 +69610,8 @@
 "kubun": "一般",
 "unit": "国際日本学部 学部別入試",
 "y": {
+"2024": 2.9,
+"2025": 4.3,
 "2026": 5.9
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69592,6 +69620,8 @@
 "kubun": "一般",
 "unit": "総合数理学部 学部別入試",
 "y": {
+"2024": 5.8,
+"2025": 7.9,
 "2026": 5.8
 },
 "url": "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
@@ -69605,7 +69635,7 @@
 }
 }
 ],
-"note": "2026年は大学公式「2026年度入試データ」の受験者÷合格者（学部別入試は政経・理工・経営・情コミ・総合数理が追加合格、農が補欠合格を含む）。2025年は河合塾Kei-Net掲載値。二次資料との差：共通テスト利用方式計の2026（Kei-Net 3.3→公式 3.1）。国際日本学部 学部別2科目は Kei-Net 値（公式は学部計のみ）"
+"note": "2024〜2026年は大学公式「入試データ」（2024年度・2025年度・2026年度）の受験者÷合格者（学部別入試の学部行は各学部の計。2024年は法・政経・文・理工・情コミ・総合数理が追加合格、農が補欠合格を含む。2025・2026年は政経・理工・総合数理が追加合格、農が補欠合格を含む）。大学計・一般方式計は公式の各合計から算出。国際日本学部 学部別2科目は Kei-Net 値（公式は学部計のみ）。二次資料との差：共通テスト利用方式計の2026（Kei-Net 3.3→公式 3.1）"
 },
 "qtrend": {
 "years": "2026年度",
@@ -69813,9 +69843,11 @@
 },
 "ratios": {
 "u": [
+"https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2024nyushidata.pdf",
+"https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2025nyushidata.pdf",
 "https://www.meiji.ac.jp/exam/information/data/6t5h7p000001himy-att/2026nyushidata.pdf"
 ],
-"d": "2026-12-10"
+"d": "2026-12-16"
 }
 },
 "oc": {
@@ -70541,7 +70573,8 @@
 "https://www.aoyama.ac.jp/wp-content/uploads/2026/02/af_syougakukin_orientation2026.pdf",
 "https://www.aoyama.ac.jp/wp-content/uploads/2026/07/ad_2027_literature_english_20260709_Ka2F7.pdf",
 "https://www.aoyama.ac.jp/life/expenses/scholarship/",
-"https://www.aoyama.ac.jp/wp-content/uploads/2026/11/ad_2027_ippan_kyotsutest_20261111_nD71t.pdf"
+"https://www.aoyama.ac.jp/wp-content/uploads/2026/11/ad_2027_ippan_kyotsutest_20261111_nD71t.pdf",
+"https://www.aoyama.ac.jp/wp-content/uploads/2026/07/ad_2027_sports_20260709_8rUa2.pdf"
 ],
 "kyotsu": {
 "kamoku": "1教科1科目（個別学部B方式）〜5教科6科目（史学科6科目型）",
@@ -70565,7 +70598,8 @@
 "kyotsu": "課さない",
 "niji": "英150＋国100〜150＋数学・地歴等から選択100",
 "haiten": "個別試験のみ（350〜400点）",
-"note": "同一日に全学部・学科・学環で実施。学部・学科指定の3種類の独自問題のみ（全教科マークシート）。文・教育人間科学など文系学科の例"
+"note": "同一日に全学部・学科・学環で実施。学部・学科指定の3種類の独自問題のみ（全教科マークシート）。文・教育人間科学など文系学科の例",
+"url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/11/ad_2027_ippan_kyotsutest_20261111_nD71t.pdf"
 },
 {
 "kubun": "一般",
@@ -70577,7 +70611,8 @@
 2,
 1
 ],
-"note": "独自問題（記述式を含む）と共テの組み合わせ：文・教育人間科学・法・経営・国際政治経済・総合文化政策・社会情報・地球社会共生・コミュニティ人間科学・統計データサイエンス学環（2027年4月開設予定）。総合文化政策は共テ＋英語資格・検定試験も使う型あり（公式の形態Ⅱ）"
+"note": "独自問題（記述式を含む）と共テの組み合わせ：文・教育人間科学・法・経営・国際政治経済・総合文化政策・社会情報・地球社会共生・コミュニティ人間科学・統計データサイエンス学環（2027年4月開設予定）。総合文化政策は共テ＋英語資格・検定試験も使う型あり（公式の形態Ⅱ）",
+"url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/11/ad_2027_ippan_kyotsutest_20261111_nD71t.pdf"
 },
 {
 "kubun": "一般",
@@ -70585,7 +70620,8 @@
 "kyotsu": "課さない",
 "niji": "例 英米文B：英150＋総合問題100、C：英200＋国100、D：小論文100",
 "haiten": "個別試験のみ",
-"note": "独自問題のみ：文学部英米文学科・経済学部・理工学部・社会情報学部（公式の形態Ⅳ）。このほか英米文学科・国際政治経済学部に独自問題＋英語資格・検定試験の型（形態Ⅲ）"
+"note": "独自問題のみ：文学部英米文学科・経済学部・理工学部・社会情報学部（公式の形態Ⅳ）。このほか英米文学科・国際政治経済学部に独自問題＋英語資格・検定試験の型（形態Ⅲ）",
+"url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/11/ad_2027_ippan_kyotsutest_20261111_nD71t.pdf"
 },
 {
 "kubun": "共テ利用",
@@ -70593,7 +70629,8 @@
 "kyotsu": "3〜5教科（学科・型による）",
 "niji": "なし",
 "haiten": "共テのみ（例 英米文 3科目型400点）",
-"note": ""
+"note": "",
+"url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/11/ad_2027_ippan_kyotsutest_20261111_nD71t.pdf"
 },
 {
 "kubun": "総合型",
@@ -70601,7 +70638,8 @@
 "content": "書類→面接・小論文（比較芸術は教科試験）",
 "req": "多くは現役・専願・評定3.8以上、英米文は英検準1級以上等の英語資格（例：文学部史学科は第一志望、評定4.0以上、または3.8以上かつ世界史探究か日本史探究の評定4.5以上）",
 "kyotsu": "課さない",
-"note": "文・地球社会共生・コミュニティ人間科学など"
+"note": "文・地球社会共生・コミュニティ人間科学など",
+"url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/exam_digest.html"
 },
 {
 "kubun": "総合型",
@@ -70609,7 +70647,8 @@
 "content": "書類→面接・小論文",
 "req": "現役・専願、評定3.5以上（相模原キャンパスアスリートは3.0）、競技歴",
 "kyotsu": "課さない",
-"note": "多くの学部で実施"
+"note": "多くの学部で実施",
+"url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/07/ad_2027_sports_20260709_8rUa2.pdf"
 },
 {
 "kubun": "総合型",
@@ -70617,7 +70656,8 @@
 "content": "書類→面接・教科試験",
 "req": "現役・専願、女子、数学・理科の評定基準、英語資格等",
 "kyotsu": "課さない",
-"note": "理工学部4学科"
+"note": "理工学部4学科",
+"url": "https://www.aoyama.ac.jp/admission/undergraduate/examination/exam_digest.html"
 }
 ],
 "summary": "一般は共テ不要の全学部日程と、共テ併用が多い個別学部日程が軸。共テ利用もある。総合型は現役・専願で評定3.5〜3.8以上が目安。",
@@ -70732,7 +70772,7 @@
 "careers": "2026-11-14",
 "scholar": "2026-12-11",
 "research": "2026-11-20",
-"methods": "2026-11-26",
+"methods": "2026-12-16",
 "oc": "2026-11-26",
 "subjects": "2026-12-11"
 },
@@ -71731,12 +71771,6 @@
 ],
 "d": "2026-11-26"
 },
-"methods": {
-"u": [
-"https://www.aoyama.ac.jp/admission/undergraduate/examination/exam_digest.html"
-],
-"d": "2026-11-26"
-},
 "money": {
 "u": [
 "https://www.aoyama.ac.jp/wp-content/uploads/2026/02/ad_2026agutetsuzuki_ippan_20260218_Eu5s1.pdf"
@@ -71754,6 +71788,14 @@
 "https://www.aoyama.ac.jp/wp-content/uploads/2026/11/ad_2027_ippan_kyotsutest_20261111_nD71t.pdf"
 ],
 "d": "2026-12-11"
+},
+"methods": {
+"u": [
+"https://www.aoyama.ac.jp/admission/undergraduate/examination/exam_digest.html",
+"https://www.aoyama.ac.jp/wp-content/uploads/2026/11/ad_2027_ippan_kyotsutest_20261111_nD71t.pdf",
+"https://www.aoyama.ac.jp/wp-content/uploads/2026/07/ad_2027_sports_20260709_8rUa2.pdf"
+],
+"d": "2026-12-16"
 }
 },
 "subjects": {
@@ -72218,7 +72260,10 @@
 "https://www.rikkyo.ac.jp/campuslife/support/scholarship/scholarship.html",
 "https://www.rikkyo.ac.jp/admissions/faq/admissions2.html",
 "https://www.rikkyo.ac.jp/campuslife/support/scholarship/aid_before.html",
-"https://portal.rikkyo.ac.jp/sites/default/files/pages/student_affairs/scholarships/annai/2026_annai.pdf"
+"https://portal.rikkyo.ac.jp/sites/default/files/pages/student_affairs/scholarships/annai/2026_annai.pdf",
+"https://search.keinet.ne.jp/2290/outline/opencampus",
+"https://www.rikkyo.ac.jp/admissions/visit/opencampus/qo9edr0000006240-att/mknpps000004y8a4.pdf",
+"https://www.rikkyo.ac.jp/admissions/visit/opencampus/qo9edr0000006240-att/mknpps000004y8a7.pdf"
 ],
 "kyotsu": {
 "kamoku": "3教科3科目（3科目型）〜4教科6科目（6科目型）",
@@ -72791,7 +72836,7 @@
 "research": "2026-11-15",
 "scholar": "2026-12-11",
 "methods": "2026-12-11",
-"oc": "2026-11-26",
+"oc": "2026-12-16",
 "subjects": "2026-11-28"
 },
 "fdiff": {
@@ -73590,13 +73635,6 @@
 ],
 "d": "2026-12-11"
 },
-"oc": {
-"u": [
-"https://www.rikkyo.ac.jp/admissions/visit/opencampus/",
-"https://www.rikkyo.ac.jp/admissions/visit/consultation/index.html"
-],
-"d": "2026-11-26"
-},
 "subjects": {
 "u": [
 "https://www.rikkyo.ac.jp/admissions/undergraduate/qo9edr000000jgxc-att/mknpps000003szkc.pdf"
@@ -73628,6 +73666,13 @@
 "https://portal.rikkyo.ac.jp/sites/default/files/pages/student_affairs/scholarships/annai/2026_annai.pdf"
 ],
 "d": "2026-12-11"
+},
+"oc": {
+"u": [
+"https://www.rikkyo.ac.jp/admissions/visit/opencampus/qo9edr0000006240-att/mknpps000004y8a4.pdf",
+"https://www.rikkyo.ac.jp/admissions/visit/opencampus/qo9edr0000006240-att/mknpps000004y8a7.pdf"
+],
+"d": "2026-12-16"
 }
 },
 "oc": {
@@ -73641,7 +73686,7 @@
 }
 ],
 "url": "https://www.rikkyo.ac.jp/admissions/visit/opencampus/",
-"note": "2026年度の夏のオープンキャンパス（8/3・4・5 池袋、8/7・8 新座、来場型＋ライブ配信）は終了。例年夏（8月上旬）に実施。池袋の主要プログラムとライブ配信はマイページから先着順の事前予約制、新座は予約不要だった。2026年度の進学相談会・大学説明会（全国各地）も11/23までで終了。2027年度の日程は未発表"
+"note": "2026年度の夏のオープンキャンパス（8/3・4・5 池袋、8/7・8 新座、来場型＋ライブ配信）は終了。例年夏（8月上旬）に実施。池袋の主要プログラムとライブ配信はマイページから先着順の事前予約制、新座は予約不要だった。2026年度の進学相談会・大学説明会（全国各地）も11/23までで終了。2027年度の日程は未発表。2026年は3/14（土）にも池袋キャンパスで学部別の説明（社会・観光・法・理・環境／文・現代心理・異文化コミュニケーション・GLAP／経済・経営・コミュニティ福祉・スポーツウエルネス）を実施（河合塾Kei-Net「2026年実施分」）。2026-12-16 再確認：2027年の日程は公式PDF・Kei-Netとも未掲載"
 },
 "subjects": {
 "year": "2027年度入試",
@@ -153217,7 +153262,9 @@
 "https://nyushi.adb.fukushima-u.ac.jp/recruitment/Files/2026/07/b2d9c9c21f64215510303197cb7e12d0_1.pdf",
 "https://nyushi.adb.fukushima-u.ac.jp/recruitment/Files/2026/09/b1015833f8adf4ac88d2486d9358d02f.pdf",
 "https://manabi.benesse.ne.jp/daigaku/school/1090/nyushi/hoshiki/ippan/",
-"https://nyushi.adb.fukushima-u.ac.jp/recruitment/Files/2026/07/01_R9_sougou_yoko.pdf"
+"https://nyushi.adb.fukushima-u.ac.jp/recruitment/Files/2026/07/01_R9_sougou_yoko.pdf",
+"https://nyushi.adb.fukushima-u.ac.jp/schedule/Files/2026/06/full.pdf",
+"https://telemail.jp/shingaku/university/10003366/examination/general"
 ],
 "departments": [
 {
@@ -153469,7 +153516,7 @@
 "partners": "2026-11-06",
 "fdiff": "2026-11-06",
 "money": "2026-11-08",
-"schedule": "2026-12-12",
+"schedule": "2026-12-16",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
 "ratios": "2026-11-06",
@@ -153731,7 +153778,7 @@
 "url": "https://nyushi.adb.fukushima-u.ac.jp/schedule/Files/2026/09/03_ippan.pdf"
 }
 ],
-"note": "2026-11-18 大学公式の一般選抜日程（R8.9.1現在）で前期・後期を確認。 2026-12-12 大学公式の令和9年度 学校推薦型選抜・総合型選抜 学生募集要項で推薦・総合型の日程を確認し、推薦Ⅰの出願期間（〜11/5→11/1〜11/6）・推薦Ⅱの出願期間（〜12/14→12/10〜12/15）を公式の値に修正、総合型を追加。一般選抜の募集要項は別冊（11月中旬公表）"
+"note": "2026-11-18 大学公式の一般選抜日程（R8.9.1現在）で前期・後期を確認。 2026-12-12 大学公式の令和9年度 学校推薦型選抜・総合型選抜 学生募集要項で推薦・総合型の日程を確認し、推薦Ⅰの出願期間（〜11/5→11/1〜11/6）・推薦Ⅱの出願期間（〜12/14→12/10〜12/15）を公式の値に修正、総合型を追加。一般選抜の募集要項は別冊（11月中旬公表） 2026-12-16 再確認：一般前期（試験2/25・発表3/6・手続3/7〜3/15）・後期（試験3/12・発表3/20・手続〜3/27）を大学公式の令和9年度入学試験一覧（R8.6.1現在）とテレメール（2027年度一般選抜情報）で確認し変更なし。テレメールは出願を1/23〜2/3と掲載（公式は1/25〜2/3のまま）"
 },
 "eng": {
 "year": "2027年度入試",
@@ -153911,20 +153958,19 @@
 ],
 "d": "2026-12-03"
 },
-"schedule": {
-"u": [
-"https://nyushi.adb.fukushima-u.ac.jp/recruitment/Files/2026/07/b2d9c9c21f64215510303197cb7e12d0_1.pdf",
-"https://nyushi.adb.fukushima-u.ac.jp/recruitment/Files/2026/07/01_R9_sougou_yoko.pdf",
-"https://nyushi.adb.fukushima-u.ac.jp/schedule/Files/2026/09/03_ippan.pdf"
-],
-"d": "2026-12-12"
-},
 "methods": {
 "u": [
 "https://nyushi.adb.fukushima-u.ac.jp/recruitment/Files/2026/07/b2d9c9c21f64215510303197cb7e12d0_1.pdf",
 "https://nyushi.adb.fukushima-u.ac.jp/recruitment/Files/2026/07/01_R9_sougou_yoko.pdf"
 ],
 "d": "2026-12-12"
+},
+"schedule": {
+"u": [
+"https://nyushi.adb.fukushima-u.ac.jp/schedule/Files/2026/06/full.pdf",
+"https://telemail.jp/shingaku/university/10003366/examination/general"
+],
+"d": "2026-12-16"
 }
 },
 "subjects": {
@@ -155625,7 +155671,8 @@
 "https://www.juen.ac.jp/050about/030internat/030agree.html",
 "https://www.juen.ac.jp/050about/030internat/070stabroad/",
 "https://www.juen.ac.jp/090campus/050fee/030scholar.html",
-"https://www.juen.ac.jp/090campus/050fee/020free.html"
+"https://www.juen.ac.jp/090campus/050fee/020free.html",
+"https://telemail.jp/shingaku/university/10003396/examination/general"
 ],
 "departments": [
 {
@@ -155661,7 +155708,7 @@
 "_checked": {
 "fdiff": "2026-11-06",
 "money": "2026-11-09",
-"schedule": "2026-12-12",
+"schedule": "2026-12-16",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
 "ratios": "2026-11-06",
@@ -155708,8 +155755,9 @@
 "apply": "1/25〜2/3",
 "exam": "2/25",
 "result": "3/8",
-"note": "ネット出願登録・検定料支払は2/3 15時まで、書類は2/3 17時必着。手続締切は選抜要項に記載なし（大学公式 令和9年度入学者選抜要項）",
-"url": "https://www.juen.ac.jp/020ad_news/2026/files/R09g-senbatuyoko.pdf"
+"note": "ネット出願登録・検定料支払は2/3 15時まで、書類は2/3 17時必着。手続締切3/15はテレメール（2027年度一般選抜情報、大学の出願サイト）（大学公式 令和9年度入学者選抜要項）",
+"url": "https://www.juen.ac.jp/020ad_news/2026/files/R09g-senbatuyoko.pdf",
+"proc": "3/15"
 },
 {
 "kubun": "一般",
@@ -155717,8 +155765,9 @@
 "apply": "1/25〜2/3",
 "exam": "3/12",
 "result": "3/23",
-"note": "出願期間は前期とまとめて記載。個別面接（大学公式 令和9年度入学者選抜要項）",
-"url": "https://www.juen.ac.jp/020ad_news/2026/files/R09g-senbatuyoko.pdf"
+"note": "出願期間は前期とまとめて記載。個別面接（大学公式 令和9年度入学者選抜要項）。手続締切3/27はテレメール（2027年度一般選抜情報）",
+"url": "https://www.juen.ac.jp/020ad_news/2026/files/R09g-senbatuyoko.pdf",
+"proc": "3/27"
 },
 {
 "kubun": "推薦",
@@ -155748,7 +155797,7 @@
 "url": "https://www.juen.ac.jp/020ad_news/2026/files/R09g-senbatuyoko.pdf"
 }
 ],
-"note": "2026-12-13 再確認：大学公式 令和9年度入学者選抜要項で全日程が既存と一致（後期の出願期間は前期と同じ 1/25〜2/3 とまとめて記載）。検定料・手続期間は選抜要項に記載なし"
+"note": "2026-12-13 再確認：大学公式 令和9年度入学者選抜要項で全日程が既存と一致（後期の出願期間は前期と同じ 1/25〜2/3 とまとめて記載）。検定料・手続期間は選抜要項に記載なし 2026-12-16 再確認：一般前期・後期の出願・試験・発表日はテレメール（2026/11/6時点）と一致、手続締切（前期3/15・後期3/27）を追加"
 },
 "eng": {
 "year": "2027年度入試",
@@ -155922,17 +155971,18 @@
 ],
 "d": "2026-12-03"
 },
-"schedule": {
-"u": [
-"https://www.juen.ac.jp/020ad_news/2026/files/R09g-senbatuyoko.pdf"
-],
-"d": "2026-12-12"
-},
 "methods": {
 "u": [
 "https://www.juen.ac.jp/020ad_news/2026/files/R09g-senbatuyoko.pdf"
 ],
 "d": "2026-12-12"
+},
+"schedule": {
+"u": [
+"https://www.juen.ac.jp/020ad_news/2026/files/R09g-senbatuyoko.pdf",
+"https://telemail.jp/shingaku/university/10003396/examination/general"
+],
+"d": "2026-12-16"
 }
 },
 "subjects": {

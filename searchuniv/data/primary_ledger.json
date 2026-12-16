@@ -30,8 +30,12 @@
     "economicsupport_menu": "https://www.ibaraki.ac.jp/student/economicsupport/"
    },
    "note": "2026-11-25：志願状況ページは2027年度の推薦・総合型のみ。令和8年度一般選抜の結果は past ページ。学費ページ（/m/generalinfo/information/2026/10/09015055.html）は取得エラー。奨学金は /m/lifesupport/economicsupport/ 配下 / 2026-11-25：R9senbatuyoko.pdf は WebFetch の許可待ちで取得できず（推薦・総合型・一般の各募集要項で代替）。scholar は今回未確認（/welcome/campus_aid/ は取得エラー）。修学支援金・BYOD用端末購入支援金は大学公式で未確認のまま。 / 2026-11-25（2回目）：ippan_2027.pdf・R9senbatuyoko.pdf とも WebFetch の許可待ちで読めず（subjects 未照合）。奨学金の公式4ページ（経済的支援・奨学金制度・本学独自奨学金・その他の経済支援）に修学支援金・BYOD用端末購入支援金の記載なし（BYOD は https://www.ipc.ibaraki.ac.jp/service/byod.php が未確認）。 2026-11-25：ippan_2027.pdf の配点表（p.39〜54）は文字取り出しで列が崩れ数値を対応づけられず、subjects は未確認。scholar は修学支援金・BYOD用端末購入支援金の2行に公式 url が無く m のまま（BYOD の手がかり https://www.ipc.ibaraki.ac.jp/service/byod.php）。 / 2026-11-25（3回目）：定期実行で WebFetch の許可確認が無応答となり ippan_2027.pdf・byod.php・経済支援の一覧を読めず（データ欠落ではないため fails は据え置き）。/welcome/campus_aid/ はサイト側エラー。次回は campus_aid を先に試す。",
-   "fails": 2,
-   "note_scholar": "2026-11-25 公式の経済的支援・奨学金・修学支援新制度・その他の経済支援のページに「修学支援金（3万円）」「BYOD用端末購入支援金（10万円）」の記載なし（パスナビのみ）"
+   "fails": 3,
+   "note_scholar": "2026-11-25 公式の経済的支援・奨学金・修学支援新制度・その他の経済支援のページに「修学支援金（3万円）」「BYOD用端末購入支援金（10万円）」の記載なし（パスナビのみ）",
+   "wait": {
+    "subjects": "2026-12-16 大学公式（ibaraki.ac.jp）は無人実行で取得許可が得られず開けず。テレメール（2027年度一般選抜情報）は日程のみで科目・配点なし（日程は公式と一致、出願開始はテレメール1/22・公式1/25）",
+    "scholar": "2026-12-16 修学支援金・BYOD用端末購入支援金の公式ページは無人実行で開けず"
+   }
   },
   {
    "name": "茨城県立医療大学",
@@ -1669,9 +1673,9 @@
     "yoko": "",
     "result": ""
    },
-   "fails": 1,
+   "fails": 2,
    "wait": {
-    "all": "2026-12-16 公式（mc-jma.go.jp）は無人実行で取得許可が得られず開けず。採用試験の情報は人事院（jinji.go.jp）・気象庁（jma.go.jp）が公表しており、hp のドメインと異なるため公式判定にならない"
+    "all": "2026-12-16 公式（mc-jma.go.jp）は無人実行で取得許可が得られず開けず。採用試験の情報は人事院（jinji.go.jp）・気象庁（jma.go.jp）が公表しており、hp のドメインと異なるため公式判定にならない ／2026-12-16 再試行：公式サイトは検索結果に出ず開けず。気象庁（jma.go.jp）の採用案内・人事院の試験案内のみ確認できる"
    }
   }
  ]
