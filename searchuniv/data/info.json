@@ -157574,7 +157574,9 @@
 "https://search.keinet.ne.jp/1190/outline/scholarship",
 "https://www.u-toyama.ac.jp/wp/wp-content/uploads/9c36aabf0599a8bd5843c583c97cf917.pdf",
 "https://manabi.benesse.ne.jp/daigaku/school/1210/nyushi/hoshiki/ippan/",
-"https://passnavi.obunsha.co.jp/univ/0380/schedule/?facultyID=050"
+"https://passnavi.obunsha.co.jp/univ/0380/schedule/?facultyID=050",
+"https://passnavi.obunsha.co.jp/univ/0380/bairitsu/?facultyID=050",
+"https://passnavi.obunsha.co.jp/univ/0380/bairitsu/?facultyID=025"
 ],
 "departments": [
 {
@@ -157974,7 +157976,7 @@
 "schedule": "2026-12-15",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-16",
 "founded": "2026-11-20",
 "oc": "2026-11-30",
 "partners": "2026-11-30",
@@ -158203,7 +158205,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記"
+"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記。2026-12-16 旺文社パスナビで再確認：共同教員養成 前期 2026 2.5・2025 1.4 で一致、医学科 前期 2026 2.2 は一致（2025はパスナビ医学科前期7.9、Kei-Net「医 前期」4.0で単位の取り方が異なる可能性。大学公式の入試結果は未確認）"
 },
 "founded": "1949年5月 新制大学として発足（富山高等学校・富山師範学校・富山青年師範学校・富山薬学専門学校・高岡工業専門学校を包括）／2005年10月 富山医科薬科大学・高岡短期大学と再編・統合",
 "oc": {
@@ -159101,7 +159103,8 @@
 "https://search.keinet.ne.jp/1215/outline/scholarship",
 "https://www.yamanashi.ac.jp/37710",
 "https://manabi.benesse.ne.jp/daigaku/school/1235/opencampus/",
-"https://www.yamanashi.ac.jp/wp-content/uploads/2026/07/R09_senbatsu.pdf"
+"https://www.yamanashi.ac.jp/wp-content/uploads/2026/07/R09_senbatsu.pdf",
+"https://search.keinet.ne.jp/1215/general/exam_result"
 ],
 "departments": [
 {
@@ -159405,7 +159408,7 @@
 "schedule": "2026-12-16",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-16",
 "founded": "2026-11-20",
 "partners": "2026-11-30",
 "scholar": "2026-11-30",
@@ -159601,30 +159604,6 @@
 },
 {
 "kubun": "一般",
-"unit": "工 クリーンエネルギー化学 前期",
-"y": {
-"2025": 1.7,
-"2026": 1.7
-}
-},
-{
-"kubun": "一般",
-"unit": "工 応用化学 前期",
-"y": {
-"2025": 2.2,
-"2026": 1.7
-}
-},
-{
-"kubun": "一般",
-"unit": "工 土木環境工学 前期",
-"y": {
-"2025": 1.5,
-"2026": 2.1
-}
-},
-{
-"kubun": "一般",
 "unit": "工 コンピュータ理工学 前期",
 "y": {
 "2025": 1.9,
@@ -159641,18 +159620,18 @@
 },
 {
 "kubun": "一般",
-"unit": "工 メカトロニクス 前期",
-"y": {
-"2025": 0.9,
-"2026": 1.5
-}
-},
-{
-"kubun": "一般",
 "unit": "工 電気電子工学 前期",
 "y": {
 "2025": 1.6,
 "2026": 1.8
+}
+},
+{
+"kubun": "一般",
+"unit": "工 応用化学 前期",
+"y": {
+"2025": 2.2,
+"2026": 1.7
 }
 },
 {
@@ -159662,9 +159641,49 @@
 "2025": 1.4,
 "2026": 2.8
 }
+},
+{
+"kubun": "一般",
+"unit": "医 看護 前期",
+"y": {
+"2025": 1.4,
+"2026": 1.5
+}
+},
+{
+"kubun": "一般",
+"unit": "教育 科学教育 前期",
+"y": {
+"2025": 3.2,
+"2026": 2.5
+}
+},
+{
+"kubun": "一般",
+"unit": "生命環境 地域食物科学 前期",
+"y": {
+"2025": 1.6,
+"2026": 3.4
+}
+},
+{
+"kubun": "一般",
+"unit": "生命環境 地域社会システム 前期",
+"y": {
+"2025": 1.8,
+"2026": 2.6
+}
+},
+{
+"kubun": "一般",
+"unit": "生命環境 生命工 前期",
+"y": {
+"2025": 1.4,
+"2026": 1.5
+}
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記。他学部の行は未取得"
+"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試、2026-12-16再確認で既存値と一致）。unitは出典の学科表記。教育・生命環境・看護の行を追加（工学部のクリーンエネルギー化学1.7/1.7・土木環境工学1.5→2.1・メカトロニクス0.9→1.5は今回の表示から外した）。大学公式の入試結果は未確認"
 },
 "founded": "1949年5月 開学（山梨師範学校・山梨青年師範学校・山梨工業専門学校が母体）／2002年10月 山梨医科大学と統合",
 "partners": {
