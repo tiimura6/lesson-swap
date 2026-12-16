@@ -27720,6 +27720,14 @@
 "need": [
 "methods_gap"
 ]
+},
+{
+"name": "西南学院大学",
+"need": [
+"ratios"
+],
+"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
+"done_at": "2026-12-16"
 }
 ],
 "failed": [],
@@ -30903,13 +30911,6 @@
 "need": [
 "extra"
 ]
-},
-{
-"name": "西南学院大学",
-"need": [
-"ratios"
-],
-"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
 },
 {
 "name": "成蹊大学",

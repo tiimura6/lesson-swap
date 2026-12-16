@@ -89661,7 +89661,9 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3878/opencampus/",
 "https://search.keinet.ne.jp/2705/recommend/exam_ao",
 "https://search.keinet.ne.jp/2705/recommend/exam_rec",
-"https://search.keinet.ne.jp/2705/general/exam_subject"
+"https://search.keinet.ne.jp/2705/general/exam_subject",
+"https://search.keinet.ne.jp/2705/general/exam_result",
+"https://manabi.benesse.ne.jp/daigaku/school/3878/nyushi/bairitsu/"
 ],
 "licenses": [
 "教員免許（幼・小・中・高 英語・社会・宗教・商業ほか）",
@@ -89880,7 +89882,7 @@
 "schedule": "2026-11-29",
 "money": "2026-11-07",
 "departments": "2026-11-06",
-"ratios": "2026-11-29",
+"ratios": "2026-12-16",
 "_via": "2026-11-07",
 "research": "2026-11-15",
 "eng": "2026-11-15",
@@ -90062,6 +90064,7 @@
 "kubun": "一般",
 "unit": "神学部 A・F日程",
 "y": {
+"2024": 2.9,
 "2025": 3.7,
 "2026": 2.8
 }
@@ -90070,6 +90073,7 @@
 "kubun": "一般",
 "unit": "外国語学部 A・F日程",
 "y": {
+"2024": 2.9,
 "2025": 4.3,
 "2026": 4.0
 }
@@ -90078,6 +90082,7 @@
 "kubun": "一般",
 "unit": "国際文化学部 A・F日程",
 "y": {
+"2024": 2.7,
 "2025": 4.5,
 "2026": 5.7
 }
@@ -90086,6 +90091,7 @@
 "kubun": "一般",
 "unit": "法学部 法律学科 A・F日程",
 "y": {
+"2024": 3.5,
 "2025": 3.4,
 "2026": 4.6
 }
@@ -90094,6 +90100,7 @@
 "kubun": "一般",
 "unit": "経済学部 経済学科 A・F日程",
 "y": {
+"2024": 3.0,
 "2025": 4.7,
 "2026": 4.3
 }
@@ -90102,20 +90109,40 @@
 "kubun": "一般",
 "unit": "商学部 商学科 A・F日程",
 "y": {
+"2024": 3.3,
 "2025": 6.2,
 "2026": 6.3
 }
 },
 {
 "kubun": "一般",
+"unit": "商学部 経営学科 A・F日程",
+"y": {
+"2024": 5.0,
+"2025": 7.2,
+"2026": 7.0
+}
+},
+{
+"kubun": "一般",
 "unit": "人間科学部 児童教育学科 A・F日程",
 "y": {
+"2024": 2.9,
 "2025": 4.3,
 "2026": 3.1
 }
+},
+{
+"kubun": "一般",
+"unit": "人間科学部 心理学科 A・F日程",
+"y": {
+"2024": 3.9,
+"2025": 5.5,
+"2026": 4.9
+}
 }
 ],
-"note": "河合塾Kei-Net掲載値（2025・2026年度入試）。学部行は各学部の代表学科・A・F日程。2026-11-29 Kei-Net で再確認（変更なし）"
+"note": "2025・2026年度は河合塾Kei-Net（受験者÷合格者）。2024年度はベネッセ マナビジョンの入試倍率（同ページの2025年度値がKei-Netと一致することを確認）。大学計・方式計は2024年度の掲載なし。大学公式の入試結果は今回取得できず未照合"
 },
 "_via": "external-ai",
 "research": [
@@ -163549,7 +163576,8 @@
 "https://passnavi.obunsha.co.jp/univ/0480/opencampus/",
 "https://manabi.benesse.ne.jp/daigaku/school/1260/opencampus/",
 "https://www.hama-med.ac.jp/admission/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%E4%B8%80%E8%88%AC%E9%81%B8%E6%8A%9C%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
-"https://www.hama-med.ac.jp/admission/R9nyugakusyasenbatsuyoukou.pdf"
+"https://www.hama-med.ac.jp/admission/R9nyugakusyasenbatsuyoukou.pdf",
+"https://search.keinet.ne.jp/1235/general/exam_result"
 ],
 "departments": [
 {
@@ -163600,7 +163628,7 @@
 "money": "2026-11-09",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-16",
 "founded": "2026-11-20",
 "oc": "2026-11-30",
 "partners": "2026-11-30",
@@ -163723,6 +163751,14 @@
 },
 {
 "kubun": "一般",
+"unit": "医学部 医（一般枠）後期",
+"y": {
+"2025": 3.8,
+"2026": 3.9
+}
+},
+{
+"kubun": "一般",
 "unit": "医学部 看護 前期",
 "y": {
 "2025": 2.3,
@@ -163730,7 +163766,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）"
+"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。2026-12-16 Kei-Netで再確認（既存値と一致、医（一般枠）後期の行を追加）。大学公式の令和6・8年度選抜要項には志願・合格者数の記載なし"
 },
 "founded": "1974年6月 設置（医学部医学科）／1995年4月 医学部看護学科設置",
 "oc": {
@@ -164066,7 +164102,8 @@
 "https://search.keinet.ne.jp/1205/outline/opencampus",
 "https://passnavi.obunsha.co.jp/univ/0410/subject/",
 "https://manabi.benesse.ne.jp/daigaku/school/1225/nyushi/index.html",
-"https://manabi.benesse.ne.jp/daigaku/school/1225/nyushi/hoshiki/ippan/"
+"https://manabi.benesse.ne.jp/daigaku/school/1225/nyushi/hoshiki/ippan/",
+"https://search.keinet.ne.jp/1205/general/exam_result"
 ],
 "departments": [
 {
@@ -164364,7 +164401,7 @@
 "money": "2026-11-09",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-16",
 "qtrend": "2026-11-07",
 "founded": "2026-11-20",
 "kyotsu": "2026-11-20",
@@ -164726,10 +164763,34 @@
 },
 {
 "kubun": "一般",
+"unit": "工 電気電子情報工 前期",
+"y": {
+"2025": 1.7,
+"2026": 1.2
+}
+},
+{
+"kubun": "一般",
 "unit": "工 建築・都市環境工 前期",
 "y": {
 "2025": 2.7,
 "2026": 2.1
+}
+},
+{
+"kubun": "一般",
+"unit": "工 物質・生命化学 前期",
+"y": {
+"2025": 1.4,
+"2026": 1.1
+}
+},
+{
+"kubun": "一般",
+"unit": "工 応用物理 前期",
+"y": {
+"2025": 1.6,
+"2026": 1.7
 }
 },
 {
@@ -164749,7 +164810,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記"
+"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記。2026-12-16 Kei-Netで再確認（既存値と一致、工学部3学科の前期を追加）。パスナビは医学科前期2026を8.8（志願者÷合格者）と表示しており定義が異なる"
 },
 "qtrend": {
 "years": "2025年度（数学は大学公開の入試対策資料）",
