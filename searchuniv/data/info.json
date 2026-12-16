@@ -131806,7 +131806,8 @@
 "https://www.rku.ac.jp/with/shared/pdf/2027guidebook_general.pdf",
 "https://www.rku.ac.jp/with/admissions/general/",
 "https://www.rku.ac.jp/admissions/tuition/",
-"https://www.rku.ac.jp/with/admissions/scholarship/"
+"https://www.rku.ac.jp/with/admissions/scholarship/",
+"https://www.rku.ac.jp/with/opencampus/"
 ],
 "licenses": [
 "教員免許（中・高 社会・公民・地理歴史）",
@@ -132196,7 +132197,7 @@
 "research": "2026-11-15",
 "scholar": "2026-12-16",
 "methods": "2026-12-16",
-"oc": "2026-12-07"
+"oc": "2026-12-16"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -132643,12 +132644,6 @@
 ],
 "d": "2026-12-06"
 },
-"oc": {
-"u": [
-"https://passnavi.obunsha.co.jp/univ/1880/opencampus/"
-],
-"d": "2026-12-07"
-},
 "methods": {
 "u": [
 "https://www.rku.ac.jp/with/shared/pdf/2027guidebook_general.pdf"
@@ -132682,20 +132677,32 @@
 "https://www.rku.ac.jp/with/shared/pdf/2027guidebook_general.pdf"
 ],
 "d": "2026-12-16"
+},
+"oc": {
+"u": [
+"https://www.rku.ac.jp/with/opencampus/"
+],
+"d": "2026-12-16"
 }
 },
 "oc": {
-"year": "2026年度",
+"year": "2027年度",
 "events": [
+{
+"date": "2026/12/19",
+"type": "来場型",
+"title": "入試相談会（一般選抜セミナー・個別相談コーナー）",
+"note": "新松戸キャンパス 10:00〜12:00。予約フォームあり（当日参加も可と記載）"
+},
 {
 "date": "随時",
 "type": "個別相談",
-"title": "入試説明会・個別相談",
-"note": "希望のキャンパス（入試課 新松戸0120-297-141／龍ケ崎0297-60-1156）に問い合わせ"
+"title": "個別入試相談",
+"note": "平日9:00〜17:00（受付16:00まで）。事前に入試課へ連絡（新松戸0120-297-141／龍ケ崎0297-60-1156）"
 }
 ],
-"url": "https://passnavi.obunsha.co.jp/univ/1880/opencampus/",
-"note": "2026年のオープンキャンパスは新松戸キャンパス 7/11・7/25・8/1・8/29・9/26、龍ケ崎キャンパス 7/11・7/25・8/2・8/29・9/26（要事前予約）で、いずれも終了。12月以降の予定はパスナビに掲載なし（大学公式ページは今回取得できず未確認）。例年7〜9月に開催"
+"url": "https://www.rku.ac.jp/with/opencampus/",
+"note": "2027年1〜3月の行事は大学公式の入試イベントページに未掲載。2026年のオープンキャンパスは7〜9月に新松戸・龍ケ崎で実施（終了）。前年度は3月下旬に新2・3年生向けオープンキャンパスを開催（大学公式ニュース 2025/3/22）"
 }
 },
 "防衛大学校": {
@@ -171321,7 +171328,9 @@
 "https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/hoshiki/kyotsu-test/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/hoshiki/ippan/",
 "https://telemail.jp/shingaku/university/10003431/examination/recommendation",
-"https://telemail.jp/shingaku/university/10003431/examination/comprehensive"
+"https://telemail.jp/shingaku/university/10003431/examination/comprehensive",
+"https://search.keinet.ne.jp/1275/general/exam_result",
+"https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/bairitsu/"
 ],
 "departments": [
 {
@@ -171372,7 +171381,7 @@
 "money": "2026-11-09",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-16",
 "licenses": "2026-11-15",
 "careers": "2026-11-15",
 "research": "2026-11-15",
@@ -171471,6 +171480,7 @@
 "kubun": "一般",
 "unit": "医学部 医（一般枠＋地域医療枠）前期",
 "y": {
+"2024": 3.8,
 "2025": 3.7,
 "2026": 3.9
 }
@@ -171479,12 +171489,29 @@
 "kubun": "一般",
 "unit": "医学部 看護 前期",
 "y": {
+"2024": 2.1,
 "2025": 2.8,
 "2026": 1.6
 }
+},
+{
+"kubun": "推薦",
+"unit": "医学部 医（一般枠・地元医療枠 共テ）",
+"y": {
+"2024": 3.8,
+"2025": 3.9
+}
+},
+{
+"kubun": "推薦",
+"unit": "医学部 看護（一般枠・地元医療枠 共テ）",
+"y": {
+"2024": 2.3,
+"2025": 2.9
+}
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。前期計・後期計は出典に掲載なし"
+"note": "2025・2026年度は河合塾Kei-Net掲載の一般選抜入試結果（2026-12-17 再確認・既存値と一致）。2024年度と推薦はベネッセ マナビジョン（2025年度値はKei-Netと一致）。前期計・後期計は出典に掲載なし"
 },
 "licenses": [
 "医師（受験資格）",
@@ -171563,6 +171590,13 @@
 "https://www.shiga-med.ac.jp/admission/events/open-campus/"
 ],
 "d": "2026-12-01"
+},
+"ratios": {
+"u": [
+"https://search.keinet.ne.jp/1275/general/exam_result",
+"https://manabi.benesse.ne.jp/daigaku/school/1295/nyushi/bairitsu/"
+],
+"d": "2026-12-16"
 }
 },
 "oc": {
@@ -171696,7 +171730,9 @@
 "https://www.shiga-u.ac.jp/life/school_support/",
 "https://search.keinet.ne.jp/1270/outline/scholarship",
 "https://passnavi.obunsha.co.jp/univ/0540/scholarship/",
-"https://manabi.benesse.ne.jp/daigaku/school/1290/nyushi/hoshiki/ippan/"
+"https://manabi.benesse.ne.jp/daigaku/school/1290/nyushi/hoshiki/ippan/",
+"https://search.keinet.ne.jp/1270/general/exam_result",
+"https://manabi.benesse.ne.jp/daigaku/school/1290/nyushi/bairitsu/"
 ],
 "departments": [
 {
@@ -171878,7 +171914,7 @@
 "money": "2026-11-09",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-16",
 "licenses": "2026-11-15",
 "careers": "2026-11-15",
 "founded": "2026-11-20",
@@ -172052,6 +172088,7 @@
 "kubun": "一般",
 "unit": "経済 総合経済（英・国）前期",
 "y": {
+"2024": 3.0,
 "2025": 5.0,
 "2026": 2.8
 }
@@ -172060,14 +172097,34 @@
 "kubun": "一般",
 "unit": "経済 総合経済（英・数）前期",
 "y": {
+"2024": 3.1,
 "2025": 2.9,
 "2026": 2.6
 }
 },
 {
 "kubun": "一般",
+"unit": "経済 総合経済（英・国）後期",
+"y": {
+"2024": 3.3,
+"2025": 3.4,
+"2026": 2.7
+}
+},
+{
+"kubun": "一般",
+"unit": "経済 総合経済（英・数）後期",
+"y": {
+"2024": 4.0,
+"2025": 3.4,
+"2026": 3.2
+}
+},
+{
+"kubun": "一般",
 "unit": "教育 学校－文系型 前期",
 "y": {
+"2024": 1.4,
 "2025": 1.8,
 "2026": 1.4
 }
@@ -172076,20 +172133,40 @@
 "kubun": "一般",
 "unit": "教育 学校－理系型 前期",
 "y": {
+"2024": 1.9,
 "2025": 1.7,
 "2026": 1.5
 }
 },
 {
 "kubun": "一般",
+"unit": "教育 学校教育教員養成 後期",
+"y": {
+"2024": 3.2,
+"2025": 1.8,
+"2026": 2.3
+}
+},
+{
+"kubun": "一般",
 "unit": "データサイエンス 前期",
 "y": {
+"2024": 1.9,
 "2025": 2.9,
 "2026": 2.5
 }
+},
+{
+"kubun": "一般",
+"unit": "データサイエンス（個別学力検査型）後期",
+"y": {
+"2024": 2.6,
+"2025": 3.2,
+"2026": 3.4
+}
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記"
+"note": "2025・2026年度は河合塾Kei-Net掲載の一般選抜入試結果（2026-12-17 再確認・既存値と一致）。2024年度はベネッセ マナビジョン（2025年度値はKei-Netと一致）。unitは出典の学科表記"
 },
 "licenses": [
 "幼稚園教諭一種・二種（教育学部）",
@@ -172403,6 +172480,13 @@
 "https://passnavi.obunsha.co.jp/univ/0540/scholarship/"
 ],
 "d": "2026-12-01"
+},
+"ratios": {
+"u": [
+"https://search.keinet.ne.jp/1270/general/exam_result",
+"https://manabi.benesse.ne.jp/daigaku/school/1290/nyushi/bairitsu/"
+],
+"d": "2026-12-16"
 }
 },
 "scholar": {

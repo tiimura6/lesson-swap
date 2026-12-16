@@ -130,10 +130,12 @@
     "ao_news_2027": "https://www.rku.ac.jp/news/43379/",
     "guide_list": "https://www.rku.ac.jp/with/admissions/guide_list/",
     "news_general_closed": "https://www.rku.ac.jp/news/44971/",
-    "scholarship_nyushi": "https://www.rku.ac.jp/with/admissions/scholarship/"
+    "scholarship_nyushi": "https://www.rku.ac.jp/with/admissions/scholarship/",
+    "result_2026": "https://www.rku.ac.jp/assets/pdf/admissions/data/2026_examination_result.pdf",
+    "opencampus": "https://www.rku.ac.jp/with/opencampus/"
    },
    "fails": 13,
-   "note": "2026-11-26：WebSearch で公式の募集要項PDF・一般選抜ページ・募集要項等一覧（/with/admissions/guide_list/）を確認したが、rku.ac.jp は WebFetch で ROBOTS_UNREACHABLE（robots.txt を読めず）となり本文を読めず。 / 2026-11-26：WebSearch で公式URL（一般選抜ページ・2027guidebook_general.pdf）を再確認したが、rku.ac.jp は WebFetch で再び ROBOTS_UNREACHABLE。本文を読めず（2回目）。 / 2026-12-16：学費・奨学金・2027一般選抜ガイドブックのPDFを開こうとしたが、無人実行で取得許可が得られず本文を読めず。 ／2026-12-16 台帳の公式URL（募集案内PDF・学費ページ）は無人実行で取得許可が得られず開けず ／2026-12-16（2回目の実行）：WebSearch では公式PDFのURLが出ず（マナビジョンのみ）、公式は未取得 ／2026-12-17 公式の入試結果・奨学金ページは取得許可が得られず未取得 2026-12-17 公式ページ・PDFが無人実行で取得許可が得られず／本文が読めず未確認。 ／2026-12-17（3回目の実行）公式ページ・PDFが無人実行で取得許可が得られず未取得 / 2026-12-17 公式ページ（入試結果・試験日程・学納金・OC）が無人実行で取得許可が得られず未取得",
+   "note": "2026-11-26：WebSearch で公式の募集要項PDF・一般選抜ページ・募集要項等一覧（/with/admissions/guide_list/）を確認したが、rku.ac.jp は WebFetch で ROBOTS_UNREACHABLE（robots.txt を読めず）となり本文を読めず。 / 2026-11-26：WebSearch で公式URL（一般選抜ページ・2027guidebook_general.pdf）を再確認したが、rku.ac.jp は WebFetch で再び ROBOTS_UNREACHABLE。本文を読めず（2回目）。 / 2026-12-16：学費・奨学金・2027一般選抜ガイドブックのPDFを開こうとしたが、無人実行で取得許可が得られず本文を読めず。 ／2026-12-16 台帳の公式URL（募集案内PDF・学費ページ）は無人実行で取得許可が得られず開けず ／2026-12-16（2回目の実行）：WebSearch では公式PDFのURLが出ず（マナビジョンのみ）、公式は未取得 ／2026-12-17 公式の入試結果・奨学金ページは取得許可が得られず未取得 2026-12-17 公式ページ・PDFが無人実行で取得許可が得られず／本文が読めず未確認。 ／2026-12-17（3回目の実行）公式ページ・PDFが無人実行で取得許可が得られず未取得 / 2026-12-17 公式ページ（入試結果・試験日程・学納金・OC）が無人実行で取得許可が得られず未取得 / 2026-12-17（夜）OC を大学公式の入試イベントページで確認。入試結果ページは2026年度PDFのみ掲載（志願者・合格者・入学者、受験者なし＝Kei-Netの実質倍率と定義が違う）、2026年度PDFは取得許可が得られず未読",
    "last_fail": "2026-12-17"
   },
   {
@@ -198,10 +200,12 @@
     "recommend": "https://www.ktt.ac.jp/tiu/jyuken/2026/recommend-examination-hs.htm",
     "comprehensive": "https://www.ktt.ac.jp/tiu/jyuken/2026/comprehensive-type-hs.htm",
     "fees": "https://www.ktt.ac.jp/tiu/jyuken/2026/tuition-fees-hs.htm",
-    "opencampus": "https://ktt.ac.jp/tiu/open/opencampus.htm"
+    "opencampus": "https://ktt.ac.jp/tiu/open/opencampus.htm",
+    "navi": "https://www.ktt.ac.jp/tiu/tiu-navi/admission.htm"
    },
-   "fails": 3,
-   "note": "2026-11-27 公式サイトを自動取得できず（2026/2027入試日程ページは権限確認がタイムアウト、学納金ページは robots.txt 読み取り不可） / 2026-12-17 公式ページ（入試結果・試験日程・学納金・OC）が無人実行で取得許可が得られず未取得"
+   "fails": 4,
+   "note": "2026-11-27 公式サイトを自動取得できず（2026/2027入試日程ページは権限確認がタイムアウト、学納金ページは robots.txt 読み取り不可） / 2026-12-17 公式ページ（入試結果・試験日程・学納金・OC）が無人実行で取得許可が得られず未取得 / 2026-12-17（夜）WebSearch で公式URL（入試日程・学納金・総合型・入試ナビ）を確認したが ktt.ac.jp は WebFetch で ROBOTS_UNREACHABLE（robots.txt を読めず）。本文を読めず",
+   "last_fail": "2026-12-17"
   },
   {
    "name": "アール医療専門職大学",
