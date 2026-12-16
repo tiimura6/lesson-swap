@@ -27728,6 +27728,13 @@
 ],
 "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
 "done_at": "2026-12-16"
+},
+{
+"name": "成蹊大学",
+"keinet": "2228",
+"need": [
+"methods_gap"
+]
 }
 ],
 "failed": [],
@@ -30486,13 +30493,6 @@
 ]
 },
 {
-"name": "成蹊大学",
-"keinet": "2228",
-"need": [
-"methods_gap"
-]
-},
-{
 "name": "成城大学",
 "keinet": "2229",
 "need": [
@@ -31569,13 +31569,6 @@
 "keinet": "1508",
 "need": [
 "scholar"
-]
-},
-{
-"name": "西南学院大学",
-"keinet": "2705",
-"need": [
-"method_urls"
 ]
 },
 {
@@ -35582,6 +35575,16 @@
 "fails": 1,
 "last_fail": "2026-12-16",
 "note": "2026-12-16 共テ併用・共テ利用の行に付ける公式PDF（zengaku_kyotsu.pdf・kyotsu_5.pdf）が無人実行で取得許可が得られず開けず、内容を確かめられないためURL未付与"
+},
+{
+"name": "西南学院大学",
+"keinet": "2705",
+"need": [
+"method_urls"
+],
+"fails": 1,
+"last_fail": "2026-12-17",
+"note": "2026-12-17 大学公式の入試ページ（entrance_system/examination）が無人実行で取得許可が得られず開けず。マナビジョン総合型ページ（2027年度）には学校推薦型の記載なし"
 },
 {
 "name": "島根大学",
