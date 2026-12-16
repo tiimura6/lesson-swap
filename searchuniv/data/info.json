@@ -76714,7 +76714,9 @@
 "https://nyushi.hosei.ac.jp/application/files/7717/4798/4342/data_2025.pdf",
 "https://nyushi.hosei.ac.jp/application/files/6617/2852/6559/data_2024.pdf",
 "https://nyushi.hosei.ac.jp/application/files/8517/2852/6570/data_2023.pdf",
-"https://nyushi.hosei.ac.jp/nyushi/seido/t/"
+"https://nyushi.hosei.ac.jp/nyushi/seido/t/",
+"https://manabi.benesse.ne.jp/daigaku/school/3311/nyushi/rikou/",
+"https://manabi.benesse.ne.jp/daigaku/school/3311/nyushi/keiei/"
 ],
 "kyotsu": {
 "kamoku": "2教科2科目（グローバル教養B方式）〜6教科7科目（C方式）",
@@ -76737,9 +76739,9 @@
 "kubun": "一般",
 "name": "一般選抜A方式（個別日程）",
 "kyotsu": "課さない",
-"niji": "英150・国100・数または地歴公民100（法律学科350点、哲学科は各100の300点）",
+"niji": "英150・国100・数または地歴公民100（法律学科350点、哲学科は各100の300点）。経営学部（A方式Ⅰ・Ⅱ日程）は英150・国100・数または地歴公民100の350点、理工学部（機械・応用情報はA方式Ⅰ、電気電子・経営システムはA方式Ⅱ）は数150・英150・理（物理または化学）150の450点",
 "haiten": "個別試験のみ",
-"note": "個別日程・3科目（グローバル教養学部は2科目）。2/7〜2/16に全国6都市で実施、試験日が異なれば複数受験可。学部学科で配点が異なる",
+"note": "個別日程・3科目（グローバル教養学部は2科目）。2/7〜2/16に全国6都市で実施、試験日が異なれば複数受験可。学部学科で配点が異なる。理工学部のT日程は数150・英150の300点、経営学部のT日程は英150・国または数100の250点（マナビジョン2027年度）",
 "url": "https://nyushi.hosei.ac.jp/nyushi/seido/a/"
 },
 {
@@ -76779,6 +76781,15 @@
 "url": "https://nyushi.hosei.ac.jp/nyushi/seido/c/"
 },
 {
+"kubun": "推薦",
+"name": "指定校推薦入試・スポーツ推薦入試",
+"content": "在籍高校経由（詳細は高校に届く要項）",
+"req": "",
+"kyotsu": "課さない",
+"note": "大学の区分は学校推薦型選抜",
+"url": "https://nyushi.hosei.ac.jp/nyushi/seido/gakko"
+},
+{
 "kubun": "総合型",
 "name": "自己推薦・分野優秀者・キャリア体験自己推薦など",
 "content": "書類→面接（学科により小論文・教科試験・プレゼン）",
@@ -76795,19 +76806,10 @@
 "kyotsu": "課さない",
 "note": "理工学部4学科・現代福祉・経営・キャリアデザイン",
 "url": "https://nyushi.hosei.ac.jp/nyushi/seido/suisen"
-},
-{
-"kubun": "推薦",
-"name": "指定校推薦入試・スポーツ推薦入試",
-"content": "在籍高校経由（詳細は高校に届く要項）",
-"req": "",
-"kyotsu": "課さない",
-"note": "大学の区分は学校推薦型選抜",
-"url": "https://nyushi.hosei.ac.jp/nyushi/seido/gakko"
 }
 ],
 "summary": "一般は独自試験のA方式（3科目）とT日程（2科目）、英語外部利用、共テ利用B（3教科）・C（6教科7科目）の5本立て。総合型は学科ごとの自己推薦・公募推薦が中心。",
-"note": "大学公式（入試制度ページ・2027年度一般選抜の特徴）で方式の構成を確認（2026-11-27）。公募推薦は大学の区分でも総合型選抜。各方式の配点は公式ページでは未確認（Kei-Net 由来）、経営・理系学部の個別試験科目も未確認。"
+"note": "大学公式（入試制度ページ・2027年度一般選抜の特徴）で方式の構成を確認（2026-11-27）。公募推薦は大学の区分でも総合型選抜。各方式の配点は公式ページでは未確認（Kei-Net 由来）、経営学部・理工学部のA方式・T日程の科目と配点は2026-12-16にマナビジョン2027年度で確認（公式未照合）。生命科学部・デザイン工学部・情報科学部は未確認。"
 },
 "departments": [
 {
@@ -77340,7 +77342,7 @@
 "research": "2026-11-15",
 "scholar": "2026-11-19",
 "oc": "2026-11-27",
-"methods": "2026-11-27",
+"methods": "2026-12-16",
 "subjects": "2026-11-29"
 },
 "fdiff": {
@@ -83849,7 +83851,9 @@
 "https://search.keinet.ne.jp/2558/general/schedule",
 "https://passnavi.obunsha.co.jp/univ/4390/scholarship/",
 "https://www.kwansei.ac.jp/admissions/events/",
-"https://www.kwansei.ac.jp/admissions/assets/2027_guidebook_common.pdf"
+"https://www.kwansei.ac.jp/admissions/assets/2027_guidebook_common.pdf",
+"https://www.kwansei.ac.jp/admissions/assets/2027_inquiry_assessment_guidelines.pdf",
+"https://www.kwansei.ac.jp/admissions/assets/2027_faculty_specific.pdf"
 ],
 "kyotsu": {
 "kamoku": "1〜2教科2科目（併用日程英語）〜8科目（1月8科目型・文型指定）",
@@ -83914,10 +83918,11 @@
 {
 "kubun": "総合型",
 "name": "探究評価型・グローバル-Ⅰ・学部特色入学試験",
-"content": "書類（・小論文）→面接（探究評価型はプレゼン）",
-"req": "専願。探究評価型は評定3.5以上または英語CEFR B1以上、グローバル-Ⅰ・学部特色は英語CEFR B1以上など",
+"content": "1次：書類審査（学部により小論文）→2次：面接・口頭試問（探究評価型は探究活動のプレゼン、国際はグループディスカッション、建築は実技）",
+"req": "専願。探究評価型は探究活動の成果発表の経験＋英語CEFR B1以上（理系A2以上）または全体の学習成績3.5以上。学部特色は学部ごとの資格（文・人間福祉・総合政策は英語CEFR B1以上、理・工・生命環境は英語A2以上＋学習成績3.8以上、経済は数学の学習成績4.0以上または数検2級以上など）",
 "kyotsu": "課さない",
-"note": "文・神・社会・人間福祉・教育など"
+"note": "2027年度は出願9/1〜9/8、1次発表10/16、2次10/24（西宮上ケ原）・10/31（神戸三田）、最終発表11/13（大学公式要項）。探究評価型は神・文・社会・法・経済・商・人間福祉・国際・教育・総合政策・理・工・生命環境・建築",
+"url": "https://www.kwansei.ac.jp/admissions/assets/2027_inquiry_assessment_guidelines.pdf"
 },
 {
 "kubun": "総合型",
@@ -83929,7 +83934,7 @@
 }
 ],
 "summary": "一般は共テ不要の全学部日程・学部個別日程が軸。共テ利用は1月・3月出願で型が非常に多い。総合型は専願で英語CEFR B1が目安。",
-"note": "Kei-Netの一般選抜ページは文学部分しか取れず、他学部の配点は未確認。英語・数学重視型の有無も未確認。学校推薦型（公募・指定校）はKei-Netに掲載がなく未確認。 2026-11-27再確認：一般選抜（全学部・学部個別の文学部配点、共テ併用英語）はマナビジョン2027年度、共テ利用1月の型は公式Web版ガイドで確認。総合型の行は今回未再確認。"
+"note": "Kei-Netの一般選抜ページは文学部分しか取れず、他学部の配点は未確認。英語・数学重視型の有無も未確認。学校推薦型（公募・指定校）はKei-Netに掲載がなく未確認。 2026-11-27再確認：一般選抜（全学部・学部個別の文学部配点、共テ併用英語）はマナビジョン2027年度、共テ利用1月の型は公式Web版ガイドで確認。総合型の行は今回未再確認。 2026-12-16：総合型（探究評価型・学部特色）を大学公式の2027年度要項で確認。学校推薦型（公募）は学部向けの公式資料が見つからず未確認。"
 },
 "departments": [
 {
@@ -84500,7 +84505,7 @@
 "careers": "2026-11-15",
 "research": "2026-11-15",
 "scholar": "2026-11-19",
-"methods": "2026-11-27",
+"methods": "2026-12-16",
 "oc": "2026-11-28",
 "subjects": "2026-11-29"
 },
@@ -85271,9 +85276,11 @@
 },
 "methods": {
 "u": [
+"https://www.kwansei.ac.jp/admissions/assets/2027_inquiry_assessment_guidelines.pdf",
+"https://www.kwansei.ac.jp/admissions/assets/2027_faculty_specific.pdf",
 "https://www.kwansei.ac.jp/admissions/assets/kwansei_general_admission_exam_guide_202603.pdf"
 ],
-"d": "2026-11-27"
+"d": "2026-12-16"
 },
 "oc": {
 "u": [
@@ -155969,7 +155976,9 @@
 "https://www.juen.ac.jp/050about/030internat/070stabroad/",
 "https://www.juen.ac.jp/090campus/050fee/030scholar.html",
 "https://www.juen.ac.jp/090campus/050fee/020free.html",
-"https://telemail.jp/shingaku/university/10003396/examination/general"
+"https://telemail.jp/shingaku/university/10003396/examination/general",
+"https://search.keinet.ne.jp/1185/general/exam_result",
+"https://search.keinet.ne.jp/1185/recommend/exam_result"
 ],
 "departments": [
 {
@@ -156008,7 +156017,7 @@
 "schedule": "2026-12-16",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-16",
 "founded": "2026-11-20",
 "oc": "2026-11-30",
 "partners": "2026-11-30",
@@ -156130,6 +156139,14 @@
 }
 },
 {
+"kubun": "推薦",
+"unit": "学校教育学部 初等教育教員養成課程",
+"y": {
+"2025": 1.7,
+"2026": 1.4
+}
+},
+{
 "kubun": "一般",
 "unit": "学校教育学部 初等教育教員養成課程 前期",
 "y": {
@@ -156138,7 +156155,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）"
+"note": "河合塾Kei-Net掲載の入試結果（2025・2026年度入試、2026-12-16再確認）。推薦は受験者÷合格者の計算値。大学公式の入試結果は未確認。"
 },
 "founded": "1978年10月 開学",
 "oc": {
@@ -156453,7 +156470,10 @@
 "https://passnavi.obunsha.co.jp/univ/0510/scholarship/",
 "https://www.nitech.ac.jp/examination/mt_files/senbatsuyoko_meikoudai_2027.pdf",
 "https://manabi.benesse.ne.jp/daigaku/school/1280/nyushi/kou/",
-"https://telemail.jp/shingaku/university/10003425/examination/general"
+"https://telemail.jp/shingaku/university/10003425/examination/general",
+"https://www.nitech.ac.jp/examination/mt_files/2026_nyugakusyasenbatsuzyoukyou.pdf",
+"https://www.nitech.ac.jp/examination/mt_files/2025_nyugakusyasenbatsuzyoukyou.pdf",
+"https://www.nitech.ac.jp/examination/gakubu/files/senbatsu/r5/2023nyugakusyasennbatsujoukyo_230606.pdf"
 ],
 "departments": [
 {
@@ -156615,7 +156635,7 @@
 "schedule": "2026-12-16",
 "eng": "2026-11-06",
 "departments": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-16",
 "founded": "2026-11-20",
 "oc": "2026-11-30",
 "partners": "2026-11-30",
@@ -156754,6 +156774,7 @@
 "kubun": "一般",
 "unit": "全学部計（前期・後期）",
 "y": {
+"2023": 3.2,
 "2025": 3.3,
 "2026": 3.1
 }
@@ -156762,6 +156783,7 @@
 "kubun": "一般",
 "unit": "全学部計 前期",
 "y": {
+"2023": 3.1,
 "2025": 3.1,
 "2026": 3.0
 }
@@ -156770,14 +156792,33 @@
 "kubun": "一般",
 "unit": "全学部計 後期",
 "y": {
+"2023": 3.4,
 "2025": 3.5,
 "2026": 3.1
 }
 },
 {
-"kubun": "一般",
-"unit": "生命・応用化学 前期",
+"kubun": "推薦",
+"unit": "全学部計（推薦Ⅰ・Ⅱ）",
 "y": {
+"2023": 2.1,
+"2025": 2.5,
+"2026": 2.6
+}
+},
+{
+"kubun": "総合型",
+"unit": "全学部計",
+"y": {
+"2025": 1.7,
+"2026": 3.3
+}
+},
+{
+"kubun": "一般",
+"unit": "生命・応用化 前期",
+"y": {
+"2023": 2.4,
 "2025": 2.5,
 "2026": 2.9
 }
@@ -156786,6 +156827,7 @@
 "kubun": "一般",
 "unit": "物理工 前期",
 "y": {
+"2023": 4.2,
 "2025": 4.2,
 "2026": 2.6
 }
@@ -156794,6 +156836,7 @@
 "kubun": "一般",
 "unit": "電気・機械工 前期",
 "y": {
+"2023": 2.8,
 "2025": 3.0,
 "2026": 2.9
 }
@@ -156802,6 +156845,7 @@
 "kubun": "一般",
 "unit": "情報工 前期",
 "y": {
+"2023": 3.6,
 "2025": 3.8,
 "2026": 2.3
 }
@@ -156810,6 +156854,7 @@
 "kubun": "一般",
 "unit": "社会－建築・デザイン 前期",
 "y": {
+"2023": 4.3,
 "2025": 3.3,
 "2026": 3.9
 }
@@ -156818,6 +156863,7 @@
 "kubun": "一般",
 "unit": "社会－環境都市 前期",
 "y": {
+"2023": 2.6,
 "2025": 2.5,
 "2026": 3.1
 }
@@ -156826,6 +156872,7 @@
 "kubun": "一般",
 "unit": "社会－経営システム 前期",
 "y": {
+"2023": 4.0,
 "2025": 2.7,
 "2026": 3.6
 }
@@ -156834,6 +156881,7 @@
 "kubun": "一般",
 "unit": "創造－材料・エネルギー 前期",
 "y": {
+"2023": 1.8,
 "2025": 2.0,
 "2026": 5.7
 }
@@ -156842,12 +156890,13 @@
 "kubun": "一般",
 "unit": "創造－情報・社会 前期",
 "y": {
+"2023": 3.1,
 "2025": 3.3,
 "2026": 5.0
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記"
+"note": "大学公式「入学者選抜状況」（2023・2025・2026年度）の受験者数÷合格者数（当初＋追加）の計算値。2024年度は未取得。創造工学教育課程の2課程は2025・2026年度の河合塾Kei-Netの学科別倍率と一致する順で対応づけた。"
 },
 "founded": "1949年5月 新制大学として発足（名古屋工業専門学校・愛知県立工業専門学校を統合。前身の名古屋高等工業学校は1905年創設）",
 "oc": {
@@ -156938,6 +156987,14 @@
 "https://www.nitech.ac.jp/examination/mt_files/2027_gakkousuisen_kasanai.pdf",
 "https://manabi.benesse.ne.jp/daigaku/school/1280/nyushi/gokaku-happyo/",
 "https://telemail.jp/shingaku/university/10003425/examination/general"
+],
+"d": "2026-12-16"
+},
+"ratios": {
+"u": [
+"https://www.nitech.ac.jp/examination/mt_files/2026_nyugakusyasenbatsuzyoukyou.pdf",
+"https://www.nitech.ac.jp/examination/mt_files/2025_nyugakusyasenbatsuzyoukyou.pdf",
+"https://www.nitech.ac.jp/examination/gakubu/files/senbatsu/r5/2023nyugakusyasennbatsujoukyo_230606.pdf"
 ],
 "d": "2026-12-16"
 }
