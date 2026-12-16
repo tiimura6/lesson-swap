@@ -27735,6 +27735,13 @@
 "need": [
 "methods_gap"
 ]
+},
+{
+"name": "成蹊大学",
+"need": [
+"ratios"
+],
+"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
 }
 ],
 "failed": [],
@@ -30911,13 +30918,6 @@
 "need": [
 "extra"
 ]
-},
-{
-"name": "成蹊大学",
-"need": [
-"ratios"
-],
-"note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
 },
 {
 "name": "成城大学",
