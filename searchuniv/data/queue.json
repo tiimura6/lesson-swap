@@ -27742,6 +27742,15 @@
 "ratios"
 ],
 "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）"
+},
+{
+"name": "成蹊大学",
+"keinet": "2228",
+"passnavi": 2540,
+"need": [
+"method_urls"
+],
+"note": "2026-12-17 methods・schedule・subjects の全行に大学公式（S-NET）のURLが付いていることを確認（指定校推薦は在籍高校経由のため要項一覧ページ）"
 }
 ],
 "failed": [],
@@ -31569,14 +31578,6 @@
 "keinet": "1508",
 "need": [
 "scholar"
-]
-},
-{
-"name": "成蹊大学",
-"keinet": "2228",
-"passnavi": 2540,
-"need": [
-"method_urls"
 ]
 },
 {
