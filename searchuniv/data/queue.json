@@ -27803,6 +27803,26 @@
 ],
 "note": "大学公式の入試結果から過去3〜5年分に延ばす（info.ratios_replace で置き換え）",
 "done_date": "2026-12-19"
+},
+{
+"name": "明治学院大学",
+"keinet": "2287",
+"passnavi": 3130,
+"need": [
+"method_urls"
+],
+"done_date": "2026-12-20",
+"done_note": "方式ごとの大学公式URL（入試ページ・受験の手引き）を全行に付与"
+},
+{
+"name": "獨協大学",
+"keinet": "2156",
+"passnavi": 2050,
+"need": [
+"method_urls"
+],
+"done_date": "2026-12-20",
+"done_note": "方式ごとの大学公式URL（入試ページ・受験の手引き）を全行に付与"
 }
 ],
 "failed": [],
@@ -31589,22 +31609,6 @@
 "keinet": "1508",
 "need": [
 "scholar"
-]
-},
-{
-"name": "明治学院大学",
-"keinet": "2287",
-"passnavi": 3130,
-"need": [
-"method_urls"
-]
-},
-{
-"name": "獨協大学",
-"keinet": "2156",
-"passnavi": 2050,
-"need": [
-"method_urls"
 ]
 },
 {
