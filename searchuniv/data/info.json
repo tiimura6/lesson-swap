@@ -95297,7 +95297,8 @@
 "https://nyushi.dokkyo.ac.jp/wp-content/uploads/2026/06/134ea420e3293a1255a11bb805d6838f.pdf",
 "https://passnavi.obunsha.co.jp/univ/2050/bairitsu/?facultyID=010",
 "https://www.dokkyo.ac.jp/campuslife/syogakukin2026spring.pdf",
-"https://www.dokkyo.ac.jp/campuslife/shougakukin_siori_haru.pdf"
+"https://www.dokkyo.ac.jp/campuslife/shougakukin_siori_haru.pdf",
+"https://manabi.benesse.ne.jp/daigaku/school/3155/nyushi/hoshiki/gakkou-suisen/"
 ],
 "licenses": [
 "教員免許（中・高 英語・独仏語・社会ほか）",
@@ -95368,13 +95369,15 @@
 {
 "kubun": "学校推薦型",
 "name": "課外活動推薦・指定校推薦・全商協会特別推薦",
-"content": "詳細は入学試験要項",
+"content": "課外活動推薦：外国語学部 英語・交流文化学科は小論文（100点・60分）＋日本語面接（60点）、経済学部 経済・経営・国際環境経済学科は英語（100点・60分）＋日本語面接（60点）。出願前に課外活動の見学・内容確認が必須",
+"req": "課外活動推薦：高校在学中に同一クラブに所属し入学後4年間の学友会体育会（交流文化は文化会も可）での継続、校長・指導教員の推薦。評定（学習成績の状況）3.5以上（交流文化は外国語・国語各4.0以上でも可）＋英語・交流文化は資格基準、経済系は競技実績（個人 都道府県ベスト8以上・団体ベスト4以上の正選手。国際環境経済は外国語3.5以上も）。経済系は他大学併願可。募集は各学科若干名",
 "kyotsu": "課さない",
-"note": "大学公式「2027年度 総合型選抜・学校推薦型選抜・編入学試験 入試制度・日程一覧」に掲載"
+"note": "日程（課外活動推薦）：出願10/1〜11/6（郵送11/1〜11/6）、試験11/22、発表12/3、手続12/3〜12/14。指定校推薦は大学が指定する高校へ通知（内容は非公開）、全商協会特別推薦は全商協会会員校に確認（非公開）。公募推薦は実施していない（大学公式「2027年度 受験の手引き」2026年5月時点の予定）",
+"url": "https://nyushi.dokkyo.ac.jp/wp-content/uploads/2026/05/f5ee2df2224a3b97e4cfcf453bf5a678.pdf"
 }
 ],
 "summary": "一般は英語重視の3科目学科別と全学科統一（前期・後期）、共テ利用は型が非常に多い。総合型は語学資格を条件にする自己推薦が中心。",
-"note": "学校推薦型の内容・日程の詳細は未収録（入学試験要項で確認）。一般選抜の配点は学科により英語100点の場合あり。"
+"note": "学校推薦型は課外活動推薦（内容を大学公式「2027年度 受験の手引き」で確認）・指定校推薦（非公開）・全商協会特別推薦（非公開）で、公募推薦は無い。一般選抜の配点は学科により英語100点の場合あり。"
 },
 "departments": [
 {
@@ -95584,7 +95587,7 @@
 "scholar": "2026-12-13",
 "oc": "2026-11-27",
 "subjects": "2026-11-29",
-"methods": "2026-11-29"
+"methods": "2026-12-19"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -96122,6 +96125,12 @@
 "https://www.dokkyo.ac.jp/campuslife/shougakukin_siori_haru.pdf"
 ],
 "d": "2026-12-13"
+},
+"methods": {
+"u": [
+"https://nyushi.dokkyo.ac.jp/wp-content/uploads/2026/05/f5ee2df2224a3b97e4cfcf453bf5a678.pdf"
+],
+"d": "2026-12-19"
 }
 },
 "subjects": {
@@ -181736,7 +181745,9 @@
 "https://search.keinet.ne.jp/1415/outline/admission_employment",
 "https://passnavi.obunsha.co.jp/univ/0840/eiken/",
 "https://telemail.jp/shingaku/university/10003490/examination/general",
-"https://search.keinet.ne.jp/1415/general/border_rate"
+"https://search.keinet.ne.jp/1415/general/border_rate",
+"https://manabi.benesse.ne.jp/daigaku/school/1435/nyushi/gokaku-happyo/",
+"https://manabi.benesse.ne.jp/daigaku/school/1435/nyushi/hoshiki/ippan/"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -181875,7 +181886,7 @@
 "departments": "2026-11-06",
 "ratios": "2026-11-06",
 "money": "2026-11-09",
-"schedule": "2026-11-18",
+"schedule": "2026-12-19",
 "kyotsu": "2026-11-15",
 "careers": "2026-11-15",
 "eng": "2026-11-16",
@@ -182029,8 +182040,17 @@
 "apply": "1/25〜2/3",
 "exam": "2/25",
 "result": "3/8",
-"proc": "",
-"note": "工学部・情報工学部とも同日程、試験は戸畑キャンパス。手続締切は要項に記載なし（大学公式 令和9年度入学者選抜要項）"
+"proc": "3/14",
+"note": "工学部・情報工学部とも同日程、試験は戸畑キャンパス（大学公式 令和9年度入学者選抜要項）。手続締切3/14はマナビジョン（2027年度入試情報）"
+},
+{
+"kubun": "一般",
+"name": "一般 後期",
+"apply": "1/25〜2/3",
+"exam": "3/12",
+"result": "3/20",
+"proc": "3/26",
+"note": "工学部・情報工学部の各類で実施（マナビジョン 2027年度入試情報。大学公式で未確認）"
 },
 {
 "kubun": "推薦",
@@ -182068,7 +182088,8 @@
 "proc": "",
 "note": "主にオンライン"
 }
-]
+],
+"note": "2026-12-19 マナビジョン（2027年度入試情報）で前期の日程が既存と一致し、後期日程と手続締切を追加"
 },
 "kyotsu": {
 "kamoku": "前期は理型（Kei-Net 表記）、後期は5教科7科目",
@@ -182500,7 +182521,7 @@
 "careers": "2026-11-06",
 "ratios": "2026-11-06",
 "qtrend": "2026-11-07",
-"schedule": "2026-11-18",
+"schedule": "2026-12-19",
 "money": "2026-11-09",
 "kyotsu": "2026-11-15",
 "eng": "2026-11-16",
@@ -182768,7 +182789,7 @@
 "note": "教育・経済・理工・農学部、コスメティックサイエンス学環。個別試験なし（共通テストと書類審査）"
 }
 ],
-"note": "2026-11-18 大学公式「令和9年度入学者選抜要項」で前期・推薦・総合型の日程が既存と一致（後期の出願期間は要項の表から読み取れず）"
+"note": "2026-12-19 大学公式「2027年度（令和9年度）入学者選抜要項」で前期・推薦・総合型の日程を再確認し既存と一致（後期の出願期間は要項の表から読み取れず）"
 },
 "money": {
 "year": "2025年度",
@@ -182937,6 +182958,12 @@
 "https://manabi.benesse.ne.jp/daigaku/school/1445/nyushi/hoshiki/ippan/"
 ],
 "d": "2026-12-05"
+},
+"schedule": {
+"u": [
+"https://www.sao.saga-u.ac.jp/PDF/R9/2027senbatuyoko.pdf"
+],
+"d": "2026-12-19"
 }
 },
 "methods": {
