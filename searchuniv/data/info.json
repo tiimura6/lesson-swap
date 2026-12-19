@@ -96892,7 +96892,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3245/nyushi/hoshiki/kyotsu-test/index.html",
 "https://search.keinet.ne.jp/topics/12_sp/2213",
 "https://search.keinet.ne.jp/2213/general/exam_result",
-"https://search.keinet.ne.jp/2213/recommend/exam_ao"
+"https://search.keinet.ne.jp/2213/recommend/exam_ao",
+"https://manabi.benesse.ne.jp/daigaku/school/3245/nyushi/bairitsu/"
 ],
 "licenses": [
 "教員免許（幼・小・中・高・特別支援）",
@@ -97167,7 +97168,7 @@
 "schedule": "2026-11-30",
 "money": "2026-11-07",
 "departments": "2026-11-06",
-"ratios": "2026-11-30",
+"ratios": "2026-12-19",
 "qtrend": "2026-11-07",
 "_via": "2026-11-07",
 "research": "2026-11-15",
@@ -97440,6 +97441,7 @@
 "kubun": "一般",
 "unit": "文学部 日本文学科 A日程3教科",
 "y": {
+"2024": 3.8,
 "2025": 4.0,
 "2026": 5.1
 }
@@ -97448,6 +97450,7 @@
 "kubun": "一般",
 "unit": "人間開発学部 初等教育学科 A日程3教科",
 "y": {
+"2024": 3.4,
 "2025": 4.2,
 "2026": 4.9
 }
@@ -97464,6 +97467,7 @@
 "kubun": "一般",
 "unit": "観光まちづくり学部 A日程3教科",
 "y": {
+"2024": 4.0,
 "2025": 4.1,
 "2026": 5.6
 }
@@ -97485,7 +97489,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載値（2025・2026年度入試）。学部行は各学部の代表学科・A日程3教科"
+"note": "河合塾Kei-Net掲載値（2025・2026年度入試）。学部行は各学部の代表学科・A日程3教科。2024年度は、ベネッセ マナビジョン「入試結果（倍率）」の2025年度の値がKei-Netと一致した3学科（日本文・初等教育・観光まちづくり）だけ足した（2026-12-20）。大学計・法・経済・神道文化（マナビジョンと2025年度の値が不一致）は2年分のまま。大学公式の入試結果は今回未取得"
 },
 "qtrend": {
 "years": "2025〜2026年度",
@@ -98097,18 +98101,19 @@
 ],
 "d": "2026-11-30"
 },
-"ratios": {
-"u": [
-"https://search.keinet.ne.jp/2213/general/exam_result"
-],
-"d": "2026-11-30"
-},
 "methods": {
 "u": [
 "https://search.keinet.ne.jp/topics/12_sp/2213",
 "https://search.keinet.ne.jp/2213/recommend/exam_ao"
 ],
 "d": "2026-11-30"
+},
+"ratios": {
+"u": [
+"https://search.keinet.ne.jp/2213/general/exam_result",
+"https://manabi.benesse.ne.jp/daigaku/school/3245/nyushi/bairitsu/"
+],
+"d": "2026-12-19"
 }
 }
 },
@@ -185032,7 +185037,7 @@
 "research": "2026-11-06",
 "licenses": "2026-11-06",
 "careers": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-19",
 "qtrend": "2026-11-07",
 "schedule": "2026-12-19",
 "money": "2026-11-09",
@@ -185116,7 +185121,8 @@
 "https://search.keinet.ne.jp/1455/general/exam_subject",
 "https://passnavi.obunsha.co.jp/univ/0910/eiken/",
 "https://search.keinet.ne.jp/1455/general/border_rate",
-"https://www.miyazaki-u.ac.jp/exam/2026_miyadaiOCguide.pdf"
+"https://www.miyazaki-u.ac.jp/exam/2026_miyadaiOCguide.pdf",
+"https://search.keinet.ne.jp/1455/general/exam_result"
 ],
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -185186,7 +185192,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記"
+"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記。2026-12-20 Kei-Net（一般選抜 入試結果）で全行を再確認（変更なし）"
 },
 "qtrend": {
 "years": "2025年度",
@@ -185477,6 +185483,12 @@
 "https://www.miyazaki-u.ac.jp/exam/R9_senbatsuyoukou2027.pdf"
 ],
 "d": "2026-12-05"
+},
+"ratios": {
+"u": [
+"https://search.keinet.ne.jp/1455/general/exam_result"
+],
+"d": "2026-12-19"
 }
 },
 "scholar": {
@@ -186031,7 +186043,7 @@
 "research": "2026-11-06",
 "licenses": "2026-11-06",
 "careers": "2026-11-06",
-"ratios": "2026-11-06",
+"ratios": "2026-12-19",
 "schedule": "2026-11-18",
 "money": "2026-11-09",
 "kyotsu": "2026-11-15",
@@ -186148,7 +186160,8 @@
 "https://passnavi.obunsha.co.jp/univ/0950/opencampus/",
 "https://jpcup.niad.ac.jp/institute/0400/",
 "https://search.keinet.ne.jp/general/border_rate/1475",
-"https://slsi.skr.u-ryukyu.ac.jp/gksien/wp-content/uploads/2025/09/kouki_shienichiran.pdf"
+"https://slsi.skr.u-ryukyu.ac.jp/gksien/wp-content/uploads/2025/09/kouki_shienichiran.pdf",
+"https://search.keinet.ne.jp/1475/general/exam_result"
 ],
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）",
@@ -186234,7 +186247,7 @@
 }
 }
 ],
-"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記"
+"note": "河合塾Kei-Net掲載の一般選抜入試結果（2025・2026年度入試）。unitは出典の学科表記。2026-12-20 Kei-Net（一般選抜 入試結果）で全行を再確認（変更なし）"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -186525,6 +186538,12 @@
 "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/08/R9yoko_re2.pdf"
 ],
 "d": "2026-12-05"
+},
+"ratios": {
+"u": [
+"https://search.keinet.ne.jp/1475/general/exam_result"
+],
+"d": "2026-12-19"
 }
 },
 "fdiff": {
