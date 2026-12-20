@@ -3118,7 +3118,9 @@
 },
 "ratios": {
 "d": "2026-12-20",
-"r": "none"
+"note": "2026-12-20 WebSearch「入試結果 志願者数 合格者数」で公式・Kei-Net・パスナビの入試結果ページが出ず",
+"r": "none",
+"r2": 1
 }
 },
 "国際武道大学": {
@@ -9751,6 +9753,25 @@
 "r": "ok"
 }
 },
+"神戸親和大学": {
+"_err": "2026-12-20 general/exam_subject: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+"fdiff": {
+"d": "2026-12-20",
+"r": "err"
+},
+"oc": {
+"d": "2026-12-20",
+"r": "err"
+},
+"ratios": {
+"d": "2026-12-20",
+"r": "err"
+},
+"subjects": {
+"d": "2026-12-20",
+"r": "err"
+}
+},
 "福井医療大学": {
 "fdiff": {
 "d": "2026-12-20",
@@ -11792,7 +11813,9 @@
 },
 "oc": {
 "d": "2026-12-20",
-"r": "err"
+"note": "2026-12-20 WebSearch「オープンキャンパス 奨学金」で公式のOCページが出ず（Kei-Netはこの環境から接続不可）",
+"r": "err",
+"r2": 1
 },
 "ratios": {
 "d": "2026-12-20",
@@ -11800,7 +11823,9 @@
 },
 "scholar": {
 "d": "2026-12-20",
-"r": "err"
+"note": "2026-12-20 WebSearch「オープンキャンパス 奨学金」で公式の奨学金ページが出ず",
+"r": "err",
+"r2": 1
 },
 "students": {
 "d": "2026-12-20",
