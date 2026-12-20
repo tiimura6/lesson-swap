@@ -206265,8 +206265,8 @@
 "_checked": {
 "faculties": "2026-11-07",
 "departments": "2026-11-07",
-"methods": "2026-11-07",
-"schedule": "2026-11-19",
+"methods": "2026-12-20",
+"schedule": "2026-12-20",
 "scholar": "2026-11-07",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
@@ -206308,6 +206308,20 @@
 "url": "https://www3.nishitech.ac.jp/burger_editor/burger_editor/dl/1166__MV9ueXVzaXBvaW50X3BhZ2UwN18yMDI3.pdf"
 },
 {
+"kubun": "一般",
+"name": "一般選抜 外部検定型（前期・中期・後期）",
+"kyotsu": "課さない",
+"content": "英語資格・検定試験のスコア＋本人記載書類（試験日なし）",
+"note": "Kei-Net 2027年度入試"
+},
+{
+"kubun": "共テ利用",
+"name": "共通テスト利用（前期・中期・後期）",
+"kyotsu": "英・数・国・理・地公・情から3科目（300点満点、英語はR50・L50）",
+"niji": "なし",
+"note": "総合システム工学科の例（Kei-Net 2027年度入試）"
+},
+{
 "kubun": "推薦",
 "name": "学校推薦型選抜（一般推薦型・特別奨学生選抜併願）",
 "kyotsu": "課さない",
@@ -206315,8 +206329,21 @@
 "content": null,
 "req": "出身学校長の推薦を受ける者",
 "url": "https://www3.nishitech.ac.jp/juken/nyusi/point/page05"
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型 指定校推薦型",
+"kyotsu": "課さない",
+"note": "マナビジョン（2027年度入試・予定）に方式名のみ掲載。内容は非公開"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜（文理総合型・実績評価型・教員志望型・高大接続型・女性活躍推進型）",
+"kyotsu": "課さない",
+"note": "文理総合型は年3回、その他は年2回（マナビジョン 2027年度入試・予定）"
 }
-]
+],
+"note": "一般選抜（一般型）は英・数・情・小論文（総合問題）から2科目（各100点）＋本人記載書類20点の220点満点（Kei-Net 2027年度入試、総合システム工学科の例）。外部検定型・共テ利用・総合型・指定校推薦は Kei-Net・マナビジョンで確認（大学公式で未確認）。"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -206343,7 +206370,7 @@
 {
 "kubun": "一般",
 "name": "一般選抜 外部検定型 前期",
-"apply": "〜2/1（必着）",
+"apply": "1/5〜2/1（必着）",
 "exam": null,
 "result": "2/16",
 "proc": "3/9",
@@ -206352,7 +206379,7 @@
 {
 "kubun": "一般",
 "name": "一般選抜 外部検定型 中期",
-"apply": "〜3/2（必着）",
+"apply": "2/2〜3/2（必着）",
 "exam": null,
 "result": "3/12",
 "proc": "3/18",
@@ -206361,7 +206388,7 @@
 {
 "kubun": "一般",
 "name": "一般選抜 外部検定型 後期",
-"apply": "〜3/15（必着）",
+"apply": "3/3〜3/15（必着）",
 "exam": null,
 "result": "3/18",
 "proc": "3/26",
@@ -206370,7 +206397,7 @@
 {
 "kubun": "共テ利用",
 "name": "共通テスト利用 前期",
-"apply": "〜2/1（必着）",
+"apply": "1/5〜2/1（必着）",
 "exam": null,
 "result": "2/16",
 "proc": "3/9",
@@ -206379,7 +206406,7 @@
 {
 "kubun": "共テ利用",
 "name": "共通テスト利用 中期",
-"apply": "〜3/2（必着）",
+"apply": "2/2〜3/2（必着）",
 "exam": null,
 "result": "3/12",
 "proc": "3/18",
@@ -206388,13 +206415,44 @@
 {
 "kubun": "共テ利用",
 "name": "共通テスト利用 後期",
-"apply": "〜3/15（必着）",
+"apply": "3/3〜3/15（必着）",
 "exam": null,
 "result": "3/18",
 "proc": "3/26",
 "fee": null
+},
+{
+"kubun": "推薦",
+"name": "学校推薦型 一般推薦型",
+"apply": "11/20〜12/4",
+"exam": "12/12",
+"result": "12/21",
+"proc": "2027/1/14",
+"fee": null,
+"note": "マナビジョン（2027年度入試・予定）"
+},
+{
+"kubun": "総合型",
+"name": "総合型 文理総合型",
+"apply": "9/16〜10/2／11/20〜12/4／12/14〜1/5",
+"exam": "10/17／12/12／1/9",
+"result": "11/3／12/21／1/22",
+"proc": "11/27／1/14／2/17",
+"fee": null,
+"note": "3回実施（マナビジョン 2027年度入試・予定）"
+},
+{
+"kubun": "総合型",
+"name": "総合型 実績評価型・教員志望型・高大接続型・女性活躍推進型",
+"apply": "9/16〜10/2／11/20〜12/4",
+"exam": "10/17／12/12",
+"result": "11/3／12/21",
+"proc": "11/27／1/14",
+"fee": null,
+"note": "2回実施（マナビジョン 2027年度入試・予定）"
 }
-]
+],
+"note": "2026-12-20 Kei-Net・マナビジョン（2027年度入試）で一般・共テ利用・外部検定型の日程が既存と一致。推薦・総合型の行を追加（大学公式で未確認）"
 },
 "scholar": {
 "year": "2027年度",
@@ -206428,7 +206486,8 @@
 "https://search.keinet.ne.jp/2711/general/schedule",
 "https://search.keinet.ne.jp/2711/general/exam_fee",
 "https://search.keinet.ne.jp/2711/general/border_rate",
-"https://search.keinet.ne.jp/2711/general/exam_subject"
+"https://search.keinet.ne.jp/2711/general/exam_subject",
+"https://manabi.benesse.ne.jp/daigaku/school/3885/nyushi/"
 ],
 "students": {
 "count": 1316,
