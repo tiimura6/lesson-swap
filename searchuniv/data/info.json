@@ -222988,7 +222988,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -223148,7 +223149,8 @@
 "https://search.keinet.ne.jp/2738/general/exam_subject",
 "https://search.keinet.ne.jp/2738",
 "https://search.keinet.ne.jp/2738/general/exam_result",
-"https://search.keinet.ne.jp/2738/outline/opencampus"
+"https://search.keinet.ne.jp/2738/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/5080/eiken/"
 ],
 "students": {
 "count": 745,
@@ -223855,6 +223857,23 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般（Ⅰ・Ⅱ）",
+"use": "得点換算",
+"level": "換算100：英検CSE 2300・TEAP 309・IELTS 5.5／90：CSE 1950・TEAP 225・IELTS 4.0／80：CSE 1700・TEAP 135",
+"cse": 1700,
+"tests": "英検・TEAP・IELTS",
+"faculties": "全学科（工・総合情報・先端工学部）",
+"note": "個別試験の外国語を換算"
+}
+],
+"summary": "一般（Ⅰ・Ⅱ）で英検CSE等のスコアを英語の得点（100・90・80）に換算。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "山梨県立大学": {
@@ -225138,7 +225157,8 @@
 "partners": "2026-12-04",
 "oc": "2026-12-20",
 "scholar": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -225232,7 +225252,8 @@
 "https://www.aichi-pu.ac.jp/study_abroad_and_international_exchange/overseas_partner_universities.html",
 "https://www.aichi-pu.ac.jp/study_abroad_and_international_exchange/study_abroad.html",
 "https://search.keinet.ne.jp/1575/outline/opencampus",
-"https://search.keinet.ne.jp/1575/outline/scholarship"
+"https://search.keinet.ne.jp/1575/outline/scholarship",
+"https://passnavi.obunsha.co.jp/univ/1130/eiken/"
 ],
 "methods": {
 "year": "2027年度入試",
@@ -226096,6 +226117,23 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "推薦",
+"name": "推薦型（共テ課さない・愛知県内枠）",
+"use": "出願資格",
+"level": "英検準1級",
+"grade": "準1級",
+"tests": "英検",
+"faculties": "外国語学部（英米・ヨーロッパ・中国・国際関係）",
+"note": "パスナビの利用方法欄の表記は「英検」のみ。詳細は募集要項で要確認"
+}
+],
+"summary": "外国語学部の推薦（共テ課さない・愛知県内枠）で英検準1級が基準として載っている。一般選抜と他学部は記載なし。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "愛知県立芸術大学": {
@@ -226123,7 +226161,8 @@
 "partners": "2026-12-05",
 "oc": "2026-12-20",
 "scholar": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -226975,6 +227014,12 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは「情報がありません」（2026-12-20確認）"
 }
 },
 "敦賀市立看護大学": {
@@ -226998,7 +227043,8 @@
 "difficulty": "2026-11-21",
 "research": "2026-11-21",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -227055,7 +227101,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/2108/nyushi/hoshiki/ippan/",
 "https://manabi.benesse.ne.jp/daigaku/school/2108/nyushi/hoshiki/gakkou-suisen/",
 "https://tsuruga-nu.ac.jp/files/libs/5037/202607010951038359.pdf",
-"https://search.keinet.ne.jp/1556/outline/opencampus"
+"https://search.keinet.ne.jp/1556/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/1094/eiken/"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -227264,6 +227311,12 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは「情報がありません」（2026-12-20確認）"
 }
 },
 "新潟県立大学": {
@@ -227988,7 +228041,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -228091,7 +228145,8 @@
 "https://search.keinet.ne.jp/2788",
 "https://search.keinet.ne.jp/2788/outline/scholarship",
 "https://search.keinet.ne.jp/2788/general/exam_result",
-"https://search.keinet.ne.jp/2788/outline/opencampus"
+"https://search.keinet.ne.jp/2788/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/5170/eiken/"
 ],
 "students": {
 "count": 2857,
@@ -228560,6 +228615,12 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは「情報がありません」（2026-12-20確認）"
 }
 },
 "鹿児島純心大学": {
@@ -228586,7 +228647,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -228745,7 +228807,8 @@
 "https://search.keinet.ne.jp/outline/scholarship_sp/2791",
 "https://passnavi.obunsha.co.jp/univ/5175/scholarship/",
 "https://search.keinet.ne.jp/2791/general/exam_result",
-"https://search.keinet.ne.jp/2791/outline/opencampus"
+"https://search.keinet.ne.jp/2791/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/5175/eiken/"
 ],
 "students": {
 "count": 573,
@@ -229107,6 +229170,12 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは「情報がありません」（2026-12-20確認）"
 }
 },
 "日本文理大学": {
