@@ -288,7 +288,9 @@
     "tokushoku_r8": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/tokushokubosyuyokoR8_all_0709update-cbfb8d5960b92423a7445f96285ead5f.pdf",
     "result_r06": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/R06shotoukei-4bde81e4911537a2706a188dc6e8f4d8.pdf",
     "result_r05": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/R05shotoukei-b1f6198393e3e4037249b5056fc762ab.pdf",
-    "result_r04": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/R04shotoukei-7df82c52a4adf68a581a812322661818.pdf"
+    "result_r04": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/R04shotoukei-7df82c52a4adf68a581a812322661818.pdf",
+    "tokushoku_r9": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/tokushokubosyuyokoR9_all-f569224441815e266daff2544e136cc1.pdf",
+    "guide2027_result": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/KU2027_page_66_70-867730b6960c538cb5395165666bc237.pdf"
    },
    "fails": 2
   },
@@ -335,8 +337,8 @@
    "wait": {
     "oc": "入試トップのイベント欄は「現在、開催予定のイベントはございません」（2027年度の日程は未発表）"
    },
-   "fails": 2,
-   "note": "2026-11-28：admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/ 以下のPDF（募集要項2027_ippan.pdf・入試結果）は robots で取得不可。一般選抜ページ（HTML）で出願期間1/25〜2/3正午・後期は経済・理のみを確認し既存値と一致したが、試験日・発表・手続はページに無く schedule 全体は未確定のため置き換えず。奨学金ページは元気・前向き奨学金の要項PDFへのリンクのみで、PDFはサーバーエラー。ratios・eng・methods・subjects は未照合。"
+   "fails": 3,
+   "note": "2026-11-28：admissions.tohoku.ac.jp/ja/adcms/wp-content/uploads/ 以下のPDF（募集要項2027_ippan.pdf・入試結果）は robots で取得不可。一般選抜ページ（HTML）で出願期間1/25〜2/3正午・後期は経済・理のみを確認し既存値と一致したが、試験日・発表・手続はページに無く schedule 全体は未確定のため置き換えず。奨学金ページは元気・前向き奨学金の要項PDFへのリンクのみで、PDFはサーバーエラー。ratios・eng・methods・subjects は未照合。 2026-12-20 入学試験実施状況 R8_sohkatsu.pdf は robots で取得不可（WebFetch）。"
   },
   {
    "name": "名古屋大学",

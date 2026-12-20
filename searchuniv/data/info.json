@@ -214736,7 +214736,8 @@
 "methods": "2026-12-04",
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -214791,7 +214792,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3882/nyushi/jinbunkagaku/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3882/nyushi/",
 "https://manabi.benesse.ne.jp/daigaku/school/3882/opencampus/index.html",
-"https://search.keinet.ne.jp/2708/general/exam_result"
+"https://search.keinet.ne.jp/2708/general/exam_result",
+"https://passnavi.obunsha.co.jp/univ/4980/eiken/"
 ],
 "students": {
 "count": 1792,
@@ -216039,6 +216041,46 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般前・後／一般・共テ併用前・後",
+"use": "加点",
+"level": "加点10：英検準1級（CSE 2304）／5：2級（1980）／3：準2級（1728）",
+"grade": "準2級",
+"cse": 1728,
+"tests": "英検",
+"faculties": "人文科学部（全学科）",
+"note": "個別試験の総点（併用型は共テとの総点）に加点"
+},
+{
+"kubun": "共テ利用",
+"name": "共テ利用1・2・3",
+"use": "加点",
+"level": "加点10：英検準1級（CSE 2304）／5：2級（1980）／3：準2級（1728）",
+"grade": "準2級",
+"cse": 1728,
+"tests": "英検",
+"faculties": "人文科学部（全学科）",
+"note": "共通テストの総点に加点"
+},
+{
+"kubun": "総合型",
+"name": "総合型（自己探究型 1〜3期）",
+"use": "加点",
+"level": "加点20：英検2級（CSE 1980）／10：準2級（1728）",
+"grade": "準2級",
+"cse": 1728,
+"tests": "英検・TEAP・IELTS",
+"faculties": "人文科学部（全学科）",
+"note": "TEAP・IELTSはスコア指定なし"
+}
+],
+"summary": "人文科学部の一般・共テ利用で英検準1級10点・2級5点・準2級3点を総点に加点。総合型（自己探究型）は2級20点・準2級10点を加点。",
+"note": "旺文社パスナビで確認。文学部・人間科学部・現代社会学部は「情報なし」（旧学部名の可能性）。"
 }
 },
 "純真学園大学": {
@@ -216064,7 +216106,8 @@
 "oc": "2026-12-15",
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -216225,7 +216268,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3898/nyushi/hoshiki/kyotsu-test/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3898/nyushi/hoshiki/sougou/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3898/nyushi/hoshiki/gakkou-suisen/index.html",
-"https://search.keinet.ne.jp/2728/general/exam_result"
+"https://search.keinet.ne.jp/2728/general/exam_result",
+"https://passnavi.obunsha.co.jp/univ/4947/eiken/"
 ],
 "students": {
 "count": 1147,
@@ -216635,6 +216679,12 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは「情報がありません」（2026-12-20確認）"
 }
 },
 "聖マリア学院大学": {
@@ -216660,7 +216710,8 @@
 "oc": "2026-12-14",
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -216756,7 +216807,8 @@
 "https://search.keinet.ne.jp/2724/general/exam_fee",
 "https://manabi.benesse.ne.jp/daigaku/school/3895/opencampus/",
 "https://search.keinet.ne.jp/2724/general/border_rate",
-"https://search.keinet.ne.jp/2724/general/exam_result"
+"https://search.keinet.ne.jp/2724/general/exam_result",
+"https://passnavi.obunsha.co.jp/univ/4957/eiken/"
 ],
 "students": {
 "count": 326,
@@ -217086,6 +217138,12 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは「情報がありません」（2026-12-20確認）"
 }
 },
 "西九州大学": {
@@ -217115,7 +217173,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -217178,7 +217237,8 @@
 "https://search.keinet.ne.jp/2727/outline/scholarship",
 "https://manabi.benesse.ne.jp/daigaku/school/3906/nyushi/hoshiki/sougou/index.html",
 "https://search.keinet.ne.jp/2727/general/exam_result",
-"https://search.keinet.ne.jp/2727/outline/opencampus"
+"https://search.keinet.ne.jp/2727/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/5060/eiken/"
 ],
 "founded": "1968年開学（佐賀家政大学、1974年西九州大学に改称／前身：佐賀栄養専門学院、1946年開学）",
 "students": {
@@ -218389,6 +218449,42 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "推薦",
+"name": "学校長推薦（Ⅰ期・Ⅱ期）",
+"use": "加点",
+"level": "英検準2級",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "全学部・学環",
+"note": "優遇対象は総合評価"
+},
+{
+"kubun": "総合型",
+"name": "総合型（資格・体験型）",
+"use": "出願資格",
+"level": "英検準2級",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "全学部・学環",
+"note": ""
+},
+{
+"kubun": "総合型",
+"name": "総合型（育成型・課題探究型・資格・体験型）",
+"use": "任意提出（参考）",
+"level": "級・スコアの指定なし",
+"tests": "英検・TEAP・IELTS",
+"faculties": "全学部・学環",
+"note": "IELTSの種別は募集要項参照"
+}
+],
+"summary": "一般選抜での利用は記載なし。学校長推薦で英検準2級を加点、総合型（資格・体験型）で英検準2級を出願資格にするなど、推薦・総合型で使う。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "西南女学院大学": {
@@ -218415,7 +218511,8 @@
 "ratios": "2026-12-20",
 "students": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -218662,7 +218759,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3879/nyushi/hoshiki/gakkou-suisen/index.html",
 "https://search.keinet.ne.jp/2717/general/exam_result",
 "https://search.keinet.ne.jp/2717/outline/department",
-"https://search.keinet.ne.jp/2717/outline/opencampus"
+"https://search.keinet.ne.jp/2717/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/4955/eiken/"
 ],
 "money": {
 "year": "2026年度",
@@ -219389,6 +219487,33 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般前期",
+"use": "得点換算",
+"level": "換算85：英検2級／80：準2級プラス／75：準2級",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "保健福祉学部（看護・福祉）、人文学部（英語・観光文化）",
+"note": "個別試験の外国語（英語）を換算"
+},
+{
+"kubun": "推薦",
+"name": "公募推薦・卒業生子女推薦・キリスト教信者推薦",
+"use": "出願資格",
+"level": "英検準2級",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "人文学部 英語学科",
+"note": ""
+}
+],
+"summary": "一般前期は全学科で英検2級を85点、準2級プラスを80点、準2級を75点として英語の得点に換算。英語学科の推薦は英検準2級が出願資格。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "西日本工業大学": {
