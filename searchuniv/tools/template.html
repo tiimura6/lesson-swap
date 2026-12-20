@@ -606,9 +606,12 @@ const LICN = /*LICN*/{"list":[],"by":{}}/*END_LICN*/;
 const FILL = /*FILL*/{"items":[],"by":{},"ext":[]}/*END_FILL*/;
 // 自動収集で何度か取得できなかった項目（build.py の noget。queue.json の deferred）。大学の画面の上に注意として出す
 const NOGET = /*NOGET*/{}/*END_NOGET*/;
-function nogetBox(name){ const L=NOGET[name]||[]; if(!L.length) return "";
+function nogetBox(name){ const A=NOGET[name]||[]; if(!A.length) return "";
+  const NA=A.filter(r=>r.na), L=A.filter(r=>!r.na);
+  const naHtml=NA.length?'<div class="ngbox" role="note"><div class="ngh">公表されていない項目</div><ul class="ngl">'+NA.map(r=>'<li>'+esc(r.l)+'<small>（'+esc(r.why||'公表なし')+(r.d?'・確認 '+esc(r.d):'')+'）</small>'+(r.u?' <a href="'+esc(r.u)+'" target="_blank" rel="noopener">根拠</a>':'')+'</li>').join("")+'</ul></div>':"";
+  if(!L.length) return naHtml;
   const seen=new Set(), u=L.filter(r=>!seen.has(r.l)&&seen.add(r.l));
-  return '<div class="ngbox" role="note"><div class="ngh">⚠ 自動収集で取得できなかった項目があります</div><ul class="ngl">'+u.map(r=>'<li>'+esc(r.l)+'<small>（'+(r.n?r.n+'回試して取得できず':'取得できず')+(r.d?'・最終 '+esc(r.d):'')+'）</small></li>').join("")+'</ul><div class="ngn">この画面のこれらの項目は、空欄・古い年度のままの場合があります。最新の情報は大学公式サイト・募集要項で必ず確認してください。</div></div>'; }
+  return naHtml+'<div class="ngbox" role="note"><div class="ngh">⚠ 自動収集で取得できなかった項目があります</div><ul class="ngl">'+u.map(r=>'<li>'+esc(r.l)+'<small>（'+(r.n?r.n+'回試して取得できず':'取得できず')+(r.d?'・最終 '+esc(r.d):'')+'）</small></li>').join("")+'</ul><div class="ngn">この画面のこれらの項目は、空欄・古い年度のままの場合があります。最新の情報は大学公式サイト・募集要項で必ず確認してください。</div></div>'; }
 function midHensachi(name){ const d=(INFO[name]||{}).difficulty; if(!d||!d.hensachi) return null; const nums=String(d.hensachi).match(/[\d.]+/g); if(!nums) return null; const v=nums.map(Number); return (Math.min(...v)+Math.max(...v))/2; }
 function groupOf(x){ const k=kindOf(x); return (k==="国立"||k==="公立")?"pub":(k==="私立"?"pri":k); }
 // 同じ分野（学問の系統）の大学を、この大学より難しい／同程度／易しいに分けて示す（生徒の学力が入っていればそれを基準に挑戦〜安全）

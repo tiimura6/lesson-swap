@@ -75,7 +75,7 @@ NEED_LABEL = {'fees': '学部別の学費の内訳', 'schedule_dates': '入試�
               'scholar': '大学独自の奨学金', 'methods': '入試方式', 'methods_gap': '入試方式（推薦・総合型など）', 'subjects': '学部・方式ごとの入試科目',
               'ratios': '入試倍率の推移', 'oc': 'オープンキャンパス', 'eng': '英語外部試験', 'partners': '海外協定校', 'licenses': '取得できる資格',
               'research': '研究分野', 'careers': '主な進路', 'departments': '学部・学科', 'kyotsu': '共通テストの科目', 'extra': '学部別難易度・入試日程・費用', 'fdiff': '学部別の難易度',
-              'method_urls': '方式ごとの公式リンク', 'qtrend': '出題内容', 'verify': '外部AIデータの公式確認', 'gap_keinet': '基本情報（研究分野・資格・進路・学生数・設立・共テ科目・偏差値）'}
+              'method_urls': '方式ごとの公式リンク', 'qtrend': '出題内容', 'verify': '外部AIデータの公式確認', 'gap_keinet': '基本情報（研究分野・資格・進路・学生数・設立・共テ科目・偏差値）', 'difficulty': '偏差値・共テ得点率', 'founded': '設立', 'students': '学生数', 'access': '所在地・アクセス'}
 def noget(names):
     if not os.path.exists(os.path.join(ROOT, 'data', 'queue.json')): return {}
     q = D('queue'); out = {}
@@ -83,13 +83,23 @@ def noget(names):
         if not e.get('deferred') or e.get('name') not in names: continue
         for k in e.get('need', []):
             out.setdefault(e['name'], []).append({'k': k, 'l': NEED_LABEL.get(k, k), 'n': e.get('fails', 0), 'd': e.get('last_fail', '')})
+    # 3周目で「公表なし」と確定した項目（info._na）
+    info = D('info')
+    for n in names:
+        for k, v in ((info.get(n) or {}).get('_na') or {}).items():
+            out.setdefault(n, []).append({'k': k, 'l': NEED_LABEL.get(k, k), 'na': 1, 'why': v.get('why', ''), 'd': v.get('d', ''), 'u': v.get('u', '')})
     return out
 
+# 充足率の項目 → info のキー（3周目で「公表なし」と確定した項目＝info._na は、確認済みとして数える。tools/round2.py）
+FILL_FIELD = {'dep': 'departments', 'acc': 'access', 'fnd': 'founded', 'stu': 'students', 'dif': 'difficulty', 'fdf': 'fdiff',
+              'kyo': 'kyotsu', 'met': 'methods', 'sub': 'subjects', 'sch': 'schedule', 'rat': 'ratios', 'eng': 'eng', 'qtr': 'qtrend',
+              'fee': 'money', 'scl': 'scholar', 'res': 'research', 'lic': 'licenses', 'car': 'careers', 'oc': 'oc', 'par': 'partners'}
 def fill(info, guide, names):
     by, ext = {}, []
     for n in names:
         i, g = info.get(n) or {}, guide.get(n) or {}
-        by[n] = ''.join('1' if f(i, g) else '0' for _, _, f in FILL_ITEMS)
+        na = i.get('_na') or {}
+        by[n] = ''.join('1' if (f(i, g) or FILL_FIELD.get(k) in na) else '0' for k, _, f in FILL_ITEMS)
         if i.get('_via') == 'external-ai': ext.append(n)
     return {'items': [[k, l] for k, l, _ in FILL_ITEMS], 'by': by, 'ext': ext}
 

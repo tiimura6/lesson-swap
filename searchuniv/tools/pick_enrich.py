@@ -126,14 +126,21 @@ def ranked():
     return sorted(L, key=lambda e: (tier(e, info), od.get(e['name'], 9999))), info
 
 
+def fill_rate():
+    import build
+    cards, guide = D('cards'), (D('guide') if os.path.exists(os.path.join(ROOT, 'data', 'guide.json')) else {})
+    names = [c[0] for c in cards]; f = build.fill(D('info'), guide, names)
+    return 100 * sum(v.count('1') for v in f['by'].values()) / max(1, len(names) * len(f['items']))
+
+
 def pick(n):
     L, info = ranked()
     out, subj = [], 0
     t01 = any(tier(e, info) < 2 for e in L)
     for e in L:
         t = tier(e, info)
-        if t == 2 and t01:
-            break
+        if t == 2 and (t01 or fill_rate() < 85):
+            break  # 2026-12-20〜 充足率85%までは段2（埋まっている欄の手直し）を選ばない
         if 'subjects' in e.get('need', []):
             if subj >= 2:
                 continue

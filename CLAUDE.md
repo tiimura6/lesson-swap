@@ -37,6 +37,8 @@ GitHub Pages: https://tiimura6.github.io/lesson-swap/
 
 18. 収集率を上げる仕組み（2026-12-20 先生の依頼「収集率が上がっていくように」）：`tools/pick_enrich.py --gaps` が、収集率の低い項目（学部別難易度 fdiff・倍率 ratios・英語外部試験 eng・OC）が空の学校を項目ごとに15件まで enrich に積み足す（`FILL_NEEDS`・`FILL_TOPUP`）。指導のポイント（guide の fit・ask・caution）はページを開かずに data/ の材料から書ける項目で、`tools/pick_guide.py` が材料を出し、定期実行が毎回10校（取得の許可が得られない回は30校）書く（PIPELINE.md 2e）。WebFetch が PROVENANCE_REQUIRED で止まった回は、取得失敗（queue_fail・台帳 fails）として数えない。`provenance.py --pick` は失敗回数の少ない学校から選ぶ。
 
+19. 3周方式（2026-12-20 先生の依頼「取得に失敗した情報は次の周に回す」）：1周目＝`tools/keinet_bulk.py` がシェルから Kei-Net を直接読み（WebFetch を使わない・1.5秒に1回）、空の項目（difficulty・fdiff・ratios・founded・students・licenses・careers・oc・scholar）だけを batch にする。結果は `data/keinet_ledger.json`（ok／none／err、改称の疑いは `_name`）、研究分野の材料は `data/keinet_material.json`（文章は PIPELINE.md 2f で自分の言葉にまとめる）。2周目＝`tools/round2.py pick` の項目を WebSearch から入って探し、取れなければ `round2.py fail`。3周目＝2周目で2回取れず公式にも無いと確かめた項目を `round2.py na` で info の `_na` に確定（充足率では確認済みとして数え、`nogetBox()` が「公表されていない項目」として出す）。充足率85%までは `pick_enrich.py` が段2（埋まっている欄の手直し）を選ばない。WebFetch は会話に出てこなかった URL を開くと PROVENANCE_REQUIRED で止まるので、WebSearch の結果か開いたページ内のリンクだけを開く。
+
 ## 操作者
 - タイトル横の「👤 操作者」で選ぶ（localStorage `ttOperator`）。PINは `opPins`／GAS。
 - 時間割に名前が無い人は、一覧の最後の「＋ 新規作成」（または検索欄で該当なしのまま Enter）で名前を決める。作成した名前はこの端末の localStorage `opCustomNames` に保存し、一覧の最後に並ぶ（新規作成の画面から削除できる）。作成後は通常どおり初回PINを設定する。
