@@ -103,8 +103,11 @@ def main(path):
             e['u'] = list(dict.fromkeys(us + [u for u in e.get('u', []) if u not in us]))[:8]
             e['d'] = TODAY
             cur['sources'] = list(dict.fromkeys((cur.get('sources') or []) + us))
-        if r.get('guide') and n not in guide:
-            guide[n] = {k: r['guide'].get(k) for k in ('fit', 'ask', 'caution') if r['guide'].get(k)}
+        if r.get('guide'):
+            # 指導のポイント：空いている欄（fit・ask・caution）だけ足す（story だけ先にある学校にも入るように。2026-12-20）
+            g = guide.setdefault(n, {})
+            for k in ('fit', 'ask', 'caution'):
+                if r['guide'].get(k) and not g.get(k): g[k] = r['guide'][k]
         if isinstance(r.get('story'), dict):
             # この大学を選ぶ理由（ストーリー）：出典つきの項目だけ残し、既存の story を置き換える（tools/STORY_SPEC.md）
             st = r['story']; isurl = lambda u: isinstance(u, str) and u.startswith('http')

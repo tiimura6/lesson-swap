@@ -35,6 +35,8 @@ GitHub Pages: https://tiimura6.github.io/lesson-swap/
 
 17. 出典の区分（2026-11-25 先生の方針「最終的な出典は各大学の公式の募集要項などの一次資料。予備校などの二次資料は誤り・欠けがありうる。偏差値は残してよい」）：`searchuniv/tools/provenance.py` が項目ごとに p（大学公式）／m（一部公式）／d（公的データ）／s・u（公式で未確認）／e（予備校の推定値）を判定し、build.py が `INFO[name]._pv` に入れる。画面は `pvTag(f,key)` で各欄の見出しにバッジ、`sourceBlock()` に「大学公式で確認済み／確認待ち」の一覧。項目ごとの出典 URL は info の `_src`（batch の `info._src`）。merge_batch.py は公式で確認済みの欄を公式の出典が無い値で置き換えない。一次資料化の優先校は `searchuniv/data/primary_ledger.json`（茨城県の大学→主要校の100校。pages に公式の入試トップ・募集要項・入試結果の URL）、定期実行は PIPELINE.md 2d で毎回2校ずつ。CSS は `pv` で始める。
 
+18. 収集率を上げる仕組み（2026-12-20 先生の依頼「収集率が上がっていくように」）：`tools/pick_enrich.py --gaps` が、収集率の低い項目（学部別難易度 fdiff・倍率 ratios・英語外部試験 eng・OC）が空の学校を項目ごとに15件まで enrich に積み足す（`FILL_NEEDS`・`FILL_TOPUP`）。指導のポイント（guide の fit・ask・caution）はページを開かずに data/ の材料から書ける項目で、`tools/pick_guide.py` が材料を出し、定期実行が毎回10校（取得の許可が得られない回は30校）書く（PIPELINE.md 2e）。WebFetch が PROVENANCE_REQUIRED で止まった回は、取得失敗（queue_fail・台帳 fails）として数えない。`provenance.py --pick` は失敗回数の少ない学校から選ぶ。
+
 ## 操作者
 - タイトル横の「👤 操作者」で選ぶ（localStorage `ttOperator`）。PINは `opPins`／GAS。
 - 時間割に名前が無い人は、一覧の最後の「＋ 新規作成」（または検索欄で該当なしのまま Enter）で名前を決める。作成した名前はこの端末の localStorage `opCustomNames` に保存し、一覧の最後に並ぶ（新規作成の画面から削除できる）。作成後は通常どおり初回PINを設定する。

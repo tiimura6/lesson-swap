@@ -145,7 +145,7 @@ def pick(n):
         todo = [f for f in PRIMARY_FIELDS if not done_ok(f, ks.get(f)) and f not in (e.get('wait') or {})]  # 公式の公表待ち（wait）は選ばない
         if not todo: continue
         out.append({'name': nm, 'hp': hp.get(nm, ''), 'todo': todo, 'pages': e.get('pages', {}), 'fails': e.get('fails', 0)})
-    out.sort(key=lambda x: x['fails'] >= 2)  # 2回取れなかった学校は後回し（並びは台帳の順）
+    out.sort(key=lambda x: x['fails'])  # 取れなかった回数の少ない順（同じ学校で毎回止まらないように。2026-12-20。並びは台帳の順）
     for x in out[:n]:
         print(json.dumps(x, ensure_ascii=False))
     if not out: print('優先校の一次資料化はすべて完了')
