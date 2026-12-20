@@ -34,6 +34,7 @@ PAGES = {
     'careers': 'outline/admission_employment',
     'oc': 'outline/opencampus',
     'scholar': 'outline/scholarship',
+    'subjects': 'general/exam_subject', 'kyotsu': 'general/exam_subject',
 }
 
 def empty(v):
@@ -46,6 +47,9 @@ def missing(i):
     if not (d.get('hensachi') or d.get('kyotei')): out.append('difficulty')
     for k in ('fdiff', 'ratios', 'founded', 'students', 'research', 'licenses', 'careers', 'oc', 'scholar'):
         if empty(i.get(k)): out.append(k)
+    if empty((i.get('subjects') or {}).get('rows')): out.append('subjects')
+    ky = i.get('kyotsu') or {}
+    if not (ky.get('kamoku') or ky.get('kyoka')): out.append('kyotsu')
     return out
 
 def codes():
@@ -288,9 +292,113 @@ def p_sch(html, url):
     return {'scholar': {'year': (y.group(1) + '年度') if y else '', 'rows': rows[:30],
                         'note': '河合塾Kei-Net掲載（旺文社作成データ）。最新は大学公式サイトで確認'}}
 
+
+# ---------- 入試科目（2026-12-20 追加）----------
+KY = {'外国語': '英語', '英語': '英語', '数学': '数学', '国語': '国語', '理科': '理科', '地歴・公民': '地歴公民',
+      '情報Ⅰ': '情報', '情報': '情報', '小論文': '小論文', '総合問題': '総合問題', '面接': '面接', '実技': '実技',
+      '調査書': '調査書', '本人記載書類': '書類', 'その他': 'その他'}
+KT6 = ('英語', '数学', '国語', '理科', '地歴公民', '情報')
+def _subj_table(tb):
+    """入試科目の表1つ → ([(教科, 配点文字列)], 満点, R, L)"""
+    full = ''; groups = {}; order = []; cur = None; R = L = None; left = 0
+    for tr in tb.find_all('tr'):
+        ths = tr.find_all('th'); tds = tr.find_all('td')
+        if ths and T(ths[0]) == '満点':
+            full = T(tds[0]) if tds else ''; continue
+        if ths and T(ths[0]).startswith('英語資格'): continue
+        first = T(ths[0]) if ths else ''
+        if first in KY and (left <= 0 or ths[0].get('rowspan')):
+            cur = KY[first]; left = int(ths[0].get('rowspan') or 1)
+            if cur not in groups: groups[cur] = {'used': False, 'pt': ''}; order.append(cur)
+        if cur is None: continue
+        left -= 1
+        g = groups[cur]
+        mark = ''.join(T(x) for x in tr.select('span.ff-msp-gothic'))
+        if re.search(r'[●○◇]', mark): g['used'] = True
+        if cur in ('面接', '小論文', '総合問題', '実技', '調査書', '書類', 'その他', '情報') and not mark:
+            # 印の欄が無い行は、文字の入った td（配点や「○」以外の記載）で判断
+            txt = ' '.join(T(x) for x in tds).strip()
+            if txt and txt not in ('-',): g['used'] = True
+        sub = T(ths[-1]) if ths else ''
+        if sub == '科目数' or sub.endswith('範囲'): continue
+        for td in tds:
+            mm = re.match(r'[（(]?\d+[）)]?', T(td))
+            v = mm.group(0) if mm else ''
+            if v:
+                if td.get('rowspan') or len(tds) == 1 or td is tds[-1]:
+                    if not g['pt']: g['pt'] = v
+                if cur == '英語' and sub == 'R' and R is None and not td.get('rowspan'): R = int(v)
+                if cur == '英語' and sub == 'L' and L is None and not td.get('rowspan'): L = int(re.sub(r'\D', '', v))
+    used = [(k, groups[k]['pt']) for k in order if groups[k]['used'] or (groups[k]['pt'] and groups[k]['pt'] not in ('0',))]
+    used = [(k, p) for k, p in used if k != 'その他' or p]
+    return used, full, R, L
+
+def _fmt(used):
+    out, sel = [], []
+    for k, p in used:
+        if p.startswith(('（', '(')): sel.append((k, re.sub(r'\D', '', p)))
+        else: out.append(k + p)
+    if sel: out.append('/'.join(k for k, _ in sel) + 'から選択' + sel[0][1])
+    return '・'.join(out)
+
+def _count(used, full):
+    """必須の教科（英数国理地公情）と、選択で受ける教科の数"""
+    req = [(k, int(re.sub(r'\D', '', p) or 0)) for k, p in used if k in KT6 and not p.startswith(('（', '('))]
+    sel = [(k, int(re.sub(r'\D', '', p) or 0)) for k, p in used if k in KT6 and p.startswith(('（', '('))]
+    ns = 0
+    if sel:
+        sp = sel[0][1]; f = int(re.sub(r'\D', '', full) or 0)
+        ns = max(1, min(len(sel), round((f - sum(x for _, x in req)) / sp))) if sp and f else 1
+    return {k for k, _ in req}, (ns, {k for k, _ in sel})
+
+def p_subject(html):
+    m = main_of(html); txt = T(m)
+    y = re.search(r'※\s*(20\d\d)年度入試', txt); year = (y.group(1) + '年度入試') if y else ''
+    rows = {}; rl = []
+    for tb in m.find_all('table'):
+        if not any(T(th) == '満点' for th in tb.find_all('th')): continue
+        title = tb.find_previous('dt', class_='title'); sub = tb.find_previous('dt', class_='sub_area'); dep = tb.find_previous('dt', class_='dep_area')
+        sec = tb.find_previous('p', class_=re.compile('-h5'))
+        key = (T(dep), T(sub) if sub and dep and sub.find_previous('dt', class_='dep_area') is dep else '', T(title))
+        r = rows.setdefault(key, {'kt': None, 'ind': None})
+        used, full, R, L = _subj_table(tb)
+        if sec and '共通テスト' in T(sec):
+            r['kt'] = (used, full)
+            if R and L:
+                import math
+                g = math.gcd(R, L); rl.append('%d:%d' % (R // g, L // g))
+        else:
+            r['ind'] = (used, full)
+    out = []; kyo = []
+    for (f, d, t), r in rows.items():
+        name = re.sub(r'（募集人員[^）]*）', '', t).strip()
+        kubun = '共テ利用' if ('共テ' in name or '共通テスト' in name or (r['kt'] and not (r['ind'] and r['ind'][0]))) else '一般'
+        kt = ''; ind = ''; req = set(); sels = []
+        if r['kt'] and r['kt'][0]:
+            rq, (ns, sc) = _count(*r['kt']); req |= rq; sels.append((ns, sc)); kyo.append(len(rq) + ns)
+            kt = '%d教科 %s（%s）' % (len(rq) + ns, r['kt'][1], _fmt(r['kt'][0]))
+        if r['ind'] and r['ind'][0]:
+            rq, (ns, sc) = _count(*r['ind']); req |= rq; sels.append((ns, sc))
+            ind = '個別 %s：%s' % (r['ind'][1], _fmt(r['ind'][0]))
+        nsel = max([ns for ns, sc in sels if sc - req] or [0])
+        n = list(req) + [None] * nsel
+        if not (kt or ind): continue
+        out.append({'f': (f + (' ' + d if d else '')).strip(), 'kubun': kubun, 'name': name, 'n': len(n),
+                    'subj': ind or '共通テストのみ', 'kt': kt, 'eng': '', 'note': ''})
+    res = {'subjects': None, 'kyotsu': None}
+    if out:
+        res['subjects'] = {'year': year, 'rows': out[:60],
+                           'note': '河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。'}
+    if kyo:
+        lo, hi = min(kyo), max(kyo)
+        rls = sorted(set(rl), key=rl.count, reverse=True)
+        res['kyotsu'] = {'kamoku': ('%d教科' % lo) if lo == hi else '%d〜%d教科（方式・学部による）' % (lo, hi), 'kyoka': [lo, hi],
+                         'rl': rls[:2], 'rl_text': ('英語R:L=' + '・'.join(rls[:2])) if rls else '', 'note': '河合塾Kei-Netの入試科目の表から作成', 'year': year}
+    return res
+
 PARSE = {'general/border_rate': p_border, 'general/exam_result': p_result, '': p_top,
          'outline/department': p_dept, 'outline/licential': p_lic, 'outline/admission_employment': p_career,
-         'outline/opencampus': p_oc}
+         'outline/opencampus': p_oc, 'general/exam_subject': p_subject}
 
 def run(limit, out, dry, retry_err, only):
     info, cards = L('info'), L('cards')

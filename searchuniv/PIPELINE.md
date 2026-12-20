@@ -71,6 +71,10 @@ Searchuniv に全国の大学を少しずつ追加し、既存校の空欄（研
 - playwright が無い環境では構文チェックだけになる。その場合も「NG」が出たらコミットしない。
 - `su-module.js` は飯村システム（tiimura6/lesson-swap の「大学・進路」タブ）が直接読み込む。`window.SearchunivModule.apiVersion`（いまは 1）と `mount()` の引数・`Searchuniv` の関数名を変えるときは、lesson-swap 側も同時に直す。
 
+## 大学の改称（2026-12-20〜）
+- keinet_bulk.py が Kei-Net のページの大学名と登録名の違いを見つけると、`data/keinet_ledger.json` の `_name` に残す。報告に「改称の可能性：〇〇→〇〇」と書く。
+- 文部科学省「大学名等の変更届出一覧」・大学公式・Kei-Net の沿革のどれかで改称を確かめたら、`python3 tools/rename_univ.py "<旧名>" "<新名>" "<新しい読み>"` で data/ 全体を新しい名前にする（旧名は aliases に残る）。確かめられなければ名前は変えず、報告だけにする。
+
 ## 新設・募集停止の確認（2026-11-11〜）
 - 年2回（9月：文部科学省の設置認可の後／12月：河合塾 Kei-Net「新設大学・学部」一覧 `https://search.keinet.ne.jp/contents/increase_plan/<年度>/increase_plan.pdf` が出た後）、新しく開学する大学と募集を停止する大学を確かめる。
 - 新設校は `master_list.json` と `queue.json` の `add` に足す（`complete` は false に戻す）。募集停止の大学は報告に書き、先生の判断を待つ（勝手に消さない）。
@@ -87,7 +91,7 @@ Searchuniv に全国の大学を少しずつ追加し、既存校の空欄（研
 ## 3周方式（2026-12-20〜 先生の依頼「取得に失敗した情報は次の周に回す」「充足率をもっと効率よく」）
 > 12/12〜12/20 は充足率がほぼ止まっていた（8日で26項目）。原因は①WebFetch で URL を組み立てて開くと「PROVENANCE_REQUIRED」で止まる（無人の実行の64%が空振り）、②うまく動いた回も、すでに埋まっている欄の手直し（再確認・方式ごとのリンク・倍率の延長）に回数を使っていた、の2つ。
 
-- **1周目（一括・WebFetch を使わない）**：`python3 tools/keinet_bulk.py --limit 150 --out batches/<UTC日時>_keinet.json` → `python3 tools/merge_batch.py batches/<そのファイル>`。シェルから Kei-Net を直接読み（1.5秒に1回、robots.txt は全ページ許可）、**まだ空の項目だけ**を埋める：偏差値・共テ得点率（difficulty）、学部別難易度（fdiff）、入試倍率（ratios）、設立（founded）、学生数（students）、資格（licenses）、主な進路（careers）、オープンキャンパス（oc）、奨学金（scholar）。研究分野（research）は「概要・特色」を `data/keinet_material.json` に保存するだけ（文章は 2f で書く）。
+- **1周目（一括・WebFetch を使わない）**：`python3 tools/keinet_bulk.py --limit 150 --out batches/<UTC日時>_keinet.json` → `python3 tools/merge_batch.py batches/<そのファイル>`。シェルから Kei-Net を直接読み（1.5秒に1回、robots.txt は全ページ許可）、**まだ空の項目だけ**を埋める：偏差値・共テ得点率（difficulty）、学部別難易度（fdiff）、入試倍率（ratios）、設立（founded）、学生数（students）、資格（licenses）、主な進路（careers）、オープンキャンパス（oc）、奨学金（scholar）、学部・方式ごとの入試科目（subjects）、共テの科目（kyotsu）。研究分野（research）は「概要・特色」を `data/keinet_material.json` に保存するだけ（文章は 2f で書く）。
   - 試した結果は `data/keinet_ledger.json` に残る（ok＝取得／none＝Kei-Net に掲載なし／err＝通信・読み取りの失敗）。同じ学校・項目は読み直さない（err だけ `--retry-err` で読み直せる）。
   - Kei-Net から入れた値は、これまでどおり画面に「大学公式で未確認」と出る（一次資料化は 2d）。
   - 表の読み取りが0件になった（Kei-Net の画面の作りが変わった）ときは、取り込まずに報告に「keinet_bulk の読み取り0件（項目名）」と書く。
