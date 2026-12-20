@@ -253147,7 +253147,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -253451,7 +253452,8 @@
 "https://search.keinet.ne.jp/2701/general/border_rate",
 "https://search.keinet.ne.jp/2701/general/exam_result",
 "https://search.keinet.ne.jp/2701/outline/opencampus",
-"https://search.keinet.ne.jp/2701/general/exam_subject"
+"https://search.keinet.ne.jp/2701/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/4910/eiken/"
 ],
 "students": {
 "count": 10738,
@@ -255835,6 +255837,32 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般 前期・併用型",
+"use": "得点換算",
+"level": "換算100：英検CSE 2304・TEAP 309・IELTS 5.5〜換算50：CSE 1600・TEAP 188",
+"cse": 1600,
+"tests": "英検・TEAP・IELTS",
+"faculties": "国際文化・人間科学・経済・商・地域共創・理工学部など",
+"note": "個別試験の英語に換算。英検は2級以上を受験"
+},
+{
+"kubun": "推薦",
+"name": "公募推薦・総合型（基礎力重視など）",
+"use": "得点換算",
+"level": "換算50：英検CSE 2304・TEAP 309・IELTS 5.5（25まで段階）",
+"tests": "英検・TEAP・IELTS",
+"faculties": "国際文化・人間科学・経済・商・地域共創・理工学部など",
+"note": "基礎テスト（英語）に換算。英検は2級以上を受験"
+}
+],
+"summary": "一般（前期・併用型）と推薦・総合型で、英検CSE等を個別試験の英語の得点に換算（英検は2級以上を受験）。",
+"note": "旺文社パスナビで確認。生命科学・建築都市工・芸術学部の行は未確認。"
 }
 },
 "福山大学": {
@@ -255864,7 +255892,8 @@
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"kyotsu": "2026-12-20"
+"kyotsu": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -256048,7 +256077,8 @@
 "https://search.keinet.ne.jp/2639/general/border_rate",
 "https://search.keinet.ne.jp/2639/general/exam_result",
 "https://search.keinet.ne.jp/2639/outline/opencampus",
-"https://search.keinet.ne.jp/2639/general/exam_subject"
+"https://search.keinet.ne.jp/2639/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/4790/eiken/"
 ],
 "students": {
 "count": 3381,
@@ -256953,6 +256983,12 @@
 "rl_text": "英語R:L=4:1・1:1",
 "note": "河合塾Kei-Netの入試科目の表から作成",
 "year": "2027年度入試"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは全5学部について「情報がありません」（2026-12-21確認）"
 }
 },
 "福山平成大学": {
@@ -256980,7 +257016,8 @@
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"kyotsu": "2026-12-20"
+"kyotsu": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -257134,7 +257171,8 @@
 "https://search.keinet.ne.jp/2642/general/border_rate",
 "https://search.keinet.ne.jp/2642/general/exam_result",
 "https://search.keinet.ne.jp/2642/outline/opencampus",
-"https://search.keinet.ne.jp/2642/general/exam_subject"
+"https://search.keinet.ne.jp/2642/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/4795/eiken/"
 ],
 "students": {
 "count": 1132,
@@ -257579,6 +257617,23 @@
 "rl_text": "英語R:L=4:1・1:1",
 "note": "河合塾Kei-Netの入試科目の表から作成",
 "year": "2027年度入試"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "総合型",
+"name": "総合型",
+"use": "加点",
+"level": "英検準2級",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "福祉健康学部 こども学科",
+"note": "優遇対象は総合点"
+}
+],
+"summary": "こども学科の総合型で英検準2級を総合点に加点。経営学部・看護学部は記載なし。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "美作大学": {
@@ -257604,7 +257659,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -257787,7 +257843,8 @@
 "https://search.keinet.ne.jp/2621/general/border_rate",
 "https://search.keinet.ne.jp/2621/general/exam_result",
 "https://search.keinet.ne.jp/2621/outline/opencampus",
-"https://search.keinet.ne.jp/2621/general/exam_subject"
+"https://search.keinet.ne.jp/2621/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/4710/eiken/"
 ],
 "students": {
 "count": 757,
@@ -258200,6 +258257,23 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "推薦",
+"name": "学校推薦型（一般公募）",
+"use": "加点",
+"level": "準1級10・2級7・準2級プラス4・準2級2（活動歴評価10点の例）",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "生活科学部（食物・児童・社会福祉学科）",
+"note": "活動歴評価として点数化。表記の資格は例"
+}
+],
+"summary": "推薦（一般公募）で英検準2級〜準1級を活動歴評価（10点）に点数化。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "聖カタリナ大学": {
@@ -258226,7 +258300,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -258389,7 +258464,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3851/nyushi/gokaku-happyo/",
 "https://search.keinet.ne.jp/2687/general/exam_result",
 "https://search.keinet.ne.jp/2687/outline/opencampus",
-"https://search.keinet.ne.jp/2687/general/exam_subject"
+"https://search.keinet.ne.jp/2687/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/4870/eiken/"
 ],
 "students": {
 "count": 822,
@@ -258811,6 +258887,12 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは健康社会学部・看護学部について「情報がありません」（2026-12-21確認）"
 }
 },
 "至誠館大学": {
