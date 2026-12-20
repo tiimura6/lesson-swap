@@ -229203,7 +229203,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -229266,7 +229267,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3946/nyushi/hoshiki/sougou/index.html",
 "https://search.keinet.ne.jp/2764/general/border_rate",
 "https://search.keinet.ne.jp/2764/general/exam_result",
-"https://search.keinet.ne.jp/2764/outline/opencampus"
+"https://search.keinet.ne.jp/2764/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/5130/eiken/"
 ],
 "students": {
 "count": 2344,
@@ -230239,6 +230241,33 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "学力試験2科目型・共テ併用型",
+"use": "加点",
+"level": "加点15：英検準1級・TEAP 309・IELTS 5.5／10：2級・TEAP 225・IELTS 4.0／5：準2級・TEAP 135",
+"grade": "準2級",
+"tests": "英検・TEAP・IELTS",
+"faculties": "全学部・学環",
+"note": "個別試験の総合点に加点"
+},
+{
+"kubun": "共テ利用",
+"name": "共テ利用（全日程）",
+"use": "加点",
+"level": "加点15：英検準1級・TEAP 309・IELTS 5.5／10：2級・TEAP 225・IELTS 4.0／5：準2級・TEAP 135",
+"grade": "準2級",
+"tests": "英検・TEAP・IELTS",
+"faculties": "全学部・学環",
+"note": "共通テストの総合点に加点"
+}
+],
+"summary": "一般（2科目型・共テ併用型）と共テ利用で、英検準1級等15点・2級等10点・準2級等5点を総合点に加点。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "日本経済大学": {
@@ -230264,7 +230293,8 @@
 "scholar": "2026-12-05",
 "fdiff": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -230349,7 +230379,8 @@
 "https://search.keinet.ne.jp/2706/general/border_rate",
 "https://search.keinet.ne.jp/2706/general/exam_subject",
 "https://www.jue.ac.jp/wp/wp-content/uploads/2026/06/日本人入試-募集要項.pdf",
-"https://search.keinet.ne.jp/2706/outline/opencampus"
+"https://search.keinet.ne.jp/2706/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/4960/eiken/"
 ],
 "students": {
 "count": 6236,
@@ -231254,6 +231285,33 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般（英語外部検定利用1・2期）",
+"use": "得点換算",
+"level": "英検2級・TEAP 225・IELTS 4.0",
+"grade": "2級",
+"tests": "英検・TEAP・IELTS",
+"faculties": "経済学部・経営学部（全学科）",
+"note": "個別試験の外国語を換算。表記以外の外検は大学に問い合わせ"
+},
+{
+"kubun": "推薦",
+"name": "専門資格推薦",
+"use": "出願資格",
+"level": "英検2級",
+"grade": "2級",
+"tests": "英検",
+"faculties": "経済学部・経営学部（全学科）",
+"note": ""
+}
+],
+"summary": "一般の英語外部検定利用（1・2期）で英検2級等を英語の得点に換算。専門資格推薦は英検2級が出願資格。",
+"note": "旺文社パスナビで確認。換算の点数は記載なし。"
 }
 },
 "日本赤十字九州国際看護大学": {
@@ -231279,7 +231337,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -231316,7 +231375,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3893/nyushi/hoshiki/sougou/",
 "https://manabi.benesse.ne.jp/daigaku/school/3893/gakuhi/",
 "https://search.keinet.ne.jp/2721/general/exam_result",
-"https://search.keinet.ne.jp/2721/outline/opencampus"
+"https://search.keinet.ne.jp/2721/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/5015/eiken/"
 ],
 "students": {
 "count": 425,
@@ -231743,6 +231803,23 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2026年度入試",
+"rows": [
+{
+"kubun": "共テ利用",
+"name": "共テⅡ期・Ⅲ期",
+"use": "加点",
+"level": "加点20：英検準1級・TEAP 309／10：2級・TEAP 225／5：準2級・TEAP 135",
+"grade": "準2級",
+"tests": "英検・TEAP",
+"faculties": "看護学部 看護学科",
+"note": "共通テストの英語に、100点を上限に加点"
+}
+],
+"summary": "共テⅡ期・Ⅲ期で、英検準1級等20点・2級等10点・準2級等5点を共通テストの英語に加点（100点が上限）。",
+"note": "旺文社パスナビ（2026年度入試の情報）で確認。"
 }
 },
 "沖縄キリスト教学院大学": {
@@ -231767,7 +231844,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -231813,7 +231891,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3979/nyushi/hoshiki/gakkou-suisen/",
 "https://manabi.benesse.ne.jp/daigaku/school/3979/nyushi/hoshiki/sougou/",
 "https://search.keinet.ne.jp/2804/general/exam_result",
-"https://search.keinet.ne.jp/2804/outline/opencampus"
+"https://search.keinet.ne.jp/2804/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/5205/eiken/"
 ],
 "students": {
 "count": 542,
@@ -232139,6 +232218,42 @@
 "rl_text": "",
 "note": "河合塾Kei-Netの一般選抜の入試科目に、共通テストを使う方式の掲載なし（推薦・総合型での利用は大学の要項で確認）",
 "year": "2027年度入試"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般前",
+"use": "みなし満点",
+"level": "英検準1級で英語を満点換算／2級で選択問題を免除し満点／準2級は選択問題の免除（平均点）か受験かを選べる",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "人文学部（英語コミュニケーション・観光文化）",
+"note": "2級・準2級でもリスニング・英作文は課す"
+},
+{
+"kubun": "推薦",
+"name": "推薦型",
+"use": "出願資格",
+"level": "英検準2級",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "人文学部 英語コミュニケーション学科",
+"note": ""
+},
+{
+"kubun": "総合型",
+"name": "総合型",
+"use": "任意提出（参考）",
+"level": "級・スコアの指定なし",
+"tests": "英検・TEAP・IELTS",
+"faculties": "人文学部（英語コミュニケーション・観光文化）",
+"note": "語学関係の資格の一例"
+}
+],
+"summary": "一般前で英検準1級は英語を満点、2級は選択問題を免除して満点、準2級は選択問題の免除を選べる。英語コミュニケーション学科の推薦は英検準2級が出願条件。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "産業医科大学": {
@@ -232165,7 +232280,8 @@
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -232373,7 +232489,8 @@
 "https://search.keinet.ne.jp/2723/general/exam_subject",
 "https://search.keinet.ne.jp/2723/general/border_rate",
 "https://search.keinet.ne.jp/2723/general/exam_result",
-"https://search.keinet.ne.jp/2723/outline/opencampus"
+"https://search.keinet.ne.jp/2723/outline/opencampus",
+"https://passnavi.obunsha.co.jp/univ/1450/eiken/"
 ],
 "students": {
 "count": 1012,
@@ -232688,6 +232805,12 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは「情報がありません」（2026-12-20確認）"
 }
 },
 "沖縄国際大学": {
