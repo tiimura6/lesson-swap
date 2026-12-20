@@ -265750,7 +265750,8 @@
 "oc": "2026-12-13",
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -265928,7 +265929,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3884/opencampus/",
 "https://search.keinet.ne.jp/2710/general/border_rate",
 "https://search.keinet.ne.jp/2710/general/exam_result",
-"https://search.keinet.ne.jp/2710/general/exam_subject"
+"https://search.keinet.ne.jp/2710/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/5000/eiken/"
 ],
 "students": {
 "count": 3434,
@@ -266653,6 +266655,53 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "共テ利用",
+"name": "共テ利用（前期・後期）",
+"use": "加点",
+"level": "30点：英検準1級・TEAP 309・IELTS 5.5／10点：2級・225・4.0",
+"grade": "2級",
+"tests": "英検・TEAP・IELTS",
+"faculties": "栄養科学部・教育学部・流通科学部（全学科）",
+"note": "共通テストの英語に加点"
+},
+{
+"kubun": "一般",
+"name": "一般（グローバル人材育成）",
+"use": "出願資格",
+"level": "英検2級",
+"grade": "2級",
+"tests": "英検",
+"faculties": "栄養科学部 フード・マネジメント学科、流通科学部",
+"note": ""
+},
+{
+"kubun": "推薦",
+"name": "公募制推薦",
+"use": "参考",
+"level": "英検2級",
+"grade": "2級",
+"tests": "英検",
+"faculties": "全学部",
+"note": ""
+},
+{
+"kubun": "総合型",
+"name": "総合型Ⅰ期（資格評価型）",
+"use": "加点",
+"level": "英検準2級",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "流通科学部",
+"note": "書類審査に加点"
+}
+],
+"summary": "共テ利用で英検2級10点・準1級30点を共テ英語に加点。グローバル人材育成方式は英検2級が出願資格。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "広島経済大学": {
@@ -266679,7 +266728,8 @@
 "oc": "2026-12-13",
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -266828,7 +266878,8 @@
 "https://passnavi.obunsha.co.jp/univ/4730/opencampus/",
 "https://passnavi.obunsha.co.jp/univ/4730/schedule/?facultyID=010",
 "https://search.keinet.ne.jp/2633/general/border_rate",
-"https://search.keinet.ne.jp/2633/general/exam_result"
+"https://search.keinet.ne.jp/2633/general/exam_result",
+"https://passnavi.obunsha.co.jp/univ/4730/eiken/"
 ],
 "students": {
 "count": 2993,
@@ -267554,6 +267605,63 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般1期（国公立受験生支援）",
+"use": "得点換算",
+"level": "英検準1級150・2級120",
+"grade": "2級",
+"tests": "英検",
+"faculties": "経済・経営・メディアビジネス学部（全学科）",
+"note": "個別試験の英語に換算"
+},
+{
+"kubun": "一般",
+"name": "一般2期",
+"use": "得点換算",
+"level": "英検準1級100・2級80",
+"grade": "2級",
+"tests": "英検",
+"faculties": "経済・経営・メディアビジネス学部（全学科）",
+"note": "個別試験の英語に換算"
+},
+{
+"kubun": "共テ利用",
+"name": "共テ利用（全日程）",
+"use": "得点換算",
+"level": "英検準1級200・2級150",
+"grade": "2級",
+"tests": "英検",
+"faculties": "経済・経営・メディアビジネス学部（全学科）",
+"note": "共通テストの英語に換算"
+},
+{
+"kubun": "総合型",
+"name": "特定資格選考型",
+"use": "出願資格",
+"level": "英検準2級",
+"grade": "準2級",
+"tests": "英検・TEAP・IELTS",
+"faculties": "経済・経営・メディアビジネス学部（全学科）",
+"note": ""
+},
+{
+"kubun": "推薦",
+"name": "資格スカラシップ（奨学生A・B）",
+"use": "出願資格",
+"level": "奨学生A：英検準1級／B：英検2級",
+"grade": "2級",
+"tests": "英検",
+"faculties": "経済・経営・メディアビジネス学部（全学科）",
+"note": ""
+}
+],
+"summary": "一般・共テ利用で英検2級・準1級を英語の得点に換算。資格スカラシップは英検2級以上、特定資格選考型は準2級で出願。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "広島都市学園大学": {
@@ -267580,7 +267688,8 @@
 "oc": "2026-12-13",
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -267757,7 +267866,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3811/opencampus/",
 "https://search.keinet.ne.jp/2647/general/border_rate",
 "https://search.keinet.ne.jp/2647/general/exam_result",
-"https://search.keinet.ne.jp/2647/general/exam_subject"
+"https://search.keinet.ne.jp/2647/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/4775/eiken/"
 ],
 "students": {
 "count": 816,
@@ -268246,6 +268356,33 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "総合型",
+"name": "総合型（資格利用）",
+"use": "出願資格",
+"level": "英検準2級",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "健康科学部（看護・リハビリテーション学科）、子ども教育学部",
+"note": ""
+},
+{
+"kubun": "一般",
+"name": "一般前期（A〜C）資格利用（2026年度の掲載）",
+"use": "得点換算",
+"level": "英検2級100・準2級80",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "健康科学部（看護・リハビリテーション学科）、子ども教育学部",
+"note": "個別試験の英語に換算"
+}
+],
+"summary": "総合型（資格利用）は英検準2級で出願。一般前期は英検2級100・準2級80に換算（2026年度の掲載）。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "徳島文理大学": {
@@ -268276,7 +268413,8 @@ null
 "oc": "2026-12-14",
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -268601,7 +268739,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3832/opencampus/",
 "https://search.keinet.ne.jp/2665/general/border_rate",
 "https://search.keinet.ne.jp/2665/general/exam_result",
-"https://search.keinet.ne.jp/2665/general/exam_subject"
+"https://search.keinet.ne.jp/2665/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/4850/eiken/"
 ],
 "students": {
 "count": 3869,
@@ -270059,6 +270198,33 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般Ⅲ期",
+"use": "得点換算",
+"level": "英検準2級（調査書の10%に換算）",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "全学部",
+"note": "優遇対象は調査書"
+},
+{
+"kubun": "総合型",
+"name": "資格利用型",
+"use": "出願資格",
+"level": "薬学部・香川薬学部・英語英米文化学科は英検2級、ほかの対象学科は準2級",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "薬・香川薬・人間生活・保健福祉（口腔保健・人間福祉）・総合政策・文学部の一部学科",
+"note": ""
+}
+],
+"summary": "一般Ⅲ期で英検準2級を調査書の評価に換算。総合型の資格利用型は英検準2級（薬学系・英語英米文化は2級）で出願。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "日本赤十字広島看護大学": {
