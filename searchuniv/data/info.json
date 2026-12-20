@@ -137036,7 +137036,10 @@
 "faculties": [
 "工科学部"
 ],
-"students": null,
+"students": {
+"count": 902,
+"year": 2025
+},
 "founded": "2020年 開学／2027年4月 名古屋・大阪の国際工科専門職大学と統合し「国際工科専門職大学」に名称変更予定",
 "access": "東京キャンパス（西新宿・コクーンタワー）：新宿駅から徒歩約3分",
 "tuition": {
@@ -137068,7 +137071,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3344/gakuhi/",
 "https://search.keinet.ne.jp/2113/general/exam_subject",
 "https://search.keinet.ne.jp/2113/general/exam_result",
-"https://search.keinet.ne.jp/2113/outline/licential"
+"https://search.keinet.ne.jp/2113/outline/licential",
+"https://www.iput.ac.jp/wp-content/uploads/2025/06/tkZ-studyspt_13_2025.pdf"
 ],
 "kyotsu": {
 "kamoku": "共通テスト利用なし",
@@ -137175,7 +137179,8 @@
 "subjects": "2026-12-01",
 "methods": "2026-12-10",
 "fdiff": "2026-12-20",
-"licenses": "2026-12-20"
+"licenses": "2026-12-20",
+"students": "2026-12-20"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -137471,6 +137476,12 @@
 "licenses": {
 "u": [
 "https://search.keinet.ne.jp/2113/outline/licential"
+],
+"d": "2026-12-20"
+},
+"students": {
+"u": [
+"https://www.iput.ac.jp/wp-content/uploads/2025/06/tkZ-studyspt_13_2025.pdf"
 ],
 "d": "2026-12-20"
 }
@@ -139836,7 +139847,10 @@
 "faculties": [
 "工科学部"
 ],
-"students": null,
+"students": {
+"count": 494,
+"year": 2026
+},
 "founded": "2021年 開学",
 "access": "名古屋キャンパス（名駅・スパイラルタワーズ）：名古屋駅から徒歩約3分",
 "tuition": {
@@ -139868,7 +139882,8 @@
 "https://www.iput.ac.jp/nagoya/news/5369/",
 "https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf",
 "https://search.keinet.ne.jp/2113/general/exam_result",
-"https://search.keinet.ne.jp/2113/outline/licential"
+"https://search.keinet.ne.jp/2113/outline/licential",
+"https://www.iput.ac.jp/wp-content/uploads/2026/06/nkZ-studyspt_13_2026.pdf"
 ],
 "kyotsu": {
 "kamoku": "共通テスト利用なし",
@@ -139970,7 +139985,8 @@
 "scholar": "2026-11-29",
 "methods": "2026-12-11",
 "ratios": "2026-12-20",
-"licenses": "2026-12-20"
+"licenses": "2026-12-20",
+"students": "2026-12-20"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -140185,6 +140201,12 @@
 "licenses": {
 "u": [
 "https://search.keinet.ne.jp/2113/outline/licential"
+],
+"d": "2026-12-20"
+},
+"students": {
+"u": [
+"https://www.iput.ac.jp/wp-content/uploads/2026/06/nkZ-studyspt_13_2026.pdf"
 ],
 "d": "2026-12-20"
 }
@@ -198413,7 +198435,8 @@
 "kyotsu": "2026-11-15",
 "oc": "2026-11-25",
 "scholar": "2026-12-04",
-"subjects": "2026-12-06"
+"subjects": "2026-12-06",
+"eng": "2026-12-20"
 },
 "faculties": [
 "システム科学技術学部",
@@ -198850,6 +198873,12 @@
 ],
 "d": "2026-12-06"
 }
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検等利用入試のページでシステム科学技術学部・生物資源科学部とも「情報がありません」（2026年12月確認）。"
 }
 },
 "釧路公立大学": {
@@ -198876,7 +198905,8 @@
 "partners": "2026-12-04",
 "subjects": "2026-12-06",
 "founded": "2026-12-20",
-"oc": "2026-12-20"
+"oc": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -199191,6 +199221,12 @@
 }
 ],
 "note": "河合塾Kei-Net掲載（2026年実施分）。次年度の日程は大学公式サイトで確認"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検等利用入試のページで経済学部とも「情報がありません」（2026年12月確認）。"
 }
 },
 "青森公立大学": {
@@ -199214,7 +199250,8 @@
 "research": "2026-11-15",
 "difficulty": "2026-11-20",
 "licenses": "2026-12-20",
-"oc": "2026-12-20"
+"oc": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -199525,6 +199562,33 @@
 ],
 "d": "2026-12-20"
 }
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "推薦",
+"name": "学校推薦型選抜（県内・県外B）",
+"use": "出願資格",
+"level": "英検準2級",
+"grade": "準2級",
+"tests": "英検",
+"faculties": "経営経済学部（経営学科・経済学科・地域みらい学科）",
+"note": "パスナビの表の「出願」欄に記載"
+},
+{
+"kubun": "総合型",
+"name": "総合型選抜Ⅰ",
+"use": "出願資格",
+"level": "英検2級",
+"grade": "2級",
+"tests": "英検",
+"faculties": "経営経済学部（経営学科・経済学科・地域みらい学科）",
+"note": "パスナビの表の「出願」欄に記載"
+}
+],
+"summary": "推薦（県内・県外B）は英検準2級、総合型Ⅰは英検2級が出願欄に記載。一般選抜の利用は記載なし。",
+"note": "利用方法の詳細（必須か選択要件か）は募集要項で要確認。"
 }
 },
 "青森県立保健大学": {
@@ -199549,7 +199613,8 @@
 "research": "2026-11-15",
 "difficulty": "2026-11-20",
 "partners": "2026-12-04",
-"oc": "2026-12-20"
+"oc": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -199931,6 +199996,12 @@
 ],
 "d": "2026-12-20"
 }
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検等利用入試のページで健康科学部とも「情報がありません」（2026年12月確認）。"
 }
 },
 "三条市立大学": {
@@ -200940,7 +201011,8 @@
 "licenses": "2026-11-20",
 "scholar": "2026-11-25",
 "oc": "2026-11-25",
-"partners": "2026-12-04"
+"partners": "2026-12-04",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -201314,6 +201386,12 @@
 ],
 "exchange": "東京理科大学と連携した海外短期研修（夏休みなどに約1か月、アメリカ・イギリス・オーストラリアなどの大学）がある。",
 "note": "公式の協定校一覧ページ（/academics/international/partner-universities/）を取得できず、公式記事で「ドイツの協定校（THWS）」と書かれた1校だけを載せています。協定校の全体は一覧ページで確認が必要です。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検等利用入試のページで工学部とも「情報がありません」（2026年12月確認）。"
 }
 },
 "名古屋市立大学": {
@@ -202283,7 +202361,8 @@
 "difficulty": "2026-11-20",
 "oc": "2026-11-25",
 "partners": "2026-12-04",
-"scholar": "2026-12-20"
+"scholar": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -202730,6 +202809,12 @@
 ],
 "d": "2026-12-20"
 }
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検等利用入試のページで工学部・情報工学部・看護学部とも「情報がありません」（2026年12月確認）。"
 }
 },
 "福岡国際医療福祉大学": {
@@ -202754,7 +202839,8 @@
 "methods": "2026-11-25",
 "scholar": "2026-12-04",
 "fdiff": "2026-12-20",
-"ratios": "2026-12-20"
+"ratios": "2026-12-20",
+"eng": "2026-12-20"
 },
 "departments": [
 {
@@ -202806,7 +202892,8 @@
 "https://passnavi.obunsha.co.jp/univ/5032/difficulty/",
 "https://search.keinet.ne.jp/2730/outline/scholarship",
 "https://passnavi.obunsha.co.jp/univ/5032/scholarship/",
-"https://search.keinet.ne.jp/2730/general/exam_result"
+"https://search.keinet.ne.jp/2730/general/exam_result",
+"https://passnavi.obunsha.co.jp/univ/5032/eiken/"
 ],
 "students": {
 "count": 1335,
@@ -203256,6 +203343,12 @@
 ],
 "d": "2026-12-20"
 }
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "記載なし（利用しないとは限らない）",
+"note": "旺文社パスナビの英検等利用入試のページで看護学部・医療学部とも「情報がありません」（2026年12月確認）。"
 }
 },
 "福岡大学": {
@@ -217373,7 +217466,8 @@
 "money": "2026-11-09",
 "_via": "2026-11-16",
 "difficulty": "2026-11-21",
-"oc": "2026-12-20"
+"oc": "2026-12-20",
+"research": "2026-12-20"
 },
 "departments": [
 {
@@ -217585,8 +217679,18 @@
 "https://search.keinet.ne.jp/1564/outline/opencampus"
 ],
 "d": "2026-12-20"
+},
+"research": {
+"u": [
+"https://search.keinet.ne.jp/1564/outline/department"
+],
+"d": "2026-12-20"
 }
-}
+},
+"research": [
+"看護学：地域基礎・機能・育成期・成熟期看護学（看護学部）",
+"全員が看護師・保健師の受験資格、選択で助産師・養護教諭（看護学部）"
+]
 },
 "岐阜薬科大学": {
 "faculties": [
@@ -348528,7 +348632,8 @@ null
 "_via": "2026-11-16",
 "difficulty": "2026-11-22",
 "oc": "2026-12-20",
-"scholar": "2026-12-20"
+"scholar": "2026-12-20",
+"research": "2026-12-20"
 },
 "departments": [
 {
@@ -348919,8 +349024,20 @@ null
 "https://search.keinet.ne.jp/1571/outline/scholarship"
 ],
 "d": "2026-12-20"
+},
+"research": {
+"u": [
+"https://search.keinet.ne.jp/1571/outline/department"
+],
+"d": "2026-12-20"
 }
-}
+},
+"research": [
+"多様な外国語と国際文化・多文化共生（文化政策学部 国際文化学科）",
+"行政・企業の政策と経営・情報（文化政策学部 文化政策学科）",
+"アートマネジメント・芸術運営（文化政策学部 芸術文化学科）",
+"プロダクト・メディア・建築環境のデザイン（デザイン学部）"
+]
 },
 "静岡県立大学": {
 "faculties": [
@@ -348947,7 +349064,8 @@ null
 "_via": "2026-11-16",
 "difficulty": "2026-11-22",
 "oc": "2026-12-20",
-"scholar": "2026-12-20"
+"scholar": "2026-12-20",
+"research": "2026-12-20"
 },
 "departments": [
 {
@@ -349327,8 +349445,21 @@ null
 "https://search.keinet.ne.jp/1570/outline/scholarship"
 ],
 "d": "2026-12-20"
+},
+"research": {
+"u": [
+"https://search.keinet.ne.jp/1570/outline/department"
+],
+"d": "2026-12-20"
 }
-}
+},
+"research": [
+"国際公共政策・国際開発・地域研究（国際関係学部）",
+"経営・総合政策・データサイエンス・観光（経営情報学部）",
+"薬剤師養成と創薬・薬科学研究（薬学部）",
+"地域の健康を支える看護実践（看護学部）",
+"食品科学・栄養学・環境生命科学（食品栄養科学部）"
+]
 },
 "三重県立看護大学": {
 "faculties": [
@@ -350547,7 +350678,8 @@ null
 "partners": "2026-12-07",
 "money": "2026-12-07",
 "oc": "2026-12-20",
-"scholar": "2026-12-20"
+"scholar": "2026-12-20",
+"research": "2026-12-20"
 },
 "departments": [
 {
@@ -351157,6 +351289,12 @@ null
 "https://search.keinet.ne.jp/1595/outline/scholarship"
 ],
 "d": "2026-12-20"
+},
+"research": {
+"u": [
+"https://search.keinet.ne.jp/1595/outline/department"
+],
+"d": "2026-12-20"
 }
 },
 "oc": {
@@ -351191,7 +351329,14 @@ null
 }
 ],
 "note": "河合塾Kei-Net掲載（旺文社作成データ）。最新は大学公式サイトで確認"
-}
+},
+"research": [
+"日中の言語・文学、国際文化交流、歴史学（文学部）",
+"公共政策・地方創生、福祉社会（社会科学部）",
+"生命化学、物理・数理・情報科学（生命理工情報学部）",
+"農学生命科学、栄養科学、和食文化（農学食科学部）",
+"森林科学、建築・環境デザイン（環境科学部）"
+]
 },
 "大阪信愛学院大学": {
 "faculties": [
@@ -421142,7 +421287,8 @@ null
 "difficulty": "2026-11-23",
 "partners": "2026-12-09",
 "oc": "2026-12-20",
-"scholar": "2026-12-20"
+"scholar": "2026-12-20",
+"research": "2026-12-20"
 },
 "departments": [
 {
@@ -421655,8 +421801,19 @@ null
 "https://search.keinet.ne.jp/1620/outline/scholarship"
 ],
 "d": "2026-12-20"
+},
+"research": {
+"u": [
+"https://search.keinet.ne.jp/1620/outline/department"
+],
+"d": "2026-12-20"
 }
-}
+},
+"research": [
+"英米・ロシア・中国・イスパニアの言語と文化・社会（外国語学部）",
+"国際機構論など国際関係（外国語学部 国際関係学科）",
+"夜間の第2部英米学科で英米の言語・歴史（外国語学部）"
+]
 },
 "神戸市看護大学": {
 "faculties": [
