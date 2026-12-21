@@ -272454,7 +272454,8 @@ null
 "fdiff": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"ratios": "2026-12-20"
+"ratios": "2026-12-20",
+"eng": "2026-12-21"
 },
 "departments": [
 {
@@ -272606,7 +272607,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3853/nyushi/",
 "https://search.keinet.ne.jp/2689/general/border_rate",
 "https://search.keinet.ne.jp/2689/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/4885/bairitsu/"
+"https://passnavi.obunsha.co.jp/univ/4885/bairitsu/",
+"https://passnavi.obunsha.co.jp/univ/4885/eiken/"
 ],
 "students": {
 "count": 257,
@@ -272978,6 +272980,23 @@ null
 }
 ],
 "note": "旺文社パスナビ（2026年度入試結果）。2026年度 一般選抜合計：志願50・受験49・合格46"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般A・B",
+"use": "得点換算",
+"level": "英検2級100・準2級80・3級60",
+"grade": "3級",
+"tests": "英検",
+"faculties": "人文科学部 心理子ども学科",
+"note": "個別試験の英語に換算"
+}
+],
+"summary": "一般A・Bで英検3級60点・準2級80点・2級100点として個別試験の英語に換算。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "梅光学院大学": {
@@ -273004,7 +273023,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-21"
 },
 "departments": [
 {
@@ -273176,7 +273196,8 @@ null
 "https://search.keinet.ne.jp/2653/general/border_rate",
 "https://search.keinet.ne.jp/2653/general/exam_result",
 "https://search.keinet.ne.jp/2653/outline/opencampus",
-"https://search.keinet.ne.jp/2653/general/exam_subject"
+"https://search.keinet.ne.jp/2653/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/4830/eiken/?facultyID=015"
 ],
 "students": {
 "count": 962,
@@ -273931,6 +273952,53 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般A・B／共テ利用（前・中・後）",
+"use": "得点換算",
+"level": "英検CSE 2300・TEAP 309・IELTS 5.5で最高点、CSE 1950・TEAP 225・IELTS 4.0、CSE 1700・TEAP 135の3段階（英語系専攻は200点満点、ほかは150点満点）",
+"cse": 1700,
+"tests": "英検・TEAP・IELTS",
+"faculties": "国際学部 国際言語文化学科",
+"note": "個別試験の英語・共通テストの外国語に換算"
+},
+{
+"kubun": "一般",
+"name": "一般C",
+"use": "加点",
+"level": "100点：IELTS 8.5／80：CSE 2600・TEAP 375・IELTS 7.0／50：CSE 2300・309・5.5／30：CSE 1950・225・4.0",
+"cse": 1950,
+"tests": "英検・TEAP・IELTS",
+"faculties": "国際学部 国際言語文化学科",
+"note": "総合評価に加点"
+},
+{
+"kubun": "推薦",
+"name": "公募制・自己推薦制",
+"use": "加点",
+"level": "一般Cと同じ（CSE 1950で30点〜）",
+"cse": 1950,
+"tests": "英検・TEAP・IELTS",
+"faculties": "国際学部 国際言語文化学科",
+"note": ""
+},
+{
+"kubun": "総合型",
+"name": "総合型・探究学習評価",
+"use": "加点",
+"level": "一般Cと同じ（CSE 1950で30点〜）",
+"cse": 1950,
+"tests": "英検・TEAP・IELTS",
+"faculties": "国際学部 国際言語文化学科",
+"note": ""
+}
+],
+"summary": "国際学部は一般・共テ利用で英検CSE 1700以上を英語の得点に換算し、一般C・推薦・総合型ではCSE 1950以上を加点。子ども学部は記載なし。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "比治山大学": {
@@ -273957,7 +274025,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-21"
 },
 "departments": [
 {
@@ -274144,7 +274213,8 @@ null
 "https://search.keinet.ne.jp/2641/general/border_rate",
 "https://search.keinet.ne.jp/2641/general/exam_result",
 "https://search.keinet.ne.jp/2641/outline/opencampus",
-"https://search.keinet.ne.jp/2641/general/exam_subject"
+"https://search.keinet.ne.jp/2641/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/4725/eiken/"
 ],
 "students": {
 "count": 1241,
@@ -274852,6 +274922,23 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "推薦",
+"name": "公募制（専願）",
+"use": "加点",
+"level": "英検2級15・準2級10・3級5",
+"grade": "3級",
+"tests": "英検",
+"faculties": "現代文化学部・健康栄養学部（全学科）",
+"note": "資格等加点は最大20点"
+}
+],
+"summary": "公募制推薦（専願）で英検3級5点〜2級15点を加点。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "環太平洋大学": {
@@ -274880,7 +274967,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-21"
 },
 "departments": [
 {
@@ -275117,7 +275205,8 @@ null
 "https://search.keinet.ne.jp/2626/general/border_rate",
 "https://search.keinet.ne.jp/2626/general/exam_result",
 "https://search.keinet.ne.jp/2626/outline/opencampus",
-"https://search.keinet.ne.jp/2626/general/exam_subject"
+"https://search.keinet.ne.jp/2626/general/exam_subject",
+"https://passnavi.obunsha.co.jp/univ/4667/eiken/"
 ],
 "students": {
 "count": 3093,
@@ -276081,6 +276170,33 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般A・B日程",
+"use": "得点換算",
+"level": "英検1級100・準1級90・2級80／IELTS 7.0で100・5.5で90・4.0で80",
+"grade": "2級",
+"tests": "英検・IELTS",
+"faculties": "経済経営・次世代教育・体育・国際経済経営学部（全学科）",
+"note": "個別試験の英語に換算"
+},
+{
+"kubun": "総合型",
+"name": "IPU-AO入試（グローバル型）",
+"use": "加点",
+"level": "英検2級・IELTS 5.0",
+"grade": "2級",
+"tests": "英検・IELTS",
+"faculties": "経済経営・次世代教育・体育・国際経済経営学部（全学科）",
+"note": "出願時に100点加点"
+}
+],
+"summary": "一般A・Bで英検2級80点・準1級90点・1級100点として英語に換算。AO（グローバル型）は英検2級で100点加点。",
+"note": "旺文社パスナビで確認。"
 }
 },
 "岡山学院大学": {
