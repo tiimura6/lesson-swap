@@ -485146,7 +485146,8 @@ null
 "students": "2026-11-23",
 "scholar": "2026-12-09",
 "founded": "2026-12-23",
-"oc": "2026-12-23"
+"oc": "2026-12-23",
+"ratios": "2026-12-23"
 },
 "departments": [
 {
@@ -485265,7 +485266,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3404/",
 "https://manabi.benesse.ne.jp/daigaku/school/3404/gakubu/",
 "https://www.jihee.or.jp/kikanbetsu/2021/jikohyoka/38niigata_university_of_international_and_information studies.pdf",
-"https://passnavi.obunsha.co.jp/univ/3387/opencampus/"
+"https://passnavi.obunsha.co.jp/univ/3387/opencampus/",
+"https://search.keinet.ne.jp/2337/general/exam_result"
 ],
 "money": {
 "year": "2026年度",
@@ -485396,6 +485398,12 @@ null
 "https://passnavi.obunsha.co.jp/univ/3387/opencampus/"
 ],
 "d": "2026-12-23"
+},
+"ratios": {
+"u": [
+"https://search.keinet.ne.jp/2337/general/exam_result"
+],
+"d": "2026-12-23"
 }
 },
 "oc": {
@@ -485427,6 +485435,84 @@ null
 }
 ],
 "note": "パスナビ掲載（大学へのアンケート）。予定は変更の場合あり"
+},
+"ratios": {
+"kind": "実質倍率（受験者÷合格者）",
+"rows": [
+{
+"kubun": "一般",
+"unit": "国際文化 一般 前期",
+"y": {
+"2025": 2.2,
+"2026": 3.7
+}
+},
+{
+"kubun": "一般",
+"unit": "国際文化 一般 後期",
+"y": {
+"2025": 3.9,
+"2026": 4.6
+}
+},
+{
+"kubun": "一般",
+"unit": "国際文化 共テ利用",
+"y": {
+"2025": 2.5,
+"2026": 2.7
+}
+},
+{
+"kubun": "一般",
+"unit": "経営 一般 前期",
+"y": {
+"2025": 2.7,
+"2026": 4.4
+}
+},
+{
+"kubun": "一般",
+"unit": "情報システム 一般 前期",
+"y": {
+"2025": 2.9,
+"2026": 6.1
+}
+},
+{
+"kubun": "一般",
+"unit": "経営 一般 後期",
+"y": {
+"2025": 6.8,
+"2026": 5.7
+}
+},
+{
+"kubun": "一般",
+"unit": "情報システム 一般 後期",
+"y": {
+"2025": 5.6,
+"2026": 2.7
+}
+},
+{
+"kubun": "一般",
+"unit": "経営 共テ利用",
+"y": {
+"2025": 2.2,
+"2026": 4.6
+}
+},
+{
+"kubun": "一般",
+"unit": "情報システム 共テ利用",
+"y": {
+"2025": 3.0,
+"2026": 2.2
+}
+}
+],
+"note": "Kei-Net 一般選抜の入試結果。大学計 2026年 4.2倍（受験者1,008・合格者238）、2025年 2.7倍"
 }
 },
 "新潟工科大学": {
