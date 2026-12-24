@@ -510523,7 +510523,8 @@ null
 "ratios": "2026-12-20",
 "students": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"scholar": "2026-12-24"
 },
 "departments": [
 {
@@ -510678,7 +510679,8 @@ null
 "https://search.keinet.ne.jp/2407/general/exam_result",
 "https://search.keinet.ne.jp/2407/outline/department",
 "https://search.keinet.ne.jp/2407/outline/opencampus",
-"https://search.keinet.ne.jp/2407/general/exam_subject"
+"https://search.keinet.ne.jp/2407/general/exam_subject",
+"https://shingakunet.com/gakko/SC000196/scholarship/"
 ],
 "money": {
 "year": "2026年度",
@@ -511273,6 +511275,12 @@ null
 "https://search.keinet.ne.jp/2407/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"scholar": {
+"u": [
+"https://shingakunet.com/gakko/SC000196/scholarship/"
+],
+"d": "2026-12-24"
 }
 },
 "subjects": {
@@ -511360,6 +511368,60 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "岐阜協立大学 スカラシップ奨学制度（一般選抜・共通テスト利用選抜）",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料の100%・70%・50%・30%のいずれか",
+"timing": "入学時",
+"cond": "一般選抜・共通テスト利用選抜の成績優秀者"
+},
+{
+"name": "岐阜協立大学 スカラシップチャレンジ",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料30〜100%減免（最長4年）",
+"timing": "入学手続き後に挑戦",
+"cond": "一般選抜・共通テスト利用選抜の合格者のうち成績上位者"
+},
+{
+"name": "岐阜協立大学 奨学生制度（総合型特別奨学生方式）",
+"kind": "減免",
+"target": "全学部",
+"amount": "授業料100%または50%",
+"timing": "入学時",
+"cond": "総合型選抜の特別奨学生方式で選抜された人"
+},
+{
+"name": "岐阜協立大学 奨学金制度（入試成績・資格）",
+"kind": "給付",
+"target": "全学部",
+"amount": "20万円または30万円",
+"timing": "入学時",
+"cond": "一般・共テ利用の成績優秀者（30万円）、総合型自己推薦で成績基準と指定資格、高校推薦で小論文成績上位など（学部・方式で異なる）"
+},
+{
+"name": "岐阜協立大学 課外活動特待生（経営学部・経済学部）",
+"kind": "減免",
+"target": "経営学部・経済学部",
+"amount": "100%・50%・25%（期により異なる）",
+"timing": "入学時",
+"cond": "総合型選抜 課外活動方式の合格者"
+},
+{
+"name": "岐阜協立大学 学生消防団修学支援奨学金",
+"kind": "給付",
+"target": "全学部",
+"amount": "月額1万円（最長4年）",
+"timing": "申請した月から卒業月まで",
+"cond": "大垣市内の消防団に加入して活動する学生"
+}
+],
+"note": "スタディサプリ進路の掲載（大学公式は未確認）"
 }
 },
 "岐阜女子大学": {
@@ -612368,7 +612430,8 @@ null
 "fdiff": "2026-12-11",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"scholar": "2026-12-24"
 },
 "faculties": [
 "ビューティ＆ウェルネス学部"
@@ -612407,7 +612470,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3387/nyushi/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3387/hensachi/index.html",
 "https://search.keinet.ne.jp/2344/outline/opencampus",
-"https://search.keinet.ne.jp/2344/general/exam_subject"
+"https://search.keinet.ne.jp/2344/general/exam_subject",
+"https://manabi.benesse.ne.jp/daigaku/school/3387/gakuhi/"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -612646,6 +612710,12 @@ null
 "u": [
 "https://search.keinet.ne.jp/2344/general/exam_subject"
 ]
+},
+"scholar": {
+"u": [
+"https://manabi.benesse.ne.jp/daigaku/school/3387/gakuhi/"
+],
+"d": "2026-12-24"
 }
 },
 "subjects": {
@@ -612681,6 +612751,28 @@ null
 "rl_text": "",
 "note": "河合塾Kei-Netの一般選抜の入試科目に、共通テストを使う方式の掲載なし（推薦・総合型での利用は大学の要項で確認）",
 "year": "2027年度入試"
+},
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "ビューティ＆ウェルネス専門職大学 入学試験特待生",
+"kind": "減免",
+"target": "全学部",
+"amount": "A 授業料895,000円免除／B 447,500円減免／C 200,000円減免",
+"timing": "入学年度のみ",
+"cond": "一般選抜（専願）の成績優秀者"
+},
+{
+"name": "ビューティ＆ウェルネス専門職大学 学業特待生",
+"kind": "減免",
+"target": "全学部",
+"amount": "A 895,000円免除／B 447,500円減免／C 200,000円減免",
+"timing": "入学2年目以降",
+"cond": "1年以上在学し、学業・人物ともにふさわしいと認められた在学生"
+}
+],
+"note": "ベネッセ マナビジョンの掲載（大学公式は未確認）"
 }
 },
 "ヤマザキ動物看護大学": {
