@@ -326485,7 +326485,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -326730,6 +326731,12 @@ null
 "https://search.keinet.ne.jp/2550/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2550/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "fdiff": {
@@ -327624,6 +327631,20 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般選抜 英語外部試験利用方式",
+"use": "利用（内容は募集要項）",
+"level": "基準は大学の募集要項",
+"tests": "英語資格・検定試験",
+"faculties": "保健医療学部"
+}
+],
+"summary": "保健医療学部の一般選抜に「英語外部試験利用方式」がある（出願要件ではない）。"
 }
 },
 "関西医科大学": {
@@ -328382,7 +328403,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -328692,6 +328714,12 @@ null
 "https://search.keinet.ne.jp/2581/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2581/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "fdiff": {
@@ -329641,6 +329669,20 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般選抜 2科目型・2科目英語面接",
+"use": "得点換算",
+"level": "英語を90点に換算（換算表は募集要項）",
+"tests": "英語資格・検定試験",
+"faculties": "教育・グローバル・経営・保健医療・心理・情報学部"
+}
+],
+"summary": "一般選抜の2科目型・2科目英語面接で、英語資格・検定試験を英語の得点（90点）に換算できる。"
 }
 },
 "関西看護医療大学": {
@@ -329666,7 +329708,8 @@ null
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"research": "2026-12-23"
+"research": "2026-12-23",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -329889,6 +329932,12 @@ null
 "https://passnavi.obunsha.co.jp/univ/4508/department/"
 ],
 "d": "2026-12-23"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2583/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "fdiff": {
@@ -330040,7 +330089,13 @@ null
 },
 "research": [
 "看護学部：看護学（看護師・保健師・養護教諭）、地域看護"
-]
+],
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
+"note": "推薦・総合型は未確認。"
+}
 },
 "神戸松蔭大学": {
 "faculties": [
@@ -330066,7 +330121,8 @@ null
 "founded": "2026-12-20",
 "students": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -330405,6 +330461,12 @@ null
 "https://search.keinet.ne.jp/2568/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2568/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "fdiff": {
@@ -331636,6 +331698,29 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "共通テスト方式・前期A・前期B",
+"use": "得点換算",
+"level": "100点に換算",
+"tests": "英語資格・検定試験",
+"faculties": "文学部・人間科学部"
+},
+{
+"kubun": "一般",
+"name": "後期",
+"use": "得点換算",
+"level": "小論文・面接の得点（100点）に換算",
+"tests": "英語資格・検定試験",
+"faculties": "文学部・人間科学部"
+}
+],
+"summary": "共通テスト方式・前期で英語資格・検定試験を英語の得点（100点）に換算でき、後期は小論文・面接の得点に換算できる。",
+"note": "出典ページの後半は未確認。"
 }
 },
 "神戸芸術工科大学": {
@@ -331661,7 +331746,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -331924,6 +332010,12 @@ null
 "https://search.keinet.ne.jp/2564/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2564/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "fdiff": {
@@ -332239,6 +332331,12 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
+"note": "推薦・総合型は未確認。"
 }
 },
 "神戸薬科大学": {
@@ -332646,7 +332744,8 @@ null
 "licenses": "2026-11-22",
 "fdiff": "2026-12-21",
 "oc": "2026-12-21",
-"ratios": "2026-12-23"
+"ratios": "2026-12-23",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -332820,7 +332919,8 @@ null
 "https://passnavi.obunsha.co.jp/univ/4500/department/?facultyID=015",
 "https://passnavi.obunsha.co.jp/univ/4500/department/?facultyID=005",
 "https://search.keinet.ne.jp/2578sp",
-"https://search.keinet.ne.jp/2578/general/exam_result"
+"https://search.keinet.ne.jp/2578/general/exam_result",
+"https://search.keinet.ne.jp/2578/general/exam_subject"
 ],
 "students": {
 "count": 1857,
@@ -333314,7 +333414,27 @@ null
 "https://search.keinet.ne.jp/2578/general/exam_result"
 ],
 "d": "2026-12-23"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2578/general/exam_subject"
+],
+"d": "2026-12-24"
 }
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般選抜 2教科型・3教科型",
+"use": "得点換算",
+"level": "換算表は大学の募集要項",
+"tests": "英語資格・検定試験",
+"faculties": "文学部・教育学部・心理学部"
+}
+],
+"summary": "一般選抜（2教科型・3教科型）で英語資格・検定試験を英語の得点に換算できる。"
 }
 },
 "種智院大学": {
@@ -333755,7 +333875,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -334014,6 +334135,12 @@ null
 "https://search.keinet.ne.jp/2514/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2514/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "fdiff": {
@@ -335626,6 +335753,12 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
+"note": "出典ページの後半（人間生活学部の一部）は未確認。推薦・総合型も未確認。"
 }
 },
 "聖泉大学": {
@@ -335651,7 +335784,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"research": "2026-12-22"
+"research": "2026-12-22",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -335830,7 +335964,8 @@ null
 "https://search.keinet.ne.jp/2483/general/border_rate",
 "https://search.keinet.ne.jp/2483/general/exam_result",
 "https://search.keinet.ne.jp/2483/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/3884/department/"
+"https://passnavi.obunsha.co.jp/univ/3884/department/",
+"https://search.keinet.ne.jp/2483/general/exam_subject"
 ],
 "students": {
 "count": 331,
@@ -335905,6 +336040,12 @@ null
 "https://passnavi.obunsha.co.jp/univ/3884/department/"
 ],
 "d": "2026-12-22"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2483/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "fdiff": {
@@ -336050,7 +336191,21 @@ null
 },
 "research": [
 "看護学部：看護学（看護師・保健師）、病院・高齢者施設・訪問看護での実習"
-]
+],
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般選抜 A日程（通常枠・地域枠）・B日程",
+"use": "加点",
+"level": "最大10点（基準は募集要項）",
+"tests": "英語資格・検定試験",
+"faculties": "看護学部"
+}
+],
+"summary": "看護学部の一般選抜（A日程・B日程）で英語資格・検定試験を最大10点加点する。"
+}
 },
 "芦屋大学": {
 "faculties": [
@@ -336074,7 +336229,8 @@ null
 "licenses": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"ratios": "2026-12-21"
+"ratios": "2026-12-21",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -336342,6 +336498,12 @@ null
 "u": [
 "https://search.keinet.ne.jp/2555/general/exam_subject"
 ]
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2555/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "subjects": {
@@ -336397,6 +336559,12 @@ null
 }
 ],
 "note": "2025年度。他の区分（一般A・B日程、公募制推薦）は倍率の掲載なし。志願者・受験者・合格者は非公表。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
+"note": "推薦・総合型は未確認。"
 }
 },
 "花園大学": {
@@ -336424,7 +336592,8 @@ null
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"research": "2026-12-22"
+"research": "2026-12-22",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -336702,6 +336871,12 @@ null
 "https://passnavi.obunsha.co.jp/univ/4020/department/"
 ],
 "d": "2026-12-22"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2502/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "fdiff": {
@@ -337544,7 +337719,13 @@ null
 "文学部：仏教学・臨済禅、日本史学、日本文学・書道",
 "社会福祉学部：社会福祉（政策・制度・相談援助）、臨床心理学",
 "教育学部：小学校教育・幼児教育"
-]
+],
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
+"note": "推薦・総合型は未確認。"
+}
 },
 "畿央大学": {
 "faculties": [
@@ -337569,7 +337750,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -337826,6 +338008,12 @@ null
 "https://search.keinet.ne.jp/2587/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2587/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "fdiff": {
@@ -338975,6 +339163,29 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "共通テスト利用 前期C2〜C4",
+"use": "加点",
+"level": "20点（満点400〜500）",
+"tests": "英語資格・検定試験",
+"faculties": "教育学部・健康科学部"
+},
+{
+"kubun": "一般",
+"name": "共通テスト利用 後期C2",
+"use": "加点",
+"level": "10点（満点200）",
+"tests": "英語資格・検定試験",
+"faculties": "教育学部・健康科学部"
+}
+],
+"summary": "共通テスト利用の前期・後期で英語資格・検定試験を加点する（前期20点、後期10点）。",
+"note": "出典ページの後半（個別試験の方式）は未確認。"
 }
 },
 "皇學館大学": {
@@ -339002,7 +339213,8 @@ null
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"research": "2026-12-22"
+"research": "2026-12-22",
+"eng": "2026-12-24"
 },
 "departments": [
 {
@@ -339388,6 +339600,12 @@ null
 "https://passnavi.obunsha.co.jp/univ/3860/department/"
 ],
 "d": "2026-12-22"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2473/general/exam_subject"
+],
+"d": "2026-12-24"
 }
 },
 "fdiff": {
@@ -340886,7 +341104,22 @@ null
 "文学部：神道学（神職階位）、国文学・漢文・書道、国史学、英語・中国語コミュニケーション",
 "教育学部：初等教育・幼児教育・保健体育・数理教育の4コース",
 "現代日本社会学部：経営革新・地域創生・福祉展開（社会福祉士など）の3コース"
-]
+],
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般選抜 前期2科目型・3科目型・2科目＋共テ1",
+"use": "得点換算",
+"level": "英語を100点に換算（換算表は募集要項）",
+"tests": "英語資格・検定試験",
+"faculties": "文学部 ほか"
+}
+],
+"summary": "一般選抜（前期2科目型・3科目型・2科目＋共テ1）で英語資格・検定試験を英語の得点（100点）に換算できる。",
+"note": "出典ページの後半（教育学部の一部以降）は未確認。"
+}
 },
 "相愛大学": {
 "faculties": [
