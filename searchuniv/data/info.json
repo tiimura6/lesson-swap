@@ -579949,7 +579949,8 @@ null
 "fdiff": "2026-12-10",
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"scholar": "2026-12-24"
 },
 "departments": [
 {
@@ -580187,7 +580188,8 @@ null
 "https://search.keinet.ne.jp/1566/general/border_rate",
 "https://www.u-nagano.ac.jp/media/2025DEC_studyabroad_handbook.pdf",
 "https://search.keinet.ne.jp/1566/general/exam_result",
-"https://search.keinet.ne.jp/1566/outline/opencampus"
+"https://search.keinet.ne.jp/1566/outline/opencampus",
+"https://u-nagano.ac.jp/media/904_genmen_yuyo_250411.pdf"
 ],
 "difficulty": {
 "hensachi": "42.5〜50.0",
@@ -580437,6 +580439,12 @@ null
 "https://search.keinet.ne.jp/1566/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"scholar": {
+"u": [
+"https://u-nagano.ac.jp/media/904_genmen_yuyo_250411.pdf"
+],
+"d": "2026-12-24"
 }
 },
 "subjects": {
@@ -580494,6 +580502,28 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"scholar": {
+"year": "2025年度",
+"rows": [
+{
+"name": "長野県立大学 授業料等の減免（理事長が相当と認める場合）",
+"kind": "減免",
+"target": "全学部",
+"amount": "規程に金額の記載なし",
+"timing": "在学中",
+"cond": "学生または家計支持者の状況により理事長が相当と認めた場合（学生支援委員会の意見を聞いて決定）"
+},
+{
+"name": "長野県立大学 授業料の徴収猶予",
+"kind": "猶予",
+"target": "全学部",
+"amount": "5月分は9月末日まで、10月分は翌年2月末日まで納付を猶予",
+"timing": "在学中（授業料徴収猶予願を提出）",
+"cond": "経済的理由で納付が困難かつ学業優秀、家計支持者の死亡・疾病・家業不振など"
+}
+],
+"note": "大学公式「授業料等の減免及び徴収猶予に関する規程」（最終改正 2025年4月11日）で確認。高等教育の修学支援新制度による減免・県内出身者の特例もあり（規程の別項）"
 }
 },
 "つくば国際大学": {
