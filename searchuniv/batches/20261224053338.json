@@ -1,0 +1,169 @@
+[
+ {
+  "name": "海上保安大学校",
+  "info": {
+   "eng": {
+    "year": "2027年度入学（2026年実施の学生採用試験）",
+    "rows": [],
+    "summary": "英語は学科試験（記述式）の1科目として課される。受験心得に英検などの英語外部試験の利用・加点の記載はない。"
+   },
+   "_src": {
+    "eng": "https://www.jinji.go.jp/content/000019792.pdf"
+   }
+  },
+  "sources": [
+   "https://www.jinji.go.jp/content/000019792.pdf"
+  ]
+ },
+ {
+  "name": "水産大学校",
+  "info": {
+   "eng": {
+    "year": "2027年度入試",
+    "rows": [],
+    "summary": "一般選抜（5方式）では英語外部試験を利用しない（入試科目表の英資出願要件欄は空欄）。",
+    "note": "推薦型選抜は未確認。"
+   },
+   "_src": {
+    "eng": "https://search.keinet.ne.jp/general/exam_subject_sp/5030"
+   }
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/general/exam_subject_sp/5030"
+  ]
+ },
+ {
+  "name": "東京保健医療専門職大学",
+  "info": {
+   "eng": {
+    "year": "2027年度入試",
+    "rows": [],
+    "summary": "一般選抜（共通テスト・個別試験）では英語外部試験を利用しない（入試科目表の英語資格・検定試験欄は空欄）。",
+    "note": "推薦・総合型は未確認。"
+   },
+   "_src": {
+    "eng": "https://search.keinet.ne.jp/2114/general/exam_subject"
+   }
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/2114/general/exam_subject"
+  ]
+ },
+ {
+  "name": "宮崎国際大学",
+  "info": {
+   "eng": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "共通テスト利用",
+      "use": "加点",
+      "level": "最大40点（満点400点）。基準表は大学の詳細ページ",
+      "tests": "英語資格・検定試験",
+      "faculties": "教育学部・国際教養学部"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般選抜 前期",
+      "use": "得点換算",
+      "level": "100点満点に換算（二次250点満点の中）",
+      "tests": "英語資格・検定試験",
+      "faculties": "教育学部・国際教養学部"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般選抜 後期",
+      "use": "加点",
+      "level": "最大20点（小論文の得点を上限）",
+      "tests": "英語資格・検定試験",
+      "faculties": "教育学部・国際教養学部"
+     }
+    ],
+    "summary": "一般選抜の全方式で英語資格・検定試験を加点または得点換算に使う。出願要件にはしない。",
+    "note": "対象の試験と換算表は Kei-Net の「英語資格・検定試験詳細」・大学の募集要項で確認。"
+   },
+   "_src": {
+    "eng": "https://search.keinet.ne.jp/general/exam_subject/2778"
+   }
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/general/exam_subject/2778"
+  ]
+ },
+ {
+  "name": "北里大学",
+  "info": {
+   "eng_replace": {
+    "year": "2027年度入試",
+    "rows": [],
+    "summary": "一般選抜の特徴（2027年度）に英語外部試験を利用する学部・方式の記載はない。",
+    "note": "利用しないと明示されたものではない。推薦・総合型は募集要項で確認。"
+   },
+   "_src": {
+    "eng": "https://search.keinet.ne.jp/2205/topics/12"
+   }
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/2205/topics/12"
+  ]
+ },
+ {
+  "name": "関西外国語大学",
+  "info": {
+   "eng_replace": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "一般（前期S・A・B、後期）",
+      "use": "加点",
+      "level": "英検1級/準1級/2級で加点20/15/10（IELTS 6.0/5.0/4.0）",
+      "grade": "2級",
+      "tests": "英検・IELTS",
+      "faculties": "全学部",
+      "note": "個別試験の外国語に200点を上限として加点"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般（共テプラス）",
+      "use": "加点",
+      "level": "英検1級/準1級/2級で加点10/8/5（IELTS 6.0/5.0/4.0）",
+      "grade": "2級",
+      "tests": "英検・IELTS",
+      "faculties": "全学部",
+      "note": "200点を100点に換算"
+     },
+     {
+      "kubun": "推薦",
+      "name": "公募制推薦",
+      "use": "加点",
+      "level": "英検1級/準1級/2級で加点20/15/10（IELTS 6.0/5.0/4.0）",
+      "grade": "2級",
+      "tests": "英検・IELTS",
+      "faculties": "国際共生・英語キャリア・外国語・英語国際学部",
+      "note": ""
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型（グローバルチャレンジ）",
+      "use": "出願資格",
+      "level": "英検準1級（IELTS 5.0）",
+      "grade": "準1級",
+      "tests": "英検・IELTS",
+      "faculties": "国際共生学部",
+      "note": ""
+     }
+    ],
+    "summary": "一般・推薦とも英検2級以上（IELTS4.0以上）で級に応じ加点。国際共生学部の総合型グローバルチャレンジは英検準1級が出願資格。",
+    "note": "英検CSE・TEAPの基準は記載なし 2027年度：一般の個別試験の英語加点（英語200点方式で英検1級20・準1級15・2級10点、GTEC 1280/1189/1080）をマナビジョンで確認。英語150点・100点の方式は加点も小さくなる（150点方式は1級15点、100点方式は1級10点）。"
+   },
+   "_src": {
+    "eng": "https://manabi.benesse.ne.jp/daigaku/school/3646/nyushi/hoshiki/ippan/"
+   }
+  },
+  "sources": [
+   "https://manabi.benesse.ne.jp/daigaku/school/3646/nyushi/hoshiki/ippan/"
+  ]
+ }
+]
