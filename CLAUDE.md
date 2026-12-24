@@ -39,6 +39,8 @@ GitHub Pages: https://tiimura6.github.io/lesson-swap/
 
 19. 3周方式（2026-12-20 先生の依頼「取得に失敗した情報は次の周に回す」）：1周目＝`tools/keinet_bulk.py` がシェルから Kei-Net を直接読み（WebFetch を使わない・1.5秒に1回）、空の項目（difficulty・fdiff・ratios・founded・students・licenses・careers・oc・scholar・subjects・kyotsu）だけを batch にする。大学の改称は `tools/rename_univ.py`（data/ 全体の名前を変え、旧名を aliases に残す）。結果は `data/keinet_ledger.json`（ok／none／err、改称の疑いは `_name`）、研究分野の材料は `data/keinet_material.json`（文章は PIPELINE.md 2f で自分の言葉にまとめる）。2周目＝`tools/round2.py pick` の項目を WebSearch から入って探し、取れなければ `round2.py fail`。3周目＝2周目で2回取れず公式にも無いと確かめた項目を `round2.py na` で info の `_na` に確定（充足率では確認済みとして数え、`nogetBox()` が「公表されていない項目」として出す）。充足率85%までは `pick_enrich.py` が段2（埋まっている欄の手直し）を選ばない。WebFetch は会話に出てこなかった URL を開くと PROVENANCE_REQUIRED で止まるので、WebSearch の結果か開いたページ内のリンクだけを開く。
 
+20. 2周目の追加対象と定期点検（2026-12-24 先生の依頼「充足率100%に」「見つからない情報は公表無しなどに」「定期的にすべての情報が最新かの点検」「AIのトークンを使いすぎない」）：`tools/round2.py` の `EXTRA`（eng→partners→qtrend の順）を 2周目で先に探す。2回見つからなかった項目は `round2.py na-auto` が info._na（auto: 1）に入れ、充足率では確認済み、画面は「公表されていない（公表を確認できない）項目」。最新かどうかは `tools/freshness.py`（AI を使わない）が、項目ごとの点検月 `CAL`（4・5・7・9月）を過ぎて未確認のもの・入試年度より古いまま30日・「公表なし」から180日を選び、学校ごとにまとめて出す（PIPELINE.md 2b）。変わっていなければ `freshness.py ok` で確認日（info._checked）だけ更新する。
+
 ## 操作者
 - タイトル横の「👤 操作者」で選ぶ（localStorage `ttOperator`）。PINは `opPins`／GAS。
 - 時間割に名前が無い人は、一覧の最後の「＋ 新規作成」（または検索欄で該当なしのまま Enter）で名前を決める。作成した名前はこの端末の localStorage `opCustomNames` に保存し、一覧の最後に並ぶ（新規作成の画面から削除できる）。作成後は通常どおり初回PINを設定する。

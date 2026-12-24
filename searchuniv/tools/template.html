@@ -608,7 +608,7 @@ const FILL = /*FILL*/{"items":[],"by":{},"ext":[]}/*END_FILL*/;
 const NOGET = /*NOGET*/{}/*END_NOGET*/;
 function nogetBox(name){ const A=NOGET[name]||[]; if(!A.length) return "";
   const NA=A.filter(r=>r.na), L=A.filter(r=>!r.na);
-  const naHtml=NA.length?'<div class="ngbox" role="note"><div class="ngh">公表されていない項目</div><ul class="ngl">'+NA.map(r=>'<li>'+esc(r.l)+'<small>（'+esc(r.why||'公表なし')+(r.d?'・確認 '+esc(r.d):'')+'）</small>'+(r.u?' <a href="'+esc(r.u)+'" target="_blank" rel="noopener">根拠</a>':'')+'</li>').join("")+'</ul></div>':"";
+  const naHtml=NA.length?'<div class="ngbox" role="note"><div class="ngh">公表されていない（公表を確認できない）項目</div><ul class="ngl">'+NA.map(r=>'<li>'+esc(r.l)+'<small>（'+esc(r.why||'公表なし')+(r.d?'・確認 '+esc(r.d):'')+'）</small>'+(r.u?' <a href="'+esc(r.u)+'" target="_blank" rel="noopener">根拠</a>':'')+'</li>').join("")+'</ul></div>':"";
   if(!L.length) return naHtml;
   const seen=new Set(), u=L.filter(r=>!seen.has(r.l)&&seen.add(r.l));
   return naHtml+'<div class="ngbox" role="note"><div class="ngh">⚠ 自動収集で取得できなかった項目があります</div><ul class="ngl">'+u.map(r=>'<li>'+esc(r.l)+'<small>（'+(r.n?r.n+'回試して取得できず':'取得できず')+(r.d?'・最終 '+esc(r.d):'')+'）</small></li>').join("")+'</ul><div class="ngn">この画面のこれらの項目は、空欄・古い年度のままの場合があります。最新の情報は大学公式サイト・募集要項で必ず確認してください。</div></div>'; }
