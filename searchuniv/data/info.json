@@ -350860,7 +350860,8 @@ null
 "scholar": "2026-12-07",
 "fdiff": "2026-12-21",
 "oc": "2026-12-21",
-"ratios": "2026-12-21"
+"ratios": "2026-12-21",
+"eng": "2026-12-25"
 },
 "departments": [
 {
@@ -350997,7 +350998,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3664/nyushi/gokaku-happyo/",
 "https://telemail.jp/shingaku/university/10001659/examination/general",
 "https://passnavi.obunsha.co.jp/univ/4343/department/",
-"https://www.higashiosaka.ac.jp/admission/scholarship-d/"
+"https://www.higashiosaka.ac.jp/admission/scholarship-d/",
+"https://search.keinet.ne.jp/2552/general/exam_subject"
 ],
 "research": [
 "こども学科（こども学部：こども学を学び子どもに関するスペシャリストを育成。1年次から子どもの現場で学ぶ）",
@@ -351036,6 +351038,12 @@ null
 "https://www.higashiosaka.ac.jp/admission/scholarship-d/"
 ],
 "d": "2026-12-07"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2552/general/exam_subject"
+],
+"d": "2026-12-25"
 }
 },
 "fdiff": {
@@ -351188,6 +351196,12 @@ null
 }
 ],
 "note": "2026年度入試（2025年4月〜2026年3月）。こども学部全体：志願65・受験61・合格59。旺文社パスナビ掲載。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
+"note": "推薦・総合型は未確認。"
 }
 },
 "桃山学院大学": {
@@ -360426,7 +360440,8 @@ null
 "research": "2026-11-22",
 "scholar": "2026-12-07",
 "ratios": "2026-12-21",
-"fdiff": "2026-12-21"
+"fdiff": "2026-12-21",
+"eng": "2026-12-25"
 },
 "departments": [
 {
@@ -360534,7 +360549,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3680/nyushi/gokaku-happyo/",
 "https://telemail.jp/shingaku/university/10011482/examination/general",
 "https://passnavi.obunsha.co.jp/univ/4276/department/",
-"https://www.juhs.ac.jp/campus_life/expenses/scholarship/"
+"https://www.juhs.ac.jp/campus_life/expenses/scholarship/",
+"https://search.keinet.ne.jp/2556/general/exam_subject"
 ],
 "research": [
 "医療科学部臨床工学科（臨床工学技士・医療機器開発エンジニアに必要な医学と工学の基礎から応用までを体系的に学ぶ。学内実習に加え病院実習・医療機器メーカーでの企業実習。関西一円49か所の実習病院を確保）",
@@ -360561,6 +360577,12 @@ null
 "https://www.juhs.ac.jp/campus_life/expenses/scholarship/"
 ],
 "d": "2026-12-07"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2556/general/exam_subject"
+],
+"d": "2026-12-25"
 }
 },
 "ratios": {
@@ -360616,6 +360638,12 @@ null
 }
 ],
 "note": "河合塾ボーダー（2026年11月25日更新）。旺文社パスナビ掲載。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
+"note": "推薦・総合型は未確認。"
 }
 },
 "甲南大学": {
@@ -415754,7 +415782,8 @@ null
 "research": "2026-11-22",
 "licenses": "2026-11-22",
 "fdiff": "2026-12-21",
-"oc": "2026-12-21"
+"oc": "2026-12-21",
+"eng": "2026-12-25"
 },
 "departments": [
 {
@@ -415817,7 +415846,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3575/",
 "https://manabi.benesse.ne.jp/daigaku/school/3575/gakubu/gakubudt/13.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3575/gakubu/gakubudt/47.html",
-"https://manabi.benesse.ne.jp/daigaku/school/3575/syusyoku/"
+"https://manabi.benesse.ne.jp/daigaku/school/3575/syusyoku/",
+"https://search.keinet.ne.jp/2476/general/exam_subject"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -416000,6 +416030,29 @@ null
 ],
 "url": "https://passnavi.obunsha.co.jp/univ/3880/opencampus/",
 "note": "大学へのアンケート（2026年4〜6月回答）に基づく掲載。最新は公式サイトで確認。問合せ：入試課 059-365-6711"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "共通テスト利用",
+"use": "得点換算",
+"level": "100点に換算",
+"tests": "英語資格・検定試験",
+"faculties": "総合政策学部・環境情報学部"
+}
+],
+"summary": "共通テスト利用で英語資格・検定試験を英語の得点（100点）に換算できる。",
+"note": "対象の検定と換算の方法は募集要項で確認。"
+},
+"_src": {
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2476/general/exam_subject"
+],
+"d": "2026-12-25"
+}
 }
 },
 "四日市看護医療大学": {
@@ -436484,7 +436537,8 @@ null
 "students": "2026-11-22",
 "research": "2026-11-22",
 "fdiff": "2026-12-21",
-"oc": "2026-12-21"
+"oc": "2026-12-21",
+"eng": "2026-12-25"
 },
 "departments": [
 {
@@ -436566,7 +436620,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3613/gakuhi/",
 "https://passnavi.obunsha.co.jp/univ/3895/difficulty/",
 "https://telemail.jp/shingaku/university/10001825/examination/general",
-"https://manabi.benesse.ne.jp/daigaku/school/3613/"
+"https://manabi.benesse.ne.jp/daigaku/school/3613/",
+"https://search.keinet.ne.jp/2486/general/exam_subject"
 ],
 "students": {
 "count": 362,
@@ -436670,6 +436725,20 @@ null
 ],
 "url": "https://passnavi.obunsha.co.jp/univ/3895/opencampus/",
 "note": "大学へのアンケート（2026年4〜6月回答）に基づく掲載。最新は公式サイトで確認。OCは模擬授業・実験室体験・在学生交流など。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
+"note": "推薦・総合型は未確認。"
+},
+"_src": {
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2486/general/exam_subject"
+],
+"d": "2026-12-25"
+}
 }
 },
 "京都外国語大学": {
@@ -637818,7 +637887,8 @@ null
 "_via": "2026-11-09",
 "money": "2026-11-16",
 "research": "2026-11-24",
-"scholar": "2026-12-11"
+"scholar": "2026-12-11",
+"eng": "2026-12-25"
 },
 "departments": [
 {
@@ -637925,7 +637995,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3028/nyushi/index.html",
 "https://passnavi.obunsha.co.jp/univ/1638/expense/",
 "https://shingakunet.com/gakko/SC006843/",
-"https://passnavi.obunsha.co.jp/univ/1638/scholarship/"
+"https://passnavi.obunsha.co.jp/univ/1638/scholarship/",
+"https://search.keinet.ne.jp/2012/general/exam_subject"
 ],
 "money": {
 "year": "2027年度",
@@ -637962,6 +638033,20 @@ null
 }
 ],
 "note": "旺文社パスナビ（原則2026年4月入学者対象）。大学公式で未確認"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
+"note": "推薦・総合型は未確認。"
+},
+"_src": {
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2012/general/exam_subject"
+],
+"d": "2026-12-25"
+}
 }
 },
 "北翔大学": {
@@ -686444,7 +686529,8 @@ null
 "research": "2026-11-24",
 "students": "2026-11-24",
 "careers": "2026-11-24",
-"kyotsu": "2026-11-24"
+"kyotsu": "2026-11-24",
+"eng": "2026-12-25"
 },
 "departments": [
 {
@@ -686577,7 +686663,8 @@ null
 "https://www.seiwa-univ.ac.jp/exam/tokutaisei.html",
 "https://passnavi.obunsha.co.jp/univ/2155/shinro/",
 "https://passnavi.obunsha.co.jp/univ/2155/department/",
-"https://passnavi.obunsha.co.jp/univ/2155/subject/"
+"https://passnavi.obunsha.co.jp/univ/2155/subject/",
+"https://search.keinet.ne.jp/2190/general/exam_subject"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -686735,6 +686822,29 @@ null
 "rl_text": "",
 "note": "掲載は法学部のみ。出願前に募集要項で確認",
 "year": "2027年度入試"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "Ⅰ期・Ⅱ期",
+"use": "得点換算",
+"level": "100点に換算",
+"tests": "英語資格・検定試験",
+"faculties": "法学部"
+}
+],
+"summary": "一般選抜 Ⅰ期・Ⅱ期で英語資格・検定試験を英語の得点（100点）に換算できる。",
+"note": "対象の検定と換算の方法は募集要項で確認。"
+},
+"_src": {
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2190/general/exam_subject"
+],
+"d": "2026-12-25"
+}
 }
 },
 "淑徳大学": {
@@ -716263,7 +716373,8 @@ null
 "tuition": "2026-11-18",
 "scholar": "2026-11-18",
 "research": "2026-11-24",
-"students": "2026-11-24"
+"students": "2026-11-24",
+"eng": "2026-12-25"
 },
 "difficulty": {
 "hensachi": "37.5",
@@ -716281,7 +716392,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3386/nyushi/index.html",
 "https://www.sku.ac.jp/admissions/gakubu_exam/",
 "https://www.sku.ac.jp/wp-content/uploads/2026/09/2027-入学試験要項.pdf",
-"https://manabi.benesse.ne.jp/daigaku/school/3386/index.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3386/index.html",
+"https://search.keinet.ne.jp/2342/general/exam_subject"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -716473,6 +716585,20 @@ null
 "count": 405,
 "year": 2026,
 "note": "2026年5月1日現在（マナビジョン）"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [],
+"summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
+"note": "推薦・総合型は未確認。"
+},
+"_src": {
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2342/general/exam_subject"
+],
+"d": "2026-12-25"
+}
 }
 },
 "湘南工科大学": {
