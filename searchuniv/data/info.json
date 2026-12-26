@@ -477465,7 +477465,8 @@ null
 "fdiff": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-24"
+"eng": "2026-12-24",
+"ratios": "2026-12-26"
 },
 "departments": [
 {
@@ -477507,7 +477508,8 @@ null
 "https://www.min.ac.jp/img/pdf/inspection-self-r7.pdf",
 "https://search.keinet.ne.jp/2385/general/border_rate",
 "https://search.keinet.ne.jp/2385/outline/opencampus",
-"https://search.keinet.ne.jp/2385/general/exam_subject"
+"https://search.keinet.ne.jp/2385/general/exam_subject",
+"https://search.keinet.ne.jp/2385/recommend/exam_result"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -477715,6 +477717,12 @@ null
 "https://search.keinet.ne.jp/2385/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"ratios": {
+"u": [
+"https://search.keinet.ne.jp/2385/recommend/exam_result"
+],
+"d": "2026-12-26"
 }
 },
 "subjects": {
@@ -477764,6 +477772,42 @@ null
 }
 ],
 "summary": "一般選抜A日程で英語資格・検定試験を英語の得点（45点）に換算できる。"
+},
+"ratios": {
+"kind": "実質倍率（受験者÷合格者）",
+"rows": [
+{
+"kubun": "推薦",
+"unit": "仏教学科 指定校",
+"y": {
+"2026": 1.0,
+"2025": 1.0
+}
+},
+{
+"kubun": "推薦",
+"unit": "仏教学科 附属身延山高校特別推薦",
+"y": {
+"2026": 1.0,
+"2025": 1.0
+}
+},
+{
+"kubun": "総合型",
+"unit": "仏教学科 自己スタイル",
+"y": {
+"2026": 1.0
+}
+},
+{
+"kubun": "総合型",
+"unit": "仏教学科 宗門後継者",
+"y": {
+"2026": 1.0
+}
+}
+],
+"note": "Kei-Net の推薦・総合型の入試結果から計算（受験者1〜4人、全員合格）。一般選抜は未確認。"
 }
 },
 "日本赤十字豊田看護大学": {
@@ -587122,7 +587166,8 @@ null
 "careers": "2026-11-24",
 "fdiff": "2026-12-10",
 "scholar": "2026-12-24",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"ratios": "2026-12-26"
 },
 "faculties": [
 "健康科学部"
@@ -587289,7 +587334,8 @@ null
 "https://search.keinet.ne.jp/2144/outline/admission_employment",
 "https://manabi.benesse.ne.jp/daigaku/school/3216/syusyoku/",
 "https://manabi.benesse.ne.jp/daigaku/school/3216/hensachi/",
-"https://passnavi.obunsha.co.jp/univ/2238/scholarship/"
+"https://passnavi.obunsha.co.jp/univ/2238/scholarship/",
+"https://www.sbctmu.ac.jp/assets/admissions/pdf/2025_bairitsu.pdf"
 ],
 "research": [
 "理学療法（身体・精神両面から生活再建を支える）",
@@ -587362,6 +587408,12 @@ null
 "https://search.keinet.ne.jp/2144/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"ratios": {
+"u": [
+"https://www.sbctmu.ac.jp/assets/admissions/pdf/2025_bairitsu.pdf"
+],
+"d": "2026-12-26"
 }
 },
 "eng": {
@@ -587369,6 +587421,75 @@ null
 "rows": [],
 "summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
 "note": "推薦・総合型は未確認。"
+},
+"ratios": {
+"kind": "実質倍率（大学公表）",
+"rows": [
+{
+"kubun": "総合型",
+"unit": "理学療法学科",
+"y": {
+"2025": 2.7
+}
+},
+{
+"kubun": "推薦",
+"unit": "理学療法学科",
+"y": {
+"2025": 1.4
+}
+},
+{
+"kubun": "一般",
+"unit": "理学療法学科",
+"y": {
+"2025": 2.6
+}
+},
+{
+"kubun": "総合型",
+"unit": "整復医療・トレーナー学科",
+"y": {
+"2025": 3.9
+}
+},
+{
+"kubun": "推薦",
+"unit": "整復医療・トレーナー学科",
+"y": {
+"2025": 2.0
+}
+},
+{
+"kubun": "一般",
+"unit": "整復医療・トレーナー学科",
+"y": {
+"2025": 2.5
+}
+},
+{
+"kubun": "総合型",
+"unit": "看護学科",
+"y": {
+"2025": 2.1
+}
+},
+{
+"kubun": "推薦",
+"unit": "看護学科",
+"y": {
+"2025": 1.2
+}
+},
+{
+"kubun": "一般",
+"unit": "看護学科",
+"y": {
+"2025": 2.8
+}
+}
+],
+"note": "大学公式の2025年度入試結果。"
 }
 },
 "酪農学園大学": {
