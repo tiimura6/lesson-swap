@@ -403187,7 +403187,8 @@ null
 "money": "2026-11-25",
 "partners": "2026-12-07",
 "subjects": "2026-12-20",
-"eng": "2026-12-24"
+"eng": "2026-12-24",
+"scholar": "2026-12-26"
 },
 "departments": [
 {
@@ -403247,7 +403248,8 @@ null
 "https://bestjuku.com/shingaku/s-article/65828/",
 "https://nursing.kpu-m.ac.jp/entrance-exam/open-campus.shtml",
 "https://passnavi.obunsha.co.jp/univ/1180/difficulty/",
-"https://passnavi.obunsha.co.jp/univ/1180/expense/"
+"https://passnavi.obunsha.co.jp/univ/1180/expense/",
+"https://www.pref.kyoto.jp/drkyoto/cope/scholarship/chiikiwaku.html"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -403520,6 +403522,12 @@ null
 "https://search.keinet.ne.jp/1600/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"scholar": {
+"u": [
+"https://www.pref.kyoto.jp/drkyoto/cope/scholarship/chiikiwaku.html"
+],
+"d": "2026-12-26"
 }
 },
 "eng": {
@@ -403527,6 +403535,21 @@ null
 "rows": [],
 "summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
 "note": "推薦・総合型は未確認。"
+},
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "京都府地域医療確保奨学金（地域枠）",
+"kind": "貸与（返還免除あり）",
+"target": "医学部医学科（学校推薦型選抜の入学者など）",
+"amount": "募集要領で確認",
+"timing": "募集要領で確認",
+"cond": "府が定める期間、府内の地域対象医療機関で医師として働くと返還免除",
+"url": "https://www.pref.kyoto.jp/drkyoto/cope/scholarship/chiikiwaku.html"
+}
+],
+"note": "京都府の制度。大学独自の奨学金は未確認。"
 }
 },
 "京都府立大学": {
@@ -406704,7 +406727,9 @@ null
 "money": "2026-11-11",
 "access": "2026-11-07",
 "careers": "2026-11-07",
-"_via": "2026-11-07"
+"_via": "2026-11-07",
+"founded": "2026-12-26",
+"scholar": "2026-12-26"
 },
 "departments": [
 {
@@ -406823,8 +406848,40 @@ null
 "https://www.iput.ac.jp/admission/comprehensive/",
 "https://passnavi.obunsha.co.jp/univ/9215/expense/",
 "https://search.keinet.ne.jp/2113/general/border_rate",
-"https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf"
-]
+"https://www.iput.ac.jp/wp-content/uploads/2026/04/kk_admission-guide_2027.pdf",
+"https://www.iput.ac.jp/wp-content/uploads/2026/06/ok_self_assessment_2026.pdf",
+"https://www.iput.ac.jp/wp-content/uploads/2026/06/okZ-studyspt_13_2026.pdf"
+],
+"founded": "2021年",
+"scholar": {
+"year": "2026年度",
+"rows": [
+{
+"name": "高等教育の修学支援新制度（授業料等減免・給付奨学金）",
+"kind": "給付・減免",
+"target": "全学科",
+"amount": "国の基準による",
+"timing": "在学採用・予約採用",
+"cond": "国の制度の対象機関（令和8年度の支援対象者207人）",
+"url": "https://www.iput.ac.jp/wp-content/uploads/2026/06/okZ-studyspt_13_2026.pdf"
+}
+],
+"note": "大学独自の奨学金は公式資料で確認できない。"
+},
+"_src": {
+"founded": {
+"u": [
+"https://www.iput.ac.jp/wp-content/uploads/2026/06/ok_self_assessment_2026.pdf"
+],
+"d": "2026-12-26"
+},
+"scholar": {
+"u": [
+"https://www.iput.ac.jp/wp-content/uploads/2026/06/okZ-studyspt_13_2026.pdf"
+],
+"d": "2026-12-26"
+}
+}
 },
 "大阪大谷大学": {
 "faculties": [
