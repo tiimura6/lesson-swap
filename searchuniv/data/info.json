@@ -42440,7 +42440,8 @@
 "https://www.fmu.ac.jp/admission/medicine/guidelines.html",
 "https://www.fmu.ac.jp/admission/nursing/file/status/kango20260416.pdf",
 "https://www.fmu.ac.jp/admission/health_sciences/file/status/hoken20260416.pdf",
-"https://cms.fmu.ac.jp/univ/nyugaku/pdf/kango20240416.pdf"
+"https://cms.fmu.ac.jp/univ/nyugaku/pdf/kango20240416.pdf",
+"https://www.fmu.ac.jp/admission/medicine/file/answers/r8/R8igaku-suisen-syutudaiito.pdf"
 ],
 "kyotsu": {
 "kamoku": "医学科・看護学科は理型、保健科学部は5教科7科目・4〜5教科5科目",
@@ -42623,7 +42624,8 @@
 "scholar": "2026-12-05",
 "methods": "2026-12-05",
 "oc": "2026-11-23",
-"subjects": "2026-11-27"
+"subjects": "2026-11-27",
+"qtrend": "2026-12-26"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -43058,7 +43060,35 @@
 "https://cms.fmu.ac.jp/univ/nyugaku/pdf/kango20240416.pdf"
 ],
 "d": "2026-12-14"
+},
+"qtrend": {
+"u": [
+"https://www.fmu.ac.jp/admission/medicine/file/answers/r8/R8igaku-suisen-syutudaiito.pdf"
+],
+"d": "2026-12-26"
 }
+},
+"qtrend": {
+"years": "2026（令和8年度）",
+"rows": [
+{
+"kubun": "学校推薦型選抜",
+"method": "医学部",
+"subject": "総合問題",
+"format": "記述式。数学・理科（物理・生物）・英語の3部構成で、英文の出題を含む",
+"trend": "数学は整数・曲線の長さ（積分）・確率など標準的な問題。理科はドップラー効果のデータから速さを求める問題や、細胞周期の実験結果から結論を導く問題。英語は医療のコラムと社会問題の記事を読み、情報を整理して自分の考えを論理的に書く力を見る",
+"src": "https://www.fmu.ac.jp/admission/medicine/file/answers/r8/R8igaku-suisen-syutudaiito.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "保健科学部",
+"subject": "小論文",
+"format": "資料（高齢社会白書の意識調査）を読み取って論じる",
+"trend": "資料から高齢者の健康の傾向を読み取って言葉にまとめ、健康を保つために必要な生活について自分の考えを述べる。保健・医療・福祉の職種に必要な思考力・判断力・表現力を見る",
+"src": "https://www.fmu.ac.jp/admission/health_sciences/file/answers/r8/02_02_R8_ippan_syouron_syutudaiito.pdf"
+}
+],
+"note": "大学公式の「出題の意図」から要約。ほかの学部・科目は公式の入試問題ページで確認。"
 }
 },
 "新潟大学": {
