@@ -25,6 +25,7 @@ from keinet_bulk import missing, empty
 # 2周目で Kei-Net の1周目に無かった項目も探す（2026-12-24 先生の承認「英語外部試験→海外協定校→出題内容の順で」）。並びが優先順
 EXTRA = ['eng', 'partners', 'qtrend']
 PRIO = {f: k for k, f in enumerate(EXTRA)}
+NO_AUTO = {'partners'}  # 2026-12-27 先生の了承：協定校は読み取れなくても「公表を確認できず」にせず空欄のまま
 NA_DAYS = 180  # 「公表なし」は半年ごとに見直す（tools/freshness.py が拾う）
 
 def missing2(i):
@@ -70,7 +71,7 @@ def na_auto(dry=False):
         if not i: continue
         miss = set(missing2(i))
         for f, v in lg.items():
-            if f.startswith('_') or not isinstance(v, dict) or f not in miss or v.get('r2', 0) < 2: continue
+            if f.startswith('_') or not isinstance(v, dict) or f not in miss or v.get('r2', 0) < 2 or f in NO_AUTO: continue
             n += 1
             if dry: print(name, f, v.get('note', '')[-80:]); continue
             i.setdefault('_na', {})[f] = {'why': '2回探して見つからず（公表を確認できず）', 'u': '', 'd': TODAY, 'auto': 1, 'note': v.get('note', '')[-200:]}
