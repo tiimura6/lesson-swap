@@ -1,0 +1,135 @@
+[
+ {
+  "name": "新潟国際情報大学",
+  "info": {
+   "eng": {
+    "year": "2027年度入試",
+    "rows": [],
+    "summary": "一般選抜・共通テスト利用で英語資格・検定試験を利用する方式の記載なし（全3学科）",
+    "note": "Kei-Net の入試科目ページ（2337）。大学公式の募集要項では未確認"
+   },
+   "_src": {
+    "eng": "https://search.keinet.ne.jp/2337/general/exam_subject"
+   }
+  },
+  "sources": [
+   "https://search.keinet.ne.jp/2337/general/exam_subject"
+  ]
+ },
+ {
+  "name": "名城大学",
+  "info": {
+   "eng": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "一般（3教科型A・共テプラス型F・傾斜配点型K）",
+      "use": "換算",
+      "level": "英検CSE 2300・TEAP 309で満点換算",
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "農学部",
+      "note": "個別試験の外国語に換算",
+      "url": "https://passnavi.obunsha.co.jp/univ/3850/eiken/?facultyID=040"
+     },
+     {
+      "kubun": "一般",
+      "name": "一般（数学重視型英語外部試験利用）",
+      "use": "換算",
+      "level": "英検CSE 2300/2150/1950・TEAP 309/270/225 → 30/20/10点",
+      "tests": "英検・TEAP",
+      "faculties": "農学部",
+      "note": "個別試験の英語に換算",
+      "url": "https://passnavi.obunsha.co.jp/univ/3850/eiken/?facultyID=040"
+     },
+     {
+      "kubun": "推薦",
+      "name": "推薦型（専門高校等）",
+      "use": "加点",
+      "level": "CEFR B2 25点・B1 15点・A2 5点",
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "農学部",
+      "note": "出願書類に加点",
+      "url": "https://passnavi.obunsha.co.jp/univ/3850/eiken/?facultyID=040"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型（探究活動プレゼンテーション）",
+      "use": "加点",
+      "level": "CEFR B2 5点・B1 3点・A2 1点",
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "農学部",
+      "note": "資格・検定の分野ごとの最高点を合算",
+      "url": "https://passnavi.obunsha.co.jp/univ/3850/eiken/?facultyID=040"
+     }
+    ],
+    "summary": "農学部では一般選抜の換算と推薦・総合型の加点で英語外部試験を利用（他学部は未収録）",
+    "note": "パスナビ（旺文社調べ）。大学公式の募集要項では未確認"
+   },
+   "_src": {
+    "eng": "https://passnavi.obunsha.co.jp/univ/3850/eiken/?facultyID=040"
+   }
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/3850/eiken/?facultyID=040"
+  ]
+ },
+ {
+  "name": "麗澤大学",
+  "info": {
+   "eng": {
+    "year": "2027年度入試",
+    "rows": [
+     {
+      "kubun": "一般",
+      "name": "一般B（1科目型）",
+      "use": "加点",
+      "level": "英検2級・TEAP 240・IELTS 4.0で10点",
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "外国語学部",
+      "note": "総合点に加点",
+      "url": "https://passnavi.obunsha.co.jp/univ/2240/eiken/?facultyID=005"
+     },
+     {
+      "kubun": "一般",
+      "name": "共通テスト利用 全日程（英語4技能プラス）",
+      "use": "換算",
+      "level": "英検準1級・TEAP 330・IELTS 5.5→100、英検2級・TEAP 230・IELTS 4.0→80",
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "外国語学部",
+      "note": "",
+      "url": "https://passnavi.obunsha.co.jp/univ/2240/eiken/?facultyID=005"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型・面接（英語コミュニケーション、英語・リベラルアーツ専攻）",
+      "use": "出願資格",
+      "level": "英検2級・TEAP 240・IELTS 4.5",
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "外国語学部",
+      "note": "学習成績の基準に満たない場合の代替",
+      "url": "https://passnavi.obunsha.co.jp/univ/2240/eiken/?facultyID=005"
+     },
+     {
+      "kubun": "総合型",
+      "name": "総合型・選択テーマ発表／グループワーク",
+      "use": "加点",
+      "level": "英語コミュニケーション専攻は英検2級・TEAP 240・IELTS 4.5、他専攻は英検準2級・TEAP 220・IELTS 3.5",
+      "tests": "英検・TEAP・IELTS",
+      "faculties": "外国語学部",
+      "note": "選択テーマ発表は最大20点、グループワークは書類審査で優遇",
+      "url": "https://passnavi.obunsha.co.jp/univ/2240/eiken/?facultyID=005"
+     }
+    ],
+    "summary": "外国語学部で一般の加点・共テ利用の換算・総合型の出願資格と加点に利用（他学部は未収録）",
+    "note": "パスナビ（旺文社調べ）。大学公式の募集要項では未確認"
+   },
+   "_src": {
+    "eng": "https://passnavi.obunsha.co.jp/univ/2240/eiken/?facultyID=005"
+   }
+  },
+  "sources": [
+   "https://passnavi.obunsha.co.jp/univ/2240/eiken/?facultyID=005"
+  ]
+ }
+]
