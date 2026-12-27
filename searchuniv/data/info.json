@@ -635366,7 +635366,8 @@ null
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "scholar": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-27"
 },
 "faculties": [
 "文学部",
@@ -635504,7 +635505,8 @@ null
 "https://search.keinet.ne.jp/2161/general/exam_subject",
 "https://search.keinet.ne.jp/2161/general/exam_result",
 "https://search.keinet.ne.jp/2161/outline/opencampus",
-"https://search.keinet.ne.jp/2161/outline/scholarship"
+"https://search.keinet.ne.jp/2161/outline/scholarship",
+"https://passnavi.obunsha.co.jp/univ/1985/eiken/?facultyID=005"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -636534,6 +636536,12 @@ null
 "https://search.keinet.ne.jp/2161/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"eng": {
+"u": [
+"https://passnavi.obunsha.co.jp/univ/1985/eiken/?facultyID=005"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -636861,6 +636869,23 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般（A・B・C）",
+"use": "換算",
+"level": "英検CSE 2600・TEAP 375→100点 … 英検CSE 1700・TEAP 135→65点（8段階）",
+"tests": "英検CSE・TEAP",
+"faculties": "人間生活学部（健康栄養・食物栄養・食品開発・人間福祉）",
+"note": "個別試験の英語の得点に換算",
+"url": "https://passnavi.obunsha.co.jp/univ/1985/eiken/?facultyID=005"
+}
+],
+"summary": "人間生活学部の一般選抜で英検CSE・TEAPを英語の得点に換算（他学部は未収録）",
+"note": "パスナビ（旺文社調べ）。大学公式の募集要項では未確認"
 }
 },
 "千葉商科大学": {
