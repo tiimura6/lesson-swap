@@ -683861,7 +683861,8 @@ null
 "oc": "2026-12-23",
 "ratios": "2026-12-23",
 "eng": "2026-12-25",
-"subjects": "2026-12-27"
+"subjects": "2026-12-27",
+"fdiff": "2026-12-27"
 },
 "departments": [
 {
@@ -684103,7 +684104,8 @@ null
 "https://passnavi.obunsha.co.jp/univ/1930/department/",
 "https://passnavi.obunsha.co.jp/univ/1930/opencampus/",
 "https://search.keinet.ne.jp/2124/general/exam_result",
-"https://search.keinet.ne.jp/2124sp/general/exam_subject_sp"
+"https://search.keinet.ne.jp/2124sp/general/exam_subject_sp",
+"https://search.keinet.ne.jp/2124sp/general/border_rate_sp"
 ],
 "money": {
 "year": "2027年度",
@@ -684238,6 +684240,12 @@ null
 "subjects": {
 "u": [
 "https://search.keinet.ne.jp/2124sp/general/exam_subject_sp"
+],
+"d": "2026-12-27"
+},
+"fdiff": {
+"u": [
+"https://search.keinet.ne.jp/2124sp/general/border_rate_sp"
 ],
 "d": "2026-12-27"
 }
@@ -684609,6 +684617,54 @@ null
 }
 ],
 "note": "Kei-Net 掲載情報から。最終確認は大学の募集要項で。"
+},
+"fdiff": {
+"year": "2027年度入試用",
+"rows": [
+{
+"f": "教育学部",
+"d": "児童教育専攻",
+"m": "一般・共テ",
+"hen": "37.5",
+"kt": "50%〜56%"
+},
+{
+"f": "教育学部",
+"d": "スポーツ健康専攻",
+"m": "一般・共テ",
+"hen": "40.0",
+"kt": "52%〜56%"
+},
+{
+"f": "教育学部",
+"d": "英語教育専攻",
+"m": "一般・共テ",
+"hen": "37.5",
+"kt": "53%〜62%"
+},
+{
+"f": "教育学部",
+"d": "心理学専攻",
+"m": "一般・共テ",
+"hen": "37.5",
+"kt": "57%〜64%"
+},
+{
+"f": "法学部",
+"d": "法律学科",
+"m": "一般・共テ",
+"hen": "37.5",
+"kt": "49%〜51%"
+},
+{
+"f": "経営学部",
+"d": "経営学科",
+"m": "一般・共テ",
+"hen": "37.5",
+"kt": "51%〜55%"
+}
+],
+"note": "偏差値は一般方式、得点率は共テ方式（Kei-Net 方式別ランク）。経営学部の学特（1月・2月）は偏差値40.0"
 }
 },
 "白百合女子大学": {
