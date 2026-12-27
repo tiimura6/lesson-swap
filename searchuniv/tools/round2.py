@@ -24,7 +24,24 @@ from keinet_bulk import missing, empty
 
 # 2周目で Kei-Net の1周目に無かった項目も探す（2026-12-24 先生の承認「英語外部試験→海外協定校→出題内容の順で」）。並びが優先順
 EXTRA = ['eng', 'partners', 'qtrend']
-PRIO = {f: k for k, f in enumerate(EXTRA)}
+# 2026-12-27 先生の判断（「すすめて」）：進路指導で使う項目を先に埋める。
+# 並び＝基本項目（倍率・共テ科目・入試科目・奨学金など）→英語外部試験→主要校の出題内容→主要校の海外協定校。
+# 主要校以外の出題内容・海外協定校は探さない（MAJOR_ONLY）。
+PRIO = {'eng': 1, 'qtrend': 2, 'partners': 3}
+MAJOR_ONLY = {'qtrend', 'partners'}
+MAJOR_STUDENTS = 5000  # 主要校＝国公立すべて＋学生数5,000人以上の私立＋一次資料化の優先100校（primary_ledger.json）
+
+def majors():
+    info, cards = L('info'), L('cards')
+    pl = L('primary_ledger').get('priority') or []
+    out = {x.get('name') for x in pl if isinstance(x, dict)}
+    for c in cards:
+        s = (info.get(c[0]) or {}).get('students')
+        n = s.get('count') if isinstance(s, dict) else 0
+        try: n = int(n or 0)
+        except (TypeError, ValueError): n = 0
+        if c[2] in ('国立', '公立') or n >= MAJOR_STUDENTS: out.add(c[0])
+    return out
 NO_AUTO = {'partners'}  # 2026-12-27 先生の了承：協定校は読み取れなくても「公表を確認できず」にせず空欄のまま
 NA_DAYS = 180  # 「公表なし」は半年ごとに見直す（tools/freshness.py が拾う）
 
@@ -34,16 +51,17 @@ def missing2(i):
 
 def pick(n, field=None):
     info, led, cards = L('info'), L('keinet_ledger'), L('cards')
-    out = []
+    out = []; mj = majors()
     for c in cards:  # cards.json の並び（主要校が先）
         name = c[0]; lg = led.get(name, {}); i = info.get(name, {})
         for f in missing2(i):
+            if f in MAJOR_ONLY and name not in mj: continue  # 主要校以外の出題内容・協定校は探さない
             v = lg.get(f) if isinstance(lg.get(f), dict) else {}
             if f not in PRIO and v.get('r') not in ('none', 'err'): continue  # 1周目の項目は Kei-Net で無かったものだけ
             if v.get('r2', 0) >= 2: continue
             out.append({'name': name, 'field': f, 'keinet': v.get('r', '-'), 'r2': v.get('r2', 0), 'note': v.get('note', '')})
     if field: out = [x for x in out if x['field'] == field]
-    out.sort(key=lambda x: (x['r2'], PRIO.get(x['field'], 9)))  # 2周目が初めての項目を先に、同じなら 英語外部試験→協定校→出題内容→その他
+    out.sort(key=lambda x: (x['r2'], PRIO.get(x['field'], 0)))  # 2周目が初めての項目を先に、同じなら 基本項目→英語外部試験→出題内容→協定校
     for x in out[:n]: print(json.dumps(x, ensure_ascii=False))
     if not out: print('2周目の対象なし')
 
@@ -99,6 +117,11 @@ def stat():
         for f in missing2(i):
             if f in PRIO: e[f] = e.get(f, 0) + 1
     for f in EXTRA: print('2周目の追加対象 %s の空欄：%d' % (f, e.get(f, 0)))
+    mj = majors(); m = {}
+    for name in mj:
+        for f in missing2(info.get(name, {})):
+            if f in MAJOR_ONLY: m[f] = m.get(f, 0) + 1
+    print('主要校（%d校）の空欄：出題内容 %d・海外協定校 %d（主要校以外は探さない）' % (len(mj), m.get('qtrend', 0), m.get('partners', 0)))
 
 if __name__ == '__main__':
     a = sys.argv[1:]
