@@ -489485,7 +489485,7 @@ null
 "_checked": {
 "faculties": "2026-11-07",
 "departments": "2026-11-07",
-"difficulty": "2026-11-07",
+"difficulty": "2026-12-27",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
 "schedule": "2026-11-13",
@@ -489498,7 +489498,9 @@ null
 "scholar": "2026-12-09",
 "founded": "2026-12-23",
 "oc": "2026-12-23",
-"ratios": "2026-12-23"
+"ratios": "2026-12-23",
+"fdiff": "2026-12-27",
+"subjects": "2026-12-27"
 },
 "departments": [
 {
@@ -489516,8 +489518,8 @@ null
 }
 ],
 "difficulty": {
-"hensachi": "35.0〜37.5",
-"kyotei": "46%〜55%",
+"hensachi": "37.5〜40.0",
+"kyotei": "75%〜80%",
 "year": "2027年度入試用"
 },
 "kyotsu": {
@@ -489608,8 +489610,6 @@ null
 "sources": [
 "https://www.nuis.ac.jp/",
 "https://www.nuis.ac.jp/admission/",
-"https://passnavi.obunsha.co.jp/univ/3360/difficulty/",
-"https://search.keinet.ne.jp/2341/general/border_rate",
 "https://manabi.benesse.ne.jp/daigaku/school/3404/nyushi/gokaku-happyo/index.html",
 "https://search.keinet.ne.jp/2337/general/schedule",
 "https://passnavi.obunsha.co.jp/univ/3387/schedule/",
@@ -489618,7 +489618,9 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3404/gakubu/",
 "https://www.jihee.or.jp/kikanbetsu/2021/jikohyoka/38niigata_university_of_international_and_information studies.pdf",
 "https://passnavi.obunsha.co.jp/univ/3387/opencampus/",
-"https://search.keinet.ne.jp/2337/general/exam_result"
+"https://search.keinet.ne.jp/2337/general/exam_result",
+"https://search.keinet.ne.jp/2337/general/border_rate",
+"https://search.keinet.ne.jp/2337/general/exam_subject"
 ],
 "money": {
 "year": "2026年度",
@@ -489755,6 +489757,24 @@ null
 "https://search.keinet.ne.jp/2337/general/exam_result"
 ],
 "d": "2026-12-23"
+},
+"difficulty": {
+"u": [
+"https://search.keinet.ne.jp/2337/general/border_rate"
+],
+"d": "2026-12-27"
+},
+"fdiff": {
+"u": [
+"https://search.keinet.ne.jp/2337/general/border_rate"
+],
+"d": "2026-12-27"
+},
+"subjects": {
+"u": [
+"https://search.keinet.ne.jp/2337/general/exam_subject"
+],
+"d": "2026-12-27"
 }
 },
 "oc": {
@@ -489864,6 +489884,98 @@ null
 }
 ],
 "note": "Kei-Net 一般選抜の入試結果。大学計 2026年 4.2倍（受験者1,008・合格者238）、2025年 2.7倍"
+},
+"fdiff": {
+"year": "2027年度入試用",
+"rows": [
+{
+"f": "国際学部",
+"d": "国際文化学科",
+"m": "一般",
+"hen": "40.0",
+"kt": "75%"
+},
+{
+"f": "経営情報学部",
+"d": "経営学科",
+"m": "一般",
+"hen": "40.0",
+"kt": "80%"
+},
+{
+"f": "経営情報学部",
+"d": "情報システム学科",
+"m": "一般",
+"hen": "37.5",
+"kt": "78%"
+}
+]
+},
+"subjects": {
+"year": "2027年度入試",
+"rows": [
+{
+"f": "国際学部 国際文化学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用選抜",
+"n": 2,
+"subj": "共通テストのみ",
+"kt": "英語（R・L各50）必須＋数学・国語・理科・地歴公民・情報から1科目 計200",
+"eng": "",
+"note": ""
+},
+{
+"f": "国際学部 国際文化学科",
+"kubun": "一般",
+"name": "一般選抜",
+"n": 2,
+"subj": "英語・数学・国語から2科目（各100点）計200点",
+"kt": null,
+"eng": "英語資格・検定試験の欄あり（扱いは募集要項で確認）",
+"note": ""
+},
+{
+"f": "経営情報学部 経営学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用選抜",
+"n": 2,
+"subj": "共通テストのみ",
+"kt": "英語・数学・国語・理科・地歴公民・情報から2科目 計200",
+"eng": "",
+"note": ""
+},
+{
+"f": "経営情報学部 経営学科",
+"kubun": "一般",
+"name": "一般選抜",
+"n": 2,
+"subj": "英語・数学・国語から2科目（各100点）計200点",
+"kt": null,
+"eng": "英語資格・検定試験の欄あり（扱いは募集要項で確認）",
+"note": ""
+},
+{
+"f": "経営情報学部 情報システム学科",
+"kubun": "共テ利用",
+"name": "共通テスト利用選抜",
+"n": 2,
+"subj": "共通テストのみ",
+"kt": "英語・数学・国語・理科・地歴公民・情報から2科目 計200",
+"eng": "",
+"note": ""
+},
+{
+"f": "経営情報学部 情報システム学科",
+"kubun": "一般",
+"name": "一般選抜",
+"n": 2,
+"subj": "英語・数学・国語から2科目（各100点）計200点",
+"kt": null,
+"eng": "英語資格・検定試験の欄あり（扱いは募集要項で確認）",
+"note": ""
+}
+],
+"note": "Kei-Net 掲載情報から。最終確認は大学の募集要項で。"
 }
 },
 "新潟工科大学": {
