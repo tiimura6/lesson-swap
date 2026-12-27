@@ -597504,7 +597504,8 @@ null
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"qtrend": "2026-12-27"
 },
 "departments": [
 {
@@ -597676,7 +597677,8 @@ null
 "https://search.keinet.ne.jp/2043/general/exam_subject",
 "https://www.jihee.or.jp/kikanbetsu/2023/jikohyoka/68the_university_of_morioka.pdf",
 "https://search.keinet.ne.jp/2043/general/exam_result",
-"https://search.keinet.ne.jp/2043/outline/opencampus"
+"https://search.keinet.ne.jp/2043/outline/opencampus",
+"https://morioka-u.ac.jp/89d0ddac33e146a1fab39fa7f210b8a1.pdf"
 ],
 "research": [
 "英語圏の言語・文化と実践的な英語運用力",
@@ -598162,6 +598164,12 @@ null
 "https://search.keinet.ne.jp/2043/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"qtrend": {
+"u": [
+"https://morioka-u.ac.jp/89d0ddac33e146a1fab39fa7f210b8a1.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -598295,6 +598303,52 @@ null
 "rows": [],
 "summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
 "note": "推薦・総合型は未確認。"
+},
+"qtrend": {
+"years": "2026（令和8年度）",
+"rows": [
+{
+"kubun": "一般選抜",
+"method": "文学部・栄養科学部",
+"subject": "英語",
+"format": "大問4つ（文法・文脈予測、会話文、グラフ・表の読み取り、長文読解）",
+"trend": "文法・会話と長文の読解・統計資料の読み取りを総合的に見る",
+"src": "https://morioka-u.ac.jp/89d0ddac33e146a1fab39fa7f210b8a1.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "文学部",
+"subject": "国語",
+"format": "現代文（漢字・語句・読解）＋近代の文章か古文の選択。漢文なし",
+"trend": "語彙力と読解力という基礎的な国語力を中心に見る",
+"src": "https://morioka-u.ac.jp/89d0ddac33e146a1fab39fa7f210b8a1.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "栄養科学部",
+"subject": "理科",
+"format": "化学基礎・生物基礎",
+"trend": "教科書の知識を結びつけ、計算や実験データから因果関係を考える力を見る",
+"src": "https://morioka-u.ac.jp/89d0ddac33e146a1fab39fa7f210b8a1.pdf"
+},
+{
+"kubun": "学校推薦型選抜",
+"method": "栄養科学部",
+"subject": "小論文",
+"format": "文章と図を読み500〜600字で論述",
+"trend": "2026年度は食品ロスを減らす方法を個人と企業の両面から根拠を添えて論じる",
+"src": "https://morioka-u.ac.jp/89d0ddac33e146a1fab39fa7f210b8a1.pdf"
+},
+{
+"kubun": "学校推薦型選抜・総合型選抜",
+"method": "文学部",
+"subject": "小論文",
+"format": "課題文の要約＋意見論述（総合型は150〜250字と400〜500字）",
+"trend": "世界の食料生産や働く人の休息など社会の問題を読み取り、論理的に自分の考えを述べる",
+"src": "https://morioka-u.ac.jp/89d0ddac33e146a1fab39fa7f210b8a1.pdf"
+}
+],
+"note": "大学公式の「入学試験問題集・出題者講評」から要約。"
 }
 },
 "日本医療大学": {
