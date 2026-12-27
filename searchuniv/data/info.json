@@ -70817,15 +70817,16 @@
 "faculties": [
 "文学部",
 "教育人間科学部",
-"経済学部",
-"法学部",
-"経営学部",
-"国際政治経済学部",
 "総合文化政策学部",
-"理工学部",
-"社会情報学部",
 "地球社会共生学部",
-"コミュニティ人間科学部"
+"国際政治経済学部",
+"法学部",
+"経済学部",
+"経営学部",
+"統計データサイエンス学環",
+"理工学部",
+"コミュニティ人間科学部",
+"社会情報学部"
 ],
 "students": {
 "count": 20047,
@@ -70888,7 +70889,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3231/gakubu/",
 "https://manabi.benesse.ne.jp/daigaku/school/3231/gakubu/gakubudt/01.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3231/gakubu/gakubudt/47.html",
-"https://manabi.benesse.ne.jp/daigaku/school/3231/gakubu/gakubudt/12.html"
+"https://manabi.benesse.ne.jp/daigaku/school/3231/gakubu/gakubudt/12.html",
+"https://www.aoyama.ac.jp/post01/2026/news_20260729_01?wovn=en"
 ],
 "kyotsu": {
 "kamoku": "1教科1科目（個別学部B方式）〜5教科6科目（史学科6科目型）",
@@ -71037,7 +71039,7 @@
 ]
 },
 {
-"f": "統計データサイエンス学部",
+"f": "統計データサイエンス学環",
 "d": []
 },
 {
@@ -71077,7 +71079,7 @@
 "fdiff": "2026-11-06",
 "schedule": "2026-11-25",
 "money": "2026-12-10",
-"departments": "2026-11-06",
+"departments": "2026-12-27",
 "ratios": "2026-11-26",
 "eng": "2026-12-10",
 "qtrend": "2026-11-07",
@@ -71088,7 +71090,8 @@
 "research": "2026-12-16",
 "methods": "2026-12-16",
 "oc": "2026-11-26",
-"subjects": "2026-12-11"
+"subjects": "2026-12-11",
+"faculties": "2026-12-27"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -72114,6 +72117,12 @@
 "https://www.aoyama.ac.jp/wp-content/uploads/2026/07/ad_2027_sports_20260709_8rUa2.pdf"
 ],
 "d": "2026-12-16"
+},
+"departments": {
+"u": [
+"https://www.aoyama.ac.jp/post01/2026/news_20260729_01?wovn=en"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -108606,11 +108615,11 @@
 "理工学部",
 "情報工学部",
 "建築都市デザイン学部",
+"創発デザイン工学環",
 "環境学部",
 "人間科学部",
 "メディア情報学部",
-"デザイン・データ科学部",
-"創発デザイン工学環（2027年4月設置予定）"
+"デザイン・データ科学部"
 ],
 "students": {
 "count": 7506,
@@ -108662,7 +108671,8 @@
 "https://www.comm.tcu.ac.jp/nyushi/exam/expenses/",
 "https://www.comm.tcu.ac.jp/nyushi/scholarship/",
 "https://www.comm.tcu.ac.jp/nyushi/oc/",
-"https://manabi.benesse.ne.jp/daigaku/school/3314/nyushi/bairitsu/"
+"https://manabi.benesse.ne.jp/daigaku/school/3314/nyushi/bairitsu/",
+"https://www.sde.tcu.ac.jp/"
 ],
 "licenses": [
 "教員免許（中・高 数学・理科・技術、高 工業・情報）",
@@ -108797,7 +108807,7 @@
 ]
 },
 {
-"f": "創発デザイン工学部",
+"f": "創発デザイン工学環",
 "d": []
 },
 {
@@ -108970,7 +108980,7 @@
 "fdiff": "2026-11-06",
 "schedule": "2026-12-01",
 "money": "2026-12-13",
-"departments": "2026-11-06",
+"departments": "2026-12-27",
 "ratios": "2026-12-14",
 "qtrend": "2026-11-07",
 "research": "2026-11-15",
@@ -108978,7 +108988,8 @@
 "scholar": "2026-12-13",
 "oc": "2026-12-13",
 "subjects": "2026-11-30",
-"methods": "2026-12-01"
+"methods": "2026-12-01",
+"faculties": "2026-12-27"
 },
 "schedule": {
 "year": "2027年度入試（検定料・手続締切は従来の掲載値）",
@@ -109717,6 +109728,12 @@
 "https://www.comm.tcu.ac.jp/nyushi/oc/"
 ],
 "d": "2026-12-13"
+},
+"departments": {
+"u": [
+"https://www.sde.tcu.ac.jp/"
+],
+"d": "2026-12-27"
 }
 }
 },
@@ -130754,7 +130771,7 @@
 ]
 },
 {
-"f": "未来教養",
+"f": "未来教養学環",
 "d": []
 }
 ],
@@ -138711,7 +138728,7 @@
 },
 "departments": [
 {
-"f": "工科学",
+"f": "工科学部",
 "d": [
 "情報工（東京）",
 "デジタルエンタテインメント（東京）",
@@ -141688,7 +141705,7 @@
 },
 "departments": [
 {
-"f": "工科学",
+"f": "工科学部",
 "d": [
 "情報工（名古屋）",
 "デジタルエンタテインメント（名古屋）"
@@ -204066,15 +204083,15 @@
 "faculties": [
 "人文社会学部",
 "経済学部",
-"総合生命理学部",
+"理学部",
 "芸術工学部",
 "医学部",
 "薬学部",
 "データサイエンス学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "students": "2026-11-07",
 "founded": "2026-11-07",
 "access": "2026-11-07",
@@ -204112,10 +204129,9 @@
 ]
 },
 {
-"f": "総合生命理学部",
+"f": "理学部",
 "d": [
-"総合生命理学科 生命情報コース",
-"総合生命理学科 自然情報コース"
+"理学科"
 ]
 },
 {
@@ -204621,7 +204637,7 @@
 "research": [
 "持続可能な開発のための教育（ESD）を軸にした心理・教育・社会・国際文化（人文社会学部）",
 "経済学・経営学と実務系科目、名古屋市・経済団体と連携した教育（経済学部）",
-"生命情報・自然情報の2コースで生命科学と理学の基礎（総合生命理学部）",
+"生命情報・自然情報の2コースで生命科学と理学の基礎（理学部。旧・総合生命理学部）",
 "芸術・デザインから工学まで横断するデザイン（芸術工学部）",
 "医学、看護学・リハビリテーション学（医学部）",
 "医薬品の開発研究と適正使用（薬学部）",
@@ -205008,6 +205024,12 @@
 "https://search.keinet.ne.jp/1585/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.nagoya-cu.ac.jp/media/R9senbatsuyoko0701.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -205903,11 +205925,12 @@
 },
 "福岡国際医療福祉大学": {
 "faculties": [
-"医療学部"
+"医療学部",
+"看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "oc": "2026-12-09",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
@@ -205931,12 +205954,17 @@
 {
 "f": "医療学部",
 "d": [
-"看護学科",
 "理学療法学科",
 "作業療法学科",
+"言語聴覚学科",
 "視能訓練学科",
-"診療放射線学科",
-"医療情報学科"
+"診療放射線学科"
+]
+},
+{
+"f": "看護学部",
+"d": [
+"看護学科"
 ]
 }
 ],
@@ -205978,7 +206006,10 @@
 "https://search.keinet.ne.jp/2730/outline/scholarship",
 "https://passnavi.obunsha.co.jp/univ/5032/scholarship/",
 "https://search.keinet.ne.jp/2730/general/exam_result",
-"https://passnavi.obunsha.co.jp/univ/5032/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5032/eiken/",
+"https://fiuhw.takagigakuen.ac.jp/departments/nursing/",
+"https://fiuhw.takagigakuen.ac.jp/departments/radiological_sciences/",
+"https://fiuhw.takagigakuen.ac.jp/departments/speech_and_hearing_sciences/"
 ],
 "students": {
 "count": 1335,
@@ -206433,6 +206464,15 @@
 "https://search.keinet.ne.jp/2730/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://fiuhw.takagigakuen.ac.jp/exam/summary/",
+"https://fiuhw.takagigakuen.ac.jp/departments/nursing/",
+"https://fiuhw.takagigakuen.ac.jp/departments/radiological_sciences/",
+"https://fiuhw.takagigakuen.ac.jp/departments/speech_and_hearing_sciences/"
+],
+"d": "2026-12-27"
 }
 },
 "eng": {
@@ -211670,11 +211710,12 @@
 "faculties": [
 "工学部",
 "情報工学部",
+"デジタルメディア学部",
 "社会環境学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "oc": "2026-12-10",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
@@ -211698,19 +211739,27 @@
 {
 "f": "工学部",
 "d": [
-"電子情報工学科",
-"生命環境化学科",
-"知能機械工学科",
-"電気工学科"
+"先進工学科 電子情報工学コース",
+"先進工学科 生命環境化学コース",
+"先進工学科 知能機械工学コース",
+"先進工学科 電気工学コース",
+"先進工学科 半導体工学コース",
+"先進工学科 建築デザインコース"
 ]
 },
 {
 "f": "情報工学部",
 "d": [
-"情報システム工学科",
+"情報工学科",
 "情報通信工学科",
-"情報マネジメント学科",
-"システムマネジメント学科"
+"情報システム工学科",
+"情報マネジメント学科"
+]
+},
+{
+"f": "デジタルメディア学部",
+"d": [
+"デジタルメディア学科"
 ]
 },
 {
@@ -211751,7 +211800,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3887/gakuhi/index.html",
 "https://search.keinet.ne.jp/2713/general/exam_result",
 "https://passnavi.obunsha.co.jp/univ/5030/eiken/?facultyID=005",
-"https://passnavi.obunsha.co.jp/univ/5030/eiken/?facultyID=010"
+"https://passnavi.obunsha.co.jp/univ/5030/eiken/?facultyID=010",
+"https://www.fit.ac.jp/nyushi/daigaku/general_f"
 ],
 "students": {
 "count": 4149,
@@ -212043,6 +212093,12 @@
 "https://search.keinet.ne.jp/2713/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.fit.ac.jp/nyushi/daigaku/general_f"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -213343,11 +213399,11 @@
 },
 "福岡歯科大学": {
 "faculties": [
-"歯学部"
+"口腔歯学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "oc": "2026-12-10",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
@@ -213369,9 +213425,9 @@
 },
 "departments": [
 {
-"f": "歯学部",
+"f": "口腔歯学部",
 "d": [
-"歯学科"
+"口腔歯学科"
 ]
 }
 ],
@@ -213403,7 +213459,8 @@
 "https://d.fdcnet.ac.jp/files/uploads/2027haiten.pdf",
 "https://search.keinet.ne.jp/2714/outline/scholarship",
 "https://search.keinet.ne.jp/2714/general/exam_result",
-"https://passnavi.obunsha.co.jp/univ/5040/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5040/eiken/",
+"https://d.fdcnet.ac.jp/oral_medicine/henkou"
 ],
 "students": {
 "count": 540,
@@ -213602,6 +213659,12 @@
 "https://search.keinet.ne.jp/2714/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://d.fdcnet.ac.jp/oral_medicine/henkou"
+],
+"d": "2026-12-27"
 }
 },
 "scholar": {
@@ -214170,11 +214233,12 @@
 },
 "第一工科大学": {
 "faculties": [
+"航空工学部",
 "工学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "oc": "2026-12-11",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
@@ -214195,12 +214259,18 @@
 },
 "departments": [
 {
+"f": "航空工学部",
+"d": [
+"航空工学科 航空操縦学専攻",
+"航空工学科 航空エンジニアリング"
+]
+},
+{
 "f": "工学部",
 "d": [
-"航空工学科 航空工学専攻",
-"航空工学科 航空操縦学専攻",
-"情報電子システム工学科",
+"情報・AI・データサイエンス学科",
 "機械システム工学科",
+"環境エンジニアリング学科",
 "建築デザイン学科"
 ]
 }
@@ -214255,7 +214325,9 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3969/",
 "https://search.keinet.ne.jp/2790/outline/scholarship",
 "https://kagoshima.daiichi-koudai.ac.jp/exam/opencampus/",
-"https://passnavi.obunsha.co.jp/univ/5190/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5190/eiken/",
+"https://kagoshima.daiichi-koudai.ac.jp/faculty_info/",
+"https://kagoshima.daiichi-koudai.ac.jp/exam/"
 ],
 "students": {
 "count": 1238,
@@ -214556,6 +214628,14 @@
 "https://search.keinet.ne.jp/2790/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://kagoshima.daiichi-koudai.ac.jp/wp-content/uploads/2026/06/2027_nyushiyoko.pdf",
+"https://kagoshima.daiichi-koudai.ac.jp/faculty_info/",
+"https://kagoshima.daiichi-koudai.ac.jp/exam/"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -215630,13 +215710,11 @@
 },
 "筑紫女学園大学": {
 "faculties": [
-"文学部",
-"人間科学部",
-"現代社会学部"
+"人文科学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "oc": "2026-12-11",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
@@ -215658,24 +215736,11 @@
 },
 "departments": [
 {
-"f": "文学部",
+"f": "人文科学部",
 "d": [
-"日本語・日本文学科",
-"英語学科",
-"アジア文化学科"
-]
-},
-{
-"f": "人間科学部",
-"d": [
-"人間科学科 心理・社会福祉専攻",
-"人間科学科 初等教育・保育専攻"
-]
-},
-{
-"f": "現代社会学部",
-"d": [
-"現代社会学科"
+"人文学科",
+"心理学科",
+"教育・社会福祉学科"
 ]
 }
 ],
@@ -215710,7 +215775,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3882/nyushi/",
 "https://manabi.benesse.ne.jp/daigaku/school/3882/opencampus/index.html",
 "https://search.keinet.ne.jp/2708/general/exam_result",
-"https://passnavi.obunsha.co.jp/univ/4980/eiken/"
+"https://passnavi.obunsha.co.jp/univ/4980/eiken/",
+"https://www.chikushi-u.ac.jp/reorganization_h/"
 ],
 "students": {
 "count": 1792,
@@ -216037,6 +216103,12 @@
 "https://search.keinet.ne.jp/2708/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.chikushi-u.ac.jp/reorganization_h/"
+],
+"d": "2026-12-27"
 }
 },
 "methods": {
@@ -218069,11 +218141,12 @@
 "健康福祉学部",
 "リハビリテーション学部",
 "子ども学部",
-"看護学部"
+"看護学部",
+"デジタル社会共創学環"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
 "careers": "2026-11-07",
@@ -218110,8 +218183,8 @@
 {
 "f": "リハビリテーション学部",
 "d": [
-"理学療法学専攻",
-"作業療法学専攻"
+"リハビリテーション学科 理学療法学専攻",
+"リハビリテーション学科 作業療法学専攻"
 ]
 },
 {
@@ -218125,6 +218198,13 @@
 "f": "看護学部",
 "d": [
 "看護学科"
+]
+},
+{
+"f": "デジタル社会共創学環",
+"d": [
+"グローバルコース",
+"情報メディアコース"
 ]
 }
 ],
@@ -218155,7 +218235,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3906/nyushi/hoshiki/sougou/index.html",
 "https://search.keinet.ne.jp/2727/general/exam_result",
 "https://search.keinet.ne.jp/2727/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/5060/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5060/eiken/",
+"https://www.nisikyu-u.ac.jp/maintenance/bosyu.pdf"
 ],
 "founded": "1968年開学（佐賀家政大学、1974年西九州大学に改称／前身：佐賀栄養専門学院、1946年開学）",
 "students": {
@@ -218438,6 +218519,12 @@
 "https://search.keinet.ne.jp/2727/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.nisikyu-u.ac.jp/maintenance/bosyu.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "methods": {
@@ -221241,11 +221328,11 @@
 },
 "鎮西学院大学": {
 "faculties": [
-"現代社会学部"
+"総合社会学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "methods": "2026-11-07",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
@@ -221266,10 +221353,11 @@
 },
 "departments": [
 {
-"f": "現代社会学部",
+"f": "総合社会学部",
 "d": [
 "社会福祉学科",
-"外国語学科"
+"経済政策学科",
+"多文化コミュニケーション学科"
 ]
 }
 ],
@@ -221330,7 +221418,8 @@
 "https://www.wesleyan.ac.jp/entrance/pdf/2026/shikaku-tokutaisei_bosyu2026.pdf",
 "https://www.wesleyan.ac.jp/entrance/sports.php",
 "https://search.keinet.ne.jp/2743/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/5073/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5073/eiken/",
+"https://www.wesleyan.ac.jp/entrance/qualification.html"
 ],
 "students": {
 "count": 644,
@@ -221566,6 +221655,12 @@
 "https://search.keinet.ne.jp/2743/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.wesleyan.ac.jp/entrance/qualification.html"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -221773,11 +221868,12 @@
 "faculties": [
 "人間社会学部",
 "健康管理学部",
-"薬学部"
+"薬学部",
+"情報学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "methods": "2026-12-09",
 "schedule": "2026-12-09",
 "access": "2026-11-07",
@@ -221815,6 +221911,14 @@
 "f": "薬学部",
 "d": [
 "薬学科"
+]
+},
+{
+"f": "情報学部",
+"d": [
+"情報デザイン学科 AI・データサイエンスコース",
+"情報デザイン学科 社会デザインコース",
+"情報デザイン学科 情報クリエイティブコース"
 ]
 }
 ],
@@ -221939,7 +222043,8 @@
 "https://search.keinet.ne.jp/2741/general/exam_result",
 "https://search.keinet.ne.jp/2741/outline/opencampus",
 "https://search.keinet.ne.jp/2741/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/5072/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5072/eiken/",
+"https://cyber.niu.ac.jp/about/"
 ],
 "students": {
 "count": 2007,
@@ -222446,6 +222551,13 @@
 "https://search.keinet.ne.jp/2741/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www1.niu.ac.jp/",
+"https://cyber.niu.ac.jp/about/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -223869,11 +223981,13 @@
 },
 "長崎総合科学大学": {
 "faculties": [
-"工学部"
+"工学部",
+"総合情報学部",
+"先端工学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "methods": "2026-11-07",
 "schedule": "2026-11-19",
 "money": "2026-11-10",
@@ -223897,12 +224011,22 @@
 {
 "f": "工学部",
 "d": [
-"工学科 船舶工学コース",
-"工学科 機械工学コース",
-"工学科 建築学コース",
-"工学科 電気電子工学コース",
-"工学科 医療情報工学コース",
-"マネジメント工学科"
+"工学科 建築コース",
+"工学科 医療情報工学コース"
+]
+},
+{
+"f": "総合情報学部",
+"d": [
+"総合情報学科 知能情報コース",
+"総合情報学科 経営情報コース"
+]
+},
+{
+"f": "先端工学部",
+"d": [
+"グリーン・デジタル学科",
+"グリーン船舶システム学科"
 ]
 }
 ],
@@ -224052,7 +224176,9 @@
 "https://search.keinet.ne.jp/2738",
 "https://search.keinet.ne.jp/2738/general/exam_result",
 "https://search.keinet.ne.jp/2738/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/5080/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5080/eiken/",
+"https://www.nias.ac.jp/files/uploads/guide_all.pdf",
+"https://nias.ac.jp/sentankougakubu/index.html"
 ],
 "students": {
 "count": 745,
@@ -224392,6 +224518,13 @@
 "https://search.keinet.ne.jp/2738/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.nias.ac.jp/files/uploads/guide_all.pdf",
+"https://nias.ac.jp/sentankougakubu/index.html"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -230106,11 +230239,12 @@
 "faculties": [
 "工学部",
 "経営経済学部",
-"保健医療学部"
+"保健医療学部",
+"社会デザイン学環"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "scholar": "2026-11-07",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
@@ -230136,7 +230270,8 @@
 "d": [
 "機械電気工学科",
 "建築学科",
-"航空宇宙工学科"
+"航空宇宙工学科",
+"情報メディア学科"
 ]
 },
 {
@@ -230148,8 +230283,14 @@
 {
 "f": "保健医療学部",
 "d": [
-"診療放射線学科"
+"保健医療学科 診療放射線学コース",
+"保健医療学科 臨床検査学コース",
+"保健医療学科 臨床医工学コース"
 ]
+},
+{
+"f": "社会デザイン学環",
+"d": []
 }
 ],
 "scholar": {
@@ -230192,7 +230333,8 @@
 "https://search.keinet.ne.jp/2764/general/border_rate",
 "https://search.keinet.ne.jp/2764/general/exam_result",
 "https://search.keinet.ne.jp/2764/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/5130/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5130/eiken/",
+"https://www.nbu.ac.jp/exam/capacity.php"
 ],
 "students": {
 "count": 2344,
@@ -230454,6 +230596,12 @@
 "https://search.keinet.ne.jp/2764/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.nbu.ac.jp/exam/capacity.php"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -231200,8 +231348,8 @@
 "経営学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "money": "2026-11-09",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
@@ -231225,14 +231373,17 @@
 "f": "経済学部",
 "d": [
 "経済学科",
-"国際ビジネス学科"
+"商学科",
+"健康スポーツ経営学科"
 ]
 },
 {
 "f": "経営学部",
 "d": [
 "経営学科",
-"経営法学科"
+"グローバルビジネス学科",
+"芸創プロデュース学科",
+"AI・デジタルビジネス学科"
 ]
 }
 ],
@@ -231304,7 +231455,9 @@
 "https://search.keinet.ne.jp/2706/general/exam_subject",
 "https://www.jue.ac.jp/wp/wp-content/uploads/2026/06/日本人入試-募集要項.pdf",
 "https://search.keinet.ne.jp/2706/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/4960/eiken/"
+"https://passnavi.obunsha.co.jp/univ/4960/eiken/",
+"https://www.jue.ac.jp/department_top/",
+"https://shibuya.jue.ac.jp/entry_tokyo/entry_schedule_tokyo/"
 ],
 "students": {
 "count": 6236,
@@ -231607,6 +231760,13 @@
 "https://search.keinet.ne.jp/2706/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.jue.ac.jp/department_top/",
+"https://shibuya.jue.ac.jp/entry_tokyo/entry_schedule_tokyo/"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -234389,13 +234549,13 @@
 },
 "沖縄大学": {
 "faculties": [
+"経法商学部",
 "人文学部",
-"健康栄養学部",
-"法経学部"
+"健康栄養学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "methods": "2026-11-07",
 "money": "2026-11-07",
 "access": "2026-11-07",
@@ -234416,9 +234576,9 @@
 },
 "departments": [
 {
-"f": "法経学部",
+"f": "経法商学部",
 "d": [
-"法経学科 経法商専攻"
+"経法商学科"
 ]
 },
 {
@@ -235061,6 +235221,12 @@
 "https://search.keinet.ne.jp/2802/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.okinawa-u.ac.jp/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -235290,13 +235456,12 @@
 "活水女子大学": {
 "faculties": [
 "国際文化学部",
-"音楽学部",
 "健康生活学部",
 "看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "money": "2026-11-09",
 "scholar": "2026-11-07",
 "access": "2026-11-07",
@@ -235320,14 +235485,7 @@
 {
 "f": "国際文化学部",
 "d": [
-"国際文化学科",
-"英語学科"
-]
-},
-{
-"f": "音楽学部",
-"d": [
-"音楽学科"
+"国際文化学科"
 ]
 },
 {
@@ -235446,7 +235604,9 @@
 "https://manabi.benesse.ne.jp/daigaku/school/3916/nyushi/hoshiki/gakkou-suisen/",
 "https://search.keinet.ne.jp/2739/general/exam_result",
 "https://search.keinet.ne.jp/2739/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/5070/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5070/eiken/",
+"https://www.kwassui.ac.jp/university/gakubugakka/",
+"https://www.kwassui.ac.jp/university/lib/pdf/jouhoukoukai/ongakugakka_bosyu_teishi.pdf"
 ],
 "students": {
 "count": 864,
@@ -235598,6 +235758,13 @@
 "https://search.keinet.ne.jp/2739/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.kwassui.ac.jp/university/gakubugakka/",
+"https://www.kwassui.ac.jp/university/lib/pdf/jouhoukoukai/ongakugakka_bosyu_teishi.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -236670,11 +236837,12 @@
 "商学部",
 "経済学部",
 "外国語学部",
-"社会福祉学部"
+"社会福祉学部",
+"地域未来創造学環"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "methods": "2026-11-07",
 "schedule": "2026-11-19",
 "access": "2026-11-07",
@@ -236712,18 +236880,21 @@
 {
 "f": "外国語学部",
 "d": [
-"東アジア学科",
-"英米学科"
+"英米学科",
+"東アジア学科"
 ]
 },
 {
 "f": "社会福祉学部",
 "d": [
-"第一部 社会福祉学科",
-"第一部 福祉環境学科",
-"第一部 子ども家庭福祉学科",
-"第二部 社会福祉学科"
+"社会福祉学科",
+"子ども家庭福祉学科",
+"ライフ・ウェルネス学科"
 ]
+},
+{
+"f": "地域未来創造学環",
+"d": []
 }
 ],
 "methods": {
@@ -236845,7 +237016,9 @@
 "https://www.kumagaku.ac.jp/gakusei/jugyouryo/sibling",
 "https://search.keinet.ne.jp/2752/general/exam_result",
 "https://search.keinet.ne.jp/2752/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/5110/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5110/eiken/",
+"https://nyugaku.kumagaku.ac.jp/wp-content/uploads/2026/12/R9%E5%85%A5%E5%AD%A6%E8%80%85%E9%81%B8%E6%8A%9C%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E4%B8%80%E8%88%AC%E9%81%B8%E6%8A%9C%EF%BC%89.pdf?view=1",
+"https://www.kumagaku.ac.jp/gakubu/chiikimirai/index"
 ],
 "students": {
 "count": 4865,
@@ -237040,6 +237213,13 @@
 "https://search.keinet.ne.jp/2752/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://nyugaku.kumagaku.ac.jp/wp-content/uploads/2026/12/R9%E5%85%A5%E5%AD%A6%E8%80%85%E9%81%B8%E6%8A%9C%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E4%B8%80%E8%88%AC%E9%81%B8%E6%8A%9C%EF%BC%89.pdf?view=1",
+"https://www.kumagaku.ac.jp/gakubu/chiikimirai/index"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -240154,12 +240334,13 @@
 "別府大学": {
 "faculties": [
 "文学部",
+"国際経営学部",
 "食物栄養科学部",
-"国際経営学部"
+"看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "access": "2026-11-07",
 "licenses": "2026-11-07",
 "careers": "2026-11-07",
@@ -240189,16 +240370,22 @@
 ]
 },
 {
-"f": "食物栄養科学部",
-"d": [
-"食物栄養学科",
-"発酵食品学科"
-]
-},
-{
 "f": "国際経営学部",
 "d": [
 "国際経営学科"
+]
+},
+{
+"f": "食物栄養科学部",
+"d": [
+"食物栄養学科",
+"発酵食品学科（名称変更予定）"
+]
+},
+{
+"f": "看護学部",
+"d": [
+"看護学科"
 ]
 }
 ],
@@ -240227,7 +240414,8 @@
 "https://www.beppu-u.ac.jp/wp/wp-content/themes/beppu/file/exam2027/exam_selection_2027.pdf",
 "https://search.keinet.ne.jp/2765/general/exam_result",
 "https://search.keinet.ne.jp/2765/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/5140/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5140/eiken/",
+"https://www.beppu-u.ac.jp/exam/exam2027/course-data/"
 ],
 "students": {
 "count": 1881,
@@ -240869,6 +241057,12 @@
 "https://search.keinet.ne.jp/2765/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.beppu-u.ac.jp/exam/exam2027/course-data/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -269400,6 +269594,7 @@ null
 "徳島文理大学": {
 "faculties": [
 "薬学部",
+"香川薬学部",
 "人間生活学部",
 "保健福祉学部",
 "総合政策学部",
@@ -269408,8 +269603,8 @@ null
 "文学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "methods": "2026-11-07",
 "schedule": "2026-11-10",
@@ -269436,23 +269631,29 @@ null
 ]
 },
 {
+"f": "香川薬学部",
+"d": [
+"薬学科"
+]
+},
+{
 "f": "人間生活学部",
 "d": [
-"人間生活学科",
 "食物栄養学科",
 "児童学科",
 "心理学科",
 "メディアデザイン学科",
-"建築デザイン学科"
+"建築デザイン学科",
+"人間生活学科"
 ]
 },
 {
 "f": "保健福祉学部",
 "d": [
+"口腔保健学科",
+"理学療法学科",
 "看護学科",
 "人間福祉学科",
-"理学療法学科",
-"口腔保健学科",
 "診療放射線学科",
 "臨床工学科"
 ]
@@ -269473,7 +269674,7 @@ null
 {
 "f": "理工学部",
 "d": [
-"応用生命化学科（届出中）",
+"応用生命化学科",
 "ロボット創造工学科",
 "電子情報工学科"
 ]
@@ -269481,9 +269682,9 @@ null
 {
 "f": "文学部",
 "d": [
+"文化財学科",
 "日本文学科",
-"英語英米文化学科",
-"文化財学科"
+"英語英米文化学科"
 ]
 }
 ],
@@ -269752,7 +269953,8 @@ null
 "https://search.keinet.ne.jp/2665/general/border_rate",
 "https://search.keinet.ne.jp/2665/general/exam_result",
 "https://search.keinet.ne.jp/2665/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/4850/eiken/"
+"https://passnavi.obunsha.co.jp/univ/4850/eiken/",
+"https://jyuken.bunri-u.ac.jp/admissions/p-recruitment.html"
 ],
 "students": {
 "count": 3869,
@@ -269918,6 +270120,12 @@ null
 "https://search.keinet.ne.jp/2665/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://jyuken.bunri-u.ac.jp/admissions/p-recruitment.html"
+],
+"d": "2026-12-27"
 }
 },
 "oc": {
@@ -283737,13 +283945,14 @@ null
 "faculties": [
 "保健医療学部",
 "総合リハビリテーション学部",
+"健康スポーツ学部",
 "健康科学部",
 "看護学部",
 "薬学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -283768,14 +283977,24 @@ null
 "f": "保健医療学部",
 "d": [
 "診療放射線学科",
-"医療技術学科",
+"医療技術学科 臨床工学専攻",
+"医療技術学科 臨床検査学専攻",
 "救急救命学科"
 ]
 },
 {
 "f": "総合リハビリテーション学部",
 "d": [
-"リハビリテーション学科（理学療法学専攻、作業療法学専攻、言語聴覚療法学専攻）"
+"リハビリテーション学科 理学療法学専攻",
+"リハビリテーション学科 作業療法学専攻",
+"リハビリテーション学科 言語聴覚療法学専攻",
+"リハビリテーション学科 義肢装具学専攻"
+]
+},
+{
+"f": "健康スポーツ学部",
+"d": [
+"健康スポーツ学科"
 ]
 },
 {
@@ -283784,8 +284003,8 @@ null
 "心理学科",
 "医療栄養学科",
 "医療経営学科",
-"健康スポーツ学科",
-"社会学科"
+"社会学科 地域創生学専攻",
+"社会学科 社会福祉学専攻"
 ]
 },
 {
@@ -283952,7 +284171,8 @@ null
 "https://search.keinet.ne.jp/2644/general/border_rate",
 "https://search.keinet.ne.jp/2644/general/exam_result",
 "https://search.keinet.ne.jp/2644/outline/opencampus",
-"https://search.keinet.ne.jp/2644/general/exam_subject"
+"https://search.keinet.ne.jp/2644/general/exam_subject",
+"https://www.hirokoku-u.ac.jp/admission/cms/wp-content/themes/admission_theme/files/examination/2027_senbatsuyouko_sougousenbatsu.pdf"
 ],
 "students": {
 "count": 3754,
@@ -284120,6 +284340,12 @@ null
 "https://search.keinet.ne.jp/2644/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.hirokoku-u.ac.jp/admission/cms/wp-content/themes/admission_theme/files/examination/2027_senbatsuyouko_sougousenbatsu.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -299733,12 +299959,12 @@ null
 "山陽学園大学": {
 "faculties": [
 "総合人間学部",
-"看護学部",
-"地域マネジメント学部"
+"地域経営学部",
+"看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
 "schedule": "2026-11-10",
@@ -299763,20 +299989,19 @@ null
 "f": "総合人間学部",
 "d": [
 "言語文化学科",
-"生活心理学科",
 "ビジネス心理学科"
+]
+},
+{
+"f": "地域経営学部",
+"d": [
+"地域経営学科"
 ]
 },
 {
 "f": "看護学部",
 "d": [
 "看護学科"
-]
-},
-{
-"f": "地域マネジメント学部",
-"d": [
-"地域マネジメント学科"
 ]
 }
 ],
@@ -300143,6 +300368,12 @@ null
 "https://search.keinet.ne.jp/general/exam_subject/2622"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.sguc.ac.jp/_cms/wp-content/uploads/2026/05/guideline-for-application_2027.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -304884,17 +305115,19 @@ null
 "文学部",
 "経済学部",
 "経営学部",
+"心理学部",
 "法学部",
 "政策学部",
 "国際学部",
 "社会学部",
-"心理学部",
-"先端理工学部",
+"環境サステナビリティ学部",
+"情報学部",
+"理工学部",
 "農学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -304918,10 +305151,13 @@ null
 {
 "f": "文学部",
 "d": [
-"真宗学科",
 "仏教学科",
-"哲学科",
-"歴史学科",
+"哲学科 哲学専攻",
+"哲学科 教育学専攻",
+"歴史学科 日本史学専攻",
+"歴史学科 仏教史学専攻",
+"歴史学科 東洋史学専攻",
+"歴史学科 文化遺産学専攻",
 "日本語日本文学科",
 "英語英米文学科"
 ]
@@ -304929,14 +305165,20 @@ null
 {
 "f": "経済学部",
 "d": [
-"現代経済学科",
-"国際経済学科"
+"経済学科"
 ]
 },
 {
 "f": "経営学部",
 "d": [
-"経営学科"
+"経営学科",
+"商学科"
+]
+},
+{
+"f": "心理学部",
+"d": [
+"心理学科"
 ]
 },
 {
@@ -304961,33 +305203,40 @@ null
 {
 "f": "社会学部",
 "d": [
-"社会学科",
-"コミュニティマネジメント学科",
-"現代福祉学科"
+"総合社会学科 現代社会領域",
+"総合社会学科 文化・メディア領域",
+"総合社会学科 健康・スポーツ社会領域",
+"総合社会学科 現代福祉領域"
 ]
 },
 {
-"f": "心理学部",
+"f": "環境サステナビリティ学部",
 "d": [
-"心理学科"
+"環境サステナビリティ学科"
 ]
 },
 {
-"f": "先端理工学部",
+"f": "情報学部",
+"d": [
+"情報学科 情報メディア専攻",
+"情報学科 知能情報システム専攻",
+"情報学科 実践データサイエンス専攻"
+]
+},
+{
+"f": "理工学部",
 "d": [
 "数理・情報科学課程",
-"知能情報メディア課程",
 "電子情報通信課程",
 "機械工学・ロボティクス課程",
-"応用化学課程",
-"環境生態工学課程"
+"応用化学課程"
 ]
 },
 {
 "f": "農学部",
 "d": [
-"植物生命科学科",
-"資源生物科学科",
+"生命科学科",
+"農学科",
 "食品栄養学科",
 "食料農業システム学科"
 ]
@@ -305278,7 +305527,9 @@ null
 "https://search.keinet.ne.jp/2505/general/exam_result",
 "https://search.keinet.ne.jp/2505/outline/opencampus",
 "https://search.keinet.ne.jp/2505/general/exam_subject",
-"https://search.keinet.ne.jp/2505/topics/12"
+"https://search.keinet.ne.jp/2505/topics/12",
+"https://www.ryukoku.ac.jp/newf/",
+"https://www.ryukoku.ac.jp/nc/news/entry-18164.html"
 ],
 "founded": "1922年 大学令により龍谷大学と改称（1949年 新制大学。起源は1639年 西本願寺境内の学寮）",
 "research": [
@@ -309873,6 +310124,14 @@ null
 "https://search.keinet.ne.jp/2505/topics/12"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.ryukoku.ac.jp/admission/nyushi/pdf/guide/2027_guide.pdf",
+"https://www.ryukoku.ac.jp/newf/",
+"https://www.ryukoku.ac.jp/nc/news/entry-18164.html"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -315326,13 +315585,13 @@ null
 "農学部",
 "医学部",
 "看護学部",
-"工学部",
 "生物理工学部",
+"工学部",
 "産業理工学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -315380,7 +315639,9 @@ null
 {
 "f": "理工学部",
 "d": [
-"理学科",
+"理学科 数学コース",
+"理学科 物理学コース",
+"理学科 化学コース",
 "生命科学科",
 "応用化学科",
 "機械工学科",
@@ -315405,22 +315666,27 @@ null
 {
 "f": "文芸学部",
 "d": [
-"文学科",
-"芸術学科",
+"文学科 日本文学専攻",
+"文学科 英語英米文学専攻",
+"芸術学科 舞台芸術専攻",
+"芸術学科 造形芸術専攻",
 "文化・歴史学科",
-"文化デザイン学科"
+"デザイン学科"
 ]
 },
 {
 "f": "総合社会学部",
 "d": [
-"総合社会学科"
+"総合社会学科 社会・マスメディア系専攻",
+"総合社会学科 心理系専攻",
+"総合社会学科 環境・まちづくり系専攻"
 ]
 },
 {
 "f": "国際学部",
 "d": [
-"国際学科"
+"国際学科 グローバル専攻",
+"国際学科 東アジア専攻"
 ]
 },
 {
@@ -315432,7 +315698,7 @@ null
 {
 "f": "農学部",
 "d": [
-"農業生産科学科",
+"農学科",
 "水産学科",
 "応用生命化学科",
 "食品栄養学科",
@@ -315457,10 +315723,21 @@ null
 "d": [
 "生物工学科",
 "遺伝子工学科",
-"食品安全工学科",
-"生命情報工学科",
-"人間環境デザイン工学科",
+"食品・生命科学科",
+"情報学科",
+"建築・人間工学科",
 "医用工学科"
+]
+},
+{
+"f": "工学部",
+"d": [
+"化学生命工学科",
+"機械工学科",
+"ロボティクス学科",
+"電子情報工学科",
+"情報学科",
+"建築学科"
 ]
 },
 {
@@ -315696,7 +315973,9 @@ null
 "https://search.keinet.ne.jp/2536/general/exam_result",
 "https://search.keinet.ne.jp/2536/outline/opencampus",
 "https://search.keinet.ne.jp/2536/general/exam_subject",
-"https://www.kindai.ac.jp/english/files/top/digitalbrochure.pdf"
+"https://www.kindai.ac.jp/english/files/top/digitalbrochure.pdf",
+"https://www.kindai.ac.jp/files/campus-life/international-exchange/exam/department/entrance-exam-a.pdf",
+"https://www.kindai.ac.jp/engineering/department/"
 ],
 "students": {
 "count": 35875,
@@ -315851,6 +316130,13 @@ null
 "https://www.kindai.ac.jp/english/files/top/digitalbrochure.pdf"
 ],
 "d": "2026-12-26"
+},
+"departments": {
+"u": [
+"https://www.kindai.ac.jp/files/campus-life/international-exchange/exam/department/entrance-exam-a.pdf",
+"https://www.kindai.ac.jp/engineering/department/"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -329244,16 +329530,16 @@ null
 },
 "関西国際大学": {
 "faculties": [
-"国際コミュニケーション学部",
-"経営学部",
-"社会学部",
-"教育学部",
+"グローバル学部",
+"情報学部",
 "心理学部",
+"教育学部",
+"経営学部",
 "保健医療学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -329275,34 +329561,35 @@ null
 },
 "departments": [
 {
-"f": "国際コミュニケーション学部",
+"f": "グローバル学部",
 "d": [
-"観光学科",
-"グローバルコミュニケーション学科"
+"グローバル学科"
 ]
 },
 {
-"f": "経営学部",
+"f": "情報学部",
 "d": [
-"経営学科"
-]
-},
-{
-"f": "社会学部",
-"d": [
-"社会学科"
-]
-},
-{
-"f": "教育学部",
-"d": [
-"教育福祉学科"
+"情報デザイン学科"
 ]
 },
 {
 "f": "心理学部",
 "d": [
 "心理学科"
+]
+},
+{
+"f": "教育学部",
+"d": [
+"教育福祉学科 こども学専攻",
+"教育福祉学科 福祉学専攻"
+]
+},
+{
+"f": "経営学部",
+"d": [
+"経営学科 ビジネスデザイン専攻",
+"経営学科 地域マネジメント専攻"
 ]
 },
 {
@@ -329459,7 +329746,8 @@ null
 "https://search.keinet.ne.jp/2581/general/border_rate",
 "https://search.keinet.ne.jp/2581/general/exam_result",
 "https://search.keinet.ne.jp/2581/outline/opencampus",
-"https://search.keinet.ne.jp/2581/general/exam_subject"
+"https://search.keinet.ne.jp/2581/general/exam_subject",
+"https://www.kuins.ac.jp/admission/assets/2689ce76d1bb0c364500d1a99a17fb643b62d1a8.pdf"
 ],
 "students": {
 "count": 2684,
@@ -329587,6 +329875,12 @@ null
 "https://search.keinet.ne.jp/2581/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.kuins.ac.jp/admission/assets/2689ce76d1bb0c364500d1a99a17fb643b62d1a8.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -337223,11 +337517,12 @@ null
 },
 "芦屋大学": {
 "faculties": [
-"経営教育学部"
+"経営教育学部",
+"環境教育学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "methods": "2026-11-07",
 "schedule": "2026-11-10",
@@ -337250,8 +337545,13 @@ null
 {
 "f": "経営教育学部",
 "d": [
-"経営教育学科",
-"児童教育学科"
+"経営教育学科"
+]
+},
+{
+"f": "環境教育学部",
+"d": [
+"環境教育学科"
 ]
 }
 ],
@@ -337372,7 +337672,8 @@ null
 "https://search.keinet.ne.jp/2555/outline/department",
 "https://search.keinet.ne.jp/2555/outline/licential",
 "https://search.keinet.ne.jp/2555/outline/opencampus",
-"https://search.keinet.ne.jp/2555/general/exam_subject"
+"https://search.keinet.ne.jp/2555/general/exam_subject",
+"https://www.ashiya-u.ac.jp/exam/subject/"
 ],
 "research": [
 "環境教育学部（環境教育学科：教育学を専門的に学び、中学校（社会・保健体育）・高校（公民・保健体育）の教員養成を中心に教育現場で活躍する人材を育てる。環境教育（新設予定）・社会・公民教員養成・保健体育教員養成・スポーツの4コース。2027年に臨床教育学部教育学科から名称変更届出中）",
@@ -337518,6 +337819,12 @@ null
 "https://search.keinet.ne.jp/2555/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.ashiya-u.ac.jp/exam/subject/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -356908,11 +357215,12 @@ null
 "音楽学部",
 "薬学部",
 "看護学部",
-"経営学部"
+"経営学部",
+"環境共生学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -357011,6 +357319,12 @@ null
 "f": "経営学部",
 "d": [
 "経営学科"
+]
+},
+{
+"f": "環境共生学部",
+"d": [
+"環境共生学科"
 ]
 }
 ],
@@ -357271,7 +357585,9 @@ null
 "https://search.keinet.ne.jp/2576",
 "https://search.keinet.ne.jp/2576/outline/department",
 "https://search.keinet.ne.jp/2576/outline/opencampus",
-"https://search.keinet.ne.jp/2576/general/exam_subject"
+"https://search.keinet.ne.jp/2576/general/exam_subject",
+"https://www.mukogawa-u.ac.jp/~nyushi/pamphlet/pdf/miraikyouiku.pdf",
+"https://info.mukogawa-u.ac.jp/publicity/alertsdetail?id=348"
 ],
 "research": [
 "文学部（日本語日本文学科・歴史文化学科・英語グローバル学科：日本語・文学・文化、歴史と地域のフィールドワーク、英語を使う2専攻が柱）",
@@ -357424,6 +357740,13 @@ null
 "https://search.keinet.ne.jp/2576/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.mukogawa-u.ac.jp/~nyushi/pamphlet/pdf/miraikyouiku.pdf",
+"https://info.mukogawa-u.ac.jp/publicity/alertsdetail?id=348"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -364587,13 +364910,15 @@ null
 "faculties": [
 "文学部",
 "国際学部",
-"人間科学部",
+"心理学部",
+"教育学部",
+"社会学部",
 "看護リハビリテーション学部",
 "医療栄養学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -364617,25 +364942,36 @@ null
 {
 "f": "文学部",
 "d": [
-"日本語日本文化学科",
-"英語文化学科",
-"多文化コミュニケーション学科",
+"日本文化学科",
 "メディア表現学科"
 ]
 },
 {
 "f": "国際学部",
 "d": [
-"国際英語学科",
-"多文化コミュニケーション学科"
+"国際学科 グローバル共生専攻",
+"国際学科 英語キャリア専攻",
+"国際学科 韓国語・韓国文化専攻"
 ]
 },
 {
-"f": "人間科学部",
+"f": "心理学部",
 "d": [
-"心理学科",
-"総合子ども学科",
-"生活環境学科"
+"心理学科"
+]
+},
+{
+"f": "教育学部",
+"d": [
+"子ども教育学科"
+]
+},
+{
+"f": "社会学部",
+"d": [
+"総合社会学科 メディア社会学専攻",
+"総合社会学科 ビジネス社会専攻",
+"総合社会学科 生活環境学専攻"
 ]
 },
 {
@@ -364815,7 +365151,8 @@ null
 "https://search.keinet.ne.jp/2561",
 "https://search.keinet.ne.jp/2561/outline/department",
 "https://search.keinet.ne.jp/2561/outline/opencampus",
-"https://search.keinet.ne.jp/2561/general/exam_subject"
+"https://search.keinet.ne.jp/2561/general/exam_subject",
+"https://www.konan-wu.ac.jp/admission/exam/number/"
 ],
 "research": [
 "社会学部（総合社会学科：メディア社会学・ビジネス社会・生活環境学の3専攻。地域や企業と連携し実践的に学ぶ。2026年新設）",
@@ -364936,6 +365273,12 @@ null
 "https://search.keinet.ne.jp/2561/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.konan-wu.ac.jp/admission/exam/number/"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -389528,13 +389871,13 @@ null
 },
 "大阪樟蔭女子大学": {
 "faculties": [
+"教育学部",
 "学芸学部",
-"児童教育学部",
 "健康栄養学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "methods": "2026-11-07",
 "schedule": "2026-11-11",
@@ -389555,8 +389898,15 @@ null
 },
 "departments": [
 {
+"f": "教育学部",
+"d": [
+"子ども教育学科"
+]
+},
+{
 "f": "学芸学部",
 "d": [
+"リベラルアーツ学科",
 "国文学科",
 "言語文化コミュニケーション学科",
 "心理学科",
@@ -389565,15 +389915,10 @@ null
 ]
 },
 {
-"f": "児童教育学部",
-"d": [
-"児童教育学科"
-]
-},
-{
 "f": "健康栄養学部",
 "d": [
-"健康栄養学科"
+"健康栄養学科 管理栄養士専攻",
+"健康栄養学科 食物栄養専攻"
 ]
 }
 ],
@@ -389720,7 +390065,9 @@ null
 "https://search.keinet.ne.jp/2526/general/exam_result",
 "https://search.keinet.ne.jp/2526",
 "https://search.keinet.ne.jp/2526/outline/opencampus",
-"https://search.keinet.ne.jp/2526/general/exam_subject"
+"https://search.keinet.ne.jp/2526/general/exam_subject",
+"https://univ.osaka-shoin.ac.jp/departments/",
+"https://univ.osaka-shoin.ac.jp/news/2025/931"
 ],
 "research": [
 "リベラルアーツ・国文・言語文化コミュニケーション・心理・ライフプランニング・化粧ファッション（学芸学部）",
@@ -390121,6 +390468,13 @@ null
 "https://search.keinet.ne.jp/2526/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://univ.osaka-shoin.ac.jp/departments/",
+"https://univ.osaka-shoin.ac.jp/news/2025/931"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -407086,14 +407440,13 @@ null
 },
 "大阪国際大学": {
 "faculties": [
-"グローバルビジネス学部",
-"国際教養学部",
+"経営経済学部",
 "人間科学部",
-"経営経済学部"
+"国際教養学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "methods": "2026-11-07",
 "schedule": "2026-11-11",
@@ -407111,30 +407464,25 @@ null
 },
 "departments": [
 {
-"f": "グローバルビジネス学部",
+"f": "経営経済学部",
 "d": [
-"グローバルビジネス学科"
-]
-},
-{
-"f": "国際教養学部",
-"d": [
-"国際コミュニケーション学科"
+"経営学科",
+"経済学科"
 ]
 },
 {
 "f": "人間科学部",
 "d": [
+"心理コミュニケーション学科",
 "人間健康科学科",
-"スポーツ行動学科",
-"心理コミュニケーション学科"
+"スポーツ行動学科"
 ]
 },
 {
-"f": "経営経済学部",
+"f": "国際教養学部",
 "d": [
-"経営学科",
-"経済学科"
+"国際コミュニケーション学科",
+"国際観光学科"
 ]
 }
 ],
@@ -407293,7 +407641,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3634/gakubu/gakubudt/24.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3634/gakubu/gakubudt/37.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3634/gakubu/gakubudt/39.html",
-"https://search.keinet.ne.jp/2524/general/exam_subject"
+"https://search.keinet.ne.jp/2524/general/exam_subject",
+"https://www.oiu.ac.jp/gakubu/"
 ],
 "students": {
 "count": 2208,
@@ -407474,6 +407823,12 @@ null
 "https://search.keinet.ne.jp/2524/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.oiu.ac.jp/gakubu/"
+],
+"d": "2026-12-27"
 }
 }
 },
@@ -408965,11 +409320,11 @@ null
 },
 "大阪女学院大学": {
 "faculties": [
-"国際・英語学部"
+"国際教養学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "methods": "2026-11-07",
 "schedule": "2026-11-11",
@@ -408990,9 +409345,9 @@ null
 },
 "departments": [
 {
-"f": "国際・英語学部",
+"f": "国際教養学部",
 "d": [
-"国際・英語学科"
+"国際教養学科"
 ]
 }
 ],
@@ -409082,7 +409437,8 @@ null
 "https://search.keinet.ne.jp/2512/outline/licential",
 "https://search.keinet.ne.jp/2512/outline/opencampus",
 "https://search.keinet.ne.jp/2512/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/4152/department/"
+"https://passnavi.obunsha.co.jp/univ/4152/department/",
+"https://www.wilmina.ac.jp/topics/8108"
 ],
 "founded": "2004年 大阪女学院大学 国際・英語学部開学（1884年のウヰルミナ女学校が起源。2027年4月に国際教養学部へ名称変更予定）",
 "students": {
@@ -409336,6 +409692,12 @@ null
 "https://passnavi.obunsha.co.jp/univ/4152/department/"
 ],
 "d": "2026-12-22"
+},
+"departments": {
+"u": [
+"https://www.wilmina.ac.jp/topics/8108"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -413969,6 +414331,7 @@ null
 },
 "大阪成蹊大学": {
 "faculties": [
+"経済学部",
 "経営学部",
 "国際観光学部",
 "教育学部",
@@ -413977,8 +414340,8 @@ null
 "看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "methods": "2026-11-07",
 "schedule": "2026-11-11",
@@ -414000,11 +414363,20 @@ null
 },
 "departments": [
 {
+"f": "経済学部",
+"d": [
+"経済学科 ビジネス経済コース",
+"経済学科 公共政策コース",
+"経済学科 情報ビジネスコース",
+"経済学科 グローバルコース"
+]
+},
+{
 "f": "経営学部",
 "d": [
-"経営学科",
-"スポーツマネジメント学科",
-"経済学科（新増設）"
+"経営学科 経営専攻",
+"経営学科 食ビジネス専攻",
+"スポーツマネジメント学科"
 ]
 },
 {
@@ -414016,7 +414388,8 @@ null
 {
 "f": "教育学部",
 "d": [
-"教育学科"
+"教育学科 中等教育専攻",
+"教育学科 初等教育専攻"
 ]
 },
 {
@@ -414257,7 +414630,9 @@ null
 "https://search.keinet.ne.jp/2513/general/exam_result",
 "https://search.keinet.ne.jp/2513/outline/department",
 "https://search.keinet.ne.jp/2513/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/4185/department/"
+"https://passnavi.obunsha.co.jp/univ/4185/department/",
+"https://univ.osaka-seikei.jp/sitemap/",
+"https://univ.osaka-seikei.jp/news/3669"
 ],
 "founded": "2003年 大阪成蹊大学（現代経営情報学部・芸術学部）開設（1933年の高等成蹊女学校が起源）",
 "licenses": [
@@ -416354,6 +416729,13 @@ null
 "https://search.keinet.ne.jp/2513/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://univ.osaka-seikei.jp/sitemap/",
+"https://univ.osaka-seikei.jp/news/3669"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -416988,11 +417370,12 @@ null
 },
 "四日市大学": {
 "faculties": [
-"総合政策学部"
+"総合政策学部",
+"環境情報学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "methods": "2026-11-07",
 "money": "2026-11-07",
 "scholar": "2026-11-07",
@@ -417013,6 +417396,13 @@ null
 "f": "総合政策学部",
 "d": [
 "総合政策学科"
+]
+},
+{
+"f": "環境情報学部",
+"d": [
+"環境情報学科 環境科学専攻",
+"環境情報学科 メディア情報専攻"
 ]
 }
 ],
@@ -417070,7 +417460,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3575/gakubu/gakubudt/13.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3575/gakubu/gakubudt/47.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3575/syusyoku/",
-"https://search.keinet.ne.jp/2476/general/exam_subject"
+"https://search.keinet.ne.jp/2476/general/exam_subject",
+"https://www.yokkaichi-u.ac.jp/admission/information/pdf/Youkou2027.pdf"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -417275,6 +417666,12 @@ null
 "https://search.keinet.ne.jp/2476/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.yokkaichi-u.ac.jp/admission/information/pdf/Youkou2027.pdf"
+],
+"d": "2026-12-27"
 }
 }
 },
@@ -421799,13 +422196,16 @@ null
 "大手前大学": {
 "faculties": [
 "国際日本学部",
-"現代社会学部",
 "建築＆芸術学部",
-"健康栄養学部"
+"現代社会学部",
+"経営学部",
+"人間情報学部",
+"健康栄養学部",
+"国際看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
 "schedule": "2026-11-11",
@@ -421833,21 +422233,39 @@ null
 ]
 },
 {
-"f": "現代社会学部",
-"d": [
-"現代社会学科"
-]
-},
-{
 "f": "建築＆芸術学部",
 "d": [
 "建築＆芸術学科"
 ]
 },
 {
+"f": "現代社会学部",
+"d": [
+"現代社会学科"
+]
+},
+{
+"f": "経営学部",
+"d": [
+"経営学科"
+]
+},
+{
+"f": "人間情報学部",
+"d": [
+"人間情報学科"
+]
+},
+{
 "f": "健康栄養学部",
 "d": [
 "管理栄養学科"
+]
+},
+{
+"f": "国際看護学部",
+"d": [
+"看護学科"
 ]
 }
 ],
@@ -422002,7 +422420,10 @@ null
 "https://search.keinet.ne.jp/2557/outline/licential",
 "https://search.keinet.ne.jp/2557/outline/opencampus",
 "https://search.keinet.ne.jp/2557/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/4380/department/"
+"https://passnavi.obunsha.co.jp/univ/4380/department/",
+"https://www.otemae.ac.jp/jukensei-navi/admission/exam/page-exam01.html",
+"https://www.otemae.ac.jp/wp-content/themes/otemae/assets/pdf/about/info/disclosure/2026_gakusoku_daigaku.pdf",
+"https://telemail.jp/shingaku/university/10001567/faculty/07/department/01"
 ],
 "founded": "1966年 大手前女子大学開学（1946年創設の大手前文化学院が起源。1951年に大手前女子短期大学開学）",
 "difficulty": {
@@ -422730,6 +423151,14 @@ null
 "https://search.keinet.ne.jp/2557/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.otemae.ac.jp/jukensei-navi/admission/exam/page-exam01.html",
+"https://www.otemae.ac.jp/wp-content/themes/otemae/assets/pdf/about/info/disclosure/2026_gakusoku_daigaku.pdf",
+"https://telemail.jp/shingaku/university/10001567/faculty/07/department/01"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -446375,11 +446804,12 @@ null
 "文化学部",
 "理学部",
 "情報理工学部",
-"生命科学部"
+"生命科学部",
+"アントレプレナーシップ学環"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-12-27",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -446415,14 +446845,16 @@ null
 {
 "f": "法学部",
 "d": [
-"法律学科"
+"法律学科",
+"法政策学科"
 ]
 },
 {
 "f": "現代社会学部",
 "d": [
 "現代社会学科",
-"健康スポーツ社会学科"
+"健康スポーツ社会学科",
+"心理学科"
 ]
 },
 {
@@ -446442,8 +446874,9 @@ null
 {
 "f": "文化学部",
 "d": [
+"文化構想学科",
 "京都文化学科",
-"国際文化学科"
+"文化観光学科"
 ]
 },
 {
@@ -446464,8 +446897,12 @@ null
 "f": "生命科学部",
 "d": [
 "先端生命科学科",
-"産業生命科学科"
+"環境生命科学科"
 ]
+},
+{
+"f": "アントレプレナーシップ学環",
+"d": []
 }
 ],
 "difficulty": {
@@ -446686,7 +447123,9 @@ null
 "https://search.keinet.ne.jp/2489/general/exam_result",
 "https://search.keinet.ne.jp/2489/outline/opencampus",
 "https://search.keinet.ne.jp/2489/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/3920/department/"
+"https://passnavi.obunsha.co.jp/univ/3920/department/",
+"https://www.kyoto-su.ac.jp/faculty/index.html",
+"https://www.kyoto-su.ac.jp/new_ep/"
 ],
 "founded": "1965年 京都産業大学開学（経済学部・理学部）",
 "students": {
@@ -448669,6 +449108,13 @@ null
 "https://search.keinet.ne.jp/2489/general/border_rate"
 ],
 "d": "2026-12-27"
+},
+"departments": {
+"u": [
+"https://www.kyoto-su.ac.jp/faculty/index.html",
+"https://www.kyoto-su.ac.jp/new_ep/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -449727,15 +450173,15 @@ null
 },
 "京都精華大学": {
 "faculties": [
+"人文学部",
+"メディア表現学部",
 "芸術学部",
 "デザイン学部",
-"マンガ学部",
-"メディア表現学部",
-"国際文化学部"
+"マンガ学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-12-27",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -449757,25 +450203,13 @@ null
 },
 "departments": [
 {
-"f": "芸術学部",
+"f": "人文学部",
 "d": [
-"造形学科"
-]
-},
-{
-"f": "デザイン学部",
-"d": [
-"ビジュアルデザイン学科",
-"イラスト学科",
-"プロダクトデザイン学科",
-"建築学科"
-]
-},
-{
-"f": "マンガ学部",
-"d": [
-"マンガ学科",
-"アニメーション学科"
+"人文学科 歴史コース",
+"人文学科 文学コース",
+"人文学科 現代社会コース",
+"国際教養学科 国際文化コース",
+"国際教養学科 国際日本学コース"
 ]
 },
 {
@@ -449785,10 +450219,28 @@ null
 ]
 },
 {
-"f": "国際文化学部",
+"f": "芸術学部",
 "d": [
-"グローバルスタディーズ学科",
-"人文学科"
+"造形学科"
+]
+},
+{
+"f": "デザイン学部",
+"d": [
+"ビジュアルデザイン学科 グラフィックデザインコース",
+"ビジュアルデザイン学科 デジタルクリエイションコース",
+"イラスト学科",
+"プロダクトデザイン学科",
+"建築学科"
+]
+},
+{
+"f": "マンガ学部",
+"d": [
+"マンガ学科 ストーリーマンガコース",
+"マンガ学科 新世代マンガコース",
+"キャラクターデザイン学科",
+"アニメーション学科"
 ]
 }
 ],
@@ -449983,7 +450435,8 @@ null
 "https://search.keinet.ne.jp/2492/outline/licential",
 "https://search.keinet.ne.jp/2492/outline/opencampus",
 "https://search.keinet.ne.jp/2492/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/3940/department/"
+"https://passnavi.obunsha.co.jp/univ/3940/department/",
+"https://www.kyoto-seika.ac.jp/news/2024/0909_1.html"
 ],
 "founded": "1968年（京都精華短期大学）／1979年 京都精華大学開学",
 "students": {
@@ -450704,6 +451157,13 @@ null
 "https://search.keinet.ne.jp/2492/general/border_rate"
 ],
 "d": "2026-12-27"
+},
+"departments": {
+"u": [
+"https://www.kyoto-seika.ac.jp/pdf/2027/guide.pdf",
+"https://www.kyoto-seika.ac.jp/news/2024/0909_1.html"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -451196,11 +451656,12 @@ null
 },
 "京都美術工芸大学": {
 "faculties": [
+"建築学部",
 "芸術学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-12-27",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -451222,10 +451683,15 @@ null
 },
 "departments": [
 {
+"f": "建築学部",
+"d": [
+"建築学科"
+]
+},
+{
 "f": "芸術学部",
 "d": [
-"美術工芸学科",
-"建築学科"
+"デザイン・工芸学科"
 ]
 }
 ],
@@ -451359,7 +451825,8 @@ null
 "https://search.keinet.ne.jp/2475/general/exam_result",
 "https://search.keinet.ne.jp/2475/outline/opencampus",
 "https://search.keinet.ne.jp/2475/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/3953/department/"
+"https://passnavi.obunsha.co.jp/univ/3953/department/",
+"https://www.kyobi.ac.jp/examination/admissionslist/"
 ],
 "founded": "1991年（京都国際建築技術専門学校）／2012年 京都美術工芸大学開学",
 "students": {
@@ -451712,6 +452179,12 @@ null
 "difficulty": {
 "u": [
 "https://search.keinet.ne.jp/2475/general/border_rate"
+],
+"d": "2026-12-27"
+},
+"departments": {
+"u": [
+"https://www.kyobi.ac.jp/examination/admissionslist/"
 ],
 "d": "2026-12-27"
 }
@@ -458301,14 +458774,14 @@ null
 },
 "京都光華大学": {
 "faculties": [
-"キャリア形成学部",
+"社会学部",
 "こども教育学部",
 "健康科学部",
 "看護福祉リハビリテーション学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
 "access": "2026-11-07",
@@ -458330,9 +458803,9 @@ null
 },
 "departments": [
 {
-"f": "キャリア形成学部",
+"f": "社会学部",
 "d": [
-"キャリア形成学科"
+"社会共創学科"
 ]
 },
 {
@@ -458344,16 +458817,17 @@ null
 {
 "f": "健康科学部",
 "d": [
-"健康栄養学科",
-"心理学科",
-"医療福祉学科"
+"健康栄養学科 管理栄養士専攻",
+"健康栄養学科 健康スポーツ栄養専攻",
+"心理学科"
 ]
 },
 {
 "f": "看護福祉リハビリテーション学部",
 "d": [
 "看護学科",
-"リハビリテーション学科"
+"福祉リハビリテーション学科 作業療法専攻",
+"福祉リハビリテーション学科 言語聴覚専攻"
 ]
 }
 ],
@@ -458417,7 +458891,8 @@ null
 "https://search.keinet.ne.jp/2495/outline/licential",
 "https://search.keinet.ne.jp/2495/outline/opencampus",
 "https://search.keinet.ne.jp/2495/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/3970/department/"
+"https://passnavi.obunsha.co.jp/univ/3970/department/",
+"https://www.koka.ac.jp/admission/wp-content/themes/admission/assets/file/exam/guidelines2027.pdf"
 ],
 "scholar": {
 "year": "2027年度",
@@ -459401,6 +459876,12 @@ null
 "https://search.keinet.ne.jp/2495/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.koka.ac.jp/admission/wp-content/themes/admission/assets/file/exam/guidelines2027.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -460837,15 +461318,17 @@ null
 "金城学院大学": {
 "faculties": [
 "文学部",
-"生活環境学部",
-"国際情報学部",
+"経営学部",
+"心理学部",
 "人間科学部",
-"薬学部",
-"看護学部"
+"デザイン工学部",
+"生活環境学部",
+"看護学部",
+"薬学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -460870,43 +461353,52 @@ null
 "f": "文学部",
 "d": [
 "日本語日本文化学科",
-"英語英米文化学科",
-"外国語コミュニケーション学科",
+"国際英語学科",
+"総合歴史学科",
 "音楽芸術学科"
 ]
 },
 {
-"f": "生活環境学部",
+"f": "経営学部",
 "d": [
-"生活マネジメント学科",
-"環境デザイン学科",
-"食環境栄養学科"
+"経営学科"
 ]
 },
 {
-"f": "国際情報学部",
+"f": "心理学部",
 "d": [
-"国際情報学科"
+"多元心理学科"
 ]
 },
 {
 "f": "人間科学部",
 "d": [
-"多元心理学科",
-"現代子ども教育学科",
-"コミュニティ福祉学科"
+"現代子ども教育学科"
 ]
 },
 {
-"f": "薬学部",
+"f": "デザイン工学部",
 "d": [
-"薬学科（6年制）"
+"建築デザイン学科",
+"情報デザイン学科"
+]
+},
+{
+"f": "生活環境学部",
+"d": [
+"食環境栄養学科"
 ]
 },
 {
 "f": "看護学部",
 "d": [
 "看護学科"
+]
+},
+{
+"f": "薬学部",
+"d": [
+"薬学科（6年制）"
 ]
 }
 ],
@@ -462602,6 +463094,12 @@ null
 "https://search.keinet.ne.jp/2443/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.kinjo-u.ac.jp/ja/admissions/entrance/system/general_first/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -483468,11 +483966,12 @@ null
 "faculties": [
 "総合経営学部",
 "人間健康学部",
-"教育学部"
+"教育学部",
+"人間科学群"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -483513,6 +484012,10 @@ null
 "d": [
 "学校教育学科"
 ]
+},
+{
+"f": "人間科学群",
+"d": []
 }
 ],
 "difficulty": {
@@ -483742,7 +484245,9 @@ null
 "https://search.keinet.ne.jp/2393/outline/department",
 "https://search.keinet.ne.jp/2393/outline/opencampus",
 "https://search.keinet.ne.jp/2393/general/exam_subject",
-"https://matsumoto-u.ac.jp/admissions/past-exam/pdf/2026/intention2026d_English.pdf"
+"https://matsumoto-u.ac.jp/admissions/past-exam/pdf/2026/intention2026d_English.pdf",
+"https://www.matsumoto-u.ac.jp/faculty/human_sciences/",
+"https://matsumoto-u.ac.jp/admission-guidelines/"
 ],
 "research": [
 "総合経営学科：企業マネジメント・経営戦略・産業と心理・地域産業の4分野。ゼミ中心の少人数教育",
@@ -484040,6 +484545,13 @@ null
 "qtrend": {
 "u": [
 "https://matsumoto-u.ac.jp/admissions/past-exam/pdf/2026/intention2026d_English.pdf"
+],
+"d": "2026-12-27"
+},
+"departments": {
+"u": [
+"https://www.matsumoto-u.ac.jp/faculty/human_sciences/",
+"https://matsumoto-u.ac.jp/admission-guidelines/"
 ],
 "d": "2026-12-27"
 }
@@ -510557,6 +511069,7 @@ null
 "愛知淑徳大学": {
 "faculties": [
 "文学部",
+"教育学部",
 "人間情報学部",
 "心理学部",
 "創造表現学部",
@@ -510569,8 +511082,8 @@ null
 "グローバル・コミュニケーション学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -510595,16 +511108,21 @@ null
 {
 "f": "文学部",
 "d": [
-"国文学科",
-"英文学科",
-"教育学科",
-"総合英語学科"
+"国文学科"
+]
+},
+{
+"f": "教育学部",
+"d": [
+"教育学科"
 ]
 },
 {
 "f": "人間情報学部",
 "d": [
-"人間情報学科"
+"人間情報学科 感性工学専攻",
+"人間情報学科 データサイエンス専攻",
+"人間情報学科 数学・情報教員養成専攻"
 ]
 },
 {
@@ -510616,20 +511134,26 @@ null
 {
 "f": "創造表現学部",
 "d": [
-"創造表現学科"
+"創造表現学科 創作表現専攻",
+"創造表現学科 メディアプロデュース専攻"
 ]
 },
 {
 "f": "建築学部",
 "d": [
-"建築学科"
+"建築学科 建築・まちづくり専攻",
+"建築学科 住居・インテリアデザイン専攻"
 ]
 },
 {
 "f": "健康医療科学部",
 "d": [
-"医療貢献学科",
-"スポーツ・健康医科学科"
+"医療貢献学科 言語聴覚学専攻",
+"医療貢献学科 視覚科学専攻",
+"医療貢献学科 理学療法学専攻",
+"医療貢献学科 臨床検査学専攻",
+"スポーツ・健康医科学科 スポーツ・健康科学専攻",
+"スポーツ・健康医科学科 救急救命学専攻"
 ]
 },
 {
@@ -510642,13 +511166,15 @@ null
 {
 "f": "福祉貢献学部",
 "d": [
-"福祉貢献学科"
+"福祉貢献学科 社会福祉専攻",
+"福祉貢献学科 子ども福祉専攻"
 ]
 },
 {
 "f": "交流文化学部",
 "d": [
-"交流文化学科"
+"交流文化学科 ランゲージ専攻",
+"交流文化学科 観光専攻"
 ]
 },
 {
@@ -512915,6 +513441,12 @@ null
 "https://www.aasa.ac.jp/examination/pdf/past/2026/02_02.pdf"
 ],
 "d": "2026-12-27"
+},
+"departments": {
+"u": [
+"https://www.aasa.ac.jp/welcome/exam/ippan.html"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -513551,8 +514083,8 @@ null
 "情報学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "methods": "2026-11-07",
 "schedule": "2026-11-12",
@@ -513577,7 +514109,7 @@ null
 "f": "造形学部",
 "d": [
 "建築学科",
-"デザイン学科"
+"スマートデザイン学科"
 ]
 },
 {
@@ -513589,7 +514121,8 @@ null
 {
 "f": "情報学部",
 "d": [
-"情報学科"
+"知能情報学科",
+"総合情報学科"
 ]
 }
 ],
@@ -513689,7 +514222,8 @@ null
 "https://search.keinet.ne.jp/2440/general/border_rate",
 "https://search.keinet.ne.jp/2440/general/exam_result",
 "https://search.keinet.ne.jp/2440/outline/opencampus",
-"https://search.keinet.ne.jp/2440/general/exam_subject"
+"https://search.keinet.ne.jp/2440/general/exam_subject",
+"https://www.asu.ac.jp/"
 ],
 "money": {
 "year": "2027年度",
@@ -514012,6 +514546,12 @@ null
 "https://search.keinet.ne.jp/2440/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.asu.ac.jp/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -518055,14 +518595,13 @@ null
 "岐阜聖徳学園大学": {
 "faculties": [
 "教育学部",
-"外国語学部",
 "経済情報学部",
 "人文学部",
 "看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -518088,12 +518627,6 @@ null
 "d": [
 "学校教育課程",
 "学校心理課程"
-]
-},
-{
-"f": "外国語学部",
-"d": [
-"外国語学科"
 ]
 },
 {
@@ -518268,7 +518801,8 @@ null
 "https://search.keinet.ne.jp/2410/general/border_rate",
 "https://search.keinet.ne.jp/2410/general/exam_result",
 "https://search.keinet.ne.jp/2410/outline/opencampus",
-"https://search.keinet.ne.jp/2410/general/exam_subject"
+"https://search.keinet.ne.jp/2410/general/exam_subject",
+"https://www.shotoku.ac.jp/news/049544.html"
 ],
 "research": [
 "教育学部 学校教育課程：国語・社会・数学・理科・音楽・体育・英語・保育初等教育・特別支援教育・学校心理の10専修。小学校免許に加えて中・高・幼稚園の免許も同時にめざせる。",
@@ -519630,6 +520164,12 @@ null
 "https://search.keinet.ne.jp/2410/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.shotoku.ac.jp/news/049544.html"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -520256,11 +520796,11 @@ null
 },
 "岡崎大学": {
 "faculties": [
-"子ども教育学部"
+"教育学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "methods": "2026-11-07",
 "schedule": "2026-11-12",
 "money": "2026-11-12",
@@ -520282,7 +520822,7 @@ null
 },
 "departments": [
 {
-"f": "子ども教育学部",
+"f": "教育学部",
 "d": [
 "子ども教育学科"
 ]
@@ -520592,6 +521132,12 @@ null
 "https://search.keinet.ne.jp/2432/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://okazaki.ac.jp/image/examinee/exam_information/download/entranceexaminationguidelines.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -535923,11 +536469,11 @@ null
 "薬学部",
 "医療保健学部",
 "経済経営学部",
-"国際コミュニケーション学部"
+"人文社会学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -535969,10 +536515,11 @@ null
 ]
 },
 {
-"f": "国際コミュニケーション学部",
+"f": "人文社会学部",
 "d": [
 "国際コミュニケーション学科",
-"心理社会学科"
+"心理社会デザイン学科",
+"メディア情報学科"
 ]
 }
 ],
@@ -536136,7 +536683,10 @@ null
 "https://search.keinet.ne.jp/2361",
 "https://search.keinet.ne.jp/2361/outline/opencampus",
 "https://search.keinet.ne.jp/2361/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/3510/department/"
+"https://passnavi.obunsha.co.jp/univ/3510/department/",
+"https://www.hokuriku-u.ac.jp/doc/exam/2027/requirements.pdf",
+"https://www.hokuriku-u.ac.jp/department/psychology/",
+"https://www.hokuriku-u.ac.jp/department/media/"
 ],
 "students": {
 "count": 2186,
@@ -536755,6 +537305,14 @@ null
 "https://search.keinet.ne.jp/2361/general/exam_subject"
 ],
 "d": "2026-12-24"
+},
+"departments": {
+"u": [
+"https://www.hokuriku-u.ac.jp/doc/exam/2027/requirements.pdf",
+"https://www.hokuriku-u.ac.jp/department/psychology/",
+"https://www.hokuriku-u.ac.jp/department/media/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -558514,11 +559072,11 @@ null
 "人文学部",
 "応用生物学部",
 "生命健康科学部",
-"現代教育学部"
+"教育学部"
 ],
 "_checked": {
-"faculties": "2026-11-07",
-"departments": "2026-11-07",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-07",
 "kyotsu": "2026-11-07",
 "methods": "2026-11-07",
@@ -558603,7 +559161,7 @@ null
 ]
 },
 {
-"f": "現代教育学部",
+"f": "教育学部",
 "d": [
 "幼児教育学科",
 "現代教育学科"
@@ -558822,7 +559380,8 @@ null
 "https://search.keinet.ne.jp/2448/general/exam_result",
 "https://search.keinet.ne.jp/2448/outline/opencampus",
 "https://search.keinet.ne.jp/2448/general/exam_subject",
-"https://www.chubu.ac.jp/english/international-exchange/"
+"https://www.chubu.ac.jp/english/international-exchange/",
+"https://www.chubu.ac.jp/news/55180/"
 ],
 "students": {
 "count": 11230,
@@ -561415,6 +561974,12 @@ null
 "https://www.chubu.ac.jp/english/international-exchange/"
 ],
 "d": "2026-12-26"
+},
+"departments": {
+"u": [
+"https://www.chubu.ac.jp/news/55180/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -591532,13 +592097,12 @@ null
 "青森大学": {
 "faculties": [
 "総合経営学部",
-"社会学部",
 "ソフトウェア情報学部",
 "薬学部"
 ],
 "_checked": {
-"faculties": "2026-11-08",
-"departments": "2026-11-08",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-08",
 "methods": "2026-11-08",
 "schedule": "2026-11-12",
@@ -591564,12 +592128,6 @@ null
 "f": "総合経営学部",
 "d": [
 "経営学科"
-]
-},
-{
-"f": "社会学部",
-"d": [
-"社会学科"
 ]
 },
 {
@@ -591718,7 +592276,8 @@ null
 "https://search.keinet.ne.jp/2026/general/exam_result",
 "https://search.keinet.ne.jp/2026/outline/opencampus",
 "https://search.keinet.ne.jp/2026/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/1660/department/"
+"https://passnavi.obunsha.co.jp/univ/1660/department/",
+"https://www.aomori-u.ac.jp/20250321-2/"
 ],
 "money": {
 "year": "2027年度",
@@ -592201,6 +592760,12 @@ null
 "https://search.keinet.ne.jp/2026/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.aomori-u.ac.jp/20250321-2/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -608012,11 +608577,12 @@ null
 "東北医科薬科大学": {
 "faculties": [
 "医学部",
-"薬学部"
+"薬学部",
+"看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-08",
-"departments": "2026-11-08",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-08",
 "methods": "2026-11-08",
 "schedule": "2026-11-12",
@@ -608048,6 +608614,12 @@ null
 "d": [
 "薬学科",
 "生命薬科学科"
+]
+},
+{
+"f": "看護学部",
+"d": [
+"看護学科"
 ]
 }
 ],
@@ -608232,7 +608804,8 @@ null
 "https://search.keinet.ne.jp/2059/general/exam_result",
 "https://search.keinet.ne.jp/2059/outline/opencampus",
 "https://search.keinet.ne.jp/2059/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/1800/department/"
+"https://passnavi.obunsha.co.jp/univ/1800/department/",
+"https://www.tohoku-mpu.ac.jp/wp/wp-content/uploads/2026/10/b7661af735fb873a424dc5b1a0c292b8.pdf"
 ],
 "students": {
 "count": 2522,
@@ -608342,6 +608915,12 @@ null
 "https://search.keinet.ne.jp/2059/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.tohoku-mpu.ac.jp/wp/wp-content/uploads/2026/10/b7661af735fb873a424dc5b1a0c292b8.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -657582,17 +658161,22 @@ null
 },
 "関東学院大学": {
 "faculties": [
+"国際文化学部",
+"社会学部",
+"法学部",
 "経済学部",
 "経営学部",
-"法学部",
-"社会学部",
 "理工学部",
+"情報学部",
 "建築・環境学部",
-"情報学部"
+"人間共生学部",
+"教育学部",
+"栄養学部",
+"看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-09",
-"departments": "2026-11-09",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-09",
 "kyotsu": "2026-11-09",
 "methods": "2026-11-09",
@@ -657613,9 +658197,57 @@ null
 },
 "departments": [
 {
+"f": "国際文化学部",
+"d": [
+"国際文化学科 英語文化コース",
+"国際文化学科 グローバル歴史文化コース",
+"国際文化学科 多文化協働コース"
+]
+},
+{
 "f": "社会学部",
 "d": [
 "現代社会学科"
+]
+},
+{
+"f": "法学部",
+"d": [
+"法学科",
+"地域創生学科"
+]
+},
+{
+"f": "経済学部",
+"d": [
+"経済学科"
+]
+},
+{
+"f": "経営学部",
+"d": [
+"経営学科"
+]
+},
+{
+"f": "理工学部",
+"d": [
+"理工学科 生命科学コース",
+"理工学科 数理・物理コース",
+"理工学科 応用化学コース",
+"理工学科 表面工学コース",
+"理工学科 先進機械コース",
+"理工学科 電気・電子コース",
+"理工学科 土木・都市防災コース"
+]
+},
+{
+"f": "情報学部",
+"d": [
+"情報学科 情報工学コース",
+"情報学科 数理・人工知能コース",
+"情報学科 情報メディアコース",
+"情報学科 医療・人間情報学コース"
 ]
 },
 {
@@ -657625,9 +658257,28 @@ null
 ]
 },
 {
-"f": "情報学部",
+"f": "人間共生学部",
 "d": [
-"情報学科"
+"コミュニケーション学科",
+"共生デザイン学科"
+]
+},
+{
+"f": "教育学部",
+"d": [
+"こども発達学科"
+]
+},
+{
+"f": "栄養学部",
+"d": [
+"管理栄養学科"
+]
+},
+{
+"f": "看護学部",
+"d": [
+"看護学科"
 ]
 }
 ],
@@ -657852,7 +658503,8 @@ null
 "https://search.keinet.ne.jp/2307/general/exam_result",
 "https://search.keinet.ne.jp/2307/outline/admission_employment",
 "https://search.keinet.ne.jp/2307/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/3250/department/"
+"https://passnavi.obunsha.co.jp/univ/3250/department/",
+"https://univ.kanto-gakuin.ac.jp/academics/"
 ],
 "money": {
 "year": "2026年度",
@@ -658191,6 +658843,12 @@ null
 "https://search.keinet.ne.jp/2307/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://univ.kanto-gakuin.ac.jp/academics/"
+],
+"d": "2026-12-27"
 }
 },
 "fdiff": {
@@ -661302,7 +661960,7 @@ null
 "国際教養学部"
 ],
 "_checked": {
-"faculties": "2026-11-09",
+"faculties": "2026-12-27",
 "methods": "2026-11-09",
 "schedule": "2026-11-13",
 "_via": "2026-11-09",
@@ -661319,7 +661977,8 @@ null
 "subjects": "2026-12-20",
 "research": "2026-12-23",
 "founded": "2026-12-23",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"departments": "2026-12-27"
 },
 "methods": {
 "year": "2027年度入試",
@@ -661484,7 +662143,8 @@ null
 "https://search.keinet.ne.jp/2192/outline/admission_employment",
 "https://search.keinet.ne.jp/2192/outline/opencampus",
 "https://passnavi.obunsha.co.jp/univ/2235/department/",
-"https://www.jihee.or.jp/kikanbetsu/2024/jikohyoka/15kaichi_international_university.pdf"
+"https://www.jihee.or.jp/kikanbetsu/2024/jikohyoka/15kaichi_international_university.pdf",
+"https://www.kaichi.ac.jp/contents/wp-content/uploads/2026/07/2026-kaichi_guidelines.pdf"
 ],
 "money": {
 "year": "2027年度",
@@ -661819,6 +662479,12 @@ null
 "https://search.keinet.ne.jp/2192/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.kaichi.ac.jp/contents/wp-content/uploads/2026/07/2026-kaichi_guidelines.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -661897,7 +662563,22 @@ null
 "rows": [],
 "summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
 "note": "推薦・総合型は未確認。"
+},
+"departments": [
+{
+"f": "教育学部",
+"d": [
+"教育学科 初等教育専攻",
+"教育学科 中等教育専攻"
+]
+},
+{
+"f": "国際教養学部",
+"d": [
+"国際教養学科"
+]
 }
+]
 },
 "鎌倉女子大学": {
 "methods": {
@@ -661949,7 +662630,9 @@ null
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
 "research": "2026-12-22",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"departments": "2026-12-27",
+"faculties": "2026-12-27"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -662050,7 +662733,8 @@ null
 "https://search.keinet.ne.jp/2309/general/border_rate",
 "https://search.keinet.ne.jp/2309/general/exam_result",
 "https://search.keinet.ne.jp/2309/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/3240/department/"
+"https://passnavi.obunsha.co.jp/univ/3240/department/",
+"https://www.kamakura-u.ac.jp/prospective/admission_info/recruitment/index.html"
 ],
 "money": {
 "year": "2026年度",
@@ -662672,6 +663356,12 @@ null
 "https://search.keinet.ne.jp/2309/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.kamakura-u.ac.jp/prospective/admission_info/recruitment/index.html"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -662820,15 +663510,50 @@ null
 ],
 "summary": "一般選抜で英語資格・検定試験を英語の得点（95点）に換算できる。",
 "note": "対象の検定と換算の方法は募集要項で確認。"
+},
+"departments": [
+{
+"f": "家政学部",
+"d": [
+"家政保健学科",
+"管理栄養学科"
+]
+},
+{
+"f": "児童学部",
+"d": [
+"児童学科",
+"子ども心理学科"
+]
+},
+{
+"f": "教育学部",
+"d": [
+"教育学科"
+]
+},
+{
+"f": "教育メディアクリエーション学環",
+"d": []
 }
+],
+"faculties": [
+"家政学部",
+"児童学部",
+"教育学部",
+"教育メディアクリエーション学環"
+]
 },
 "跡見学園女子大学": {
 "faculties": [
-"観光コミュニティ学部"
+"文学部",
+"マネジメント学部",
+"観光コミュニティ学部",
+"心理学部"
 ],
 "_checked": {
-"faculties": "2026-11-09",
-"departments": "2026-11-09",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-09",
 "kyotsu": "2026-11-09",
 "methods": "2026-11-09",
@@ -662850,9 +663575,28 @@ null
 },
 "departments": [
 {
+"f": "文学部",
+"d": [
+"人文学科",
+"現代文化表現学科"
+]
+},
+{
+"f": "マネジメント学部",
+"d": [
+"マネジメント学科"
+]
+},
+{
 "f": "観光コミュニティ学部",
 "d": [
-"まちづくり学科"
+"観光デザイン学科"
+]
+},
+{
+"f": "心理学部",
+"d": [
+"臨床心理学科"
 ]
 }
 ],
@@ -663127,7 +663871,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3147/gakubu/index.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3147/syusyoku/index.html",
 "https://search.keinet.ne.jp/2147/general/exam_result",
-"https://search.keinet.ne.jp/2147/general/exam_subject"
+"https://search.keinet.ne.jp/2147/general/exam_subject",
+"https://www.atomi.ac.jp/univ/resources/pdf/admission/university/youkou/youkou_ippan_2027.pdf"
 ],
 "money": {
 "year": "2026年度",
@@ -663672,6 +664417,12 @@ null
 "https://search.keinet.ne.jp/2147/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"departments": {
+"u": [
+"https://www.atomi.ac.jp/univ/resources/pdf/admission/university/youkou/youkou_ippan_2027.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -681029,12 +681780,18 @@ null
 "目白大学": {
 "faculties": [
 "心理学部",
+"人間学部",
+"社会学部",
+"メディア学部",
+"経営学部",
 "外国語学部",
-"社会学部"
+"韓国学部",
+"保健医療学部",
+"看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-09",
-"departments": "2026-11-09",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-09",
 "kyotsu": "2026-11-09",
 "methods": "2026-11-18",
@@ -681062,9 +681819,11 @@ null
 ]
 },
 {
-"f": "外国語学部",
+"f": "人間学部",
 "d": [
-"英米語学科"
+"人間福祉学科",
+"子ども学科",
+"児童教育学科"
 ]
 },
 {
@@ -681072,6 +681831,46 @@ null
 "d": [
 "社会情報学科",
 "地域社会学科"
+]
+},
+{
+"f": "メディア学部",
+"d": [
+"メディア学科"
+]
+},
+{
+"f": "経営学部",
+"d": [
+"経営学科"
+]
+},
+{
+"f": "外国語学部",
+"d": [
+"英米語学科",
+"中国語学科",
+"日本語・日本語教育学科"
+]
+},
+{
+"f": "韓国学部",
+"d": [
+"韓国語学科"
+]
+},
+{
+"f": "保健医療学部",
+"d": [
+"理学療法学科",
+"作業療法学科",
+"言語聴覚学科"
+]
+},
+{
+"f": "看護学部",
+"d": [
+"看護学科"
 ]
 }
 ],
@@ -681296,7 +682095,9 @@ null
 "https://search.keinet.ne.jp/2160/general/exam_subject",
 "https://search.keinet.ne.jp/2160/general/exam_result",
 "https://search.keinet.ne.jp/2160/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/2085/department/"
+"https://passnavi.obunsha.co.jp/univ/2085/department/",
+"https://www.mejiro.ac.jp/univ/course/",
+"https://www.mejiro.ac.jp/project/korea/"
 ],
 "money": {
 "year": "2026年度",
@@ -683217,6 +684018,13 @@ null
 "https://passnavi.obunsha.co.jp/univ/2085/department/"
 ],
 "d": "2026-12-22"
+},
+"departments": {
+"u": [
+"https://www.mejiro.ac.jp/univ/course/",
+"https://www.mejiro.ac.jp/project/korea/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -686029,7 +686837,9 @@ null
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"departments": "2026-12-27",
+"faculties": "2026-12-27"
 },
 "methods": {
 "year": "2027年度入試",
@@ -686224,7 +687034,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3335/gakubu/gakubudt/37.html",
 "https://juken.shiraume.ac.jp/examination/",
 "https://search.keinet.ne.jp/2301/general/exam_result",
-"https://search.keinet.ne.jp/2301/general/exam_subject"
+"https://search.keinet.ne.jp/2301/general/exam_subject",
+"https://daigaku.shiraume.ac.jp/cms_source/media/2026/07/02yoko2027.pdf"
 ],
 "research": [
 "子ども学部の1学部構成で、教養教育と子ども学の専門教育を組み合わせて学ぶ",
@@ -686290,6 +687101,13 @@ null
 "https://search.keinet.ne.jp/2301/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://daigaku.shiraume.ac.jp/cms_source/media/2026/07/01yoko2027.pdf",
+"https://daigaku.shiraume.ac.jp/cms_source/media/2026/07/02yoko2027.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "scholar": {
@@ -686854,7 +687672,20 @@ null
 ],
 "summary": "一般選抜 Ⅰ期で英語資格・検定試験を英語の得点（100点）に換算できる。",
 "note": "対象の検定と換算の方法は募集要項で確認。"
+},
+"departments": [
+{
+"f": "子ども学部",
+"d": [
+"子ども学科",
+"子ども心理学科",
+"教育学科"
+]
 }
+],
+"faculties": [
+"子ども学部"
+]
 },
 "田園調布学園大学": {
 "faculties": [
@@ -704588,7 +705419,9 @@ null
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
 "research": "2026-12-23",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"departments": "2026-12-27",
+"faculties": "2026-12-27"
 },
 "_via": "external-ai-verified",
 "sources": [
@@ -705123,6 +705956,12 @@ null
 "https://search.keinet.ne.jp/2317/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://toin.ac.jp/ouen/examination/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -705309,12 +706148,43 @@ null
 ],
 "summary": "一般選抜 全学前期Aで英語資格・検定試験を英語の得点（100点）に換算できる。",
 "note": "対象の検定と換算の方法は募集要項で確認。"
+},
+"departments": [
+{
+"f": "法学部",
+"d": [
+"法律学科"
+]
+},
+{
+"f": "医用工学部",
+"d": [
+"生命医工学科"
+]
+},
+{
+"f": "スポーツ科学部",
+"d": [
+"スポーツ教育学科",
+"スポーツ健康科学科"
+]
+},
+{
+"f": "現代教養学環",
+"d": []
 }
+],
+"faculties": [
+"法学部",
+"医用工学部",
+"スポーツ科学部",
+"現代教養学環"
+]
 },
 "ぐんま未来大学": {
 "departments": [
 {
-"f": null,
+"f": "医療保健学部",
 "d": [
 "看護学科",
 "栄養学科"
@@ -705322,7 +706192,7 @@ null
 }
 ],
 "_checked": {
-"departments": "2026-11-09",
+"departments": "2026-12-27",
 "methods": "2026-11-18",
 "scholar": "2026-11-18",
 "_via": "2026-11-18",
@@ -705339,7 +706209,8 @@ null
 "subjects": "2026-12-20",
 "kyotsu": "2026-12-20",
 "research": "2026-12-23",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"faculties": "2026-12-27"
 },
 "methods": {
 "year": "2027年度入試",
@@ -705470,7 +706341,8 @@ null
 "https://search.keinet.ne.jp/2130/general/exam_result",
 "https://search.keinet.ne.jp/2130/outline/opencampus",
 "https://search.keinet.ne.jp/2130/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/1946/department/"
+"https://passnavi.obunsha.co.jp/univ/1946/department/",
+"https://www.gmu.ac.jp/faculty/"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -705805,6 +706677,12 @@ null
 "https://search.keinet.ne.jp/2130/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.gmu.ac.jp/faculty/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -705934,28 +706812,31 @@ null
 "rows": [],
 "summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
 "note": "推薦・総合型は未確認。"
-}
+},
+"faculties": [
+"医療保健学部"
+]
 },
 "桐朋学園大学": {
 "departments": [
 {
-"f": null,
+"f": "音楽学部",
 "d": [
-"ピアノ",
-"弦楽器",
-"管楽器",
-"打楽器",
-"ハープ",
-"古楽器",
-"声楽",
-"指揮",
-"作曲",
-"ミュージコロジー"
+"音楽学科 ピアノ専攻",
+"音楽学科 弦楽器専攻",
+"音楽学科 管楽器専攻",
+"音楽学科 打楽器専攻",
+"音楽学科 ハープ専攻",
+"音楽学科 古楽器専攻",
+"音楽学科 声楽専攻",
+"音楽学科 指揮専攻",
+"音楽学科 作曲専攻",
+"音楽学科 ミュージコロジー専攻"
 ]
 }
 ],
 "_checked": {
-"departments": "2026-11-09",
+"departments": "2026-12-27",
 "methods": "2026-11-18",
 "schedule": "2026-11-18",
 "scholar": "2026-11-18",
@@ -705971,7 +706852,8 @@ null
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
 "research": "2026-12-23",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"faculties": "2026-12-27"
 },
 "methods": {
 "year": "2027年度入試",
@@ -706153,7 +707035,8 @@ null
 "https://search.keinet.ne.jp/2263/general/border_rate",
 "https://search.keinet.ne.jp/2263/general/exam_result",
 "https://search.keinet.ne.jp/2263/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/2900/department/"
+"https://passnavi.obunsha.co.jp/univ/2900/department/",
+"https://www.tohomusic.ac.jp/college/about/disclosure/education-information/"
 ],
 "money": {
 "year": "2026年度",
@@ -706277,6 +707160,12 @@ null
 "https://search.keinet.ne.jp/2263/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.tohomusic.ac.jp/college/about/disclosure/education-information/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -706311,7 +707200,10 @@ null
 "rows": [],
 "summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
 "note": "推薦・総合型は未確認。"
-}
+},
+"faculties": [
+"音楽学部"
+]
 },
 "松蔭大学": {
 "faculties": [
@@ -707020,13 +707912,12 @@ null
 "東都大学": {
 "faculties": [
 "ヒューマンケア学部",
-"管理栄養学部",
 "幕張ヒューマンケア学部",
 "沼津ヒューマンケア学部"
 ],
 "_checked": {
-"faculties": "2026-11-09",
-"departments": "2026-11-09",
+"faculties": "2026-12-27",
+"departments": "2026-12-27",
 "difficulty": "2026-11-09",
 "kyotsu": "2026-11-09",
 "methods": "2026-11-09",
@@ -707051,12 +707942,6 @@ null
 "f": "ヒューマンケア学部",
 "d": [
 "看護学科"
-]
-},
-{
-"f": "管理栄養学部",
-"d": [
-"管理栄養学科"
 ]
 },
 {
@@ -707384,7 +708269,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3173/gakubu/gakubudt/65.html",
 "https://manabi.benesse.ne.jp/daigaku/school/3173/syusyoku/index.html",
 "https://search.keinet.ne.jp/2142/general/exam_result",
-"https://search.keinet.ne.jp/2142/general/exam_subject"
+"https://search.keinet.ne.jp/2142/general/exam_subject",
+"https://www.tohto.ac.jp/news/1183/"
 ],
 "research": [
 "幕張ヒューマンケア学部 看護学科：1年次から臨地実習を経験し、シミュレーション教育でチーム医療を担う看護師を育てる",
@@ -707667,6 +708553,12 @@ null
 "https://search.keinet.ne.jp/2142/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.tohto.ac.jp/news/1183/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -710103,7 +710995,9 @@ null
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
 "eng": "2026-12-25",
-"partners": "2026-12-26"
+"partners": "2026-12-26",
+"departments": "2026-12-27",
+"faculties": "2026-12-27"
 },
 "scholar": {
 "year": "2027年度",
@@ -710145,7 +711039,9 @@ null
 "https://search.keinet.ne.jp/2245/general/exam_subject",
 "https://search.keinet.ne.jp/2245/general/exam_result",
 "https://search.keinet.ne.jp/2245/outline/opencampus",
-"https://www.u-tokai.ac.jp/global/global-partners/"
+"https://www.u-tokai.ac.jp/global/global-partners/",
+"https://www.u-tokai.ac.jp/uploads/2026/06/1151bb64343875d4857d98a45c670f7f.pdf",
+"https://www.u-tokai.ac.jp/uploads/2021/02/38ff7d44876ea349acdf3e17b8a32636.pdf"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -713546,6 +714442,13 @@ null
 "https://www.u-tokai.ac.jp/global/global-partners/"
 ],
 "d": "2026-12-26"
+},
+"departments": {
+"u": [
+"https://www.u-tokai.ac.jp/uploads/2026/06/1151bb64343875d4857d98a45c670f7f.pdf",
+"https://www.u-tokai.ac.jp/uploads/2021/02/38ff7d44876ea349acdf3e17b8a32636.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -714278,7 +715181,211 @@ null
 ],
 "exchange": "",
 "note": "上位12か国のみ（43か国・地域のうち）。"
+},
+"departments": [
+{
+"f": "文学部",
+"d": [
+"文明学科",
+"歴史学科 日本史専攻",
+"歴史学科 西洋史専攻",
+"歴史学科 考古学専攻",
+"日本文学科",
+"英語文化コミュニケーション学科"
+]
+},
+{
+"f": "文化社会学部",
+"d": [
+"アジア学科",
+"ヨーロッパ・アメリカ学科",
+"北欧学科",
+"文芸創作学科",
+"広報メディア学科",
+"心理・社会学科"
+]
+},
+{
+"f": "教養学部",
+"d": [
+"人間環境学科",
+"芸術学科"
+]
+},
+{
+"f": "児童教育学部",
+"d": [
+"児童教育学科"
+]
+},
+{
+"f": "体育学部",
+"d": [
+"体育学科",
+"競技スポーツ学科",
+"武道学科",
+"生涯スポーツ学科",
+"スポーツ・レジャーマネジメント学科"
+]
+},
+{
+"f": "健康学部",
+"d": [
+"健康マネジメント学科"
+]
+},
+{
+"f": "法学部",
+"d": [
+"法律学科"
+]
+},
+{
+"f": "政治経済学部",
+"d": [
+"政治学科",
+"経済学科"
+]
+},
+{
+"f": "経営学部",
+"d": [
+"経営学科"
+]
+},
+{
+"f": "国際学部",
+"d": [
+"国際学科"
+]
+},
+{
+"f": "観光学部",
+"d": [
+"観光学科"
+]
+},
+{
+"f": "情報通信学部",
+"d": [
+"情報通信学科"
+]
+},
+{
+"f": "理学部",
+"d": [
+"数学科",
+"情報数理学科",
+"物理学科",
+"化学科"
+]
+},
+{
+"f": "情報理工学部",
+"d": [
+"情報科学科",
+"コンピュータ応用工学科",
+"情報メディア学科"
+]
+},
+{
+"f": "建築都市学部",
+"d": [
+"建築学科",
+"土木工学科"
+]
+},
+{
+"f": "工学部",
+"d": [
+"航空宇宙学科 航空宇宙学専攻",
+"航空宇宙学科 航空操縦学専攻",
+"機械工学科",
+"機械システム工学科",
+"電気電子工学科",
+"医工学科",
+"生物工学科",
+"応用化学科"
+]
+},
+{
+"f": "医学部",
+"d": [
+"医学科",
+"看護学科"
+]
+},
+{
+"f": "海洋学部",
+"d": [
+"海洋理工学科 海洋理工学専攻",
+"海洋理工学科 航海学専攻",
+"水産学科",
+"海洋生物学科"
+]
+},
+{
+"f": "人文学部",
+"d": [
+"人文学科"
+]
+},
+{
+"f": "文理融合学部",
+"d": [
+"経営学科",
+"地域社会学科",
+"人間情報工学科"
+]
+},
+{
+"f": "農学部",
+"d": [
+"農学科",
+"動物科学科",
+"食生命科学科"
+]
+},
+{
+"f": "国際文化学部",
+"d": [
+"地域創造学科",
+"国際コミュニケーション学科"
+]
+},
+{
+"f": "生物学部",
+"d": [
+"生物学科",
+"海洋生物科学科"
+]
 }
+],
+"faculties": [
+"文学部",
+"文化社会学部",
+"教養学部",
+"児童教育学部",
+"体育学部",
+"健康学部",
+"法学部",
+"政治経済学部",
+"経営学部",
+"国際学部",
+"観光学部",
+"情報通信学部",
+"理学部",
+"情報理工学部",
+"建築都市学部",
+"工学部",
+"医学部",
+"海洋学部",
+"人文学部",
+"文理融合学部",
+"農学部",
+"国際文化学部",
+"生物学部"
+]
 },
 "高崎商科大学": {
 "faculties": [
@@ -716663,7 +717770,9 @@ null
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"departments": "2026-12-27",
+"faculties": "2026-12-27"
 },
 "methods": {
 "year": "2027年度入試",
@@ -716812,7 +717921,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3151/index.html",
 "https://search.keinet.ne.jp/2153/general/border_rate",
 "https://search.keinet.ne.jp/2153/general/exam_result",
-"https://search.keinet.ne.jp/2153/outline/opencampus"
+"https://search.keinet.ne.jp/2153/outline/opencampus",
+"https://www.surugadai.ac.jp/exam/information/offer-number.html"
 ],
 "money": {
 "year": "2026年度",
@@ -717306,6 +718416,12 @@ null
 "https://search.keinet.ne.jp/2153/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.surugadai.ac.jp/exam/information/offer-number.html"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -717519,7 +718635,46 @@ null
 "rows": [],
 "summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
 "note": "推薦・総合型は未確認。"
+},
+"departments": [
+{
+"f": "法学部",
+"d": [
+"法律学科"
+]
+},
+{
+"f": "経済経営学部",
+"d": [
+"経済経営学科"
+]
+},
+{
+"f": "メディア情報学部",
+"d": [
+"メディア情報学科"
+]
+},
+{
+"f": "スポーツ科学部",
+"d": [
+"スポーツ科学科"
+]
+},
+{
+"f": "心理学部",
+"d": [
+"心理学科"
+]
 }
+],
+"faculties": [
+"法学部",
+"経済経営学部",
+"メディア情報学部",
+"スポーツ科学部",
+"心理学部"
+]
 },
 "玉川大学": {
 "difficulty": {
@@ -717544,7 +718699,9 @@ null
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
 "kyotsu": "2026-12-20",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"departments": "2026-12-27",
+"faculties": "2026-12-27"
 },
 "methods": {
 "year": "2027年度入試",
@@ -717775,7 +718932,8 @@ null
 "https://search.keinet.ne.jp/2240/general/exam_result",
 "https://search.keinet.ne.jp/2240",
 "https://search.keinet.ne.jp/2240/outline/opencampus",
-"https://search.keinet.ne.jp/2240/general/exam_subject"
+"https://search.keinet.ne.jp/2240/general/exam_subject",
+"https://www.tamagawa.jp/uni_admission/examination/ippan_center/pdf/ippan_2027.pdf"
 ],
 "money": {
 "year": "2026年度",
@@ -719067,6 +720225,12 @@ null
 "https://search.keinet.ne.jp/2240/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.tamagawa.jp/uni_admission/examination/ippan_center/pdf/ippan_2027.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -719702,14 +720866,90 @@ null
 ],
 "summary": "一般選抜（全学統一・地域創生教員）の文学部 英語教育学科・教育学部では、英語外部試験と共通テストの英語のどちらかを選んで使える。",
 "note": "出典ページの後半は未確認。対象の検定と換算の方法は募集要項で確認。"
+},
+"departments": [
+{
+"f": "文学部",
+"d": [
+"英語教育学科",
+"国語教育学科"
+]
+},
+{
+"f": "農学部",
+"d": [
+"生産農学科",
+"生産農学科 理科教育コース",
+"環境農学科",
+"先端食農学科"
+]
+},
+{
+"f": "工学部",
+"d": [
+"情報通信工学科",
+"ソフトウェアサイエンス学科",
+"マネジメントサイエンス学科",
+"デザインサイエンス学科",
+"数学教員養成プログラム"
+]
+},
+{
+"f": "経営学部",
+"d": [
+"国際経営学科"
+]
+},
+{
+"f": "教育学部",
+"d": [
+"教育学科 初等教育専攻",
+"教育学科 社会科教育専攻",
+"教育学科 保健体育専攻",
+"乳幼児発達学科"
+]
+},
+{
+"f": "芸術学部",
+"d": [
+"音楽学科 演奏・創作コース",
+"音楽学科 ミュージカルコース",
+"音楽学科 音楽教育コース",
+"アート・デザイン学科 メディア表現コース",
+"アート・デザイン学科 美術教育コース",
+"演劇・舞踊学科"
+]
+},
+{
+"f": "リベラルアーツ学部",
+"d": [
+"リベラルアーツ学科"
+]
+},
+{
+"f": "観光学部",
+"d": [
+"観光学科"
+]
 }
+],
+"faculties": [
+"文学部",
+"農学部",
+"工学部",
+"経営学部",
+"教育学部",
+"芸術学部",
+"リベラルアーツ学部",
+"観光学部"
+]
 },
 "湘南鎌倉医療大学": {
 "faculties": [
 "看護学部"
 ],
 "_checked": {
-"faculties": "2026-11-09",
+"faculties": "2026-12-27",
 "difficulty": "2026-11-09",
 "_via": "2026-11-18",
 "schedule": "2026-11-18",
@@ -719719,7 +720959,8 @@ null
 "scholar": "2026-11-18",
 "research": "2026-11-24",
 "students": "2026-11-24",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"departments": "2026-12-27"
 },
 "difficulty": {
 "hensachi": "37.5",
@@ -719943,8 +721184,22 @@ null
 "https://search.keinet.ne.jp/2342/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.sku.ac.jp/admissions/gakubu_exam/"
+],
+"d": "2026-12-27"
 }
+},
+"departments": [
+{
+"f": "看護学部",
+"d": [
+"看護学科"
+]
 }
+]
 },
 "湘南工科大学": {
 "faculties": [
@@ -719952,7 +721207,7 @@ null
 "情報学部"
 ],
 "_checked": {
-"faculties": "2026-11-09",
+"faculties": "2026-12-27",
 "difficulty": "2026-11-09",
 "methods": "2026-11-09",
 "schedule": "2026-11-18",
@@ -719969,7 +721224,8 @@ null
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
 "kyotsu": "2026-12-20",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"departments": "2026-12-27"
 },
 "difficulty": {
 "hensachi": "35.0〜37.5",
@@ -720137,7 +721393,8 @@ null
 "https://manabi.benesse.ne.jp/daigaku/school/3369/syusyoku/index.html",
 "https://search.keinet.ne.jp/2310/general/exam_result",
 "https://search.keinet.ne.jp/2310/outline/opencampus",
-"https://search.keinet.ne.jp/2310/general/exam_subject"
+"https://search.keinet.ne.jp/2310/general/exam_subject",
+"https://www.shonan-it.ac.jp/topics/20260219_02/"
 ],
 "money": {
 "year": "2027年度",
@@ -721272,6 +722529,12 @@ null
 "https://search.keinet.ne.jp/2310/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"departments": {
+"u": [
+"https://www.shonan-it.ac.jp/topics/20260219_02/"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -721898,7 +723161,27 @@ null
 "rows": [],
 "summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
 "note": "出典ページの末尾は未確認。推薦・総合型は未確認。"
+},
+"departments": [
+{
+"f": "工学部",
+"d": [
+"工学科 機械システム工学専攻",
+"工学科 電気電子情報工学専攻",
+"工学科 デザイン工学専攻",
+"工学科 共創工学専攻"
+]
+},
+{
+"f": "情報学部",
+"d": [
+"情報学科 人工知能専攻",
+"情報学科 情報工学専攻",
+"情報学科 情報メディア専攻",
+"情報学科 社会情報学専攻"
+]
 }
+]
 },
 "千葉工業大学": {
 "difficulty": {

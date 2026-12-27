@@ -77,6 +77,7 @@ Searchuniv に全国の大学を少しずつ追加し、既存校の空欄（研
 
 ## 新設・募集停止の確認（2026-11-11〜）
 - 年2回（9月：文部科学省の設置認可の後／12月：河合塾 Kei-Net「新設大学・学部」一覧 `https://search.keinet.ne.jp/contents/increase_plan/<年度>/increase_plan.pdf` が出た後）、新しく開学する大学と募集を停止する大学を確かめる。
+- あわせて `python3 tools/check_faculties.py`（通信なし・2026-12-27〜）で、学部別難易度にあるのに学部・学科の一覧に無い学部を見つけ、出た学校は大学公式の募集要項で確かめて `departments_full`・`faculties_replace` で直す。公式で確かめられなければ直さず報告する。
 - 新設校は `master_list.json` と `queue.json` の `add` に足す（`complete` は false に戻す）。募集停止の大学は報告に書き、先生の判断を待つ（勝手に消さない）。
 
 ## 載せない学校（2026-11-07 先生の方針）
