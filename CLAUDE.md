@@ -41,6 +41,8 @@ GitHub Pages: https://tiimura6.github.io/lesson-swap/
 
 20. 2周目の追加対象と定期点検（2026-12-24 先生の依頼「充足率100%に」「見つからない情報は公表無しなどに」「定期的にすべての情報が最新かの点検」「AIのトークンを使いすぎない」）：`tools/round2.py` の `EXTRA`（eng→partners→qtrend の順）を 2周目で探す（2026-12-27 先生の判断「すすめて」で並びを 基本項目→eng→主要校の qtrend→主要校の partners に変え、主要校以外の qtrend・partners は探さない＝`MAJOR_ONLY`。主要校＝国公立＋学生数5,000人以上の私立＋primary_ledger の100校＝`majors()`）。2回見つからなかった項目は `round2.py na-auto` が info._na（auto: 1）に入れ（海外協定校 partners は除く＝`NO_AUTO`。2026-12-27 先生の了承で、読み取れなくても空欄のまま）、充足率では確認済み、画面は「公表されていない（公表を確認できない）項目」。最新かどうかは `tools/freshness.py`（AI を使わない）が、項目ごとの点検月 `CAL`（4・5・7・9月）を過ぎて未確認のもの・入試年度より古いまま30日・「公表なし」から180日を選び、学校ごとにまとめて出す（PIPELINE.md 2b）。変わっていなければ `freshness.py ok` で確認日（info._checked）だけ更新する。
 
+21. 出典の取り違えの防止（2026-12-27 先生の依頼「点検」）：Kei-Net のコードは `searchuniv/data/keinet_codes.json`（Kei-Net の都道府県別一覧で大学名を確かめた対応表。改称した大学は u が登録名、kn が Kei-Net の表記）だけを使う。`tools/check_sources.py`（通信なし）が、別の大学の Kei-Net のページ・複数の大学で共有しているパスナビ／マナビジョンの番号を見つける。0件でなければコミットしない。`keinet_bulk.py` はページのタイトルの大学名で照合し、`merge_batch.py` は別の大学のページを出典にした項目を取り込まない。偏差値・共テ得点率 difficulty は Kei-Net の「方式別ランク」の範囲（BF があれば「BF〜」）にそろえる。
+
 ## 操作者
 - タイトル横の「👤 操作者」で選ぶ（localStorage `ttOperator`）。PINは `opPins`／GAS。
 - 時間割に名前が無い人は、一覧の最後の「＋ 新規作成」（または検索欄で該当なしのまま Enter）で名前を決める。作成した名前はこの端末の localStorage `opCustomNames` に保存し、一覧の最後に並ぶ（新規作成の画面から削除できる）。作成後は通常どおり初回PINを設定する。

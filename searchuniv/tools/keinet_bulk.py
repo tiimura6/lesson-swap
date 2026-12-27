@@ -12,10 +12,11 @@ WebFetch を使わず、シェルから Kei-Net（search.keinet.ne.jp）を直�
   python3 tools/keinet_bulk.py --limit 120 --out batches/<UTC日時>_keinet.json   # 1回分（目安 120校・約15分）
   python3 tools/keinet_bulk.py --dry                                              # 対象の件数だけ表示
 """
-import argparse, datetime, gzip, json, os, re, sys, time, urllib.request
+import argparse, datetime, gzip, json, os, re, sys, time, unicodedata, urllib.request
 from bs4 import BeautifulSoup
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 P = lambda n: os.path.join(ROOT, 'data', n + '.json')
 L = lambda n: json.load(open(P(n), encoding='utf-8'))
 BASE = 'https://search.keinet.ne.jp'
@@ -53,18 +54,29 @@ def missing(i):
     return out
 
 def codes():
-    """大学名 → Kei-Net の4桁コード（queue の keinet、info の出典 URL から）"""
-    m = {}
+    """大学名 → Kei-Net の4桁コード。一覧で大学名を確かめた data/keinet_codes.json を最優先にし、
+    無い学校だけ queue の keinet・info の出典 URL から拾う（別の大学と分かっているコードは使わない。2026-12-27）"""
+    from check_sources import code_of, table
+    m = code_of(); known = table()
     q = L('queue')
     for sec in ('enrich', 'done', 'add'):
         for e in q.get(sec, []):
-            if isinstance(e, dict) and e.get('keinet') and e.get('name'):
+            if isinstance(e, dict) and e.get('keinet') and e.get('name') and str(e['keinet']) not in known:
                 m.setdefault(e['name'], str(e['keinet']))
     for n, i in L('info').items():
         if n in m: continue
         c = re.findall(r'search\.keinet\.ne\.jp/(?:outline/department/)?(\d{4})(?:[/"\'\s]|$)', json.dumps(i, ensure_ascii=False))
+        c = [x for x in c if x not in known]
         if c: m[n] = max(set(c), key=c.count)
     return m
+
+def same_univ(code, name, title):
+    """ページのタイトルの大学名が、登録名（または一覧で確かめた Kei-Net の表記・別名）と同じか"""
+    z = lambda t: re.sub(r'\s|（.*?）|\(.*?\)', '', unicodedata.normalize('NFKC', t or '')).replace('大學', '大学').replace('藝', '芸').replace('鷗', '鴎')
+    e = L('keinet_codes')['codes'].get(code) or {}
+    ok = {name} | set(L('aliases').get(name, [])) | ({e['kn']} if name in e.get('u', []) else set())
+    t = z(title)
+    return any(t == z(x) or t.startswith(z(x) + '/') or t.startswith(z(x) + '-') for x in ok if z(x))
 
 _last = [0.0]
 def get(code, page):
@@ -423,12 +435,10 @@ def run(limit, out, dry, retry_err, only):
             fs = [f for f in need if PAGES[f] == pg]
             try:
                 url, html = get(code, pg)
-                base = re.sub(r'（.*?）|\(.*?\)', '', n)
-                if base not in html:
-                    tt = re.search(r'<title>\s*([^|<]+)', html); tt = tt.group(1).strip() if tt else ''
-                    if n[:2] not in html:
-                        raise ValueError('ページの大学名が一致しない（コード %s・%s）' % (code, tt))
-                    led.setdefault(n, {})['_name'] = 'Kei-Netでは「%s」（改称の可能性。報告して先生の判断を待つ）' % tt
+                # ページの大学名はタイトルで照合する。本文に名前や先頭2文字があるだけでは、同じ県の別の大学でも通ってしまう（2026-12-27）
+                tt = re.search(r'<title>\s*([^|｜<]+)', html); tt = tt.group(1).strip() if tt else ''
+                if not same_univ(code, n, tt):
+                    raise ValueError('ページの大学名が一致しない（コード %s・%s）' % (code, tt or '大学名なし'))
                 res = p_sch(html, url) if pg == 'outline/scholarship' else PARSE[pg](html)
                 if res.get('research_material'): mat[n] = {'d': TODAY, 'u': url, 'research': res['research_material']}
                 for f in fs:

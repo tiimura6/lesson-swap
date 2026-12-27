@@ -4,9 +4,10 @@
 batch の形式は PIPELINE.md を参照。既存校は info/exam の空欄だけを埋める（上書きしない）。"""
 import datetime
 TODAY = datetime.date.today().isoformat()
-import json, os, sys
+import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from geocode import geocode
+from check_sources import table, wrong_code
 from provenance import kind_of, classify, PRIMARY_FIELDS, LABEL
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda n: os.path.join(ROOT, 'data', n + '.json')
@@ -19,6 +20,7 @@ def main(path):
     cards, info, exam, hp, read, alias, coords = L('cards'), L('info'), L('exam'), L('hp'), L('readings'), L('aliases'), L('coords')
     guide = L('guide') if os.path.exists(P('guide')) else {}
     names = {c[0] for c in cards}; added = filled = 0; problems = []
+    kn = table()
     for r in batch:
         n = r.get('name', '').strip()
         if not n: continue
@@ -48,8 +50,16 @@ def main(path):
         bsrc = {f: [u for u in (us if isinstance(us, list) else [us]) if isinstance(u, str) and u.startswith('http')]
                 for f, us in (rinfo.get('_src') or {}).items()}
         hpn = hp.get(n, r.get('hp', ''))
+        # 別の大学の Kei-Net のページを出典にした項目は取り込まない（2026-12-27。取り違えの再発防止）
+        wrong = {f: w for f, us in bsrc.items() for w in [next((x for x in (wrong_code(u, n, kn) for u in us) if x), None)] if w}
+        for f, w in wrong.items():
+            problems.append('%s: %s の出典が %s のページのため取り込みを見送り' % (n, LABEL.get(f, f), w)); bsrc.pop(f)
+        for u in [u for u in rinfo.get('sources') or [] if isinstance(u, str) and wrong_code(u, n, kn)]:
+            problems.append('%s: 出典一覧の %s は %s のページのため除外（この回の値も確かめる）' % (n, u, wrong_code(u, n, kn)))
+        if rinfo.get('sources'): rinfo['sources'] = [u for u in rinfo['sources'] if not (isinstance(u, str) and wrong_code(u, n, kn))]
         for k, v in rinfo.items():
             if k == '_src': continue
+            if re.sub(r'_(replace|full|add)$', '', k) in wrong: continue
             if k.endswith('_replace') and not empty(v) and k[:-len('_replace')] in PRIMARY_FIELDS:
                 # 大学公式で照合済みの項目を、公式の出典が無いデータで置き換えない
                 base = k[:-len('_replace')]
