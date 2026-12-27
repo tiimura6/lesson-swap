@@ -548545,7 +548545,8 @@ null
 "partners": "2026-12-10",
 "oc": "2026-12-20",
 "scholar": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"qtrend": "2026-12-27"
 },
 "departments": [
 {
@@ -548626,7 +548627,8 @@ null
 "https://www.shimonoseki-cu.ac.jp/nyushi/admiss/nyushi_guidelines",
 "https://www.shimonoseki-cu.ac.jp/wp-content/uploads/2026/03/guide_zenki.pdf",
 "https://search.keinet.ne.jp/1665/outline/opencampus",
-"https://search.keinet.ne.jp/1665/outline/scholarship"
+"https://search.keinet.ne.jp/1665/outline/scholarship",
+"https://www.shimonoseki-cu.ac.jp/wp-content/uploads/2026/04/ns_zenki_26.pdf"
 ],
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）※看護学部掲載値は倍率種別未確認",
@@ -549112,6 +549114,12 @@ null
 "https://search.keinet.ne.jp/1665/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"qtrend": {
+"u": [
+"https://www.shimonoseki-cu.ac.jp/wp-content/uploads/2026/04/ns_zenki_26.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -549219,6 +549227,20 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"qtrend": {
+"years": "2026",
+"rows": [
+{
+"kubun": "一般選抜",
+"method": "前期日程（看護学部）",
+"subject": "小論文（図表理解）",
+"format": "2問（300字・500字）",
+"trend": "がんを題材に、死亡率・医療費の推移、がん検診受診率の推移と国際比較、受診・未受診の理由などの公的データを読み取り、検診受診率を高める対策を自分の考えで述べる。大学の講評では、複数の図表を関連づけた記述や具体的な対策が少なかった",
+"src": "https://www.shimonoseki-cu.ac.jp/wp-content/uploads/2026/04/ns_zenki_26.pdf"
+}
+],
+"note": "大学公式サイトの「出題の意図」から要約。ほかの区分・科目は公式の入試ページで確認。"
 }
 },
 "公立鳥取環境大学": {
@@ -644744,7 +644766,8 @@ null
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"qtrend": "2026-12-27"
 },
 "departments": [
 {
@@ -644962,7 +644985,8 @@ null
 "https://www.hus.ac.jp/about/info/history/",
 "https://search.keinet.ne.jp/2013/general/exam_result",
 "https://search.keinet.ne.jp/2013/outline/opencampus",
-"https://search.keinet.ne.jp/2013/general/exam_subject"
+"https://search.keinet.ne.jp/2013/general/exam_subject",
+"https://assets.hus.ac.jp/examination/assets/2026/docs/25ee6df6e0826638fc1705d5c0701ebd20bb656c.pdf"
 ],
 "money": {
 "year": "2027年度",
@@ -645767,6 +645791,12 @@ null
 "https://search.keinet.ne.jp/2013/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"qtrend": {
+"u": [
+"https://assets.hus.ac.jp/examination/assets/2026/docs/25ee6df6e0826638fc1705d5c0701ebd20bb656c.pdf"
+],
+"d": "2026-12-27"
 }
 },
 "subjects": {
@@ -646290,6 +646320,20 @@ null
 "rows": [],
 "summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
 "note": "出典ページの後半は未確認。推薦・総合型は未確認。"
+},
+"qtrend": {
+"years": "2026",
+"rows": [
+{
+"kubun": "一般選抜",
+"method": "前期（1日目）",
+"subject": "化学（化学基礎・化学）",
+"format": "大問5つ",
+"trend": "基本中心。物質の構成と状態、物質量と反応・pH、理論化学の計算（電池・電気分解・エンタルピー・平衡・溶解度積）、無機化学、有機化学と生体物質（油脂・糖・アミノ酸）",
+"src": "https://assets.hus.ac.jp/examination/assets/2026/docs/25ee6df6e0826638fc1705d5c0701ebd20bb656c.pdf"
+}
+],
+"note": "大学公式サイトの「出題の意図」から要約。ほかの区分・科目は公式の入試ページで確認。"
 }
 },
 "北星学園大学": {
