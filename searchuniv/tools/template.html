@@ -1821,6 +1821,8 @@ function univBody(x){
 }
 // 学部の一覧（タブ用）。学部・学科一覧を基本にし、faculties は表記ゆれ（「医」と「医学部」、「理学部」と「理学部第一部」、「（昼間）」付きなど）を同じ学部として重ねない
 function facKey(t){ return String(t||"").replace(/[\s　]/g,"").replace(/学部/g,""); }
+// 難易度の学部名（「工（広島）学部」「経済（昼間）学部」など）が、その学部のものか。所在地・昼間のかっこ書きは無視し、夜間・第二部・フレックスは別に扱う
+function sameFac(t,fac){ const k=x=>facKey(String(x||"").replace(/（(?![^）]*(?:部|夜間|フレックス))[^）]*）/g,"").normalize("NFKC").replace(/[()]/g,"")); return t===fac||k(t)===k(fac); }
 function facListOf(name){ const f=INFO[name]||{}, out=[];
   for(const g of (Array.isArray(f.departments)?f.departments:[])){ if(g.f&&!out.includes(g.f)) out.push(g.f); }
   for(const k of (f.faculties||[])){ if(!k) continue; const a=facKey(k); if(out.some(o=>{ const b=facKey(o); return a===b||a.startsWith(b)||b.startsWith(a); })) continue; out.push(k); }
@@ -1845,7 +1847,7 @@ function facRecord(name,fac){
   if(g.schedule&&g.schedule.rows) g.schedule.rows=g.schedule.rows.filter(r=>keep((r.name||"")+" "+(r.note||"")));
   if(g.methods&&g.methods.list) g.methods.list=g.methods.list.filter(r=>keep([r.name,r.note,r.niji,r.content,r.req].join(" ")));
   if(g.subjects&&g.subjects.rows) g.subjects.rows=g.subjects.rows.filter(r=>m(r.f||"")!=="other");
-  if(g.fdiff&&g.fdiff.rows) g.fdiff.rows=g.fdiff.rows.filter(r=>r.f===fac);
+  if(g.fdiff&&g.fdiff.rows) g.fdiff.rows=g.fdiff.rows.filter(r=>sameFac(r.f,fac));
   if(g.ratios&&g.ratios.rows){ const mine=g.ratios.rows.filter(r=>m(r.unit||"")==="mine"); g.ratios.rows=mine.length?mine:g.ratios.rows.filter(r=>m(r.unit||"")==="common"); }
   if(g.eng&&g.eng.rows) g.eng.rows=g.eng.rows.filter(r=>keep([r.name,r.faculties,r.note].join(" ")));
   if(g.licenses) g.licenses=g.licenses.filter(keep);
@@ -1861,7 +1863,7 @@ function depListOf(name,fac){
   const f=INFO[name]||{}, out=[];
   const g=(Array.isArray(f.departments)?f.departments.find(d=>d.f===fac):null);
   for(const t of (g&&g.d)||[]){ const k=t.split(" ")[0]; if(k.length>=2&&!out.some(o=>depStem(o)===depStem(k))) out.push(k); }
-  for(const r of ((f.fdiff||{}).rows||[]).filter(r=>r.f===fac)){ const k=String(r.d||"").split(" ")[0]; if(k.length>=2&&!out.some(o=>depStem(o).startsWith(depStem(k))||depStem(k).startsWith(depStem(o)))) out.push(k); }
+  for(const r of ((f.fdiff||{}).rows||[]).filter(r=>sameFac(r.f,fac))){ const k=String(r.d||"").split(" ")[0]; if(k.length>=2&&!out.some(o=>depStem(o).startsWith(depStem(k))||depStem(k).startsWith(depStem(o)))) out.push(k); }
   return out.length>1?out:[];
 }
 function depHit(t,dep,deps){ t=String(t||""); const st=depStem(dep); if(st&&t.includes(st)) return "mine"; return deps.some(o=>o!==dep&&depStem(o)&&t.includes(depStem(o)))?"other":"common"; }
