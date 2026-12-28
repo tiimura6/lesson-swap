@@ -514826,7 +514826,8 @@ null
 "ratios": "2026-12-20",
 "students": "2026-12-20",
 "oc": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"eng": "2026-12-28"
 },
 "departments": [
 {
@@ -515309,6 +515310,12 @@ null
 "https://search.keinet.ne.jp/2332/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"eng": {
+"u": [
+"https://www.keiwa-c.ac.jp/wp2021/wp-content/uploads/2026/06/2027_examination_guidebook.pdf"
+],
+"d": "2026-12-28"
 }
 },
 "subjects": {
@@ -515356,6 +515363,23 @@ null
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "その他",
+"name": "新入生資格特待生制度",
+"use": "特待生",
+"level": "一種：英検準1級・TOEIC L&R 785・GTEC 1180（授業料全額免除）／二種：英検2級・TOEIC L&R 550・GTEC 930（授業料の一部 470,000円免除）",
+"tests": "英検・TOEIC L&R・GTEC（アセスメント版は対象外）",
+"faculties": "全学",
+"note": "受験年度の12月末までに基準を満たすこと。継続はGPA3.0以上などの条件あり",
+"url": "https://www.keiwa-c.ac.jp/wp2021/wp-content/uploads/2026/06/2027_examination_guidebook.pdf"
+}
+],
+"summary": "入試（出願資格・加点・換算・みなし）では英語資格を使わない。入学後の資格特待生制度で利用",
+"note": "大学公式「2027 入試ガイドブック」で確認"
 }
 },
 "岐阜保健大学": {
@@ -651781,7 +651805,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "careers": "2026-12-20",
-"research": "2026-12-22"
+"research": "2026-12-22",
+"eng": "2026-12-28"
 },
 "departments": [
 {
@@ -652382,11 +652407,34 @@ null
 "https://passnavi.obunsha.co.jp/univ/1755/department/"
 ],
 "d": "2026-12-22"
+},
+"eng": {
+"u": [
+"https://search.keinet.ne.jp/2062/general/exam_subject"
+],
+"d": "2026-12-28"
 }
 },
 "research": [
 "人間学部：子ども教育（学校教育・幼児教育）、心理学・社会福祉学、健康栄養（管理栄養）、グローバル・スタディーズ（ITビジネス・英語・東アジアの言語文化・共生社会）"
-]
+],
+"eng": {
+"year": "2027年度入試",
+"rows": [
+{
+"kubun": "一般",
+"name": "一般選抜 AB日程",
+"use": "加点",
+"level": "満点20点（必要スコアの記載なし）",
+"tests": "英語資格・検定試験",
+"faculties": "人間学部（子ども教育・心理福祉・健康栄養・グローバル・スタディーズ）",
+"note": "共通テスト利用・C日程は記載なし",
+"url": "https://search.keinet.ne.jp/2062/general/exam_subject"
+}
+],
+"summary": "一般選抜AB日程で英語資格・検定試験を最大20点加点",
+"note": "Kei-Net（河合塾調べ、一部予定）。大学公式の募集要項では未確認"
+}
 },
 "仙台大学": {
 "faculties": [
