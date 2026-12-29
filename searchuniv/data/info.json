@@ -531472,7 +531472,8 @@ null
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
 "research": "2026-12-22",
-"eng": "2026-12-27"
+"eng": "2026-12-27",
+"qtrend": "2026-12-29"
 },
 "departments": [
 {
@@ -531755,7 +531756,8 @@ null
 "https://search.keinet.ne.jp/2462/outline/opencampus",
 "https://search.keinet.ne.jp/2462/general/exam_subject",
 "https://passnavi.obunsha.co.jp/univ/3850/department/",
-"https://passnavi.obunsha.co.jp/univ/3850/eiken/?facultyID=040"
+"https://passnavi.obunsha.co.jp/univ/3850/eiken/?facultyID=040",
+"https://www.meijo-u.ac.jp/admissions/data/answer/ippan2026_3.pdf"
 ],
 "scholar": {
 "year": "2027年度",
@@ -533784,6 +533786,12 @@ null
 "https://passnavi.obunsha.co.jp/univ/3850/eiken/?facultyID=040"
 ],
 "d": "2026-12-27"
+},
+"qtrend": {
+"u": [
+"https://www.meijo-u.ac.jp/admissions/data/answer/ippan2026_3.pdf"
+],
+"d": "2026-12-29"
 }
 },
 "subjects": {
@@ -534450,6 +534458,44 @@ null
 ],
 "summary": "農学部では一般選抜の換算と推薦・総合型の加点で英語外部試験を利用（他学部は未収録）",
 "note": "パスナビ（旺文社調べ）。大学公式の募集要項では未確認"
+},
+"qtrend": {
+"years": "2026（2026年度入試）",
+"rows": [
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "英語",
+"format": "語彙文法・会話・インフォグラフィック・長文（外国語学部は大問5で長文を追加）",
+"trend": "基本的な語彙・文法・成句、会話表現、英文と図表を結びつけて読む力、時事的な長文の読解。外国語学部は原文に近い難度の長文で速読力も",
+"src": "https://www.meijo-u.ac.jp/admissions/data/answer/ippan2026_3.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "国語",
+"format": "現代文（評論）・古文・文学史・図表を含む文章",
+"trend": "長文評論の論旨把握。大問4はデータから言えること・言えないことを判断させる",
+"src": "https://www.meijo-u.ac.jp/admissions/data/answer/ippan2026_3.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "数学",
+"format": "学部により範囲が異なる（情報工・理工は記述式）",
+"trend": "確率・高次方程式・三角関数・対数・微積分・ベクトル・複素数・数列など。記述式は導出過程の表現も求める",
+"src": "https://www.meijo-u.ac.jp/admissions/data/answer/ippan2026_3.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "理科・地歴公民",
+"format": "物理・化学・生物・日本史・世界史・政経",
+"trend": "理科は基礎理解と式を立てて導く力・実験の解釈、地歴は地図・図表・史料の読解、政経は教科書レベルの基本知識",
+"src": "https://www.meijo-u.ac.jp/admissions/data/answer/ippan2026_3.pdf"
+}
+],
+"note": "大学公式「2026 一般選抜 出題の意図」から。2027年度から日程の増設など方式の見直しあり"
 }
 },
 "大同大学": {
@@ -557139,7 +557185,8 @@ null
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
 "research": "2026-12-22",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"qtrend": "2026-12-29"
 },
 "departments": [
 {
@@ -557410,7 +557457,8 @@ null
 "https://search.keinet.ne.jp/2446",
 "https://search.keinet.ne.jp/2446/outline/opencampus",
 "https://search.keinet.ne.jp/2446/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/3690/department/"
+"https://passnavi.obunsha.co.jp/univ/3690/department/",
+"https://nc.chukyo-u.ac.jp/nyushi/kaitou/"
 ],
 "students": {
 "count": 13787,
@@ -560472,6 +560520,12 @@ null
 "https://search.keinet.ne.jp/2446/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"qtrend": {
+"u": [
+"https://nc.chukyo-u.ac.jp/nyushi/kaitou/"
+],
+"d": "2026-12-29"
 }
 },
 "subjects": {
@@ -561106,6 +561160,36 @@ null
 ],
 "summary": "一般選抜 前期A3教科型で英語資格・検定試験を英語の得点（100点）に換算できる。",
 "note": "出典ページの後半は未確認。"
+},
+"qtrend": {
+"years": "2026（2026年度入試）",
+"rows": [
+{
+"kubun": "一般選抜",
+"method": "A方式（2月3日）",
+"subject": "英語",
+"format": "マーク式大問5題",
+"trend": "長文読解（社会問題）、グラフを説明した英文の空所補充、会話文、文法・語彙、並べ替えの部分英作文",
+"src": "https://nc.chukyo-u.ac.jp/assets/pdf/nyushi/kaitou/ippan/a/ito/eigo_a.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "A方式（2月3日）",
+"subject": "国語",
+"format": "現代文（評論・小説）70点・古文18点・漢文12点（漢文の代わりに別の古文も可）、記述とマーク",
+"trend": "基礎学力・語彙・読解・表現・思考を多角的に問い、やや高度な応用読解も",
+"src": "https://nc.chukyo-u.ac.jp/assets/pdf/nyushi/kaitou/ippan/a/ito/kokugo_a.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "A方式（2月3日）",
+"subject": "数学（文系）",
+"format": "穴埋めと記述（60分）",
+"trend": "データの分析・2次方程式・高次方程式と複素数（穴埋め）、指数関数・三角関数（記述）。基本の理解・解法の見通し・計算力",
+"src": "https://nc.chukyo-u.ac.jp/assets/pdf/nyushi/kaitou/ippan/a/ito/bunkei-suugaku_a.pdf"
+}
+],
+"note": "大学公式「2026年度入学試験問題集 試験問題・解答例・出題意図」から。M方式（全問マーク、2月8日）や理系数学・理科・地歴公民の出題意図もあり"
 }
 },
 "中京学院大学": {
