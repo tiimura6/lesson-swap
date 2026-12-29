@@ -116976,7 +116976,8 @@
 "https://www.juntendo.ac.jp/admission/scholarship/med/",
 "https://www.juntendo.ac.jp/admission/exam/nyushi/nurs/special_scholarship/",
 "https://www.juntendo.ac.jp/admission/scholarship/pha/",
-"https://www.juntendo.ac.jp/admission/scholarship/ila/"
+"https://www.juntendo.ac.jp/admission/scholarship/ila/",
+"https://www.juntendo.ac.jp/assets/0862ac2522bba5d702768672aebd047b.pdf"
 ],
 "licenses": [
 "医師・薬剤師 国家試験受験資格",
@@ -117385,7 +117386,8 @@
 "scholar": "2026-12-14",
 "oc": "2026-12-02",
 "subjects": "2026-11-30",
-"methods": "2026-12-14"
+"methods": "2026-12-14",
+"qtrend": "2026-12-29"
 },
 "fdiff": {
 "year": "2027年度入試用",
@@ -118353,6 +118355,12 @@
 "https://www.juntendo.ac.jp/assets/2027_Juntendo_Med_NyugakuShikenYoukou.pdf"
 ],
 "d": "2026-12-14"
+},
+"qtrend": {
+"u": [
+"https://www.juntendo.ac.jp/assets/0862ac2522bba5d702768672aebd047b.pdf"
+],
+"d": "2026-12-29"
 }
 },
 "subjects": {
@@ -118756,6 +118764,28 @@
 }
 ],
 "note": "各学部の2027年度学生募集要項（大学公式PDF）から作成。n は受験に必要な最少の教科数（理科2科目は1教科と数える。選択によって教科数は増える）。国際教養学部・健康データサイエンス学部は今回の調査回数内で2027年度の科目を確認できず未記入（健康データサイエンス学部の入試概要ページは2026年度のまま）。医療看護学部の共テ3・4科目方式の選択数、医療科学部の共テ選択6科目の内訳は要項で再確認が必要。推薦・総合型は医学部の研究医特別選抜のみ記載。"
+},
+"qtrend": {
+"years": "2026（2026年度入試）",
+"rows": [
+{
+"kubun": "一般選抜",
+"method": "医学部",
+"subject": "英語",
+"format": "四肢選択の大問4題（対話・論説文・科学論説文・長文論説文）と英語エッセイ",
+"trend": "口語表現・慣用句、類義語、段落の要旨と論の展開、専門語彙、内容の真偽や一致。素材は Scientific American や The Guardian などの記事",
+"src": "https://www.juntendo.ac.jp/assets/0862ac2522bba5d702768672aebd047b.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "医学部",
+"subject": "数学",
+"format": "大問3題（記述）",
+"trend": "指数対数・三角関数の計算、確率、必要十分条件、二次曲線の平行移動と回転、微分の定義から三角関数の微分公式の導出、不等式の証明とその応用",
+"src": "https://www.juntendo.ac.jp/assets/91e0d3ee7d82b8da3ece4ddfbd72fce4.pdf"
+}
+],
+"note": "大学公式の「入試問題 出題意図」（2026年度）から。他学部（一般選抜A・B日程の国語・日本史、国際教養学部の英語など）の出題意図も公表"
 }
 },
 "東京慈恵会医科大学": {
@@ -200096,7 +200126,8 @@
 "licenses": "2026-11-15",
 "oc": "2026-12-03",
 "partners": "2026-12-03",
-"subjects": "2026-12-06"
+"subjects": "2026-12-06",
+"qtrend": "2026-12-29"
 },
 "faculties": [
 "保健医療学部"
@@ -200152,7 +200183,8 @@
 "https://www.yachts.ac.jp/media-download/3481/ff7e6d41ec427372/",
 "https://www.yachts.ac.jp/media-download/2850/4e41ca4c73eb7f01",
 "https://manabi.benesse.ne.jp/daigaku/school/2035/opencampus/index.html",
-"https://manabi.benesse.ne.jp/daigaku/school/2035/nyushi/hokeniryou/"
+"https://manabi.benesse.ne.jp/daigaku/school/2035/nyushi/hokeniryou/",
+"https://www.yachts.ac.jp/admission/media-download/3400/a7e5be8019d7b2cc/"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -200424,6 +200456,12 @@
 "https://manabi.benesse.ne.jp/daigaku/school/2035/nyushi/hokeniryou/"
 ],
 "d": "2026-12-06"
+},
+"qtrend": {
+"u": [
+"https://www.yachts.ac.jp/admission/media-download/3400/a7e5be8019d7b2cc/"
+],
+"d": "2026-12-29"
 }
 },
 "subjects": {
@@ -200501,6 +200539,20 @@
 }
 ],
 "note": "後期日程の記載なし。マナビジョンの2027年度入試情報による（公式PDFは今回開けず未確認）"
+},
+"qtrend": {
+"years": "2026（令和8年度入試）",
+"rows": [
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "総合問題",
+"format": "大問3題（資料・英文記事の読解と記述、概念図の作成）",
+"trend": "家事・育児時間の統計から傾向と背景を記述、英国の病院ラジオの記事の読解と要約、都市と地方の少子化要因を概念図と約290字で比較。データの読み取り・要約・因果の説明・情報の整理",
+"src": "https://www.yachts.ac.jp/admission/media-download/3400/a7e5be8019d7b2cc/"
+}
+],
+"note": "大学公式「総合問題 作題意図及び解答又は解答例等」から"
 }
 },
 "岩手県立大学": {
