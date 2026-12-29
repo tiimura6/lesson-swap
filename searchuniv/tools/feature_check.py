@@ -30,31 +30,54 @@ with sync_playwright() as p:
 
     G = '検索・地図'
     J('(()=>{const s=document.getElementById("f-kyoka"); s.value="le3"; s.dispatchEvent(new Event("change"))})()'); pg.wait_for_timeout(400)
-    ck(G, '共テ教科数の絞り込みは学部・方式ごとに表示（勘違い防止）', J('document.querySelectorAll(".ritem .kyf").length') == J('document.querySelectorAll(".ritem").length') > 0 and J('document.querySelectorAll(".ritem .kypart").length') > 0)
+    ck(G, '共テ教科数の絞り込みは学部・方式ごとに表示（勘違い防止）', J('document.querySelectorAll("#mresults .ritem .kyf").length') == J('document.querySelectorAll("#mresults .ritem").length') > 0 and J('document.querySelectorAll(".ritem .kypart").length') > 0)
     J('(()=>{const s=document.getElementById("f-kyoka"); s.value=""; s.dispatchEvent(new Event("change"))})()'); pg.wait_for_timeout(300)
     ck(G, '設置区分のチェックが最初から全部オン', J('[...document.querySelectorAll(".fk")].every(e=>e.checked)'), J('document.querySelectorAll(".fk").length'))
     ck(G, '共テ教科数・R:L・系統・入試方式・英語外部試験の絞り込み', all(J('!!document.getElementById("%s")' % i) for i in ('f-kyoka', 'f-rl', 'f-kei', 'f-meth', 'f-eng')))
     n = search('獣医'); vis = J('[...document.querySelectorAll("#jmap .dot")].filter(c=>getComputedStyle(c).display!=="none").length')
     ck(G, '「獣医」で関係する大学だけ・地図も同じ数だけ表示', 5 <= n <= 30 and vis == n, '%d件・地図%d点' % (n, vis))
-    J('document.getElementById("mby").value="name"; document.getElementById("mby").dispatchEvent(new Event("change"))')
-    nn = search('茨城'); J('document.getElementById("mby").value="pref"; document.getElementById("mby").dispatchEvent(new Event("change"))'); np_ = search('茨城')
-    J('document.getElementById("mby").value=""; document.getElementById("mby").dispatchEvent(new Event("change"))')
-    ck(G, '何で探すか（大学名・学部・地域・資格・研究・奨学金）を指定できる', J('document.querySelectorAll("#mby option").length') >= 7 and nn != np_, '大学名%d件・地域%d件' % (nn, np_))
-    def xs(**kw):
-        J('(kw)=>{for(const id of ["q-learn","q-fac","q-study","q-job","q-lic","q-area","f-hmin","f-hmax","f-kt","f-date","f-ratio","f-fee","f-theme"]) document.getElementById(id).value=kw[id]||""; document.getElementById("mq").value=""; document.getElementById("mgo").click()}', {k.replace('_','-'):v for k,v in kw.items()}); pg.wait_for_timeout(400)
-        return J('document.querySelectorAll(".ritem").length'), J('document.getElementById("mresults").innerText')
-    n1, t1 = xs(q_job='法曹'); n2, t2 = xs(q_job='獣医師', q_area='関東'); n3, _ = xs(q_fac='看護学科', q_area='茨城'); n4, _ = xs(q_study='心理学')
-    ck(G, '項目ごとに検索（学部・学科／学問／将来の職業／地域）', n1 > 30 and '理学療法' not in t1 and 3 <= n2 <= 10 and '医学部 医学科' not in t2 and 1 <= n3 <= 10 and n4 > 20, '法曹%d・獣医師×関東%d・看護学科×茨城%d・心理学%d' % (n1, n2, n3, n4) + ('' if '理学療法' not in t1 else '｜' + [l for l in t1.split(chr(10)) if '理学療法' in l][0]))
-    # 2026-11-11 先生の依頼：パスナビの検索項目＋既存の項目＋学びたい内容、一覧は偏差値順
-    hv = lambda: [v for v in J('[...document.querySelectorAll(".ritem")].map(r=>{const m=r.textContent.match(/偏差値([0-9.]+)/); return m?+m[1]:null})') if v is not None]
+    # 2026-12-29 先生の依頼「検索ウィンドウは一つに。ほかの検索方法はまとめるかチェックに」
+    ck(G, '検索の入力窓は1つだけ（項目ごとの入力欄・「何で探すか」は窓に統合）', J('document.querySelectorAll("#v-map .stop input[type=search]").length') == 1 and not J('!!document.getElementById("mby")||!!document.getElementById("q-learn")'))
+    def xs(q='', ticks=(), **kw):
+        J('([q,kw,tk])=>{document.getElementById("mreset").click(); for(const id in kw) document.getElementById(id).value=kw[id]; tk.forEach(v=>document.querySelector(\'.fo[value="\'+v+\'"]\').checked=true); document.getElementById("mq").value=q; document.getElementById("mgo").click()}', [q, {k.replace('_','-'):v for k,v in kw.items()}, list(ticks)]); pg.wait_for_timeout(300)
+        return J('document.querySelectorAll("#mresults .ritem").length'), J('document.getElementById("mresults").innerText')
+    chips = lambda: J('document.getElementById("schip-l").innerText')
+    n1, t1 = xs('法曹'); n2, t2 = xs('獣医師 関東'); n3, _ = xs('看護学科', q_area='茨城'); n4, _ = xs('心理学')
+    ck(G, '窓だけで学部・学科／学問／将来の職業／地域を探せる', n1 > 30 and '理学療法' not in t1 and 3 <= n2 <= 10 and '医学部 医学科' not in t2 and 1 <= n3 <= 10 and n4 > 20, '法曹%d・獣医師×関東%d・看護学科×茨城%d・心理学%d' % (n1, n2, n3, n4))
+    hv = lambda: [v for v in J('[...document.querySelectorAll("#mresults > *")].slice(0,[...document.querySelectorAll("#mresults > *")].findIndex(e=>e.classList.contains("rdiv"))>>>0).map(r=>{const m=r.textContent.match(/偏差値([0-9.]+)/); return m?+m[1]:null})') if v is not None]
     ck(G, '一覧は最初から偏差値の高い順', J('document.getElementById("msort").value') == 'hd')
-    n5, t5 = xs(q_learn='海の生き物'); h5 = hv()
+    n5, t5 = xs('海の生き物'); h5 = hv()
     ck(G, '学びたい内容（文章）で探せる・偏差値の高い順', 5 <= n5 <= 80 and ('海洋' in t5 or '水産' in t5) and h5 == sorted(h5, reverse=True), '海の生き物%d件' % n5)
-    n6, t6 = xs(q_lic='保育士'); ck(G, '取得できる資格で探せる', n6 > 10 and '保育士' in t6, n6)
-    n7, _ = xs(f_hmin='60'); h7 = hv(); ck(G, '偏差値の範囲で絞り込める', 10 <= n7 <= 300 and min(h7 or [0]) >= 55 and h7 == sorted(h7, reverse=True), '%d件' % n7)
-    n8, _ = xs(f_kt='80-'); n9, _ = xs(f_fee='1000000'); n10, _ = xs(f_theme='scholar')
-    ck(G, 'パスナビの項目（共テ得点率・試験日・倍率・学費・情報が載っている学校）', n8 > 0 and n9 > 0 and n10 > 0 and all(J('!!document.getElementById("%s")' % i) for i in ('f-date', 'f-ratio', 'f-kei', 'f-meth', 'f-eng')), '共テ80%%以上%d・学費100万以内%d・奨学金%d' % (n8, n9, n10))
-    xs()
+    n6, t6 = xs('保育士免許'); n6b, t6b = xs('保育士'); ck(G, '取得できる資格で探せる', n6b > 10 and '保育士' in t6b, n6b)
+    n7, _ = xs(f_hmin='60'); h7 = hv(); ck(G, '偏差値の範囲で絞り込める', 10 <= n7 <= 300 and min(h7 or [0]) >= 60 and h7 == sorted(h7, reverse=True), '%d件' % n7)
+    n8, _ = xs(f_kt='80-'); n9, t9 = xs(f_fee='1000000'); n10, _ = xs('給付 奨学金')
+    ck(G, 'くわしい条件（共テ得点率・学費・試験日・倍率・受験の型・英検）と奨学金', n8 > 0 and n9 > 0 and '万円' in t9 and n10 > 0 and all(J('!!document.getElementById("%s")' % i) for i in ('f-date', 'f-ratio', 'f-kei', 'f-meth', 'f-eng')), '共テ80%%以上%d・学費100万以内%d・給付奨学金%d' % (n8, n9, n10))
+    a1, _ = xs('経済 関東 偏差値52.5〜57.5'); c1 = chips(); a2, _ = xs('経済 関東', f_hmin='52.5', f_hmax='57.5'); a3, _ = xs('経済 偏差値55 関東')
+    ck(G, '窓に書いた偏差値を条件として読み、選択欄と同じ結果になる', a1 == a2 == a3 > 5 and '偏差値52.5〜57.5' in c1, '%d・%d・%d' % (a1, a2, a3))
+    b1, bt = xs('数学が苦手 看護 茨城'); c2 = chips()
+    ck(G, '「数学が苦手」を「数学なしで受けられる」と読む', 1 <= b1 <= 8 and '数学なしで受けられる' in c2 and '看護' in bt, b1)
+    d1, _ = xs('茨城から通える 看護'); d2, _ = xs('看護', q_area='茨城'); ck(G, '「茨城から通える」は近い県も含める', d1 > d2 > 0, '%d・%d' % (d1, d2))
+    e1, _ = xs('看護 茨城', ('推薦',)); e2, _ = xs('看護 茨城 推薦'); ck(G, '推薦のチェックと、窓に「推薦」と書いた結果が同じ', e1 == e2 > 0, '%d・%d' % (e1, e2))
+    _, u1 = xs('英検 経済 国公立'); ck(G, '英検を利用しない大学（東京大など）は出さない', '東京大学' not in u1)
+    _, u2 = xs('理学部'); ck(G, '「理学部」で心理学部・物理学科だけの大学を出さない', '心理学部' not in u2 and '管理学部' not in u2)
+    _, u3 = xs('看護 国公立 推薦'); l3 = [l for l in u3.split(chr(10)) if '旭川医科大学' in l]; k3 = u3[u3.find('旭川医科大学'):][:120]
+    ck(G, '学科の偏差値が未登録なら、大学全体の値で代用しない（旭川医科大の看護）', bool(l3) and '未登録' in k3.split('比較')[0], k3[:60])
+    names = lambda: J('(()=>{const L=[...document.querySelectorAll("#mresults > *")], i=L.findIndex(e=>e.classList.contains("rdiv")); return (i<0?L:L.slice(0,i)).map(e=>e.querySelector(".ritem").dataset.n)})()')   # 「関連する分野の学校」より上
+    xs('総合型 看護 共テなし 国公立'); v = names(); ck(G, 'ほかの学部だけの入試を、その学科の入試として出さない', not ({'千葉大学', '九州大学', '秋田大学', '山梨県立大学'} & set(v)) and {'東北大学', '山形大学', '宮城大学'} <= set(v), '、'.join(v))
+    xs('教育学部 国立 関東 総合型'); v = names(); ck(G, '総合型の教育学部：茨城大が出て、埼玉大は出ない', '茨城大学' in v and '埼玉大学' not in v, '、'.join(v))
+    xs('薬学部 国公立 共テなし 推薦'); v = names(); ck(G, '別の項目の「未確認」の注記で、実施校を落とさない', {'静岡県立大学', '名古屋市立大学'} <= set(v), '、'.join(v))
+    xs('国公立 看護 推薦 共テなし'); v = names(); ck(G, '共テなしの看護の推薦：名寄市立・鹿児島が出て、琉球は出ない', {'名寄市立大学', '鹿児島大学'} <= set(v) and '琉球大学' not in v, len(v))
+    xs('学費が安い 看護 茨城'); ck(G, '公立は県内の人の学費でも判定する', '茨城県立医療大学' in names(), '、'.join(names()))
+    xs('数学が苦手 心理'); v = J('[...document.querySelectorAll("#mresults > *")].map(e=>e.classList.contains("rdiv")?"|":e.querySelector(".ritem").dataset.n)'); ck(G, '関連分野だけの学校は、直接当たる学校の下に分ける', '|' in v and '東京慈恵会医科大学' not in v[:v.index('|')], len(v))
+    xs('看護 沖縄', f_hmin='65'); z = J('document.getElementById("szero").innerText'); ck(G, '0件のとき、外す条件と校数を示す', '外す' in z and '校' in z, z[:60])
+    J('document.querySelector("#szero [data-ci]").click()'); pg.wait_for_timeout(300); ck(G, '0件のときのボタンで結果が出る', J('document.querySelectorAll("#mresults .ritem").length') > 0)
+    xs('看護 茨城'); J('document.querySelectorAll("#schip-l .schip")[1].click()'); pg.wait_for_timeout(300); ck(G, '条件の札の×で1つだけ外せる', J('document.getElementById("mq").value') == '看護')
+    xs('看護 茨城'); m0 = J('document.querySelectorAll("#mresults .ritem").length'); J('document.querySelector("#mresults .ritem").click()'); pg.wait_for_timeout(500); J('document.getElementById("uclose").click()'); pg.wait_for_timeout(600)
+    ck(G, '大学を開いて閉じると、元の検索結果に戻る', J('document.getElementById("mq").value') == '看護 茨城' and J('document.querySelectorAll("#mresults .ritem").length') == m0 > 0, m0)
+    xs('ほげほげ 看護'); ck(G, '読み取れない言葉は、除いたことを知らせる', '読み取れません' in J('document.getElementById("snote").innerText'))
+    n0, _ = xs('家から通いたい'); ck(G, '条件にできない言葉だけのときは一覧を出さず、入れ方を案内', n0 == 0 and '茨城から通える' in J('document.getElementById("snote").innerText'))
+    xs('看護 関東'); y = J('document.querySelector("#mresults .ritem").getBoundingClientRect().top+scrollY'); ck(G, '検索結果の1件目が画面の上半分に出る（PC）', y <= 450, '%dpx' % y)
+    J('document.getElementById("mreset").click()')
     ck(G, '学科・専攻の言葉で探せる（例：理学療法）', search('理学療法') > 0, J('document.querySelectorAll(".ritem").length'))
     ck(G, '地方で探せる（例：東北）', search('東北') > 3)
     search('看護'); J('(()=>{const s=document.getElementById("msort"); s.value="hd"; s.dispatchEvent(new Event("change"))})()'); pg.wait_for_timeout(300)
@@ -146,6 +169,19 @@ with sync_playwright() as p:
 
     J('document.getElementById("stu-c").value="3A"; document.getElementById("stu-n").value="7"; document.getElementById("ai-study").value="教育"; document.getElementById("stu-save").click(); document.getElementById("stu-new").click(); document.getElementById("stu-c").value="3a"; document.getElementById("stu-n").value="７"; document.getElementById("stu-load").click()')
     ck(G, 'クラス・出席番号で記録を保存・呼び出し', J('document.getElementById("ai-study").value') == '教育')
+    # 3A-7 を開いたまま番号だけ 8 に変えて保存 → 8 の記録があれば、確認するまで書かない
+    SV = 'const g=i=>document.getElementById(i), rec=()=>JSON.parse(localStorage.getItem("searchuniv:students:_")||localStorage.getItem(Object.keys(localStorage).find(k=>k.startsWith("searchuniv:students:"))));'
+    r = J('(()=>{' + SV + '''
+      g("stu-new").click(); g("stu-c").value="3A"; g("stu-n").value="8"; g("ai-study").value="看護"; g("stu-save").click();
+      g("stu-n").value="7"; g("stu-load").click(); g("ai-study").value="教育学"; g("stu-save").click();
+      const same=!g("stu-ow")&&rec()["3A-7"]["ai-study"]==="教育学";
+      g("stu-n").value="8"; g("stu-save").click(); const asked=!!g("stu-ow")&&rec()["3A-8"]["ai-study"]==="看護";
+      g("stu-ow-no").click(); const kept=rec()["3A-8"]["ai-study"]==="看護"&&!g("stu-ow");
+      g("stu-save").click(); g("stu-n").value="7"; g("stu-ow").click(); const moved=rec()["3A-8"]["ai-study"]==="看護";
+      g("stu-n").value="8"; g("stu-save").click(); g("stu-ow").click(); const over=rec()["3A-8"]["ai-study"]==="教育学";
+      g("stu-new").click(); g("stu-c").value="3A"; g("stu-n").value="8"; g("stu-save").click(); const afterNew=!!g("stu-ow")&&rec()["3A-8"]["ai-study"]==="教育学"; g("stu-ow-no").click();
+      return {same,asked,kept,moved,over,afterNew}; })()''')
+    ck(G, '別の生徒の記録は、確認するまで上書きしない（同じ生徒の保存では聞かない）：' + str(r), all(r.values()))
     ck(G, 'CSVの書き出し・読み込み', J('!!document.getElementById("stu-exp") && !!document.getElementById("stu-imp")'))
     J('document.getElementById("st-u1").value="茨城キリスト教大学"; document.getElementById("st-u1").dispatchEvent(new Event("change"))')
     ck(G, '生徒の志望校の出願締切を表示', 'あと' in J('document.getElementById("stu-dl").innerText'))
@@ -179,7 +215,7 @@ with sync_playwright() as p:
     ck(G, '出典の信頼度（大学HP＞Kei-Net・パスナビ、複数一致）', '出典の信頼度' in pipe)
     ck(G, '全校がそろってから再確認を始める', '`add` が空になったら' in pipe)
     ck(G, '誤り報告を毎回最初に処理', '誤り報告' in pipe)
-    ck(G, '毎回、確認日の古い学校を再確認（最新情報への更新）', '最新情報への更新' in pipe and '_checked' in pipe)
+    ck(G, '毎回、確認日の古い学校を再確認（最新情報への更新）', 'freshness.py pick' in pipe and 'freshness.py ok' in pipe and "'_checked'" in open(os.path.join(HERE, 'tools', 'freshness.py'), encoding='utf-8').read())   # 確認日 _checked は freshness.py ok が書く（2026-12-24 改訂）
     ck(G, '公開前の自動テストが必須', 'smoke_test.py' in pipe)
     b.close()
 srv.shutdown()
