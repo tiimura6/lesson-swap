@@ -979,6 +979,37 @@
       #homeDayCol #calEvents .dtt-table th, #homeDayCol #calEvents .dtt-table td { padding:4px 3px; }
     }
 
+    #viewHome #ttCalendar > table { display:table; width:100%; }
+    #calEvents .ce-cont { display:inline-block; font-size:0.72em; font-weight:700; color:#5d4037; background:#efebe9; border-radius:8px; padding:0 6px; margin-left:6px; }
+    #calEvents .ce-notes-h { margin-top:8px; padding-top:4px; border-top:1px dashed #cfd8dc; font-size:0.8em; font-weight:700; color:#607d8b; }
+    #calEvents ul.ce-notes.has-h { border-top:none; margin-top:0; padding-top:0; }
+    #calEvents .dtt-warn, #hrCard .hr-warn { background:#fff8e1; border-left:3px solid #f9a825; color:#5d4300; border-radius:0 6px 6px 0; padding:4px 10px; margin:4px 0 8px; font-size:0.92em; line-height:1.5; }
+    #calEvents .dtt-reg { border:1px solid #b0bec5; background:#fff; color:#1565c0; border-radius:12px; padding:3px 12px; cursor:pointer; font-size:0.9em; font-family:inherit; margin-bottom:6px; }
+    /* ===== ホーム：担任クラスの今日カード ===== */
+    #hrCard { border:1px solid #90caf9; border-radius:10px; background:#fff; padding:10px 16px 12px; margin:6px 0 14px; line-height:1.5; }
+    #hrCard:empty { display:none; }
+    #hrCard .hr-head { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; }
+    #hrCard .hr-head h2 { margin:0; font-size:1.15rem; color:#0d47a1; }
+    #hrCard .hr-head label { margin:0 0 0 auto; font-size:0.82rem; color:#607d8b; font-weight:400; display:flex; align-items:center; gap:6px; }
+    #hrCard .hr-head select { font-size:0.9rem; padding:3px 6px; width:auto; }
+    #hrCard .hr-auto { font-size:0.8rem; color:#607d8b; }
+    #hrCard .hr-days { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:8px 22px; margin-top:8px; }
+    #hrCard .hr-day > summary { cursor:pointer; font-weight:700; font-size:1.02rem; padding:2px 0; }
+    #hrCard .hr-day summary small { font-weight:400; color:#607d8b; margin-left:6px; }
+    #hrCard .hr-ev { margin:2px 0 6px 1.2em; padding:0; }
+    #hrCard .hr-none { color:#607d8b; margin:2px 0 6px; }
+    #hrCard .hr-ps { list-style:none; margin:0 0 8px; padding:0; }
+    #hrCard .hr-ps li { display:grid; grid-template-columns:2.6em 6.6em minmax(0,1fr); gap:0 6px; padding:3px 6px; border-top:1px solid #eceff1; align-items:baseline; }
+    #hrCard .hr-ps li.now { background:#c8e6c9; border-radius:6px; }
+    #hrCard .hr-ps .t { color:#607d8b; font-size:0.82em; white-space:nowrap; }
+    #hrCard .hr-ps .k { color:#607d8b; font-size:0.85em; margin-left:6px; }
+    #hrCard .hr-ps .r { display:block; color:#0050a8; font-size:0.85em; font-weight:700; }
+    #hrCard .hr-ps .now-t { font-size:0.75em; font-weight:700; color:#1b5e20; margin-left:6px; }
+    #hrCard .hr-copy { border:none; background:#1565c0; color:#fff; border-radius:8px; padding:7px 14px; cursor:pointer; font-size:0.92rem; font-weight:700; font-family:inherit; }
+    #hrCard .hr-day > .hr-auto { margin:0 0 8px; }
+    #hrCard .hr-msg { font-size:0.82rem; color:#1b5e20; margin-left:8px; }
+    @media (max-width:700px) { #hrCard { padding:8px 10px 10px; } #hrCard .hr-days { grid-template-columns:minmax(0,1fr); } #hrCard .hr-head label { margin-left:0; } }
+
     /* ===== 授業交換：ホームと同じく カレンダー（左）＋ 交換の操作・結果（右） ===== */
     #swapBoard { display:grid; grid-template-columns:minmax(340px, 460px) minmax(0, 1fr); gap:18px; align-items:start; margin-top:6px; }
     #swapCalSlot { min-width:0; }
@@ -1570,6 +1601,7 @@
   </nav>
 
   <div id="viewHome" class="view">
+  <section id="hrCard" aria-label="担任クラスの今日"></section>
   <div id="homeBoard">
     <div id="homeCalCol">
   <div id="ttCalendar" aria-label="カレンダー">
@@ -1687,6 +1719,7 @@
       <span class="tt-counter" data-key="classdl">累計ダウンロード数 <b>…</b>回</span>
     </div>
     <div id="classTtTableContainer" class="class-tt-container"></div>
+    <div id="classTtRoomNote" class="hint"></div>
   </div>
   </div><!-- /viewClass -->
 
@@ -3042,6 +3075,8 @@
   <script>
     // 新時間割の開始日（この日の0:00から新時間割）。初期表示の自動切替とカレンダーのハイライトで共用
     const TIMETABLE_SWITCH_DATE = new Date(2027, 0, 8, 0, 0, 0);  // 特編時間割（1/8〜3/20、改２）。旧＝11/26〜12/22 の特編時間割
+    // いまの時間割データの最終日。これを過ぎたら古い時間割を出さず「未登録」と表示する。新年度の時間割を入れたら必ず延ばす
+    const TIMETABLE_END_ISO = '2027-03-31';
     // 移動教室一覧の適用開始日（10/26 の時間割改定から。旧・新どちらの時間割でも使う）
     const MOVE_ROOMS_START_DATE = new Date(2026, 9, 26, 0, 0, 0);
     // 時程表（日課表：平常／水曜／土曜／短縮）。periods＝各限の開始・終了、extra＝HR・昼休み・清掃など。
@@ -7231,7 +7266,8 @@
         label: map.get(key)
       }));
 
-      const prevClassKey = classTtSelect.value; // 新旧切替などで一覧を作り直しても、選択中のクラスを維持する
+      const hr0 = window.ttHomeroom && window.ttHomeroom();
+      const prevClassKey = classTtSelect.value || (hr0 ? hr0.sc + '|' + hr0.g + '|' + hr0.c : ''); // 未選択なら担任クラスを開く。 新旧切替などで一覧を作り直しても、選択中のクラスを維持する
       classTtSelect.innerHTML = "";
       if (!classTtOptions.length) {
         const op = document.createElement('option');
@@ -7268,6 +7304,13 @@
         renderClassTimetable();
       }
     }
+
+    // クラスが未選択なら、担任クラスを開いておく（ホームの今日カードから呼ばれる）
+    window.ttClassDefault = () => {
+      const h = !classTtSelect.value && window.ttHomeroom && window.ttHomeroom(); if(!h) return;
+      const k = h.sc + '|' + h.g + '|' + h.c;
+      if(Array.from(classTtSelect.options).some(o => o.value === k)){ classTtSelect.value = k; renderClassTimetable(); }
+    };
 
     // 新旧時間割の表示名（例：新時間割 10/26〜／旧時間割 〜10/25）
     function ttVerLabel(isNew){
@@ -7359,7 +7402,7 @@
           const teacherText = teachers.join(" / ");
 
           // 3段目：授業場所（移動教室一覧より。高校のみ／自分の教室での授業は表示しない）
-          const rooms = (school === "HS" && window.ttMoveRooms) ? window.ttMoveRooms.roomsOf(d, p, grade, cls) : [];
+          const rooms = (school === "HS" && window.ttRoomsOf) ? window.ttRoomsOf(d, p, grade, cls, currentTimetable === 'new') : [];
 
           html += "<td>";
           html += "<span class=\"class-tt-subject\">" + subjText + "</span>";
@@ -7378,6 +7421,7 @@
       const verText = ttVerLabel(isNewTT);
       currentClassTtLabel = labelText + "（" + verText + "）";
 
+      const rn = document.getElementById('classTtRoomNote'); if(rn) rn.textContent = school === 'HS' && isNewTT ? (window.ttRoomsNote || '') : '';
       classTtTableContainer.className = "class-tt-container " + (isNewTT ? "ver-new" : "ver-old");
       classTtTableContainer.innerHTML =
         "<div class=\"class-tt-header\">" + labelText + " の時間割 <span class=\"tt-ver-pill " + (isNewTT ? "new" : "old") + "\">" + verText + "</span></div>" + html;
@@ -10757,6 +10801,77 @@
     window.ttDayInfo = dayInfo;
     const tag = sc => '<span class="ce-tag ' + (sc === 'JH' ? 'jh' : 'hs') + '">' + (sc === 'JH' ? '中' : '高') + '</span>';
 
+    // ===== 行事の文面から、その日のその学年の授業がどう変わるかを読み取る =====
+    const isoOf = d => d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+    const nf = t => String(t).normalize('NFKC').replace(/[〜~]/g, '～');
+    // 文面に出てくる学年（「1・2年」→[1,2]）。学年の指定が無ければ null（全学年）
+    function gradesIn(t){
+      const s = nf(t), out = new Set(); let m;
+      const re = /(?:^|[^\d])([1-3](?:[・、,～][1-3])*)(?:学)?年(?!度)/g;
+      while((m = re.exec(s))){
+        const x = m[1];
+        if(x.indexOf('～') > 0){ const [a, b] = x.split('～').map(Number); for(let i = a; i <= b; i++) out.add(i); }
+        else x.split(/[・、,]/).forEach(n => out.add(+n));
+      }
+      return out.size && !/全学年/.test(s) ? Array.from(out) : null;
+    }
+    const forGrade = (t, g) => { const a = gradesIn(t); return !a || a.indexOf(g) >= 0; };
+    // 「（～18日）」「（～1/23）」のように続く行事を、始まりの日から終わりの日まで並べる
+    const spanCache = {};
+    function spans(sc){
+      if(spanCache[sc]) return spanCache[sc];
+      const out = [], days = sdata(sc).days;
+      Object.keys(days).forEach(iso => (days[iso].e || []).forEach(t => {
+        const s = nf(t); if(/^\(/.test(s) || /休業/.test(s)) return;
+        const m = /～\s*(?:(\d{1,2})\/(\d{1,2})|(\d{1,2})日)/.exec(s); if(!m) return;
+        const st = new Date(iso + 'T00:00:00');
+        let en = m[1] ? new Date(st.getFullYear(), m[1] - 1, +m[2]) : new Date(st.getFullYear(), st.getMonth(), +m[3]);
+        if(en < st) en = m[1] ? new Date(st.getFullYear() + 1, m[1] - 1, +m[2]) : new Date(st.getFullYear(), st.getMonth() + 1, +m[3]);
+        out.push({ t: t, from: iso, to: isoOf(en), len: Math.round((en - st) / 864e5) });
+      }));
+      return (spanCache[sc] = out);
+    }
+    const contEvents = (sc, iso) => spans(sc).filter(x => x.from < iso && iso <= x.to);
+    // max＝授業がある最後の時限／exam＝定期試験／none＝授業なし（自宅学習など）／warn＝変わるかもしれない行事
+    const EXAM_RE = /(中間|期末|学年末|前期末|後期末)試験/;
+    const WARN_RE = /実力試験|学力確認試験|クラスマッチ(?!予備)|始業式|終業式|開講式|閉講式|修了式|入学式|卒業式|卒業証書授与式|会場準備|三者面談|自宅学習|鑑賞会|弁論大会/;
+    function dayRule(sc, iso, g){
+      const own = (sdata(sc).days[iso] || {}).e || [];
+      const list = own.concat(contEvents(sc, iso).map(x => x.t).filter(t => EXAM_RE.test(nf(t)) || /三者面談/.test(t))).filter(t => forGrade(t, g));
+      const res = { max: 0, exam: '', none: '', warn: [] };
+      list.forEach(t => {
+        const s = nf(t); let m, hit = false;
+        if((m = /([1-7])時間授業/.exec(s))){ res.max = Math.min(res.max || 9, +m[1]); hit = true; }
+        if((m = /([2-7])限カット/.exec(s))){ res.max = Math.min(res.max || 9, m[1] - 1); hit = true; }
+        if(EXAM_RE.test(s) && !/追試|説明会|準備/.test(s)){ res.exam = res.exam || t; hit = true; }
+        // 「高入部生」「一貫部生」だけの自宅学習は学年の一部なので、授業なしにはしない
+        if(/授業なし/.test(s) || (/自宅学習/.test(s) && !/部生/.test(s))){ res.none = res.none || t; hit = true; }
+        if(!hit && WARN_RE.test(s) && !(sc === 'HS' ? /中学/ : /^高校/).test(s)) res.warn.push(t);
+      });
+      if(res.max) res.warn = [];
+      return res;
+    }
+    const daysRange = sc => { const k = Object.keys(sdata(sc).days).sort(); return [k[0] || '', k[k.length - 1] || '']; };
+    const inDays = (sc, iso) => { const a = daysRange(sc); return !!a[0] && a[0] <= iso && iso <= a[1]; };
+    const TT_END_TXT = (() => { const a = TIMETABLE_END_ISO.split('-').map(Number); return a[0] + '年' + a[1] + '月' + a[2] + '日'; })();
+    window.ttDayRule = dayRule;
+    // 移動教室の一覧は旧時間割（10/26〜）に合わせたもの。新時間割で科目が変わったコマに前の科目の教室を出さないよう、旧と同じ科目のコマだけ返す
+    const subjSets = {};
+    function subjOf(ver, k){
+      if(!subjSets[ver]){
+        const src = ver === 'new' ? lessonsHS_new : lessonsHS_old, m = {}; if(!src || !src.length) return '';
+        src.forEach(l => { const x = [l.day, l.period, l.grade, l.class].join('|'); (m[x] = m[x] || new Set()).add((l.subject || '').trim()); });
+        subjSets[ver] = m;
+      }
+      return subjSets[ver][k] ? Array.from(subjSets[ver][k]).sort().join('/') : '';
+    }
+    window.ttRoomsOf = (dayKey, p, g, c, useNew) => {
+      if(!window.ttMoveRooms) return [];
+      const k = [dayKey, p, g, c].join('|');
+      return useNew && subjOf('new', k) !== subjOf('old', k) ? [] : window.ttMoveRooms.roomsOf(dayKey, p, g, c);
+    };
+    window.ttRoomsNote = '教室は旧時間割のときの一覧です。新時間割で科目が変わったコマは、教室を出していません。';
+
     // ===== その日の授業の予定（高校・中学のクラス別時間割をその日の曜日で表示） =====
     const dayTT = { school:'HS', grade:1, open: (location.hash || '') !== '#swap' };
     window.ttSetDayTT = open => { if(dayTT.open === open) return; dayTT.open = open; if(typeof renderEvents === 'function') renderEvents(); };
@@ -10766,6 +10881,7 @@
       const pick = (nw, od) => (useNew && nw.length) ? nw : od;
       return sc === 'HS' ? pick(lessonsHS_new, lessonsHS_old) : pick(lessonsJH_new, lessonsJH_old);
     }
+    const isNewTT = iso => new Date(iso + 'T00:00:00') >= TIMETABLE_SWITCH_DATE;
     function bellFor(sc, short, dow){
       const b = BELL_SCHEDULE[sc]; if(!b) return null;
       if(short && b.short) return b.short;
@@ -10789,13 +10905,20 @@
       if(dow === 0 || info.offBy[sc] || info.sat2By[sc]){
         return h + '<div class="ce-none">' + nm + '：授業なし</div></div>';
       }
+      if(iso > TIMETABLE_END_ISO) return h + '<div class="dtt-warn">登録されている時間割は' + TT_END_TXT + 'までです。この日の時間割はまだ登録されていません。</div></div>';
+      const rule = dayRule(sc, iso, dayTT.grade);
+      if(rule.none) return h + '<div class="ce-none">' + nm + dayTT.grade + '年：授業なし（' + esc(rule.none) + '）</div></div>';
       let subNote = '';
       const sm = evs.map(t => /土曜(\d)限の授業を水3限/.exec(t)).filter(Boolean)[0];
       const satP = sm ? parseInt(sm[1], 10) : 0;
       const dk = DOW_KEY[dow];
       const rows = all.filter(l => l.grade === dayTT.grade);
       const classes = Array.from(new Set(rows.map(l => l.class))).filter(c => !Number.isNaN(c)).sort((a,b) => a-b);
-      if(!classes.length) return h + '<div class="ce-none">' + nm + '：この学年の授業データがありません</div></div>';
+      if(!classes.length){
+        const sp = spans(sc).filter(x => x.from <= iso && iso <= x.to && /特別編成/.test(x.t) && forGrade(x.t, dayTT.grade))[0];
+        return h + '<div class="dtt-warn">' + (sp ? '「' + esc(sp.t) + '」の期間です。特別編成授業の時間割は、このシステムに登録されていません。' : nm + dayTT.grade + '年の時間割は、この期間の分が登録されていません。') + '</div></div>';
+      }
+      const lastP = rule.max || 9;
       const bellObj = bellFor(sc, isShort, dow);
       const bell = bellObj ? bellObj.periods : [];
       const tm = p => { const b = bell.find(x => x.p === p); return b ? '<span class="dtt-time">' + esc(b.s) + '〜' + esc(b.e) + '</span>' : ''; };
@@ -10805,10 +10928,15 @@
       const entries = bell.length ? bell.map(x => ({ kind:'p', p:x.p, s:x.s, e:x.e })) : [1,2,3,4,5,6,7].map(p => ({ kind:'p', p:p, s:'0:0'+p, e:'0:0'+p }));
       if(bellObj && bellObj.extra) bellObj.extra.forEach((x, i) => entries.push({ kind:'x', n:x.n, s:x.s, e:x.e, i:i }));
       entries.sort((a, b) => mm(a.s) - mm(b.s));
+      if(rule.max){
+        // N時間授業：最後の授業より後の時限・昼休み・清掃は出さない（終わったあとの時刻は行事予定に無いため）
+        const lastE = Math.max.apply(null, entries.filter(x => x.kind === 'p' && x.p <= lastP).map(x => mm(x.e)));
+        for(let i = entries.length - 1; i >= 0; i--){ const x = entries[i]; if(x.kind === 'p' ? x.p > lastP : mm(x.s) >= lastE) entries.splice(i, 1); }
+      }
       // 今日を表示中なら、現在の時刻に合う項目（休み時間中は次の項目）をハイライト
       let nowEnt = null, nowKind = '';
       const todayD = new Date();
-      if(iso === todayD.getFullYear() + '-' + String(todayD.getMonth()+1).padStart(2,'0') + '-' + String(todayD.getDate()).padStart(2,'0') && bell.length){
+      if(iso === todayD.getFullYear() + '-' + String(todayD.getMonth()+1).padStart(2,'0') + '-' + String(todayD.getDate()).padStart(2,'0') && bell.length && !rule.exam){
         const nm_ = todayD.getHours()*60 + todayD.getMinutes();
         const cur = entries.find(x => mm(x.s) <= nm_ && nm_ < mm(x.e));
         if(cur){ nowEnt = cur; nowKind = cur.kind === 'p' ? '授業中' : '今'; }
@@ -10817,6 +10945,7 @@
       const status = [];
       if(isShort) status.push('短縮日');
       if(satP) status.push('3限は土曜' + satP + '限の授業');
+      if(rule.max) status.push(lastP + '限まで');
       h += '<div class="dtt-status">' + nm + '・' + WD[dow] + '曜' + (status.length ? '（' + status.join('／') + '）' : '') + '</div>';
       // 操作者のこの日の授業（高校・中学の全学年）。押すとその学年の時間割に切り替え
       const op = window.ttOperator;
@@ -10824,10 +10953,11 @@
         const mine = [], seen = new Set();
         ['HS','JH'].forEach(sc2 => {
           if(info.offBy[sc2] || info.sat2By[sc2]) return;
-          const all2 = lessonsFor(sc2, iso);
+          const all2 = lessonsFor(sc2, iso), rl = {}, ruleOf = g => rl[g] || (rl[g] = dayRule(sc2, iso, g));
           [1,2,3,4,5,6,7].forEach(p => {
             const useS = satP && p === 3, d2 = useS ? 'Sat' : dk, p2 = useS ? satP : p;
             all2.filter(l => l.teacher === op && l.day === d2 && l.period === p2).forEach(l => {
+              const ru = ruleOf(l.grade); if(ru.exam || ru.none || (ru.max && p > ru.max)) return;
               const k = sc2 + p + l.grade + l.class + l.subject; if(seen.has(k)) return; seen.add(k);
               mine.push({ p, sc: sc2, g: l.grade, t: p + '限 ' + (sc2 === 'JH' ? '中' : '高') + l.grade + '-' + l.class + ' ' + (l.subject || '') });
             });
@@ -10838,6 +10968,13 @@
           ? mine.map(m => '<button type="button" class="dtt-mine-chip" data-sc="' + m.sc + '" data-g="' + m.g + '">' + esc(m.t) + '</button>').join('')
           : '<span class="none">この日の授業なし</span>') + '</div>';
       }
+      if(rule.exam){
+        h += '<div class="dtt-warn">「' + esc(rule.exam) + '」のため、通常の授業はありません。試験の時間割は登録されていません。</div>'
+          + '<button type="button" class="dtt-reg">' + (dayTT.showReg ? '通常の時間割を隠す' : '参考に通常の時間割を見る') + '</button>';
+        if(!dayTT.showReg) return h + '</div>';
+      }
+      if(rule.max) h += '<div class="dtt-warn">' + lastP + '時間授業の日です。帰りのHR・清掃の時刻は登録されていません。</div>';
+      if(rule.warn.length) h += '<div class="dtt-warn">行事（' + rule.warn.map(esc).join('、') + '）のため、授業が変わることがあります。</div>';
       // 移動教室一覧（高校・新時間割の期間のみ）
       const MR = (sc === 'HS' && window.ttMoveRooms && new Date(iso + 'T00:00:00') >= MOVE_ROOMS_START_DATE) ? window.ttMoveRooms : null;
       const colN = classes.length;
@@ -10849,7 +10986,7 @@
           h += '<tr class="dtt-extra' + (isNow ? ' dtt-now' : '') + '"><th>' + esc(en.n) + '<span class="dtt-time">' + esc(en.s) + '〜' + esc(en.e) + '</span>' + tag_ + '</th>' + (/礼拝/.test(en.n) && worshipInline(iso) ? '<td class="dtt-worship" colspan="' + colN + '">' + worshipInline(iso) + '</td>' : '<td colspan="' + colN + '">' + esc(en.n) + '</td>') + '</tr>';
           return;
         }
-        const p = en.p;
+        const p = en.p; if(p > lastP) return;
         const useSat = (satP && p === 3);
         const day = useSat ? 'Sat' : dk, per = useSat ? satP : p;
         const any = rows.some(l => l.day === day && l.period === per);
@@ -10860,20 +10997,21 @@
           const subj = Array.from(new Set(ls.map(label))).join('/');
           const tch = Array.from(new Set(ls.map(l => l.teacher))).join('・');
           const me = window.ttOperator && ls.some(l => l.teacher === window.ttOperator);
-          const rooms = MR ? MR.roomsOf(day, per, dayTT.grade, c) : [];
+          const rooms = MR ? window.ttRoomsOf(day, per, dayTT.grade, c, isNewTT(iso)) : [];
           const cl = (useSat ? 'dtt-sat' : '') + (me ? ' dtt-me' : '') + (rooms.length ? ' dtt-move' : '');
           return '<td' + (cl ? ' class="' + cl.trim() + '"' : '') + '>' + esc(subj) + (tch ? '<span class="dtt-tch">' + esc(tch) + '</span>' : '')
             + (rooms.length ? '<span class="dtt-room"><em>移動</em>' + rooms.map(r => '<b>📍' + esc(r) + '</b>').join('') + '</span>' : '') + '</td>';
         }).join('') + '</tr>';
       });
       h += '</tbody></table></div>';
-      if(MR) h += '<div class="dtt-legend"><span class="dtt-legend-sw"></span>移動教室（📍＝授業を行う教室）</div>';
+      if(MR) h += '<div class="dtt-legend"><span class="dtt-legend-sw"></span>移動教室（📍＝授業を行う教室）' + (isNewTT(iso) ? '。' + window.ttRoomsNote : '') + '</div>';
       if(!bell.length) h += '<div class="dtt-note">※ ' + nm + 'の時程表（各限の時刻）は未登録です</div>';
       return h + '</div>';
     }
     // 開いている間は1分ごとに更新して、現在の限のハイライトを移動させる
     setInterval(() => { if(dayTT.open && selectedISO) renderEvents(); }, 60000);
     document.getElementById('calEvents').addEventListener('click', e => {
+      if(e.target.closest('.dtt-reg')){ dayTT.showReg = !dayTT.showReg; renderEvents(); return; }
       if(e.target.closest('.dtt-toggle')){ dayTT.open = !dayTT.open; renderEvents(); return; }
       const mc = e.target.closest('.dtt-mine-chip');
       if(mc){ const ch = dayTT.school !== mc.dataset.sc; dayTT.school = mc.dataset.sc; dayTT.grade = parseInt(mc.dataset.g, 10); ch ? render() : renderEvents(); return; }
@@ -10884,6 +11022,9 @@
     });
     // 操作者が選ばれたら（jump）、その日の操作者の最初の授業の校種・学年に表示を合わせる
     window.ttRenderEvents = (jump) => {
+      const hr = jump && window.ttHomeroom && window.ttHomeroom();
+      if(hr){ dayTT.school = hr.sc; dayTT.grade = hr.g; renderHR(); render(); return; }   // 担任クラスがあれば、その学年を開く
+      renderHR();
       if(jump && window.ttOperator && selectedISO){
         const dk = DOW_KEY[new Date(selectedISO + 'T00:00:00').getDay()];
         for(const sc2 of ['HS','JH']){
@@ -10903,12 +11044,13 @@
         const dt = new Date(selectedISO + 'T00:00:00');
         html = '<div><span class="ce-date">' + (dt.getMonth()+1) + '/' + dt.getDate() + '(' + WD[dt.getDay()] + ')</span>';
         const ssc = dayTT.school, evS = info.ev.filter(x => x.s === ssc);
+        const cont = info.offBy[ssc] || info.sat2By[ssc] ? [] : contEvents(ssc, selectedISO).filter(x => x.len <= 45);
         if(info.offBy[ssc] && reg.indexOf(ssc) >= 0) html += '<span class="ce-badge ce-off">授業なし</span>';
         if(info.sat2By[ssc]) html += '<span class="ce-badge ce-sat2">第二土曜休業日</span>';
         html += '</div>';
-        html += evS.length
-          ? '<ul>' + evS.map(x => '<li>' + tag(x.s) + esc(x.t) + '</li>').join('') + '</ul>'
-          : '<div class="ce-none">行事の予定はありません</div>';
+        html += evS.length || cont.length
+          ? '<ul>' + evS.map(x => '<li>' + tag(x.s) + esc(x.t) + '</li>').join('') + cont.map(x => '<li>' + tag(ssc) + esc(x.t) + '<span class="ce-cont">期間中</span></li>').join('') + '</ul>'
+          : '<div class="ce-none">' + (inDays(ssc, selectedISO) ? '行事の予定はありません' : 'この日の行事予定は、まだ登録されていません') + '</div>';
       } else {
         html = '';
       }
@@ -10916,11 +11058,126 @@
       const nts = [];
       // 月間・週間の予定は、授業の予定で開いている校種（高校／中学）のものだけ表示
       SCHOOLS.filter(([sc]) => !dayTT.school || sc === dayTT.school).forEach(([sc]) => (sdata(sc).notes[mk] || []).forEach(t => nts.push(tag(sc) + esc(t))));
-      if(nts.length) html += '<ul class="ce-notes">' + nts.map(t => '<li>' + t + '</li>').join('') + '</ul>';
+      if(nts.length) html += '<div class="ce-notes-h">' + (viewM+1) + '月の予定（日付の指定なし）</div><ul class="ce-notes has-h">' + nts.map(t => '<li>' + t + '</li>').join('') + '</ul>';
       if(selectedISO) html += dayTTHtml(selectedISO, dayInfo(selectedISO));
       if(missing.length) html += '<div class="ce-none" style="margin-top:4px;">' + missing.join('・') + 'の行事予定は未登録</div>';
-      box.innerHTML = html; fitWorship();
+      // 1分ごとの更新で、横に送った位置が左端に戻らないようにする
+      // 横に送られるのは、PCでは外側の枠、スマホの幅では表そのもの
+      const key = selectedISO + dayTT.school + dayTT.grade, scr = () => Array.from(box.querySelectorAll('.dtt-scroll, .dtt-table'));
+      const left = box.dataset.k === key ? Math.max(0, ...scr().map(x => x.scrollLeft)) : 0;
+      box.innerHTML = html; box.dataset.k = key; fitWorship();
+      if(left) scr().forEach(x => { x.scrollLeft = left; });
     }
+    // ===== 担任クラスの今日カード（ホームのいちばん上） =====
+    // 担任クラスは操作者ごとに localStorage の ttHomeroom:<操作者名>（{sc,g,c}／担任なしは {none:1}）。未登録なら時間割の LHR の担当から自動で選ぶ
+    const hrKey = () => 'ttHomeroom:' + (window.ttOperator || '');
+    const allLessons = () => [lessonsHS_new, lessonsHS_old, lessonsJH_new, lessonsJH_old].map((a, i) => (a || []).map(l => Object.assign({ sc: i < 2 ? 'HS' : 'JH' }, l)));
+    function hrSaved(){ try { const x = JSON.parse(localStorage.getItem(hrKey()) || 'null'); return x && typeof x === 'object' && (x.none || (x.sc && +x.g && +x.c)) ? x : null; } catch(e){ return null; } }
+    function hrAuto(){
+      for(const a of allLessons()){ const l = a.find(x => x.subject === 'LHR' && x.teacher === window.ttOperator); if(l) return { sc: l.sc, g: l.grade, c: l.class, auto: 1 }; }
+      return null;
+    }
+    window.ttHomeroom = () => { if(!window.ttOperator) return null; const s = hrSaved(); return s ? (s.none ? null : { sc: s.sc, g: +s.g, c: +s.c }) : hrAuto(); };
+    const hrName = h => (h.sc === 'JH' ? '中' : '高') + h.g + '-' + h.c;
+    // どの教室も同じ科目なら、科目名を省く（２－３(数B)・２－４(数B) → ２－３・２－４）
+    const shortRooms = a => { const m = a.map(x => /^(.*)\((.+)\)$/.exec(x)); return a.length > 1 && m.every(x => x && x[2] === m[0][2]) ? m.map(x => x[1]) : a; };
+    // その日のそのクラスの予定をまとめる
+    function hrDay(h, iso){
+      const info = dayInfo(iso), dow = new Date(iso + 'T00:00:00').getDay();
+      const d = { iso, ev: [], ps: [], none: '', warn: [], exam: '' };
+      const dt = new Date(iso + 'T00:00:00'); d.label = (dt.getMonth()+1) + '/' + dt.getDate() + '(' + WD[dow] + ')';
+      d.ev = info.ev.filter(x => x.s === h.sc && forGrade(x.t, h.g)).map(x => x.t);
+      if(info.offBy[h.sc] || info.sat2By[h.sc]){ d.none = '授業なし'; return d; }
+      if(iso > TIMETABLE_END_ISO){ d.none = '時間割は' + TT_END_TXT + 'まで登録されています。この日の分は未登録です。'; d.unreg = true; return d; }
+      contEvents(h.sc, iso).filter(x => x.len <= 45 && forGrade(x.t, h.g)).forEach(x => d.ev.push(x.t));
+      const rule = dayRule(h.sc, iso, h.g);
+      if(rule.none){ d.none = '授業なし'; return d; }
+      d.warn = rule.warn.length ? ['行事のため、授業が変わることがあります。'] : [];
+      if(rule.max) d.warn.unshift(rule.max + '時間授業の日です。帰りのHR・清掃の時刻は登録されていません。');
+      if(rule.exam){ d.exam = '試験期間のため、通常の授業はありません。試験の時間割は登録されていません。'; return d; }
+      const evs = info.ev.filter(x => x.s === h.sc).map(x => x.t);
+      const m = evs.map(t => /土曜(\d)限の授業を水3限/.exec(t)).filter(Boolean)[0], satP = m ? +m[1] : 0;
+      const bo = bellFor(h.sc, evs.some(t => /短縮/.test(t)), dow), bell = bo ? bo.periods : [];
+      const rows = lessonsFor(h.sc, iso).filter(l => l.grade === h.g && l.class === h.c);
+      const MR = h.sc === 'HS' && window.ttMoveRooms && dt >= MOVE_ROOMS_START_DATE ? window.ttMoveRooms : null;
+      if(!rows.length){ d.exam = 'この期間の' + hrName(h) + 'の時間割は登録されていません。'; return d; }
+      for(let p = 1; p <= Math.min(7, rule.max || 7); p++){
+        const day = satP && p === 3 ? 'Sat' : DOW_KEY[dow], per = satP && p === 3 ? satP : p;
+        const ls = rows.filter(l => l.day === day && l.period === per); if(!ls.length) continue;
+        const b = bell.find(x => x.p === p) || {};
+        d.ps.push({ p, s: b.s || '', e: b.e || '', subj: Array.from(new Set(ls.map(l => (l.subject || '').trim() + (l.course ? '(' + l.course + ')' : '')))).join('/'),
+          tch: Array.from(new Set(ls.map(l => l.teacher))).join('・'), rooms: MR ? shortRooms(window.ttRoomsOf(day, per, h.g, h.c, isNewTT(iso))) : [] });
+      }
+      return d;
+    }
+    function hrNext(h, iso){
+      const d = new Date(iso + 'T00:00:00');
+      for(let i = 0; i < 60; i++){ d.setDate(d.getDate() + 1); const x = hrDay(h, isoOf(d)); if(x.unreg) return x; if(!x.none) return x; }
+      return null;
+    }
+    // SHR でそのまま読める連絡文
+    function hrText(h, d){
+      const L = ['【' + d.label + ' ' + hrName(h) + ' 連絡】'];
+      if(d.ev.length){ L.push('■行事'); d.ev.forEach(t => L.push('・' + t)); }
+      if(/試験期間/.test(d.exam)) L.push('■授業', '試験期間のため、通常の授業はありません');
+      if(d.ps.length){ L.push('■授業'); d.ps.forEach(x => L.push(x.p + '限 ' + x.subj + (x.rooms.length ? '（教室：' + x.rooms.join('、') + '）' : ''))); }
+      return L.join('\n');
+    }
+    const hrView = {};
+    function renderHR(){
+      const box = document.getElementById('hrCard'); if(!box) return;
+      let html = '';
+      if(window.ttOperator){
+        const h = window.ttHomeroom(), saved = hrSaved(), cur = h ? h.sc + '|' + h.g + '|' + h.c : '';
+        const keys = Array.from(new Set([].concat.apply([], allLessons()).map(l => l.sc + '|' + l.grade + '|' + l.class))).filter(k => !/NaN/.test(k)).sort();
+        const sel = '<label>担任クラス <select id="hrSel"><option value="">' + (saved && saved.none ? '担任なし' : '選んでください') + '</option>'
+          + keys.map(k => { const a = k.split('|'); return '<option value="' + k + '"' + (k === cur ? ' selected' : '') + '>' + hrName({ sc: a[0], g: a[1], c: a[2] }) + '</option>'; }).join('')
+          + (saved && saved.none ? '' : '<option value="none">担任なし</option>') + '</select></label>';
+        if(!h) html = '<div class="hr-head"><span class="hr-auto">' + (saved ? '担任クラスのカードは表示していません' : '担任クラスを選ぶと、そのクラスの今日と次の授業日がここに出ます') + '</span>' + sel + '</div>';
+        else {
+          const now = new Date(), t = hrDay(h, isoOf(now)), n = t.unreg ? null : hrNext(h, isoOf(now)), nowM = now.getHours()*60 + now.getMinutes();
+          const mm = s => { const a = s.split(':'); return a[0]*60 + (+a[1]); };
+          const done = !!t.none || (t.ps.length ? t.ps[t.ps.length-1].e && nowM >= mm(t.ps[t.ps.length-1].e) : nowM >= 960);
+          const wide = window.innerWidth > 700;
+          hrView.h = h; hrView.t = t; hrView.n = n;
+          const col = (d, k, title, open) => '<details class="hr-day"' + (open ? ' open' : '') + '><summary>' + (d.unreg && k === 'n' ? d.label + 'から先' : title + ' ' + d.label) + '</summary>'
+            + (d.ev.length ? '<ul class="hr-ev">' + d.ev.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>' : '')
+            + (d.none ? '<div class="hr-none">' + esc(d.none) + '</div>' : '')
+            + d.warn.concat(d.exam ? [d.exam] : []).map(x => '<div class="hr-warn">' + esc(x) + '</div>').join('')
+            + (d.ps.length ? '<ul class="hr-ps">' + d.ps.map(x => {
+                const on = k === 't' && x.s && mm(x.s) <= nowM && nowM < mm(x.e);
+                return '<li' + (on ? ' class="now"' : '') + '><b>' + x.p + '限</b><span class="t">' + (x.s ? esc(x.s + '〜' + x.e) : '') + '</span><span><b>' + esc(x.subj) + '</b><span class="k">' + esc(x.tch) + '</span>' + (on ? '<span class="now-t">授業中</span>' : '') + (x.rooms.length ? '<span class="r">📍' + esc(x.rooms.join('・')) + '</span>' : '') + '</span></li>';
+              }).join('') + '</ul>' : '')
+            + (d.ps.length && h.sc === 'HS' && isNewTT(d.iso) ? '<div class="hr-auto">' + window.ttRoomsNote + '</div>' : '')
+            + (d.none ? '' : '<button type="button" class="hr-copy" data-d="' + k + '">連絡文をコピー</button><span class="hr-msg" role="status"></span>') + '</details>';
+          html = '<div class="hr-head"><h2>' + hrName(h) + ' の予定</h2>' + (h.auto ? '<span class="hr-auto">時間割のLHRの担当から自動で選びました</span>' : '') + sel + '</div>'
+            + '<div class="hr-days">' + col(t, 't', '今日', true) + (n ? col(n, 'n', '次の授業日', wide || done) : '') + '</div>';
+        }
+      }
+      if(box.dataset.h !== html){ box.dataset.h = html; box.innerHTML = html; }   // 変わったときだけ書き直す（開閉や選択中の操作を戻さない）
+      if(window.ttClassDefault) window.ttClassDefault();
+    }
+    document.getElementById('hrCard').addEventListener('change', e => {
+      if(e.target.id !== 'hrSel') return;
+      const v = e.target.value; if(!v) return;
+      const a = v.split('|');
+      try { localStorage.setItem(hrKey(), JSON.stringify(v === 'none' ? { none: 1 } : { sc: a[0], g: +a[1], c: +a[2] })); } catch(err){}
+      if(window.ttLog) window.ttLog('担任クラスを設定', v === 'none' ? '担任なし' : hrName({ sc: a[0], g: a[1], c: a[2] }));
+      window.ttRenderEvents(true);
+    });
+    document.getElementById('hrCard').addEventListener('click', async e => {
+      const b = e.target.closest('.hr-copy'); if(!b) return;
+      const d = b.dataset.d === 't' ? hrView.t : hrView.n, txt = hrText(hrView.h, d), msg = b.parentNode.querySelector('.hr-msg');
+      let ok = false;
+      try { await navigator.clipboard.writeText(txt); ok = true; }
+      catch(err){
+        const ta = document.createElement('textarea'); ta.value = txt; ta.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.appendChild(ta); ta.select();
+        try { ok = document.execCommand('copy'); } catch(e2){} ta.remove();
+      }
+      if(msg) msg.textContent = ok ? 'コピーしました。急な変更は入っていません。' : 'コピーできませんでした。';
+    });
+    setInterval(renderHR, 60000);
+
     const same = (a,b)=> a.getFullYear()===b.getFullYear() && a.getMonth()===b.getMonth() && a.getDate()===b.getDate();
     function goToday(){ const n=new Date(); viewY=n.getFullYear(); viewM=n.getMonth(); }
     function render(){
@@ -10970,7 +11227,7 @@
     document.getElementById('calBody').addEventListener('click', e=>{
       const td = e.target.closest('td[data-iso]');
       if(!td) return;
-      selectedISO = td.dataset.iso;
+      selectedISO = td.dataset.iso; dayTT.showReg = false;
       // 実施日の指定中でなければ、クリックした日付に合う時間割（旧／新）へタイトル横のバッジごと切り替える
       if(!window.ttPicking){
         const want = (new Date(selectedISO + 'T00:00:00') >= TIMETABLE_SWITCH_DATE) ? 'new' : 'old';
