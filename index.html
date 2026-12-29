@@ -683,6 +683,7 @@
       box-sizing: border-box;
       max-width: 1200px;}
     #viewClean .view-title { font-weight: bold; margin-bottom: 0.3rem;}
+    #viewClean #cleanOldBox { margin:0 0 12px; padding:10px 12px; border-radius:10px; background:#fff8e1; border:1px solid #ffe082; font-size:0.9rem; line-height:2; }
     #viewClean .hint { font-size: 0.85rem; color: #555; margin-top: 6px;}
     #viewClean .alert-hint { font-size: 0.85rem; color: #d9534f; font-weight: bold; margin-top: 6px; line-height: 1.4;}
     #viewClean .gender-cell { display: flex; gap: 4px; align-items: center;}
@@ -1730,6 +1731,8 @@
   </div>
   <div id="viewClean" class="view hidden">
 <h2 class="sc-title">🧹 清掃当番作成 <span class="tt-counter" data-key="clean">累計作成数 <b>…</b>回</span><button type="button" class="rec-btn" data-rec-save="clean">💾 保存</button><button type="button" class="rec-btn" data-rec-open="clean">📁 保存した清掃当番</button></h2>
+  <div id="cleanOldBox" hidden>この端末に、先生ごとに分ける前の清掃当番の入力が残っています。
+    <button type="button" id="cleanOldUse">読み込む</button> <button type="button" id="cleanOldNo">使わない</button></div>
 
   <fieldset>
     <legend><span class="ap-num">1</span>生徒</legend>
@@ -1929,6 +1932,7 @@
       <div class="ap-bar"><div class="ap-seg" id="epGTab"></div></div>
       <div id="epDates"></div>
       <div class="ap-bar">
+        <button type="button" id="epFromCal"></button>
         <button type="button" id="epAddDate">＋ 試験日を追加</button>
         <button type="button" id="epFillBlank">空欄を「試験」で埋める</button>
       </div>
@@ -2176,7 +2180,33 @@
       return `${place.name}${weekdaySuffixForCell(place)}`;
     }
 
-    const STORAGE_KEY = 'seisou_touban_app_v6_proposal';
+    // 入力は操作者ごとに保存する（キー：STORAGE_KEY + ':' + 操作者名）。STORAGE_KEY だけのものは、分ける前の入力（消さずに残す）
+    const STORAGE_KEY = 'seisou_touban_app_v6_proposal', OLD_DONE = STORAGE_KEY + '_old';
+    const cleanKey = op => STORAGE_KEY + ':' + op;
+    window.ttCleanKey = cleanKey;
+    let cleanOp = '', blankState = null;   // cleanOp＝いま画面に出ている入力の持ち主
+    const lsGet = k => { try { return localStorage.getItem(k); } catch(e){ return null; } };
+    const lsSet = (k, v) => { try { localStorage.setItem(k, v); } catch(e){} };
+    const oldAnswers = () => safeJsonParse(lsGet(OLD_DONE) || '{}') || {};
+    function answerOld(op){ const a = oldAnswers(); a[op] = 1; lsSet(OLD_DONE, JSON.stringify(a)); }
+    // 操作者 op の入力を画面に出す。無ければ空の画面にする
+    function showCleanOf(op, first){
+      cleanOp = op;
+      const old = lsGet(STORAGE_KEY);
+      // 分ける前の入力は、この版を最初に開いたときの操作者に引き継ぐ
+      if(first && op && old && !lsGet(OLD_DONE) && !lsGet(cleanKey(op))){ lsSet(cleanKey(op), old); if(lsGet(cleanKey(op))) answerOld(op); }
+      if(!first || !lsGet(cleanKey(op))) clearClean();
+      if(op) loadAll(true);
+      const box = document.getElementById('cleanOldBox');
+      if(box) box.hidden = !(op && old && !lsGet(cleanKey(op)) && !oldAnswers()[op]);
+    }
+    function clearClean(){
+      document.getElementById('scheduleInner').innerHTML = '';
+      document.getElementById('swapPanel').style.display = 'none';
+      const h = document.getElementById('proposalHintArea'); if(h) h.style.display = 'none';
+      applyUiState(blankState);
+      document.getElementById('studentCountSelect').value = '';
+    }
     let _saveTimer = null;
 
     function requestAutoSave(){
@@ -2300,14 +2330,19 @@
       if (isLoading) return;
       // 保存した記録を開いて再読み込みする途中（window.ttCleanSuppressSave === true）は、今の画面で上書きしない
       if (window.ttCleanSuppressSave === true) { clearTimeout(_saveTimer); return; }
+      if (!cleanOp) return;
       try{
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(getUiState()));
+        const st = getUiState();
+        // まだ何も入れていない先生の空の画面は保存しない
+        if(!st.students.length && !st.places.length && !st.lastSchedule && !lsGet(cleanKey(cleanOp))) return;
+        localStorage.setItem(cleanKey(cleanOp), JSON.stringify(st));
+        document.getElementById('cleanOldBox').hidden = true;
         if(!silent) alert('保存しました。');
       }catch(e) { if(!silent) alert('保存に失敗しました: ' + e); }
     }
 
     function loadAll(silent=false){
-      const raw = localStorage.getItem(STORAGE_KEY); if(!raw) return false;
+      const raw = lsGet(cleanKey(cleanOp)); if(!raw) return false;
       const state = safeJsonParse(raw); if(!state) return false;
       try{ applyUiState(state); return true; }catch(e){ return false; }
     }
@@ -2838,8 +2873,15 @@
       if(everyCb){ everyCb.addEventListener('change', ()=>{ const checked=everyCb.checked; weekdayChecks.forEach(cb=>{ if(cb.value!=='毎日') cb.checked=checked; }); saveAll(true); }); }
       if(document.getElementById('placeNameSelect1')) document.getElementById('placeNameSelect1').addEventListener('change', updatePlaceNameInputFromSelect1);
       setupAutoSaveHandlers(); 
-      loadAll(true); 
+      blankState = getUiState();
+      showCleanOf(window.ttOperator || '', true);
       renderPlaceSummary();
+      window.addEventListener('tt-operator-change', () => {
+        clearTimeout(_saveTimer); saveAll(true);   // 前の先生の入力を、前の先生の分として保存してから切り替える
+        showCleanOf(window.ttOperator || '', false);
+      });
+      document.getElementById('cleanOldUse').onclick = () => { lsSet(cleanKey(cleanOp), lsGet(STORAGE_KEY)); answerOld(cleanOp); showCleanOf(cleanOp, false); };
+      document.getElementById('cleanOldNo').onclick = () => { answerOld(cleanOp); document.getElementById('cleanOldBox').hidden = true; };
     });
   
     window.applyStudentCount = applyStudentCount;
@@ -10855,6 +10897,36 @@
     const inDays = (sc, iso) => { const a = daysRange(sc); return !!a[0] && a[0] <= iso && iso <= a[1]; };
     const TT_END_TXT = (() => { const a = TIMETABLE_END_ISO.split('-').map(Number); return a[0] + '年' + a[1] + '月' + a[2] + '日'; })();
     window.ttDayRule = dayRule;
+    // その日のそのコマに授業を入れてよいかの注意（授業交換の実施日で使う）。g＝学年、p＝時限
+    window.ttSlotWarn = function(sc, iso, g, p){
+      const info = dayInfo(iso), out = [];
+      if(info.offBy[sc] || info.sat2By[sc]) return ['授業のない日（休業日）です'];
+      const r = dayRule(sc, iso, g);
+      if(r.none) out.push('授業のない日です（' + r.none + '）');
+      else if(r.exam) out.push('試験の日です（' + r.exam + '）');
+      else if(r.max && p > r.max) out.push('この日の授業は' + r.max + '限までです');
+      ((sdata(sc).days[iso] || {}).e || []).forEach(t => {
+        const m = /([月火水木金土])曜([1-7])限の授業を[月火水木金土]([1-7])限に実施/.exec(nf(t));
+        if(m && +m[3] === p && forGrade(t, g)) out.push('この日の' + p + '限は' + m[1] + '曜' + m[2] + '限の授業です');
+      });
+      if(!out.length) r.warn.forEach(t => out.push('時間割が変わるかもしれません（' + t + '）'));
+      return out;
+    };
+    // 行事予定にある定期試験を、試験ごとに日付の一覧で返す（試験監督の試験日で使う）。追試・説明会は除く
+    window.ttExamPeriods = function(sc, g){
+      const days = sdata(sc).days, out = [];
+      const open = iso => { const i = dayInfo(iso); return !i.offBy[sc] && !i.sat2By[sc]; };
+      const isExam = t => EXAM_RE.test(nf(t)) && !/追試|説明会|準備/.test(t) && forGrade(t, g);
+      const sp = spans(sc);
+      Object.keys(days).sort().forEach(iso => (days[iso].e || []).filter(isExam).forEach(t => {
+        const name = nf(t).replace(/\(.*?\)/g, '').trim(), x = sp.find(y => y.from === iso && y.t === t), ds = [];
+        for(const d = new Date(iso + 'T00:00:00'), to = x ? x.to : iso; isoOf(d) <= to; d.setDate(d.getDate() + 1)) if(open(isoOf(d))) ds.push(isoOf(d));
+        const last = out[out.length - 1];
+        if(last && last.name === name && new Date(iso) - new Date(last.dates[last.dates.length - 1]) <= 4 * 864e5) ds.forEach(d => { if(last.dates.indexOf(d) < 0) last.dates.push(d); });
+        else if(ds.length) out.push({ name: name, dates: ds });
+      }));
+      return out;
+    };
     // 移動教室の一覧は旧時間割（10/26〜）に合わせたもの。新時間割で科目が変わったコマに前の科目の教室を出さないよう、旧と同じ科目のコマだけ返す
     const subjSets = {};
     function subjOf(ver, k){
@@ -11304,14 +11376,15 @@
         list.forEach(b => {
           const sel = dateSel[b.key];
           const wdMis = sel && b.day && WD[new Date(sel.iso).getDay()] !== b.day;
-          const offMis = sel && window.ttDayInfo && window.ttDayInfo(sel.iso).offBy[/【中】/.test(origin) ? 'JH' : 'HS'];
+          const gr = (/限\s*([1-3])年/.exec(origin) || [])[1];
+          const warns = sel && window.ttSlotWarn ? window.ttSlotWarn(/【中】/.test(origin) ? 'JH' : 'HS', sel.iso, +gr || 0, +b.period || 0) : [];
           const lbl = b.label + '　' + (b.day || '') + (b.period || '') + (b.period ? '限' : '') + (b.subject ? '　' + String(b.subject).replace(/</g,'&lt;') : '');
           html += '<div class="dp-row' + (active === b.key ? ' active' : '') + '" data-key="' + b.key.replace(/"/g,'&quot;') + '">'
             + '<span class="dp-name">' + lbl + '</span>'
             + '<button type="button" class="dp-set">' + (sel ? sel.m + '/' + sel.d + '(' + WD[new Date(sel.iso).getDay()] + ')' : '日付を選ぶ') + '</button>'
             + (sel ? '<button type="button" class="dp-clr" title="クリア">×</button>' : '')
             + (wdMis ? '<span class="dp-warn">⚠ 曜日が違います（' + b.day + '曜の授業）</span>' : '')
-            + (offMis ? '<span class="dp-warn">⚠ 授業のない日（休業日）です</span>' : '')
+            + warns.map(w => '<span class="dp-warn">⚠ ' + w.replace(/&/g,'&amp;').replace(/</g,'&lt;') + '</span>').join('')
             + '</div>';
         });
       });
@@ -12085,8 +12158,20 @@
     }
     function renderSettings(){ renderTimes(); renderClassSlots(); }
     // ② 試験日と科目（学年ごとの表：行＝日付、列＝時限）
+    // 行事予定から、今日以降（終わっていないもの）でいちばん近い定期試験
+    function nextExam(){
+      const today = isoOf(new Date());
+      return (window.ttExamPeriods ? window.ttExamPeriods(S.school, S.cur) : []).find(x => x.dates[x.dates.length - 1] >= today) || null;
+    }
+    function renderFromCal(){
+      const b = $('epFromCal'), x = nextExam(); if(!b) return;
+      const left = x ? x.dates.filter(i => !S.dates.some(d => d.iso === i)) : [];
+      b.disabled = !left.length;
+      const rng = x ? md(x.dates[0]) + (x.dates.length > 1 ? '〜' + md(x.dates[x.dates.length - 1]) : '') : '';
+      b.textContent = !x ? '行事予定に、これからの定期試験はありません' : (left.length ? '📅 行事予定から入れる：' : '✓ 行事予定の試験日を入れました：') + x.name + ' ' + rng;
+    }
     function renderDateGrid(){
-      sortDates();
+      sortDates(); renderFromCal();
       if(!S.gtab || S.grades.indexOf(+S.gtab) < 0) S.gtab = S.grades[0] || 1;
       const g = +S.gtab;
       $('epGTab').innerHTML = ''; if($('epGTab').parentElement) $('epGTab').parentElement.style.display = 'none';
@@ -12218,6 +12303,10 @@
     });
     // 試験日と科目
     $('epGTab').addEventListener('click', e => { const b = e.target.closest('button[data-g]'); if(!b) return; S.gtab = +b.dataset.g; save(); renderDateGrid(); });
+    $('epFromCal').addEventListener('click', () => {
+      const x = nextExam(); if(!x) return;
+      x.dates.forEach(ensureDate); save(); renderDateGrid(); renderUnavail();
+    });
     $('epAddDate').addEventListener('click', () => {
       const last = S.dates.length ? parseIso(S.dates[S.dates.length - 1].iso) : new Date();
       const d = new Date(last); d.setDate(d.getDate() + 1);
@@ -12690,8 +12779,8 @@
   (function(){
     const TYPES = {
       swap:  { label: '授業交換', tab: 'swap' },
-      clean: { label: '清掃当番', tab: 'clean', key: 'seisou_touban_app_v6_proposal' },
-      exam:  { label: '試験監督', tab: 'exam',  key: 'examProctor_v1' }
+      clean: { label: '清掃当番', tab: 'clean', key: () => window.ttCleanKey(op()) },
+      exam:  { label: '試験監督', tab: 'exam',  key: () => 'examProctor_v1' }
     };
     const MAX = 60;   // 種類ごとの上限（古いものから消える）
     const op = () => { try { return String(window.ttOperator || localStorage.getItem('ttOperator') || ''); } catch(e){ return ''; } };
@@ -12702,7 +12791,7 @@
     const stamp = d => { const t = new Date(d); return (t.getMonth()+1) + '/' + t.getDate() + ' ' + String(t.getHours()).padStart(2,'0') + ':' + String(t.getMinutes()).padStart(2,'0'); };
     function snapshot(type){
       if(type === 'swap'){ const it = window.ttPrintCart ? window.ttPrintCart.items() : []; return it.length ? { items: it } : null; }
-      const raw = localStorage.getItem(TYPES[type].key); return raw ? { raw } : null;
+      const raw = localStorage.getItem(TYPES[type].key()); return raw ? { raw } : null;
     }
     function preview(type, data){
       if(type === 'swap') return (data.items || []).slice(0, 3).map(it => window.ttPrintCart ? window.ttPrintCart.label(it) : it.pId).join(' ／ ') + ((data.items || []).length > 3 ? ' ほか' : '');
@@ -12744,7 +12833,7 @@
       if(e.target.closest('.rec-open')){
         if(type === 'swap'){ if(window.ttPrintCart) window.ttPrintCart.load(r.data.items); close(); const t = document.querySelector('#viewTabs [data-view="swap"]'); if(t) t.click(); const g = document.querySelector('.ttg-seg [data-go="swap"]'); if(g) g.click(); if(window.ttLog) window.ttLog('記録を開く', '授業交換：' + r.title); return; }
         if(type === 'clean') window.ttCleanSuppressSave = true;   // 再読み込みの前に清掃当番が今の状態で上書き保存しないように
-        try { localStorage.setItem(TYPES[type].key, r.data.raw); } catch(err){ window.ttCleanSuppressSave = false; alert('開けませんでした。'); return; }
+        try { localStorage.setItem(TYPES[type].key(), r.data.raw); } catch(err){ window.ttCleanSuppressSave = false; alert('開けませんでした。'); return; }
         if(window.ttLog) window.ttLog('記録を開く', TYPES[type].label + '：' + r.title);
         location.hash = '#' + TYPES[type].tab; location.reload();
       }
