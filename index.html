@@ -9,10 +9,10 @@
   <meta name="theme-color" content="#0071e3">
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <style>
-    body { font-family: system-ui, sans-serif; margin: 20px; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, system-ui, sans-serif; margin: 20px; color:#1d1d1f; }
     h1 { font-size: 1.3rem; margin-bottom: 0.3rem; display:flex; align-items:center; gap:10px; }
     #ttBadge { font-size:0.75rem; font-weight:700; padding:3px 9px; border-radius:12px; white-space:nowrap;
-               background:#1565c0; color:#fff; letter-spacing:0.03em; }
+               background:#0071e3; color:#fff; letter-spacing:0.03em; }
     #ttBadge.old { background:#6a1b9a; }
     #updateInfo { font-size:0.78rem; color:#777; margin:0 0 0.8rem; }
     h2 { font-size: 1.1rem; margin-top: 1.4rem; }
@@ -41,7 +41,7 @@
     .no-cand-panel h2 { margin-top: 0.4rem; }
     .no-cand-panel ul { margin: 0.4rem 0 0.6rem 1.2rem; padding: 0; }
     .no-cand-panel li { margin: 3px 0; font-size: 0.92rem; }
-    .no-cand-panel details summary { cursor: pointer; color: #1565c0; font-size: 0.9rem; margin: 4px 0; }
+    .no-cand-panel details summary { cursor: pointer; color: #0071e3; font-size: 0.9rem; margin: 4px 0; }
     .no-cand-panel table { background: #fff; }
 
     /* 教員名ホバー用 */
@@ -205,7 +205,7 @@
       padding: 0 2px;
       margin-right: 1px;
     }
-    .tt-school.hs { background: #1565c0; }  /* 高校＝青 */
+    .tt-school.hs { background: #0071e3; }  /* 高校＝青 */
     .tt-school.jh { background: #2e7d32; }  /* 中学＝緑 */
 
     /* ===== 複数人（A⇔B⇔C／A⇔B・A⇔C など）の時間割ツールチップ ===== */
@@ -220,7 +220,7 @@
       .tt-tip-panes.multi { grid-template-columns: 1fr; }
       .tt-tip-panes.multi .tt-tip-pane { width: 100%; }
     }
-    .plan-c1 { --pc: #1e88e5; --pcbg: #e3f2fd; }
+    .plan-c1 { --pc: #0071e3; --pcbg: #e3f2fd; }
     .plan-c2 { --pc: #fb8c00; --pcbg: #fff3e0; }
     .plan-c3 { --pc: #43a047; --pcbg: #e8f5e9; }
     .plan-c4 { --pc: #8e24aa; --pcbg: #f3e5f5; }
@@ -257,10 +257,10 @@
     }
     .tt-lesson-cell.tt-multi .tt-lesson:hover {
       background: #bbdefb;
-      outline: 1px solid #1976d2;
+      outline: 1px solid #0071e3;
     }
     .tt-lesson-cell.tt-selected {
-      outline: 3px solid #1565c0;
+      outline: 3px solid #0071e3;
       outline-offset: -3px;
       background: #bbdefb;
     }
@@ -406,7 +406,7 @@
       transition: background-color 0.2s;
     }
     #toggleClassTtBtn:hover {
-      background: #1976d2;
+      background: #0071e3;
     }
 
     /* 印刷用一括保持・チェックボックスデザイン */
@@ -517,16 +517,16 @@
     #ttCalendar th, #ttCalendar td { width:2.1em; height:2em; text-align:center; padding:0; }
     #ttCalendar th { font-size:0.75rem; color:#607d8b; font-weight:600; }
     #ttCalendar th.sun, #ttCalendar td.sun { color:#c62828; }
-    #ttCalendar th.sat, #ttCalendar td.sat { color:#1565c0; }
+    #ttCalendar th.sat, #ttCalendar td.sat { color:#0071e3; }
     #ttCalendar td span { display:inline-block; width:1.8em; line-height:1.8em; border-radius:50%; }
     #ttCalendar td.other span { opacity:0.3; }
-    #ttCalendar td.today span { background:#1976d2; color:#fff; font-weight:700; }
+    #ttCalendar td.today span { background:#0071e3; color:#fff; font-weight:700; }
     #ttCalendar td.switch span { background:#ef6c00; color:#fff; font-weight:700; }
-    #ttCalendar td.today.switch span { background:#ef6c00; box-shadow:0 0 0 2px #fff, 0 0 0 4px #1976d2; }
+    #ttCalendar td.today.switch span { background:#ef6c00; box-shadow:0 0 0 2px #fff, 0 0 0 4px #0071e3; }
     #ttCalendar #calStatus { margin-top:2px; font-weight:600; font-size:0.8rem; }
     #ttBadge { cursor:pointer; user-select:none; transition:filter .15s; }
     #ttBadge:hover { filter:brightness(1.15); }
-    #ttBadge:focus-visible { outline:2px solid #1976d2; outline-offset:2px; }
+    #ttBadge:focus-visible { outline:2px solid #0071e3; outline-offset:2px; }
     #ttCalendar { float:right; margin-right:100px; width:340px; box-sizing:border-box; }
     #ttCalendar.cal-hidden { display:none !important; }
     @media (max-width: 700px) {
@@ -561,14 +561,14 @@
     #ttCalendar td.sat2:not(.today):not(.switch) span { background:#b2ebf2; color:#006064; }
     #ttCalendar td.ev-hs span, #ttCalendar td.ev-jh span { position:relative; }
     #ttCalendar td.ev-hs span::after, #ttCalendar td.ev-jh span::before { content:''; position:absolute; bottom:1px; width:4px; height:4px; border-radius:50%; }
-    #ttCalendar td.ev-hs span::after { background:#1565c0; left:50%; margin-left:-2px; }
+    #ttCalendar td.ev-hs span::after { background:#0071e3; left:50%; margin-left:-2px; }
     #ttCalendar td.ev-jh span::before { background:#2e7d32; left:50%; margin-left:-2px; }
     #ttCalendar td.ev-hs.ev-jh span::after { margin-left:1px; }
     #ttCalendar td.ev-hs.ev-jh span::before { margin-left:-5px; }
     #ttCalendar td.today.ev-hs span::after, #ttCalendar td.switch.ev-hs span::after, #ttCalendar td.today.ev-jh span::before, #ttCalendar td.switch.ev-jh span::before { background:#fff; }
     #ttCalendar td.off-part:not(.today):not(.switch) span { background:#fce4ec; box-shadow:inset 0 0 0 2px #f06292; color:#880e4f; }
     #calEvents .ce-tag { display:inline-block; font-size:0.7rem; font-weight:700; color:#fff; border-radius:3px; padding:0 4px; margin-right:4px; line-height:1.4; }
-    #calEvents .ce-tag.hs { background:#1565c0; } #calEvents .ce-tag.jh { background:#2e7d32; }
+    #calEvents .ce-tag.hs { background:#0071e3; } #calEvents .ce-tag.jh { background:#2e7d32; }
     #ttCalendar td.sel span { outline:2px solid #5e35b1; outline-offset:1px; }
     #ttCalendar td[data-iso] span { cursor:pointer; }
     #ttCalendar #calEvents { margin-top:6px; padding:6px 8px; border-top:1px solid #cfd8dc; font-size:0.8rem; line-height:1.5; max-height:14em; overflow:auto; }
@@ -632,7 +632,7 @@
     #viewTabs .vtab { border:1px solid #cfd8dc; border-bottom:none; background:#f5f7f8; color:#455a64; padding:6px 14px;
       border-radius:8px 8px 0 0; cursor:pointer; font-size:0.95rem; font-weight:600; margin-bottom:-2px; }
     #viewTabs .vtab:hover { background:#eceff1; }
-    #viewTabs .vtab.active { background:#fff; color:#1565c0; border-color:#90a4ae; border-bottom:2px solid #fff; }
+    #viewTabs .vtab.active { background:#fff; color:#0071e3; border-color:#90a4ae; border-bottom:2px solid #fff; }
     .view.hidden { display:none; }
     @media (max-width:700px) { #viewTabs .vtab { padding:6px 10px; font-size:0.85rem; } }
 
@@ -756,11 +756,11 @@
     #ttCalendar #calEvents { max-height:none; }
     #calEvents .dtt { margin-top:8px; padding-top:6px; border-top:1px solid #cfd8dc; }
     #calEvents .dtt-head { display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin-bottom:4px; }
-    #calEvents .dtt-toggle { border:none; background:none; cursor:pointer; font-weight:700; font-size:1em; color:#1565c0; padding:2px 4px; margin-right:4px; }
+    #calEvents .dtt-toggle { border:none; background:none; cursor:pointer; font-weight:700; font-size:1em; color:#0071e3; padding:2px 4px; margin-right:4px; }
     #calEvents .dtt-toggle:hover { text-decoration:underline; }
     #calEvents .dtt-sep { width:6px; }
     #calEvents .dtt-chip { border:1px solid #b0bec5; background:#f5f7f8; border-radius:12px; padding:1px 10px; cursor:pointer; font-size:0.85em; }
-    #calEvents .dtt-chip.on { background:#1565c0; border-color:#1565c0; color:#fff; font-weight:700; }
+    #calEvents .dtt-chip.on { background:#0071e3; border-color:#0071e3; color:#fff; font-weight:700; }
     #calEvents .dtt-status { font-size:0.85em; color:#455a64; margin:2px 0 4px; font-weight:600; }
     #calEvents .dtt-scroll { overflow-x:auto; }
     #calEvents .dtt-table { border-collapse:collapse; width:100%; font-size:0.8em; }
@@ -803,7 +803,7 @@
     .mv-title { font-weight:700; font-size:1.05rem; }
     .mv-seg { display:inline-flex; gap:4px; flex-wrap:wrap; }
     .mv-chip { border:1px solid #b0bec5; background:#f5f7f8; border-radius:14px; padding:3px 12px; cursor:pointer; font-size:0.92rem; }
-    .mv-chip.on { background:#1565c0; border-color:#1565c0; color:#fff; font-weight:700; }
+    .mv-chip.on { background:#0071e3; border-color:#0071e3; color:#fff; font-weight:700; }
     .mv-search { padding:5px 8px; font-size:16px; border:1px solid #90a4ae; border-radius:6px; min-width:12em; }
     .mv-legend { display:flex; flex-wrap:wrap; gap:4px 14px; font-size:0.85rem; margin:4px 0 8px; align-items:center; }
     .mv-legend i { display:inline-block; width:1.1em; height:0.9em; border:1px solid #90a4ae; vertical-align:-1px; margin-right:4px; }
@@ -889,7 +889,7 @@
     #viewExam input[type=text], #viewExam input[type=number], #viewExam input[type=date], #viewExam select { padding:4px; font-size:0.9rem; }
     #viewExam .ep-btn { padding:7px 12px; border:1px solid #90a4ae; border-radius:6px; background:#f5f7f8; cursor:pointer; font-size:0.9rem; margin:4px 6px 4px 0; }
     #viewExam .ep-btn:hover { background:#eceff1; }
-    #viewExam .ep-btn.pri { background:#1565c0; color:#fff; border-color:#1565c0; font-weight:700; }
+    #viewExam .ep-btn.pri { background:#0071e3; color:#fff; border-color:#0071e3; font-weight:700; }
     #viewExam .ep-btn.sm { padding:3px 8px; font-size:0.8rem; }
     #viewExam .ep-btn:disabled { opacity:.5; cursor:default; }
     #viewExam .ep-hint { font-size:0.8rem; color:#78909c; margin:2px 0 6px; }
@@ -901,7 +901,7 @@
     #viewExam .ep-evlist { max-height:150px; overflow-y:auto; border:1px solid #e0e0e0; border-radius:6px; padding:4px 8px; background:#fafafa; }
     #viewExam .ep-evlist label { display:flex; margin:2px 0; }
     #viewExam .ep-kind { display:inline-block; font-size:0.72rem; font-weight:700; color:#fff; border-radius:3px; padding:0 5px; margin-right:6px; line-height:1.5; flex:0 0 auto; }
-    #viewExam .ep-kind.te { background:#1565c0; } #viewExam .ep-kind.mo { background:#ef6c00; }
+    #viewExam .ep-kind.te { background:#0071e3; } #viewExam .ep-kind.mo { background:#ef6c00; }
     #viewExam .ep-tlist td input[type=number] { width:4.2em; }
     #viewExam .ep-time-row td { background:#f1f8e9; white-space:nowrap; }
     #viewExam .ep-time-row input[type=time] { width:6.6em; padding:2px; font-size:0.85rem; }
@@ -919,17 +919,17 @@
     #viewExam .ep-stale { border-color:#e53935; background:#ffebee; }
     #viewExam .ep-stats { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0; }
     #viewExam .ep-stat { border:1px solid #cfd8dc; border-radius:8px; padding:4px 10px; background:#f5f7f8; font-size:0.85rem; }
-    #viewExam .ep-stat b { font-size:1.1rem; color:#1565c0; }
+    #viewExam .ep-stat b { font-size:1.1rem; color:#0071e3; }
     #viewExam .ep-chips { display:flex; flex-wrap:wrap; gap:4px; margin:8px 0; }
     #viewExam .ep-chip { border:1px solid #90a4ae; border-radius:16px; padding:5px 12px; background:#fff; cursor:pointer; font-size:0.88rem; }
-    #viewExam .ep-chip.on { background:#1565c0; color:#fff; border-color:#1565c0; font-weight:700; }
+    #viewExam .ep-chip.on { background:#0071e3; color:#fff; border-color:#0071e3; font-weight:700; }
     #viewExam table.ep-grid th, #viewExam table.ep-grid td { text-align:center; min-width:4.6em; }
     #viewExam table.ep-grid td.ep-subj { text-align:left; min-width:6em; font-weight:700; }
     #viewExam table.ep-grid td.ep-subj small { display:block; font-weight:400; color:#6a1b9a; font-size:0.75rem; }
     #viewExam .ep-cell { display:block; cursor:pointer; border-radius:4px; padding:3px 2px; margin:1px 0; white-space:nowrap; }
     #viewExam .ep-cell:hover { outline:2px solid #90caf9; }
     #viewExam .ep-cell.tt { background:#e8f5e9; }
-    #viewExam .ep-cell.lock { box-shadow:inset 0 0 0 2px #1565c0; }
+    #viewExam .ep-cell.lock { box-shadow:inset 0 0 0 2px #0071e3; }
     #viewExam .ep-cell.empty { background:#ffcdd2; color:#b71c1c; font-weight:700; }
     #viewExam .ep-cell.soft { background:#fff3e0; }
     #viewExam td.ep-res { background:#f3e5f5; }
@@ -941,7 +941,7 @@
     #viewExam table.ep-tv td.rs { background:#f3e5f5; }
     #viewExam table.ep-tv td.na { color:#9e9e9e; font-size:0.75rem; background:#fafafa; }
     #viewExam table.ep-tv tr.hi td.cnt { color:#c62828; font-weight:700; }
-    #viewExam table.ep-tv tr.lo td.cnt { color:#1565c0; font-weight:700; }
+    #viewExam table.ep-tv tr.lo td.cnt { color:#0071e3; font-weight:700; }
     #epModal { position:fixed; inset:0; background:rgba(0,0,0,.35); z-index:2000; display:flex; align-items:center; justify-content:center; }
     #epModal.hidden { display:none; }
     #epModal .box { background:#fff; border-radius:10px; padding:14px 16px; width:min(440px, 92vw); box-shadow:0 6px 24px rgba(0,0,0,.25); }
@@ -950,7 +950,7 @@
     #epModal .note { font-size:0.8rem; color:#607d8b; }
     #epModal .acts { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
     #epModal button { padding:8px 12px; border-radius:6px; border:1px solid #90a4ae; background:#f5f7f8; cursor:pointer; }
-    #epModal button.pri { background:#1565c0; color:#fff; border-color:#1565c0; font-weight:700; }
+    #epModal button.pri { background:#0071e3; color:#fff; border-color:#0071e3; font-weight:700; }
     @media (max-width:700px) {
       #viewExam .ep-date table input[type=text] { width:6.5em; }
       #viewExam .ep-cell { font-size:0.8rem; }
@@ -1188,11 +1188,11 @@
     .tt-ver { display:inline-flex; background:#f2f2f7; border-radius:12px; padding:3px; gap:2px; margin:0 10px 8px 0; vertical-align:middle; }
     .tt-ver button { border:none; background:transparent; border-radius:9px; padding:7px 16px; font-size:0.95rem; font-weight:600; color:#6e6e73; cursor:pointer; font-family:inherit; line-height:1.2; }
     .tt-ver button small { display:block; font-size:0.72rem; font-weight:500; opacity:.85; }
-    .tt-ver button.on[data-v=new] { background:#1565c0; color:#fff; box-shadow:0 1px 4px rgba(21,101,192,.35); }
+    .tt-ver button.on[data-v=new] { background:#0071e3; color:#fff; box-shadow:0 1px 4px rgba(0,113,227,.35); }
     .tt-ver button.on[data-v=old] { background:#6a1b9a; color:#fff; box-shadow:0 1px 4px rgba(106,27,154,.35); }
     .tt-ver-pill { display:inline-block; font-size:0.78em; font-weight:700; color:#fff; border-radius:980px; padding:2px 10px; margin-left:8px; vertical-align:middle; }
-    .tt-ver-pill.new { background:#1565c0; } .tt-ver-pill.old { background:#6a1b9a; }
-    .class-tt-container.ver-new { border-top:5px solid #1565c0; border-radius:6px; padding-top:4px; }
+    .tt-ver-pill.new { background:#0071e3; } .tt-ver-pill.old { background:#6a1b9a; }
+    .class-tt-container.ver-new { border-top:5px solid #0071e3; border-radius:6px; padding-top:4px; }
     .class-tt-container.ver-old { border-top:5px solid #6a1b9a; border-radius:6px; padding-top:4px; background:#faf5fc; }
 
     /* ===== 試験監督：日程カードの折りたたみ ===== */
@@ -1402,6 +1402,54 @@
 
   <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <style id="ui-tokens">
+    /* ===== デザインの決まり（2026-12 UI改善）。新しく書く見た目はここの変数だけを使う ===== */
+    :root {
+      --c-accent:#0071e3; --c-accent-weak:#e8f1fd; --c-text:#1d1d1f; --c-sub:#6e6e73; --c-line:#d2d2d7;
+      --c-surface:#ffffff; --c-bg:#f5f5f7; --c-ok:#2e7d32; --c-warn:#b26a00; --c-err:#c62828;
+      --fs-h1:22px; --fs-h2:18px; --fs-body:16px; --fs-sm:14px; --fs-xs:12px;
+      --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px;
+      --r-btn:8px; --r-card:12px; --tap:44px;
+    }
+    h1 { font-size:var(--fs-h1); }
+    /* ボタン：形をそろえる（主ボタンは .btn.primary、危険は .btn.danger） */
+    .btn { border:1px solid var(--c-line); border-radius:var(--r-btn); background:var(--c-surface); color:var(--c-text);
+      font-family:inherit; font-size:var(--fs-sm); font-weight:600; min-height:40px; padding:8px 14px; transition:background .15s, border-color .15s; }
+    .btn:hover { background:var(--c-bg); border-color:#b0b0b8; }
+    .btn.primary { background:var(--c-accent); border-color:var(--c-accent); color:#fff; }
+    .btn.danger { background:var(--c-surface); border-color:var(--c-err); color:var(--c-err); }
+    button:focus-visible, .btn:focus-visible, select:focus-visible, input:focus-visible { outline:3px solid rgba(0,113,227,.45); outline-offset:2px; }
+    /* 画面切り替えのタブ（PC）：角丸の切り替えボタン */
+    #viewTabs { gap:4px; border-bottom:none; padding:4px; background:#f2f2f7; border-radius:12px; margin:6px 0 14px; width:max-content; max-width:100%; box-sizing:border-box; }
+    #viewTabs .vtab { border:none; border-radius:9px; background:transparent; color:#3a3a3c; padding:8px 16px; font-family:inherit; font-size:15px; font-weight:600; min-height:40px; }
+    #viewTabs .vtab:hover { background:rgba(0,0,0,.05); }
+    #viewTabs .vtab.active { background:var(--c-surface); color:var(--c-accent); box-shadow:0 1px 3px rgba(0,0,0,.12); border-bottom:none; }
+    #viewTabs .vt-ico { margin-right:6px; }
+    #viewTabs .vt-short { display:none; }
+    #viewUniv .univ-seg button.univ-go-ts { display:none; }
+    /* スマホ・iPad：タブを画面の下に固定（短大・専門は「大学・進路」の中に移す） */
+    @media (max-width:1100px) {
+      body { padding-bottom:calc(76px + env(safe-area-inset-bottom)); }
+      #viewTabs { position:fixed; left:0; right:0; bottom:0; z-index:900; margin:0; width:auto; max-width:none; border-radius:0;
+        background:rgba(255,255,255,.94); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-top:1px solid var(--c-line);
+        padding:4px 4px calc(4px + env(safe-area-inset-bottom)); display:flex; justify-content:space-around; gap:0; overflow:visible; }
+      #viewTabs .vtab { flex:1 1 0; min-width:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+        padding:6px 2px; background:transparent; box-shadow:none; color:var(--c-sub); font-size:11px; font-weight:600; min-height:54px; position:relative; }
+      #viewTabs .vtab:hover { background:transparent; }
+      #viewTabs .vtab.active, #viewTabs .vtab.ts-on { background:transparent; box-shadow:none; color:var(--c-accent); }
+      #viewTabs .vtab .vt-ico { margin:0; font-size:21px; line-height:1.1; }
+      #viewTabs .vtab .vt-lab { display:none; }
+      #viewTabs .vtab .vt-short { display:block; white-space:nowrap; }
+      #viewTabs .vtab[data-view="ts"] { display:none; }
+      #viewTabs .vtab .univ-badge { position:absolute; top:2px; left:56%; margin:0; }
+      #viewUniv .univ-seg button.univ-go-ts { display:inline-block; }
+    }
+    /* ホーム：1列表示のときは「今日の予定・自分の授業・時間割」をカレンダーより上に */
+    @media (max-width:900px) {
+      #homeDayCol { order:-1; }
+    }
+    @media print { #viewTabs { display:none !important; } body { padding-bottom:0 !important; } }
+  </style>
 </head><body>
   <script>
   // ===== 操作ログ：誰が・いつ・何をしたかを端末にため、GAS（logシート）へ送る =====
@@ -10294,7 +10342,7 @@
         + 'b { font-weight:bold; }'
         + '.print-toolbar { position:sticky; top:0; z-index:10; display:flex; flex-wrap:wrap; align-items:center; gap:8px; background:#fffde7; border:1px solid #f9a825; border-radius:6px; padding:8px 10px; margin-bottom:10px; }'
         + '.print-toolbar button { font-size:16px; padding:8px 16px; border-radius:6px; border:1px solid #999; background:#fff; cursor:pointer; }'
-        + '.print-toolbar .pt-print { background:#1565c0; color:#fff; border-color:#1565c0; font-weight:700; }'
+        + '.print-toolbar .pt-print { background:#0071e3; color:#fff; border-color:#0071e3; font-weight:700; }'
         + '.print-toolbar .pt-hint { font-size:12px; color:#555; }'
         + '.print-toolbar .pt-opt { font-size:14px; cursor:pointer; white-space:nowrap; }'
         + PRINT_TT_CSS
@@ -10340,11 +10388,11 @@
       + '.ptt .tt-training { color:#444; font-style:italic; }'
       + '.ptt .tt-more { color:#555; }'
       + '.ptt .tt-school { display:inline-block; font-size:0.85em; line-height:1.1; color:#fff; background:#777; border-radius:2px; padding:0 2px; margin-right:1px; -webkit-print-color-adjust:exact; print-color-adjust:exact; }'
-      + '.ptt .tt-school.hs { background:#1565c0; } .ptt .tt-school.jh { background:#2e7d32; }'
+      + '.ptt .tt-school.hs { background:#0071e3; } .ptt .tt-school.jh { background:#2e7d32; }'
       + '.ptt .tt-table td.mv-from { background:#ffe0b2; box-shadow:inset 0 0 0 2px #e65100; -webkit-print-color-adjust:exact; print-color-adjust:exact; }'
-      + '.ptt .tt-table td.mv-to { box-shadow:inset 0 0 0 2px #1565c0; background:#e3f2fd; -webkit-print-color-adjust:exact; print-color-adjust:exact; }'
+      + '.ptt .tt-table td.mv-to { box-shadow:inset 0 0 0 2px #0071e3; background:#e3f2fd; -webkit-print-color-adjust:exact; print-color-adjust:exact; }'
       + '.ptt .mv-note { display:block; font-weight:bold; font-size:0.95em; line-height:1.1; }'
-      + '.ptt td.mv-from .mv-note { color:#bf360c; } .ptt td.mv-to .mv-note { color:#0d47a1; }';
+      + '.ptt td.mv-from .mv-note { color:#bf360c; } .ptt td.mv-to .mv-note { color:#0050a8; }';
 
     // 印刷カートの全交換案から、関係する教員と「移動元／移動先」を集めて、教員ごとの時間割を並べる
     function buildPrintTimetablesSection(items, visible){
@@ -10427,7 +10475,7 @@
       st.textContent = '#printOverlay { position:fixed; inset:0; z-index:10000; background:#fff; overflow:auto; padding:8mm; color:#000; font-family:"Hiragino Kaku Gothic ProN","Meiryo",sans-serif; }'
         + '#printOverlay .print-toolbar { position:sticky; top:0; z-index:10; display:flex; flex-wrap:wrap; align-items:center; gap:8px; background:#fffde7; border:1px solid #f9a825; border-radius:6px; padding:8px 10px; margin-bottom:10px; }'
         + '#printOverlay .print-toolbar button { font-size:16px; padding:8px 16px; border-radius:6px; border:1px solid #999; background:#fff; cursor:pointer; }'
-        + '#printOverlay .print-toolbar .pt-print { background:#1565c0; color:#fff; border-color:#1565c0; font-weight:700; }'
+        + '#printOverlay .print-toolbar .pt-print { background:#0071e3; color:#fff; border-color:#0071e3; font-weight:700; }'
         + '#printOverlay .print-toolbar .pt-hint { font-size:12px; color:#555; }'
         + '#printOverlay .print-toolbar .pt-opt { font-size:14px; cursor:pointer; white-space:nowrap; }'
         + PRINT_TT_CSS
@@ -10445,7 +10493,7 @@
 
 
     // ===== 複数人の交換案（A⇔B⇔C／A⇔B・A⇔C／A⇔B＋C）：全員の時間割ツールチップ =====
-    const PLAN_COLORS = { 1:["#1e88e5","#e3f2fd"], 2:["#fb8c00","#fff3e0"], 3:["#43a047","#e8f5e9"], 4:["#8e24aa","#f3e5f5"] };
+    const PLAN_COLORS = { 1:["#0071e3","#e3f2fd"], 2:["#fb8c00","#fff3e0"], 3:["#43a047","#e8f5e9"], 4:["#8e24aa","#f3e5f5"] };
     const PLAN_NUM = { 1:"①", 2:"②", 3:"③", 4:"④" };
 
     // moves: [{ names:[教員...], lesson, toDay, toPeriod }]（配列の順番＝番号①②③④＝色）
@@ -11672,7 +11720,7 @@
       h += '<div class="ep-chips">' + examGrades.map(g => '<button type="button" class="ep-chip' + (viewTab === String(g) ? ' on' : '') + '" data-tab="' + g + '">' + schoolJa(S.school) + g + '年</button>').join('')
         + '<button type="button" class="ep-chip' + (viewTab === 'T' ? ' on' : '') + '" data-tab="T">先生別</button></div>';
       if(viewTab === 'T'){
-        h += '<div class="ep-legend"><span><i style="background:#eaf3ff"></i>監督</span><span><i style="background:#f3eefc"></i>予備</span><span style="color:#c62828">赤＝最多</span><span style="color:#1565c0">青＝最少</span></div>';
+        h += '<div class="ep-legend"><span><i style="background:#eaf3ff"></i>監督</span><span><i style="background:#f3eefc"></i>予備</span><span style="color:#c62828">赤＝最多</span><span style="color:#0071e3">青＝最少</span></div>';
         h += tvHtml(M, T, false);
       } else {
         h += '<div class="ep-legend"><span><i style="background:#e9f8ee"></i>★時間割どおり</span><span><i style="box-shadow:inset 0 0 0 2px #0071e3"></i>🔒固定</span><span><i style="background:#ffeceb"></i>未定</span><span>セルをタップで変更</span></div>';
@@ -12659,6 +12707,38 @@
     const openHash = () => { const m = (location.hash || '').match(/^#univ=(.+)$/); if(!m) return; let n = ''; try { n = decodeURIComponent(m[1]); } catch(e){ return; } if(n) window.ttUniv.open(n); };
     window.addEventListener('hashchange', openHash);
     window.addEventListener('DOMContentLoaded', () => setTimeout(() => { openHash(); const c = (location.hash || '').slice(1); if(SUB[c] && !api) window.dispatchEvent(new CustomEvent('tt:view', { detail: c })); }, 0));
+  })();
+  </script>
+  <script>
+  // ===== UI改善（2026-12）：タブの表示名を分け、スマホ・iPadの下のバー用の短い名前を付ける =====
+  (function(){
+    const SHORT = { home:'ホーム', swap:'授業', univ:'大学・進路', ts:'短大・専門', clean:'清掃', exam:'監督', move:'移動' };
+    document.querySelectorAll('#viewTabs .vtab').forEach(t => {
+      if(t.querySelector('.vt-lab')) return;
+      const badge = t.querySelector('.univ-badge'); if(badge) badge.remove();
+      const txt = t.textContent.trim(), m = txt.match(/^(\S+)\s+(.+)$/);
+      const ico = m ? m[1] : '', lab = m ? m[2] : txt;
+      const mk = (cls, s) => { const e = document.createElement('span'); e.className = cls; e.textContent = s; return e; };
+      t.textContent = '';
+      const i = mk('vt-ico', ico); i.setAttribute('aria-hidden', 'true');
+      const sh = mk('vt-short', SHORT[t.dataset.view] || lab); sh.setAttribute('aria-hidden', 'true');
+      t.append(i, mk('vt-lab', lab), sh);
+      t.setAttribute('aria-label', lab);
+      if(badge) t.appendChild(badge);
+    });
+    // 「大学・進路」の中に「短大・専門」への切り替えを置く（下のバーでは短大・専門のタブを出さないため）
+    const seg = document.getElementById('univSeg');
+    if(seg && !seg.querySelector('.univ-go-ts')){
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'univ-go-ts'; b.textContent = '🏫 短大・専門';
+      b.addEventListener('click', e => { e.stopPropagation(); const t = document.querySelector('#viewTabs [data-view="ts"]'); if(t) t.click(); });
+      seg.appendChild(b);
+    }
+    // 短大・専門を開いている間は、下のバーの「大学・進路」を選択中の色にする
+    const markTs = v => { const u = document.querySelector('#viewTabs [data-view="univ"]'); if(u) u.classList.toggle('ts-on', v === 'ts'); };
+    window.addEventListener('tt:view', e => markTs(e.detail));
+    const ts = document.getElementById('viewTS');
+    if(ts && !ts.classList.contains('hidden')) markTs('ts');
   })();
   </script>
 </body></html>
