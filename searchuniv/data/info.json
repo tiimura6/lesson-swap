@@ -164770,7 +164770,8 @@
 "https://passnavi.obunsha.co.jp/univ/0500/scholarship/",
 "https://www.aichi-edu.ac.jp/cie/out/overseas.html",
 "https://manabi.benesse.ne.jp/daigaku/school/1265/nyushi/hoshiki/ippan/",
-"https://search.keinet.ne.jp/1240/general/exam_result"
+"https://search.keinet.ne.jp/1240/general/exam_result",
+"https://www.aichi-edu.ac.jp/exam/faculty/info/past-exam.html"
 ],
 "departments": [
 {
@@ -165144,7 +165145,8 @@
 "scholar": "2026-11-30",
 "partners": "2026-12-01",
 "subjects": "2026-12-03",
-"methods": "2026-12-13"
+"methods": "2026-12-13",
+"qtrend": "2026-12-29"
 },
 "schedule": {
 "year": "2027年度入試",
@@ -166261,7 +166263,35 @@
 "https://search.keinet.ne.jp/1240/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"qtrend": {
+"u": [
+"https://www.aichi-edu.ac.jp/exam/faculty/info/past-exam.html"
+],
+"d": "2026-12-29"
 }
+},
+"qtrend": {
+"years": "2026（令和8年度）",
+"rows": [
+{
+"kubun": "一般選抜（前期）",
+"method": "教育学部",
+"subject": "外国語（英語）",
+"format": "大問4・日本語での説明中心＋英作文（200語以上）",
+"trend": "Ⅰスマートフォンと注意力の英文（内容説明・空所補充）Ⅱ科学の英文（照合・内容説明）Ⅲ長文（内容一致・整序・要旨）Ⅳ学生のAI利用の調査を英語で要約し自分の意見を書く。読解・言い換え・要約・論述の力を見る",
+"src": "https://www.aichi-edu.ac.jp/exam/files/gaikzn_ans_20260407.pdf"
+},
+{
+"kubun": "一般選抜（前期）",
+"method": "学校教員養成課程",
+"subject": "小論文",
+"format": "課題文を読み、決められた字数で論述",
+"trend": "教職への意欲と教育への関心・問題意識を問う。課題文の読み取り、字数内で考えをまとめること、論理的な構成を評価する",
+"src": "https://www.aichi-edu.ac.jp/exam/files/syouzn_ans_20260407.pdf"
+}
+],
+"note": "大学公式の「試験問題について」に問題と解答例（出題の意図・評価の観点）を掲載。ほかに各専修の総合問題・実技あり"
 }
 },
 "浜松医科大学": {
@@ -205365,7 +205395,8 @@
 "partners": "2026-12-04",
 "scholar": "2026-12-20",
 "eng": "2026-12-20",
-"subjects": "2026-12-20"
+"subjects": "2026-12-20",
+"qtrend": "2026-12-29"
 },
 "departments": [
 {
@@ -205445,7 +205476,8 @@
 "https://www.pu-toyama.ac.jp/admissions/exam_event/open_campus_nursing/",
 "https://telemail.jp/shingaku/university/10003399/examination/general",
 "https://passnavi.obunsha.co.jp/univ/1085/expense/",
-"https://search.keinet.ne.jp/1545/outline/scholarship"
+"https://search.keinet.ne.jp/1545/outline/scholarship",
+"https://www.pu-toyama.ac.jp/admissions/faculty_exam/past_exams/"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -205817,6 +205849,12 @@
 "https://search.keinet.ne.jp/1545/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"qtrend": {
+"u": [
+"https://www.pu-toyama.ac.jp/admissions/faculty_exam/past_exams/"
+],
+"d": "2026-12-29"
 }
 },
 "eng": {
@@ -206010,6 +206048,28 @@
 }
 ],
 "note": "河合塾Kei-Netの入試科目の表から作成（大学公式で未確認）。n は共テと個別試験を合わせて受ける教科数の目安（英語・数学・国語・理科・地歴公民・情報。選択は選ぶ数で数える）。「から選択」は教科の中から選ぶもの。"
+},
+"qtrend": {
+"years": "2026（令和8年度）",
+"rows": [
+{
+"kubun": "一般選抜（前期）",
+"method": "工学部・情報工学部",
+"subject": "数学",
+"format": "記述式・大問4",
+"trend": "①場合の数（円順列・組合せ、数え上げの過程を説明）②図形と方程式（連立不等式の領域で最大・最小）③複素数平面（後半に証明問題）④数学III微分積分（接線・法線、面積、回転体の体積）。理解度・表現力・論理的思考力を見る",
+"src": "https://www.pu-toyama.ac.jp/tpu/wp-content/uploads/2026/05/R8ippansugakukaitou.pdf"
+},
+{
+"kubun": "一般選抜（前期）",
+"method": "看護学部",
+"subject": "小論文",
+"format": "問題文を読み自分の考えを述べる",
+"trend": "看護職に必要な幅広い基礎学力・論理的思考力・表現力を問い、論理的思考力と文章表現能力を評価する",
+"src": "https://www.pu-toyama.ac.jp/tpu/wp-content/uploads/2026/05/862928782451528a950bef95adb1f8d2.pdf"
+}
+],
+"note": "大学公式の「過去の入試問題」に、問題と出題意図・解答例（PDF）を掲載。物理・化学・生物は解答例のみ"
 }
 },
 "福岡国際医療福祉大学": {
