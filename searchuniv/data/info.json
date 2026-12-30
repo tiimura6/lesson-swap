@@ -723431,7 +723431,8 @@ null
 "eng": "2026-12-25",
 "departments": "2026-12-27",
 "faculties": "2026-12-27",
-"partners": "2026-12-28"
+"partners": "2026-12-28",
+"qtrend": "2026-12-30"
 },
 "methods": {
 "year": "2027年度入試",
@@ -723664,7 +723665,8 @@ null
 "https://search.keinet.ne.jp/2240/outline/opencampus",
 "https://search.keinet.ne.jp/2240/general/exam_subject",
 "https://www.tamagawa.jp/uni_admission/examination/ippan_center/pdf/ippan_2027.pdf",
-"https://www.tamagawa.jp/university/international/partner.html"
+"https://www.tamagawa.jp/university/international/partner.html",
+"https://www.tamagawa.jp/uni_admission/examination/pdf/exam-2026-12.pdf"
 ],
 "money": {
 "year": "2026年度",
@@ -724968,6 +724970,12 @@ null
 "https://www.tamagawa.jp/university/international/partner.html"
 ],
 "d": "2026-12-28"
+},
+"qtrend": {
+"u": [
+"https://www.tamagawa.jp/uni_admission/examination/pdf/exam-2026-12.pdf"
+],
+"d": "2026-12-30"
 }
 },
 "subjects": {
@@ -725792,6 +725800,36 @@ null
 }
 ],
 "note": "13か国の36校（国別の数を合計）"
+},
+"qtrend": {
+"years": "2026（資料のファイル名による）",
+"rows": [
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "国語",
+"format": "",
+"trend": "評論・論説文の長文読解（芸術・文化・自然科学・人文社会など）。語の意味、理由説明、要旨の把握で論理的な読解力を見る",
+"src": "https://www.tamagawa.jp/uni_admission/examination/pdf/exam-2026-12.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "数学",
+"format": "",
+"trend": "各分野の基本計算と記述問題で定義・公式の理解を確認。座標・微積分・場合の数でやや難しい問題も。解く順番を選ぶ力も",
+"src": "https://www.tamagawa.jp/uni_admission/examination/pdf/exam-2026-12.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "理科",
+"format": "",
+"trend": "物理は数値と文字式の解答、公式の導出や図・グラフでの表現。化学は時間的に余裕が少なく基本の確実さが必要。生物は表・グラフの読み取りと計算・論理的考察",
+"src": "https://www.tamagawa.jp/uni_admission/examination/pdf/exam-2026-12.pdf"
+}
+],
+"note": "大学公式「一般選抜 各教科の出題の意図等」から（英語の記載なし）。公募制推薦（適性検査方式）の出題の意図も別に公表"
 }
 },
 "湘南鎌倉医療大学": {
@@ -813624,7 +813662,8 @@ null
 "scholar": "2026-12-20",
 "subjects": "2026-12-20",
 "eng": "2026-12-25",
-"partners": "2026-12-28"
+"partners": "2026-12-28",
+"qtrend": "2026-12-30"
 },
 "faculties": [
 "経済学部",
@@ -813782,7 +813821,8 @@ null
 "https://search.keinet.ne.jp/2250/outline/admission_employment",
 "https://search.keinet.ne.jp/2250/outline/opencampus",
 "https://search.keinet.ne.jp/2250/outline/scholarship",
-"https://www.tku.ac.jp/campus/exchange/kouryu.html"
+"https://www.tku.ac.jp/campus/exchange/kouryu.html",
+"https://www.tku.ac.jp/upload/media/pdf/trend.pdf"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -814686,6 +814726,12 @@ null
 "https://www.tku.ac.jp/campus/exchange/kouryu.html"
 ],
 "d": "2026-12-28"
+},
+"qtrend": {
+"u": [
+"https://www.tku.ac.jp/upload/media/pdf/trend.pdf"
+],
+"d": "2026-12-30"
 }
 },
 "subjects": {
@@ -815270,6 +815316,44 @@ null
 }
 ],
 "note": "16の国・地域の57校（一覧を数えたもの。交流実績校3校を含む）"
+},
+"qtrend": {
+"years": "最新（資料に年度の表記なし）",
+"rows": [
+{
+"kubun": "一般選抜（前期・後期・全学統一方式前期）",
+"method": "",
+"subject": "英語",
+"format": "マーク式・60分・100点",
+"trend": "読解、語句整序、基本文法の運用、熟語・語彙",
+"src": "https://www.tku.ac.jp/upload/media/pdf/trend.pdf"
+},
+{
+"kubun": "一般選抜（前期・後期・全学統一方式前期）",
+"method": "",
+"subject": "国語",
+"format": "現代文の読解数題と言語知識",
+"trend": "論の流れ、語の意味、慣用句、基本的な文学史、漢字",
+"src": "https://www.tku.ac.jp/upload/media/pdf/trend.pdf"
+},
+{
+"kubun": "一般選抜（前期・後期・全学統一方式前期）",
+"method": "",
+"subject": "数学",
+"format": "数ⅠⅡA。おおむねマーク式（全学統一方式前期は記述あり）",
+"trend": "筋道立てた記述、計算の正確さと検算、図をかくこと",
+"src": "https://www.tku.ac.jp/upload/media/pdf/trend.pdf"
+},
+{
+"kubun": "一般選抜（前期・後期・全学統一方式前期）",
+"method": "",
+"subject": "地歴公民",
+"format": "政経・日本史は大問3題",
+"trend": "政経は統計・計算・時事も。日本史は全時代で史料読解1題、思想・経済・社会の問題は正答率が低い。世界史は教科書共通の内容が中心",
+"src": "https://www.tku.ac.jp/upload/media/pdf/trend.pdf"
+}
+],
+"note": "大学公式「出題の傾向と意図」から"
 }
 },
 "東京聖栄大学": {
