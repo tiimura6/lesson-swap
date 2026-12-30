@@ -640886,7 +640886,8 @@ null
 "scholar": "2026-12-20",
 "subjects": "2026-12-20",
 "eng": "2026-12-25",
-"partners": "2026-12-28"
+"partners": "2026-12-28",
+"qtrend": "2026-12-30"
 },
 "faculties": [
 "人間社会学部",
@@ -640977,7 +640978,8 @@ null
 "https://search.keinet.ne.jp/2179/general/exam_subject",
 "https://search.keinet.ne.jp/2179/outline/opencampus",
 "https://search.keinet.ne.jp/2179/outline/scholarship",
-"https://www.cuc.ac.jp/global_edu/partner_sch/index.html"
+"https://www.cuc.ac.jp/global_edu/partner_sch/index.html",
+"https://www.cuc.ac.jp/prospective/admission/a-disclosure/index.html"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -641563,6 +641565,12 @@ null
 "https://www.cuc.ac.jp/global_edu/partner_sch/index.html"
 ],
 "d": "2026-12-28"
+},
+"qtrend": {
+"u": [
+"https://www.cuc.ac.jp/prospective/admission/a-disclosure/index.html"
+],
+"d": "2026-12-30"
 }
 },
 "subjects": {
@@ -642083,6 +642091,28 @@ null
 }
 ],
 "note": "20か国の45校（一覧を数えたもの。ページに時点の記載なし）"
+},
+"qtrend": {
+"years": "2026（2026年度入試）",
+"rows": [
+{
+"kubun": "一般選抜",
+"method": "個別試験型（1/30 前期3科目・給費生選抜）",
+"subject": "英語",
+"format": "",
+"trend": "説明的文章や物語文で要旨・文脈の理解と主要情報の抽出。高校英語の語彙・文法の定着",
+"src": "https://www.cuc.ac.jp/prospective/admission/a-disclosure/ppnq5800000051nh-att/kobetsu_pur_en.pdf"
+},
+{
+"kubun": "一般選抜",
+"method": "個別試験型（1/30 前期3科目・給費生選抜）",
+"subject": "国語",
+"format": "",
+"trend": "説明的文章・評論・随筆で主題と論理構造の読解、語句の意味、文脈判断、筆者の意図",
+"src": "https://www.cuc.ac.jp/prospective/admission/a-disclosure/ppnq5800000051nh-att/kobetsu_pur_jp.pdf"
+}
+],
+"note": "大学公式「入学者選抜に関する情報公開」の出題意図から。日本史・世界史・政経・数学の出題意図もあり。1/31以降の日程は未掲載"
 }
 },
 "岩手保健医療大学": {
@@ -789275,7 +789305,8 @@ null
 "ratios": "2026-12-20",
 "scholar": "2026-12-20",
 "subjects": "2026-12-20",
-"research": "2026-12-23"
+"research": "2026-12-23",
+"qtrend": "2026-12-30"
 },
 "departments": [
 {
@@ -789380,7 +789411,8 @@ null
 "https://passnavi.obunsha.co.jp/univ/2490/difficulty/",
 "https://www.swu.ac.jp/swuhp/university/nichibun/images_2026/studyabroad2026_A3.pdf",
 "https://search.keinet.ne.jp/2224/outline/scholarship",
-"https://passnavi.obunsha.co.jp/univ/2490/department/"
+"https://passnavi.obunsha.co.jp/univ/2490/department/",
+"https://www.swu.ac.jp/admission/exam/pastexam/"
 ],
 "schedule": {
 "year": "2027年度入試",
@@ -791185,6 +791217,12 @@ null
 "https://search.keinet.ne.jp/2224/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"qtrend": {
+"u": [
+"https://www.swu.ac.jp/admission/exam/pastexam/"
+],
+"d": "2026-12-30"
 }
 },
 "subjects": {
@@ -791816,6 +791854,44 @@ null
 ],
 "summary": "共通テスト利用「英語4技能－共テ方式」は英語資格・検定試験が出願要件で、共通テスト1科目で判定する。",
 "note": "出典ページの後半は未確認。対象の検定と換算の方法は募集要項で確認。"
+},
+"qtrend": {
+"years": "2025〜2026（過去問題ページの両年度に掲載）",
+"rows": [
+{
+"kubun": "一般入学試験",
+"method": "共通",
+"subject": "英語",
+"format": "",
+"trend": "語彙・文法語法の知識、英文から必要な情報を得る力、要点と文脈の把握",
+"src": "https://www.swu.ac.jp/albums/abm.php?d=852&f=abm00048562.pdf&n=%E5%87%BA%E9%A1%8C%E3%81%AE%E6%84%8F%E5%9B%B3.pdf"
+},
+{
+"kubun": "一般入学試験",
+"method": "共通",
+"subject": "国語",
+"format": "現代文（記述あり）・古文（漢文なし）",
+"trend": "読解・思考・判断・表現を総合的に測り、記述で論理的に書く力。古文は語彙・文法、現代語訳、歴史文化的背景",
+"src": "https://www.swu.ac.jp/albums/abm.php?d=852&f=abm00048562.pdf&n=%E5%87%BA%E9%A1%8C%E3%81%AE%E6%84%8F%E5%9B%B3.pdf"
+},
+{
+"kubun": "一般入学試験",
+"method": "共通",
+"subject": "数学",
+"format": "数Ⅰの必須3問＋数A・Ⅱ・B（数列）・C（ベクトル）から1問選択",
+"trend": "基本の正確な理解、時間内の計算力、応用力",
+"src": "https://www.swu.ac.jp/albums/abm.php?d=852&f=abm00048562.pdf&n=%E5%87%BA%E9%A1%8C%E3%81%AE%E6%84%8F%E5%9B%B3.pdf"
+},
+{
+"kubun": "一般入学試験",
+"method": "共通",
+"subject": "地歴・理科",
+"format": "日本史・世界史・化学・生物",
+"trend": "教科書準拠。資料読解・応用力（日本史は女性史も）、実験データの分析と解釈、図表の読み取り",
+"src": "https://www.swu.ac.jp/albums/abm.php?d=852&f=abm00048562.pdf&n=%E5%87%BA%E9%A1%8C%E3%81%AE%E6%84%8F%E5%9B%B3.pdf"
+}
+],
+"note": "大学公式「過去問題」の「出題の意図」から（年度の表記なし）"
 }
 },
 "昭和薬科大学": {
