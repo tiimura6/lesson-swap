@@ -234650,7 +234650,8 @@
 "ratios": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-20"
+"eng": "2026-12-20",
+"qtrend": "2026-12-30"
 },
 "departments": [
 {
@@ -234783,7 +234784,8 @@
 "https://search.keinet.ne.jp/2801/general/exam_result",
 "https://search.keinet.ne.jp/2801/outline/opencampus",
 "https://search.keinet.ne.jp/2801/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/5210/eiken/"
+"https://passnavi.obunsha.co.jp/univ/5210/eiken/",
+"https://www.okiu.ac.jp/admissions/ito"
 ],
 "students": {
 "count": 5280,
@@ -234916,6 +234918,12 @@
 "u": [
 "https://search.keinet.ne.jp/2801/general/exam_subject"
 ]
+},
+"qtrend": {
+"u": [
+"https://www.okiu.ac.jp/admissions/ito"
+],
+"d": "2026-12-30"
 }
 },
 "fdiff": {
@@ -235272,6 +235280,36 @@
 ],
 "summary": "産業情報学部の総合型A日程で、英検の級に応じて書類審査に加点。法・経済・総合文化学部は記載なし。",
 "note": "旺文社パスナビで確認。"
+},
+"qtrend": {
+"years": "2026",
+"rows": [
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "英語",
+"format": "文法・語法の選択、整序、会話、読解（内容理解・語彙）の大問構成",
+"trend": "高校レベルの基礎的な文法・語法と、身近な話題の英文の内容・筆者の意図の把握",
+"src": "https://p1.ssl-dl.jp/dl/85689-bafcd3578f9f707ee806d760c9490d44"
+},
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "国語",
+"format": "論理的文章（2つの文章の比較）、文学的文章、選択問題（現代文／古文／古文・漢文・文学史）",
+"trend": "文章の比較読解、漢字・語彙と抽象的表現の読解",
+"src": "https://p1.ssl-dl.jp/dl/85689-bafcd3578f9f707ee806d760c9490d44"
+},
+{
+"kubun": "一般選抜",
+"method": "",
+"subject": "選択科目",
+"format": "歴史総合・世界史探究・日本史探究・公共/政治経済・倫理・数学I・A・リスニングから",
+"trend": "資料読解と思考力（歴史）、教科書の基礎知識（公民）、二次関数・確率など（数学）",
+"src": "https://p1.ssl-dl.jp/dl/85689-bafcd3578f9f707ee806d760c9490d44"
+}
+],
+"note": "大学公式「出題の意図」の2026年度 一般選抜（専門高校・総合学科卒業生選抜を含む）より。推薦・総合型も公表"
 }
 },
 "沖縄大学": {
@@ -273403,7 +273441,8 @@ null
 "fdiff": "2026-12-20",
 "ratios": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-20"
+"eng": "2026-12-20",
+"qtrend": "2026-12-30"
 },
 "departments": [
 {
@@ -273612,7 +273651,8 @@ null
 "https://search.keinet.ne.jp/2688/general/border_rate",
 "https://search.keinet.ne.jp/2688/general/exam_result",
 "https://search.keinet.ne.jp/2688/general/exam_subject",
-"https://passnavi.obunsha.co.jp/univ/4880/eiken/"
+"https://passnavi.obunsha.co.jp/univ/4880/eiken/",
+"https://nyushi.matsuyama-u.ac.jp/admission/past-exams/"
 ],
 "students": {
 "count": 6014,
@@ -273755,6 +273795,12 @@ null
 "https://search.keinet.ne.jp/2688/general/border_rate"
 ],
 "d": "2026-12-27"
+},
+"qtrend": {
+"u": [
+"https://nyushi.matsuyama-u.ac.jp/admission/past-exams/"
+],
+"d": "2026-12-30"
 }
 },
 "oc": {
@@ -274493,6 +274539,20 @@ null
 ],
 "summary": "経済・経営学部の総合型Ⅱ期（資格取得者）で英検2級を出願に使える。人文・法・薬・情報学部は記載なし。",
 "note": "旺文社パスナビで確認。"
+},
+"qtrend": {
+"years": "2026",
+"rows": [
+{
+"kubun": "一般選抜 Ⅰ期",
+"method": "",
+"subject": "英語・国語・数学・理科",
+"format": "各100点・70分、すべてマーク式。国語は古文・漢文を除く。理科は化学か生物を選択（薬学部は200点）。英語英米文学科は英語特化型あり",
+"trend": "",
+"src": "https://nyushi.matsuyama-u.ac.jp/_cms/wp-content/uploads/2026/06/nyusi20260528_03.pdf"
+}
+],
+"note": "大学公式「過去問題等」の2026年度 一般選抜Ⅰ期の資料より（出題範囲と形式。科目ごとのねらいの説明はなし）"
 }
 },
 "松山東雲女子大学": {
