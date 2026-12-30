@@ -578244,7 +578244,8 @@ null
 "research": "2026-11-23",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-25"
+"eng": "2026-12-25",
+"qtrend": "2026-12-30"
 },
 "faculties": [
 "保健科学部"
@@ -578310,7 +578311,8 @@ null
 "https://telemail.jp/shingaku/university/10003518/examination/general",
 "https://search.keinet.ne.jp/outline/department/1668",
 "https://manabi.benesse.ne.jp/daigaku/school/2285/index.html",
-"https://search.keinet.ne.jp/1668/outline/opencampus"
+"https://search.keinet.ne.jp/1668/outline/opencampus",
+"https://www.epu.ac.jp/admission/info/post-7.html"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -578574,6 +578576,12 @@ null
 "https://search.keinet.ne.jp/1668/general/exam_subject"
 ],
 "d": "2026-12-25"
+},
+"qtrend": {
+"u": [
+"https://www.epu.ac.jp/admission/info/post-7.html"
+],
+"d": "2026-12-30"
 }
 },
 "subjects": {
@@ -578617,6 +578625,28 @@ null
 "rows": [],
 "summary": "一般選抜では英語外部試験を利用しない（入試科目表の英資出願要件・英語資格・検定試験欄は空欄）。",
 "note": "推薦・総合型は未確認。"
+},
+"qtrend": {
+"years": "2026",
+"rows": [
+{
+"kubun": "一般選抜 前期",
+"method": "",
+"subject": "小論文（和文）",
+"format": "第Ⅰ部 文章読解、第Ⅱ部 資料（医療費）をもとに問1〜3",
+"trend": "筆者の主張を読み取り自分の行動に置き換える力、医療費など保健医療の課題を論理的・多面的に考え表現する力を見る",
+"src": "https://www.epu.ac.jp/admission/info/file/1c6e2ee3a1109fb56cec0c129c3d494b_10.pdf"
+},
+{
+"kubun": "一般選抜 前期",
+"method": "",
+"subject": "小論文（英文）",
+"format": "英文を読む小論文",
+"trend": "",
+"src": "https://www.epu.ac.jp/admission/info/post-7.html"
+}
+],
+"note": "大学公式「試験問題に関する情報（過去問題の公表）」の令和8年度 出題意図より。英文小論文と推薦の小論文も問題・解答例・出題意図を公表"
 }
 },
 "新見公立大学": {
@@ -585716,7 +585746,8 @@ null
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
 "eng": "2026-12-25",
-"partners": "2026-12-29"
+"partners": "2026-12-29",
+"qtrend": "2026-12-30"
 },
 "faculties": [
 "看護学部"
@@ -585782,7 +585813,8 @@ null
 "https://jyuke-labo.com/daigakujyukentaisaku/miyazakikenritsukangodaigaku/kangogakubu/ao/",
 "https://www.mpu.ac.jp/examination/faculty/schedule-recruitment/",
 "https://search.keinet.ne.jp/1704/outline/opencampus",
-"https://www.mpu.ac.jp/local-activities/international/"
+"https://www.mpu.ac.jp/local-activities/international/",
+"https://www.mpu.ac.jp/examination/faculty/past-exams/"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -586017,6 +586049,12 @@ null
 "https://www.mpu.ac.jp/local-activities/international/"
 ],
 "d": "2026-12-29"
+},
+"qtrend": {
+"u": [
+"https://www.mpu.ac.jp/examination/faculty/past-exams/"
+],
+"d": "2026-12-30"
 }
 },
 "subjects": {
@@ -586087,6 +586125,28 @@ null
 }
 ],
 "note": "公式ページで確認できた協定校（少なくとも4か国・地域の5校。ページには「など」とあり、全体の数は未掲載）。中山医学大学は2026年4月に締結"
+},
+"qtrend": {
+"years": "2026",
+"rows": [
+{
+"kubun": "一般選抜 前期・後期",
+"method": "",
+"subject": "小論文",
+"format": "小論文のみ（解答例は公表なし）",
+"trend": "大学で学ぶ基礎学力、主体的に考える姿勢、自分の考えを具体的・論理的に表現する力を見る",
+"src": "https://www.mpu.ac.jp/wordpress/wp-content/uploads/2026/07/R8_zenki_ito.pdf"
+},
+{
+"kubun": "学校推薦型選抜・社会人選抜",
+"method": "",
+"subject": "小論文",
+"format": "小論文",
+"trend": "社会の動向や人々の健康・生活への関心、多様な考え方の尊重、論理的な表現力を見る",
+"src": "https://www.mpu.ac.jp/wordpress/wp-content/uploads/2026/07/R8_suisen_ito.pdf"
+}
+],
+"note": "大学公式「過去の入試状況・入試問題」の令和8年度 出題意図より"
 }
 },
 "沖縄県立看護大学": {
