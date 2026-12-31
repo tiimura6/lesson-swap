@@ -421818,7 +421818,8 @@ null
 "research": "2026-12-22",
 "students": "2026-12-23",
 "eng": "2026-12-24",
-"partners": "2026-12-28"
+"partners": "2026-12-28",
+"qtrend": "2026-12-31"
 },
 "departments": [
 {
@@ -422104,7 +422105,8 @@ null
 "https://search.keinet.ne.jp/2598/general/exam_subject",
 "https://passnavi.obunsha.co.jp/univ/4357/department/",
 "https://passnavi.obunsha.co.jp/univ/4357/top/",
-"https://www.yamato-u.ac.jp/life/abroad/"
+"https://www.yamato-u.ac.jp/life/abroad/",
+"https://www.yamato-u.ac.jp/entrance/exam/past_test/dl/"
 ],
 "licenses": [
 "幼稚園教諭一種免許状（教育学部 初等幼児教育専攻）",
@@ -423787,6 +423789,12 @@ null
 "https://www.yamato-u.ac.jp/life/abroad/"
 ],
 "d": "2026-12-28"
+},
+"qtrend": {
+"u": [
+"https://www.yamato-u.ac.jp/entrance/exam/past_test/dl/"
+],
+"d": "2026-12-31"
 }
 },
 "subjects": {
@@ -424470,6 +424478,28 @@ null
 }
 ],
 "note": "留学提携大学、4か国の10校（一覧を数えたもの。ページに時点の記載なし）"
+},
+"qtrend": {
+"years": "2026年度",
+"rows": [
+{
+"kubun": "一般",
+"method": "一般選抜（前期A 1日目）",
+"subject": "英語",
+"format": "大問6題・マークシート（90分）。教育学部英語教育専攻は和訳の記述あり",
+"trend": "文法・語法、語彙・連語、整序英作文、会話文、長文読解2題。英語教育専攻のみ長文の和訳を記述",
+"src": "https://www.yamato-u.ac.jp/assets/pdf/entrance/past_test/2026/general/q01.pdf"
+},
+{
+"kubun": "一般",
+"method": "一般選抜（前期A 1日目）",
+"subject": "国語",
+"format": "マーク式。多くの学部は大問3題（75分）、保健医療学部は現代文2題（60分）、国語教育専攻は記述の大問を加え90分",
+"trend": "現代文の評論2題（國分功一郎、岡倉天心『茶の本』）と古文（『宇津保物語』）。漢文の出題なし",
+"src": "https://www.yamato-u.ac.jp/assets/pdf/entrance/past_test/2026/general/q02.pdf"
+}
+],
+"note": "大学公式「過去問題ダウンロード」掲載の2026年度一般選抜の問題冊子から形式をまとめた（出題意図の公表はなし）。PDF内に大学名はないが大学公式ドメインで確認"
 }
 },
 "大手前大学": {
