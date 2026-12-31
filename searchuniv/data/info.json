@@ -265294,7 +265294,8 @@
 "partners": "2026-12-06",
 "scholar": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-20"
+"eng": "2026-12-20",
+"qtrend": "2026-12-31"
 },
 "faculties": [
 "社会福祉学部",
@@ -265366,7 +265367,8 @@
 "https://manabi.benesse.ne.jp/daigaku/school/2118/nyushi/",
 "https://www.nagano.ac.jp/campus_life/international_exchange/",
 "https://search.keinet.ne.jp/1563/outline/scholarship",
-"https://passnavi.obunsha.co.jp/univ/3430/eiken"
+"https://passnavi.obunsha.co.jp/univ/3430/eiken",
+"https://www.nagano.ac.jp/admission/exam/faculty/past/"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -265668,6 +265670,12 @@
 "https://search.keinet.ne.jp/1563/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"qtrend": {
+"u": [
+"https://www.nagano.ac.jp/admission/exam/faculty/past/"
+],
+"d": "2026-12-31"
 }
 },
 "subjects": {
@@ -265741,6 +265749,36 @@
 "rows": [],
 "summary": "記載なし（利用しないとは限らない）",
 "note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは全3学部について「情報がありません」（2026-12-21確認）"
+},
+"qtrend": {
+"years": "2026年度",
+"rows": [
+{
+"kubun": "一般",
+"method": "一般選抜",
+"subject": "国語",
+"format": "問題・模範解答を大学公式で公開（形式は未確認）",
+"trend": "大学公式ページで2026年度の問題と模範解答を公開。出題分野の内訳は未確認",
+"src": "https://www.nagano.ac.jp/admission/exam/faculty/past/"
+},
+{
+"kubun": "一般",
+"method": "一般選抜",
+"subject": "英語",
+"format": "問題・模範解答を大学公式で公開（形式は未確認）",
+"trend": "大学公式ページで2026年度の問題と模範解答を公開。出題分野の内訳は未確認",
+"src": "https://www.nagano.ac.jp/admission/exam/faculty/past/"
+},
+{
+"kubun": "一般",
+"method": "一般選抜",
+"subject": "数学",
+"format": "問題・模範解答を大学公式で公開（形式は未確認）",
+"trend": "大学公式ページで2026年度の問題と模範解答を公開。出題分野の内訳は未確認",
+"src": "https://www.nagano.ac.jp/admission/exam/faculty/past/"
+}
+],
+"note": "大学公式「過去の入試問題」ページ。PDFは画像のため内容を読み取れず、科目と公開状況のみ反映"
 }
 },
 "長野県看護大学": {
