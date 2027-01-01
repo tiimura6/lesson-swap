@@ -243544,7 +243544,8 @@
 "licenses": "2026-12-20",
 "oc": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-20"
+"eng": "2026-12-20",
+"qtrend": "2027-01-01"
 },
 "faculties": [
 "看護学部"
@@ -243594,7 +243595,8 @@
 "https://search.keinet.ne.jp/1543/outline/admission_employment",
 "https://search.keinet.ne.jp/1543/outline/licential",
 "https://search.keinet.ne.jp/1543/outline/opencampus",
-"https://passnavi.obunsha.co.jp/univ/1083/eiken/"
+"https://passnavi.obunsha.co.jp/univ/1083/eiken/",
+"https://www.niigata-cn.ac.jp/examination/archive/kakomondai.html"
 ],
 "ratios": {
 "kind": "実質倍率（受験者÷合格者）※一般前期は受験者・合格者未取得のためKei-Netの志願倍率（志願者÷募集人員）、学校推薦型はaoaoi.jp掲載の志願者÷合格者倍率を明記",
@@ -243810,6 +243812,12 @@
 "https://search.keinet.ne.jp/1543/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"qtrend": {
+"u": [
+"https://www.niigata-cn.ac.jp/examination/archive/kakomondai.html"
+],
+"d": "2027-01-01"
 }
 },
 "subjects": {
@@ -243843,6 +243851,28 @@
 "rows": [],
 "summary": "記載なし（利用しないとは限らない）",
 "note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは看護学部について「情報がありません」（2026-12-21確認）"
+},
+"qtrend": {
+"years": "2026年度（令和8年度）",
+"rows": [
+{
+"kubun": "一般",
+"method": "一般選抜（後期日程）",
+"subject": "小論文",
+"format": "問題・出題意図（解答例）を大学公式で公開（形式は未確認）",
+"trend": "大学公式ページで2026年度の問題と出題意図・解答例を公開。テーマは未確認",
+"src": "https://www.niigata-cn.ac.jp/examination/archive/kakomondai.html"
+},
+{
+"kubun": "推薦",
+"method": "学校推薦型選抜・社会人選抜",
+"subject": "小論文",
+"format": "問題・出題意図（解答例）を大学公式で公開（形式は未確認）",
+"trend": "大学公式ページで2026年度の問題と出題意図・解答例を公開。テーマは未確認",
+"src": "https://www.niigata-cn.ac.jp/examination/archive/kakomondai.html"
+}
+],
+"note": "大学公式「過去の入試問題」ページ。PDFは画像のため内容を読み取れず、科目と公開状況のみ反映"
 }
 },
 "長岡造形大学": {
