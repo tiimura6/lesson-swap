@@ -203184,7 +203184,8 @@
 "oc": "2026-12-20",
 "scholar": "2026-12-20",
 "subjects": "2026-12-20",
-"eng": "2026-12-20"
+"eng": "2026-12-20",
+"qtrend": "2027-01-01"
 },
 "departments": [
 {
@@ -203240,7 +203241,8 @@
 "https://admissions.sanjo-u.ac.jp/information/tuition",
 "https://manabi.benesse.ne.jp/daigaku/school/2096/syusyoku/index.html",
 "https://search.keinet.ne.jp/1551/outline/opencampus",
-"https://search.keinet.ne.jp/1551/outline/scholarship"
+"https://search.keinet.ne.jp/1551/outline/scholarship",
+"https://admissions.sanjo-u.ac.jp/information/past_question/"
 ],
 "fdiff": {
 "year": "2027年度入試用",
@@ -203518,6 +203520,12 @@
 "https://search.keinet.ne.jp/1551/general/exam_subject"
 ],
 "d": "2026-12-20"
+},
+"qtrend": {
+"u": [
+"https://admissions.sanjo-u.ac.jp/information/past_question/"
+],
+"d": "2027-01-01"
 }
 },
 "subjects": {
@@ -203551,6 +203559,36 @@
 "rows": [],
 "summary": "記載なし（利用しないとは限らない）",
 "note": "旺文社パスナビの英検・TEAP・IELTS利用入試のページは「情報がありません」（2026-12-20確認）"
+},
+"qtrend": {
+"years": "2026年度（令和8年度）",
+"rows": [
+{
+"kubun": "一般",
+"method": "一般選抜（前期日程）",
+"subject": "数学",
+"format": "大問3題・記述式（過程も採点）・90分",
+"trend": "図形と計量・平面ベクトル、積分と極限（数学的帰納法による証明を含む）、空間図形（球に内接する立方体）",
+"src": "https://admissions.sanjo-u.ac.jp/assets/pdf/r8_math_question_early.pdf"
+},
+{
+"kubun": "一般",
+"method": "一般選抜（前期日程）",
+"subject": "理科",
+"format": "大問4題・記述式（過程も採点）・90分",
+"trend": "すべて物理分野。放物運動、摩擦のある斜面の運動、直流回路と電力、気体の状態変化",
+"src": "https://admissions.sanjo-u.ac.jp/assets/pdf/r8_science_question_early.pdf"
+},
+{
+"kubun": "推薦",
+"method": "学校推薦型選抜",
+"subject": "口頭試問（数学・理科）",
+"format": "各教科3問から1問を選択",
+"trend": "大学公式で問題を公開（解答例は非公開）",
+"src": "https://admissions.sanjo-u.ac.jp/information/past_question/"
+}
+],
+"note": "大学公式「過去の入試問題」ページ（2026年度の問題・解答例を公開。出題意図の公表はなし）"
 }
 },
 "公立小松大学": {
